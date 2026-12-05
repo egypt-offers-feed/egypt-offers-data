@@ -1,0 +1,192 @@
+{
+ "asOf": "2026-12-05",
+ "note": "Where each store's dated offers actually come from, checked on 2026-12-05. dated=true means that page shows offers with announced start and end dates; null means the store page exists but I did not confirm dated catalogues there.",
+ "priority": [
+  "official site",
+  "official Facebook page",
+  "official Instagram",
+  "aggregators"
+ ],
+ "sources": [
+  {
+   "store": "فتح الله ماركت",
+   "officialSite": "https://www.fathallamarket.com.eg",
+   "officialOffersPage": null,
+   "facebook": "https://www.facebook.com/aswaqfathallamarket",
+   "instagram": "https://www.instagram.com/aswaq.fathallamarket/",
+   "aggregators": [
+    {
+     "name": "wowdeals",
+     "url": "https://www.wowdeals.me/eg/fathalla-market",
+     "dated": true
+    },
+    {
+     "name": "filloffer",
+     "url": "https://www.filloffer.com/en/eg/fathalla-market",
+     "dated": true
+    },
+    {
+     "name": "tsawq",
+     "url": "https://www.tsawq.net/@fathalla",
+     "dated": null
+    }
+   ],
+   "datedSources": [
+    "wowdeals",
+    "filloffer"
+   ],
+   "cadence": "two flyers running at once in early December (6 Nov-6 Dec and 20 Nov-7 Dec), so roughly a new flyer every 2 weeks",
+   "liveOfferChecked": "Savings Festival 6 Nov - 6 Dec 2026 and Winter Style 20 Nov - 7 Dec 2026, both live on 2026-12-05",
+   "note": "the official site has no offers page"
+  },
+  {
+   "store": "مترو ماركت",
+   "officialSite": "https://www.metro-markets.com",
+   "officialOffersPage": "https://www.metro-markets.com/promotions",
+   "facebook": "https://www.facebook.com/MetroMarketEgypt/",
+   "instagram": "https://www.instagram.com/metromarketegypt/",
+   "aggregators": [
+    {
+     "name": "wowdeals",
+     "url": "https://www.wowdeals.me/eg/metro-market-egypt",
+     "dated": true
+    },
+    {
+     "name": "filloffer",
+     "url": "https://www.filloffer.com/en/eg/metro-markets",
+     "dated": true
+    }
+   ],
+   "datedSources": [
+    "official magazine",
+    "wowdeals",
+    "filloffer"
+   ],
+   "cadence": "the magazine archive at shop.metro-markets.com/magazine shows about two issues a month; the /promotions page lists quantity offers with no end dates",
+   "liveOfferChecked": "December Savings 1-15 December 2026, marked 14 days left on 2026-12-05",
+   "note": "dated flyers are the monthly magazine issues, not the promotions page"
+  },
+  {
+   "store": "خير زمان",
+   "officialSite": "https://www.kheirzaman.com",
+   "officialOffersPage": "https://www.kheirzaman.com/ar/",
+   "facebook": "https://www.facebook.com/KheirZamanEgypt/",
+   "instagram": "https://www.instagram.com/kheirzamanegypt/",
+   "aggregators": [
+    {
+     "name": "wowdeals",
+     "url": "https://www.wowdeals.me/eg/kheir-zaman",
+     "dated": true
+    },
+    {
+     "name": "filloffer",
+     "url": "https://www.filloffer.com/en/eg/kheir-zaman",
+     "dated": true
+    },
+    {
+     "name": "tsawq",
+     "url": "https://www.tsawq.net/@kherzaman",
+     "dated": null
+    }
+   ],
+   "datedSources": [
+    "wowdeals",
+    "filloffer"
+   ],
+   "cadence": "catalogues of about 15 days (1-15 December), so roughly twice a month",
+   "liveOfferChecked": "End of Year offers 1-15 December 2026",
+   "note": "the site's offers section is product level with no end dates; no phone number is published on the site"
+  },
+  {
+   "store": "زهران ماركت",
+   "officialSite": "https://www.zahranmarket.com",
+   "officialOffersPage": null,
+   "facebook": "https://www.facebook.com/ZahranMarketEG/",
+   "instagram": null,
+   "aggregators": [
+    {
+     "name": "wowdeals",
+     "url": "https://www.wowdeals.me/eg/zahran-market",
+     "dated": true
+    },
+    {
+     "name": "filloffer",
+     "url": "https://www.filloffer.com/en/eg/zahran-market",
+     "dated": true
+    },
+    {
+     "name": "tsawq",
+     "url": "https://www.tsawq.net/@zahranmarket",
+     "dated": null
+    }
+   ],
+   "datedSources": [
+    "wowdeals"
+   ],
+   "cadence": "11-28 November then 3-20 December, so every 2 to 3 weeks",
+   "liveOfferChecked": "Big Saving 3-20 December 2026, catalogue uploaded on 2026-12-05",
+   "note": "the official site is a Coming Soon placeholder; filloffer still shows a 20 Oct-7 Nov catalogue, so it lags here"
+  },
+  {
+   "store": "هايبر وان",
+   "officialSite": "https://www.hyperone.com.eg",
+   "officialOffersPage": "https://www.hyperone.com.eg/ar/view-all/hyper-offers",
+   "facebook": "https://www.facebook.com/hyperone.eg",
+   "instagram": "https://www.instagram.com/hyperone.eg/",
+   "aggregators": [
+    {
+     "name": "wowdeals",
+     "url": "https://www.wowdeals.me/eg/hyper-one",
+     "dated": true
+    },
+    {
+     "name": "filloffer",
+     "url": "https://www.filloffer.com/en/eg/hyper-one",
+     "dated": true
+    },
+    {
+     "name": "tsawq",
+     "url": "https://www.tsawq.net/@hyperone",
+     "dated": null
+    }
+   ],
+   "datedSources": [
+    "wowdeals",
+    "filloffer"
+   ],
+   "cadence": "flyers of about 10 days (25 Nov-5 Dec), so roughly fortnightly",
+   "liveOfferChecked": "Golden Days First Edition 25 Nov - 5 Dec 2026, last day on 2026-12-05",
+   "note": null
+  },
+  {
+   "store": "سبينس",
+   "officialSite": "https://spinneys-egypt.com",
+   "officialOffersPage": "https://spinneys-egypt.com/ar/deals",
+   "facebook": "https://web.facebook.com/SpinneysEgypt",
+   "instagram": "https://www.instagram.com/spinneysegypt/",
+   "aggregators": [
+    {
+     "name": "wowdeals",
+     "url": "https://www.wowdeals.me/eg/spinneys",
+     "dated": true
+    },
+    {
+     "name": "filloffer",
+     "url": "https://www.filloffer.com/en/eg/spinneys",
+     "dated": true
+    },
+    {
+     "name": "tsawq",
+     "url": "https://www.tsawq.net/@spinneys",
+     "dated": null
+    }
+   ],
+   "datedSources": [
+    "filloffer"
+   ],
+   "cadence": "filloffer shows a 10-day catalogue (2-11 November); the site's own deals page changes with product prices and carries no dates",
+   "liveOfferChecked": "no dated offer on the official site on 2026-12-05; filloffer lists 2-11 November 2026, which is already past",
+   "note": "weakest dated coverage of the six"
+  }
+ ]
+}
