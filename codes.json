@@ -27,6 +27,19 @@
    "howToUse": "اطلب من carrefouregypt.com بحد أدنى 1000 جنيه، وأدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. الخصم بحد أقصى 200 جنيه، طلب واحد في الشهر، ولا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
    "validTo": "2026-12-31",
    "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers"
+  },
+  {
+   "type": "installment",
+   "store": "فتح الله ماركت",
+   "stores": [
+    "فتح الله ماركت"
+   ],
+   "source": "bank",
+   "bank": "CIB",
+   "title": "تقسيط 6 شهور بدون فوائد على مشتريات فتح الله ماركت ببطاقات CIB الائتمانية",
+   "howToUse": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات على 6 شهور بدون فوائد. العرض من 1 نوفمبر 2026 حتى 31 ديسمبر 2026.",
+   "validTo": "2026-12-31",
+   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers"
   }
  ]
 }
