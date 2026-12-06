@@ -183493,7 +183493,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 33.25,
   "unitPrice": 33.25,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s85.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "zahran-271f86d8",
@@ -183518,7 +183521,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 58.75,
   "unitPrice": 58.75,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s85.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "zahran-8e053065",
@@ -183543,7 +183549,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 30.0,
   "unitPrice": 30.0,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s85.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "zahran-80e46c98",
@@ -183568,7 +183577,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 33.33,
   "unitPrice": 33.33,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s85.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "zahran-66641bb0",
@@ -183593,7 +183605,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 1.48,
   "unitPrice": 1.48,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s85.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "zahran-1e90cad7",
@@ -183618,7 +183633,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 2.62,
   "unitPrice": 2.62,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s85.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "zahran-55718bcc",
@@ -183643,7 +183661,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 18.75,
   "unitPrice": 18.75,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s85.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "zahran-c49fd51e",
@@ -183668,7 +183689,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 18.5,
   "unitPrice": 18.5,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s85.webp",
+  "imgCol": 7,
+  "imgRow": 0
  },
  {
   "id": "zahran-a6b9fdee",
@@ -183693,7 +183717,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 13.6,
   "unitPrice": 13.6,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s85.webp",
+  "imgCol": 8,
+  "imgRow": 0
  },
  {
   "id": "zahran-13211c40",
@@ -183718,7 +183745,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 10.0,
   "unitPrice": 10.0,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s85.webp",
+  "imgCol": 9,
+  "imgRow": 0
  },
  {
   "id": "zahran-cd1c5360",
@@ -183737,7 +183767,10 @@
   "srcPage": "fl216",
   "flyerFile": "flyers/fl216.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s85.webp",
+  "imgCol": 10,
+  "imgRow": 0
  },
  {
   "id": "zahran-c374d031",
