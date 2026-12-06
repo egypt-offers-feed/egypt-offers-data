@@ -202122,7 +202122,10 @@
   "pricePer100ml": 4.12,
   "pricePerPiece": 164.95,
   "unitPrice": 41.2375,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s97.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "spinneys-bcdfe0fc",
