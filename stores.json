@@ -4252,11 +4252,11 @@
   {
    "store": "زهران ماركت",
    "website": "https://www.zahranmarket.com",
-   "phone": null,
-   "phoneKind": null,
+   "phone": "19866",
+   "phoneKind": "hotline (printed on the store's own flyer)",
    "delivery": null,
    "branches": null,
-   "source": "https://www.zahranmarket.com/",
+   "source": "flyers/fl202.jpg",
    "note": "the official site is a Coming Soon placeholder with no contact details; dated flyers are published by aggregators",
    "branchList": [
     {
