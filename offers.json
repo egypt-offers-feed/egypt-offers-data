@@ -202463,7 +202463,10 @@
   "pricePer100ml": 19.32,
   "pricePerPiece": 115.95,
   "unitPrice": 193.25,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s90.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "spinneys-c08812ac",
@@ -202493,7 +202496,10 @@
   "pricePer100ml": 7.5,
   "pricePerPiece": 112.5,
   "unitPrice": 75.0,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s90.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "spinneys-b188ae01",
