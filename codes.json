@@ -18,7 +18,9 @@
    ],
    "howToUse": "أدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
    "validTo": "2026-12-31",
-   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers"
+   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
+   "verified": true,
+   "howTo": "أدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay."
   },
   {
    "type": "code",
@@ -38,7 +40,9 @@
    ],
    "howToUse": "أدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
    "validTo": "2026-12-31",
-   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers"
+   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
+   "verified": true,
+   "howTo": "أدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay."
   },
   {
    "type": "installment",
@@ -58,7 +62,9 @@
    ],
    "howToUse": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات.",
    "validTo": "2026-12-31",
-   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers"
+   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
+   "verified": true,
+   "howTo": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات."
   }
  ]
 }
