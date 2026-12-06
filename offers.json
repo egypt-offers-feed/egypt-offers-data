@@ -199614,7 +199614,10 @@
   "pricePer100ml": 7.63,
   "pricePerPiece": 4199.0,
   "unitPrice": 76.3455,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s88.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "spinneys-e9af8ff0",
@@ -199644,7 +199647,10 @@
   "pricePer100ml": 63.49,
   "pricePerPiece": 6349.0,
   "unitPrice": 634.9,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s88.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "spinneys-80b3bfca",
@@ -199663,7 +199669,10 @@
   "srcPage": "fl267",
   "flyerFile": "flyers/fl267.jpg",
   "flyer": "spinneys-hello-winter",
-  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter"
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter",
+  "imgSheet": "sheets/s88.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "spinneys-12f46b32",
@@ -199682,7 +199691,10 @@
   "srcPage": "fl267",
   "flyerFile": "flyers/fl267.jpg",
   "flyer": "spinneys-hello-winter",
-  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter"
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter",
+  "imgSheet": "sheets/s88.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "spinneys-0fadf742",
@@ -199701,7 +199713,10 @@
   "srcPage": "fl267",
   "flyerFile": "flyers/fl267.jpg",
   "flyer": "spinneys-hello-winter",
-  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter"
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter",
+  "imgSheet": "sheets/s88.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "spinneys-be7fde47",
@@ -199720,7 +199735,10 @@
   "srcPage": "fl267",
   "flyerFile": "flyers/fl267.jpg",
   "flyer": "spinneys-hello-winter",
-  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter"
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter",
+  "imgSheet": "sheets/s88.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "spinneys-7506784b",
@@ -199750,7 +199768,10 @@
   "pricePer100ml": 90.61,
   "pricePerPiece": 7249.0,
   "unitPrice": 906.125,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s88.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "spinneys-3a57fefd",
@@ -199769,7 +199790,10 @@
   "srcPage": "fl267",
   "flyerFile": "flyers/fl267.jpg",
   "flyer": "spinneys-hello-winter",
-  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter"
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter",
+  "imgSheet": "sheets/s88.webp",
+  "imgCol": 7,
+  "imgRow": 0
  },
  {
   "id": "spinneys-37744776",
@@ -199799,7 +199823,10 @@
   "pricePer100ml": 27.93,
   "pricePerPiece": 419.0,
   "unitPrice": 279.3333,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s88.webp",
+  "imgCol": 8,
+  "imgRow": 0
  },
  {
   "id": "spinneys-ddb80c6d",
