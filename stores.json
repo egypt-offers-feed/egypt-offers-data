@@ -3218,8 +3218,8 @@
    "store": "مترو ماركت",
    "website": "https://www.metro-markets.com",
    "phone": "19619",
-   "phoneKind": "hotline (shown on site)",
-   "delivery": null,
+   "phoneKind": "hotline (site footer)",
+   "delivery": "home delivery via metro-markets.com and the app (site terms describe delivery of goods); hotline 19619",
    "branches": null,
    "source": "https://www.metro-markets.com/",
    "note": "offers at /promotions (product-level quantity offers, no end dates) and a dated magazine at shop.metro-markets.com/magazine",
@@ -3630,7 +3630,7 @@
    "delivery": null,
    "branches": null,
    "source": "https://www.kheirzaman.com/ar/",
-   "note": "no phone number published on the site; dated catalogues are published by aggregators",
+   "note": "no phone number published anywhere on the site (contact page is a web form only; FAQ and footer carry no number); checked 2026-12-07. Aggregators list 16007 but it is not confirmed on kheirzaman.com, so left empty",
    "branchList": [
     {
      "name": "خير زمان",
@@ -4833,12 +4833,12 @@
   {
    "store": "هايبر وان",
    "website": "https://www.hyperone.com.eg",
-   "phone": "16005",
-   "phoneKind": "customer service (site footer)",
+   "phone": "16404",
+   "phoneKind": "hotline (contact page)",
    "delivery": null,
    "branches": null,
-   "source": "https://www.hyperone.com.eg/ar",
-   "note": "offers section at /ar/view-all/hyper-offers",
+   "source": "https://www.hyperone.com.eg/en/contact-us",
+   "note": "offers section at /ar/view-all/hyper-offers; phone corrected 2026-12-07 from 16005 to 16404 (own contact page); offers section at /ar/view-all/hyper-offers",
    "branchList": [
     {
      "name": "Hyper One Sheikh Zayed",
@@ -5071,10 +5071,10 @@
    "store": "سبينس",
    "website": "https://spinneys-egypt.com",
    "phone": "16005",
-   "phoneKind": "customer service (site footer)",
+   "phoneKind": "customer service (contact page)",
    "delivery": null,
    "branches": null,
-   "source": "https://spinneys-egypt.com/ar",
+   "source": "https://spinneys-egypt.com/ar/contact",
    "note": "deals page at /ar/deals lists product prices without end dates; dated flyers are published by aggregators",
    "branchList": [
     {
