@@ -1928,7 +1928,10 @@
   "totalQty": 5000.0,
   "totalUnit": "g",
   "pricePer100g": 2.5,
-  "pricePerPiece": 124.95
+  "pricePerPiece": 124.95,
+  "imgSheet": "sheets/s58.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "fergany-32582d5177",
@@ -2031,7 +2034,10 @@
   "totalQty": 1000.0,
   "totalUnit": "g",
   "pricePer100g": 2.5,
-  "pricePerPiece": 24.95
+  "pricePerPiece": 24.95,
+  "imgSheet": "sheets/s58.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "fergany-ef7ffc616d",
@@ -2066,7 +2072,10 @@
   "totalQty": 350.0,
   "totalUnit": "g",
   "pricePer100g": 2.85,
-  "pricePerPiece": 9.99
+  "pricePerPiece": 9.99,
+  "imgSheet": "sheets/s58.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "lulu-1c97dbc346",
