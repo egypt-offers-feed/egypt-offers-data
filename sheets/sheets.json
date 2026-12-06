@@ -1,1 +1,6 @@
-{"cellSize": 256, "cols": 12, "rows": 11, "note": "photo for an offer = cell (imgCol,imgRow) of imgSheet, each cell 256x256, photo centered on white"}
+{
+ "cellSize": 256,
+ "cols": 12,
+ "rows": 11,
+ "note": "photo for an offer = cell (imgCol,imgRow) of imgSheet, photo centered on white. cellSize is the legacy sheet cell (s00-s55); newer sheets use 512px cells on the same 12x11 grid, and rendering depends only on cols/rows."
+}
