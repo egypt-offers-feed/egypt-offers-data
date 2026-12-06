@@ -201406,7 +201406,10 @@
   "pricePer100g": 18.74,
   "pricePerPiece": 29.99,
   "unitPrice": 187.4219,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s95.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "spinneys-fdb6e8fa",
@@ -201436,7 +201439,10 @@
   "pricePer100ml": 10.66,
   "pricePerPiece": 79.95,
   "unitPrice": 106.6,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s95.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "spinneys-3e06bfb2",
@@ -201466,7 +201472,10 @@
   "pricePer100ml": 7.22,
   "pricePerPiece": 129.95,
   "unitPrice": 72.1944,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s95.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "spinneys-c355ec4d",
@@ -201496,7 +201505,10 @@
   "pricePer100g": 8.16,
   "pricePerPiece": 244.95,
   "unitPrice": 81.65,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s95.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "spinneys-df739b9f",
@@ -201526,7 +201538,10 @@
   "pricePer100ml": 16.79,
   "pricePerPiece": 83.95,
   "unitPrice": 167.9,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s95.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "spinneys-75db8cfd",
@@ -201545,7 +201560,10 @@
   "srcPage": "fl275",
   "flyerFile": "flyers/fl275.jpg",
   "flyer": "spinneys-hello-winter",
-  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter"
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter",
+  "imgSheet": "sheets/s95.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "spinneys-44ea9c37",
@@ -201575,7 +201593,10 @@
   "pricePer100ml": 20.83,
   "pricePerPiece": 124.95,
   "unitPrice": 208.25,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s95.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "spinneys-7aa91e4f",
@@ -201605,7 +201626,10 @@
   "pricePer100ml": 29.99,
   "pricePerPiece": 179.95,
   "unitPrice": 299.9167,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s95.webp",
+  "imgCol": 7,
+  "imgRow": 0
  },
  {
   "id": "spinneys-508ee7b1",
