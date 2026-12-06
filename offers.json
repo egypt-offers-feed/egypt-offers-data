@@ -183789,7 +183789,10 @@
   "srcPage": "fl217",
   "flyerFile": "flyers/fl217.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s86.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "zahran-1f5c9802",
@@ -183808,7 +183811,10 @@
   "srcPage": "fl217",
   "flyerFile": "flyers/fl217.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s86.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "zahran-3cc24e02",
@@ -183827,7 +183833,10 @@
   "srcPage": "fl217",
   "flyerFile": "flyers/fl217.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s86.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "zahran-b461ca5d",
@@ -183852,7 +183861,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 0.07,
   "unitPrice": 0.07,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s86.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "zahran-7e187ad4",
@@ -183877,7 +183889,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 0.06,
   "unitPrice": 0.06,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s86.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "zahran-3be55f7d",
@@ -183896,7 +183911,10 @@
   "srcPage": "fl217",
   "flyerFile": "flyers/fl217.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s86.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "zahran-909edcb6",
@@ -183921,7 +183939,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 12.5,
   "unitPrice": 12.5,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s86.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "zahran-60ea55a6",
@@ -183940,7 +183961,10 @@
   "srcPage": "fl217",
   "flyerFile": "flyers/fl217.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s86.webp",
+  "imgCol": 7,
+  "imgRow": 0
  },
  {
   "id": "zahran-cd2e09d0",
@@ -183965,7 +183989,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 13.33,
   "unitPrice": 13.33,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s86.webp",
+  "imgCol": 8,
+  "imgRow": 0
  },
  {
   "id": "zahran-f8d74f3c",
