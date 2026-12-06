@@ -176243,7 +176243,10 @@
   "pricePer100g": 110.0,
   "pricePerPiece": 275.0,
   "unitPrice": 1100.0,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s68.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "zahran-3cd48e80",
@@ -176273,7 +176276,10 @@
   "pricePer100g": 373.33,
   "pricePerPiece": 280.0,
   "unitPrice": 3733.3333,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s68.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "zahran-e8568e9c",
@@ -176303,7 +176309,10 @@
   "pricePer100g": 373.33,
   "pricePerPiece": 280.0,
   "unitPrice": 3733.3333,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s68.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "zahran-837d13d7",
@@ -176333,7 +176342,10 @@
   "pricePer100g": 65.0,
   "pricePerPiece": 162.5,
   "unitPrice": 650.0,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s68.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "zahran-f904896a",
@@ -176363,7 +176375,10 @@
   "pricePer100g": 99.9,
   "pricePerPiece": 249.75,
   "unitPrice": 999.0,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s68.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "zahran-3e3cc84c",
@@ -176382,7 +176397,10 @@
   "srcPage": "fl191",
   "flyerFile": "flyers/fl191.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s68.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "zahran-b3e5e4b6",
@@ -176412,7 +176430,10 @@
   "pricePer100g": 55.0,
   "pricePerPiece": 55.0,
   "unitPrice": 550.0,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s68.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "zahran-1e187d5f",
@@ -176442,7 +176463,10 @@
   "pricePer100g": 20.0,
   "pricePerPiece": 20.0,
   "unitPrice": 200.0,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s68.webp",
+  "imgCol": 7,
+  "imgRow": 0
  },
  {
   "id": "zahran-c3896a38",
@@ -176472,7 +176496,10 @@
   "pricePer100g": 7.0,
   "pricePerPiece": 17.5,
   "unitPrice": 70.0,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s68.webp",
+  "imgCol": 8,
+  "imgRow": 0
  },
  {
   "id": "zahran-9df97f37",
