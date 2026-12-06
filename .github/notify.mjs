@@ -26,6 +26,27 @@ const rest = async (path, init = {}) => {
   return r.status === 204 ? null : r.json().catch(() => null);
 };
 
+// Manual test mode (workflow_dispatch input test_push=true). Sends ONE test push to every stored
+// subscription and exits. Reads push_subscriptions only: no offer state, no push_state, no deletes.
+if (E.TEST_PUSH === '1') {
+  webpush.setVapidDetails(E.VAPID_SUBJECT || 'mailto:Moatazmuse@gmail.com', E.VAPID_PUBLIC, E.VAPID_PRIVATE);
+  const subs = await rest('push_subscriptions?select=id,endpoint,p256dh,auth');
+  console.log(`TEST PUSH: subscriptions found: ${subs.length}`);
+  const msg = { title: 'أوفر | تجربة', body: 'ده إشعار تجريبي للتأكد إن الإشعارات شغالة. تجاهله.', url: SITE + '#/offers', tag: 'awfar-test-push' };
+  let n = 0;
+  for (const s of subs) {
+    const host = new URL(s.endpoint).host;
+    try {
+      const r = await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, JSON.stringify(msg), { TTL: 600, urgency: 'normal' });
+      console.log(`TEST PUSH #${++n} host=${host} -> HTTP ${r.statusCode}`);
+    } catch (e) {
+      console.log(`TEST PUSH #${++n} host=${host} -> FAILED HTTP ${e.statusCode || 'none'} ${String(e.body || e.message).slice(0, 200)}`);
+    }
+  }
+  console.log('TEST PUSH done; nothing changed in the database.');
+  process.exit(0);
+}
+
 function body(store, n) {
   const what = n === 1 ? 'عرض جديد' : n === 2 ? 'عرضان جديدان' : n <= 10 ? `${n} عروض جديدة` : `${n} عرضًا جديدًا`;
   return { title: `أوفر | ${store}`, body: n === 1 ? `نزل ${what} من ${store}` : `نزل ${what} من ${store}`, url: `#/store/${encodeURIComponent(store)}`, tag: `store-${store}` };
