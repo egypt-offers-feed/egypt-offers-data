@@ -99,8 +99,8 @@
     {
       "store": "فتح الله ماركت",
       "website": "https://www.fathallamarket.com.eg",
-      "phone": null,
-      "phoneKind": null,
+      "phone": "15260",
+      "phoneKind": "hotline (site header)",
       "delivery": null,
       "branches": null,
       "source": "https://www.fathallamarket.com.eg/",
