@@ -200742,7 +200742,10 @@
   "pricePer100g": 43.0,
   "pricePerPiece": 199.95,
   "unitPrice": 430.0,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s92.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "spinneys-778174e6",
@@ -200761,7 +200764,10 @@
   "srcPage": "fl272",
   "flyerFile": "flyers/fl272.jpg",
   "flyer": "spinneys-hello-winter",
-  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter"
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter",
+  "imgSheet": "sheets/s92.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "spinneys-04dbbc78",
@@ -200786,7 +200792,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 57.48,
   "unitPrice": 57.48,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s92.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "spinneys-e2a78ca4",
@@ -200811,7 +200820,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 31.24,
   "unitPrice": 31.24,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s92.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "spinneys-8bdbe91e",
@@ -200830,7 +200842,10 @@
   "srcPage": "fl272",
   "flyerFile": "flyers/fl272.jpg",
   "flyer": "spinneys-hello-winter",
-  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter"
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter",
+  "imgSheet": "sheets/s92.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "spinneys-0499f460",
@@ -200849,7 +200864,10 @@
   "srcPage": "fl272",
   "flyerFile": "flyers/fl272.jpg",
   "flyer": "spinneys-hello-winter",
-  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter"
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter",
+  "imgSheet": "sheets/s92.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "spinneys-36e8ca29",
@@ -200874,7 +200892,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 1.94,
   "unitPrice": 1.94,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s92.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "spinneys-32abdd8f",
