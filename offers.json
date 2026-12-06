@@ -181576,7 +181576,10 @@
   "pricePer100ml": 12.8,
   "pricePerPiece": 64.0,
   "unitPrice": 128.0,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s82.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "zahran-5faea286",
@@ -181606,7 +181609,10 @@
   "pricePer100ml": 7.33,
   "pricePerPiece": 110.0,
   "unitPrice": 73.3333,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s82.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "zahran-1b77c302",
@@ -181636,7 +181642,10 @@
   "pricePer100ml": 6.33,
   "pricePerPiece": 95.0,
   "unitPrice": 63.3333,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s82.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "zahran-f01830d0",
@@ -181666,7 +181675,10 @@
   "pricePer100ml": 8.15,
   "pricePerPiece": 22.0,
   "unitPrice": 81.4815,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s82.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "zahran-511ed37c",
@@ -181696,7 +181708,10 @@
   "pricePer100ml": 4.55,
   "pricePerPiece": 15.0,
   "unitPrice": 45.4545,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s82.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "zahran-1b1d8f74",
@@ -181726,7 +181741,10 @@
   "pricePer100ml": 5.2,
   "pricePerPiece": 13.0,
   "unitPrice": 52.0,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s82.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "zahran-f15cdecc",
@@ -181756,7 +181774,10 @@
   "pricePer100ml": 6.62,
   "pricePerPiece": 13.25,
   "unitPrice": 66.25,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s82.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "zahran-47b42814",
@@ -181786,7 +181807,10 @@
   "pricePer100ml": 22.5,
   "pricePerPiece": 72.0,
   "unitPrice": 225.0,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s82.webp",
+  "imgCol": 7,
+  "imgRow": 0
  },
  {
   "id": "zahran-8dc10997",
@@ -181816,7 +181840,10 @@
   "pricePer100ml": 37.2,
   "pricePerPiece": 93.0,
   "unitPrice": 372.0,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s82.webp",
+  "imgCol": 8,
+  "imgRow": 0
  },
  {
   "id": "zahran-f9677fbb",
@@ -181846,7 +181873,10 @@
   "pricePer100ml": 20.0,
   "pricePerPiece": 40.0,
   "unitPrice": 200.0,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s82.webp",
+  "imgCol": 9,
+  "imgRow": 0
  },
  {
   "id": "zahran-9a2cb5ab",
@@ -181876,7 +181906,10 @@
   "pricePer100g": 20.0,
   "pricePerPiece": 40.0,
   "unitPrice": 200.0,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s82.webp",
+  "imgCol": 10,
+  "imgRow": 0
  },
  {
   "id": "zahran-4837ec4b",
