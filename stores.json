@@ -5073,7 +5073,7 @@
    "phone": "16005",
    "phoneKind": "customer service (contact page)",
    "delivery": null,
-   "branches": null,
+   "branches": "https://spinneys-egypt.com/ar/stores",
    "source": "https://spinneys-egypt.com/ar/contact",
    "note": "deals page at /ar/deals lists product prices without end dates; dated flyers are published by aggregators",
    "branchList": [
@@ -5120,13 +5120,14 @@
      "deliveryPhone": null
     },
     {
-     "name": "سبينس النزهة الجديدة",
-     "address": "49JM+F4C, Taha Hussein Rd, Huckstep, El Nozha, Cairo Governorate 4473221, Egypt",
+     "name": "سبينس النزهة",
+     "address": "مبنى 6 مشروع ريتش بوينت، شارع طه حسين، أمام مستشفى السعودي الألماني، النزهة",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D8%A8%D9%8A%D9%86%D8%B3+%D8%A7%D9%84%D9%86%D8%B2%D9%87%D8%A9+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x145817003ce8caef:0x3fa21cba3d4f737b!8m2!3d30.1312271!4d31.382748!16s%2Fg%2F11wtjsxlk4!19sChIJ78roPAAXWBQRe3NPPbocoj8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-     "phone": null,
+     "phone": "16005",
      "deliveryPhone": null,
-     "addressSource": "google_maps",
-     "placeId": "ChIJtd1VRwAXWBQRUJ3eGJh5ACg"
+     "addressSource": "official_site",
+     "placeId": "ChIJtd1VRwAXWBQRUJ3eGJh5ACg",
+     "addressSourceUrl": "https://spinneys-egypt.com/ar/stores"
     },
     {
      "name": "سبينيس سوبرماركت - الهرم",
@@ -5149,7 +5150,8 @@
      "phone": null,
      "deliveryPhone": null,
      "addressSource": "google_maps",
-     "placeId": "ChIJhXJH2GYiWBQRcOr9f4AjEoo"
+     "placeId": "ChIJhXJH2GYiWBQRcOr9f4AjEoo",
+     "addressNote": "official list has four New Cairo branches (بيرل دي روا، ارينا مول، مول ايناواكس، مول ذا جراي); Maps plus-code could not be matched to one without geocoding"
     },
     {
      "name": "سبينس بيرل ديس رويس",
@@ -5193,7 +5195,8 @@
      "phone": null,
      "deliveryPhone": null,
      "addressSource": "google_maps",
-     "placeId": "ChIJRcn8YAAZWBQRaBmLISGLDMk"
+     "placeId": "ChIJRcn8YAAZWBQRaBmLISGLDMk",
+     "addressNote": "official list has four New Cairo branches (بيرل دي روا، ارينا مول، مول ايناواكس، مول ذا جراي); Maps plus-code could not be matched to one without geocoding"
     },
     {
      "name": "سبينس",
@@ -5202,7 +5205,8 @@
      "phone": null,
      "deliveryPhone": null,
      "addressSource": "google_maps",
-     "placeId": "ChIJAQAAANA9WBQRTkMOqfFBqQA"
+     "placeId": "ChIJAQAAANA9WBQRTkMOqfFBqQA",
+     "addressNote": "no Nasr City branch with this address on the official branch page"
     },
     {
      "name": "سبينيس - مزار مول",
@@ -5218,7 +5222,8 @@
      "phone": null,
      "deliveryPhone": null,
      "addressSource": "google_maps",
-     "placeId": "ChIJXXVtCgAZWBQRhQ8N-483BR0"
+     "placeId": "ChIJXXVtCgAZWBQRhQ8N-483BR0",
+     "addressNote": "official list has four New Cairo branches (بيرل دي روا، ارينا مول، مول ايناواكس، مول ذا جراي); Maps plus-code could not be matched to one without geocoding"
     },
     {
      "name": "Spinneys",
@@ -5249,16 +5254,17 @@
      "deliveryPhone": null
     },
     {
-     "name": "سوبر ماركت سبينس",
-     "address": "3643+47Q, Gazirat Mit Oqbah, Agouza, Giza Governorate 3752701, Egypt",
+     "name": "سبينس المهندسين - جزيرة العرب",
+     "address": "54 جزيرة العرب، جزيرة ميت عقبة، حي العجوزة، الجيزة",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%B3%D8%A8%D9%8A%D9%86%D8%B3%E2%80%AD/data=!4m7!3m6!1s0x145841007a1f4fab:0xd6bfc0d9115baab7!8m2!3d30.0553263!4d31.2032286!16s%2Fg%2F11xv88tr_v!19sChIJq08fegBBWBQRt6pbEdnAv9Y?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-     "phone": null,
+     "phone": "16005",
      "deliveryPhone": null,
-     "addressSource": "google_maps",
-     "placeId": "ChIJ7UAeUgBBWBQRL5KrxxApUu8"
+     "addressSource": "official_site",
+     "placeId": "ChIJ7UAeUgBBWBQRL5KrxxApUu8",
+     "addressSourceUrl": "https://spinneys-egypt.com/ar/stores"
     }
    ],
-   "branchListSource": "Google Maps search results, collected 2026-12-06"
+   "branchListSource": "https://spinneys-egypt.com/ar/stores (official list, 32 branches, checked 2026-12-07); plus Google Maps for the rest"
   },
   {
    "store": "سراي ماركت",
