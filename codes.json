@@ -10,7 +10,13 @@
    "bank": "CIB",
    "code": "MA15",
    "title": "خصم 15% بحد أقصى 150 جنيه على كارفور أونلاين (بطاقة CIB البلاتينية)",
-   "howToUse": "اطلب من carrefouregypt.com بحد أدنى 1000 جنيه، وأدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. الخصم بحد أقصى 150 جنيه، طلب واحد في الشهر، ولا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
+   "minAmount": 1000,
+   "cap": 150,
+   "appliesTo": [
+    "أونلاين فقط على carrefouregypt.com",
+    "طلب واحد في الشهر"
+   ],
+   "howToUse": "أدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
    "validTo": "2026-12-31",
    "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers"
   },
@@ -24,7 +30,13 @@
    "bank": "CIB",
    "code": "MA20",
    "title": "خصم 20% بحد أقصى 200 جنيه على كارفور أونلاين (بطاقة CIB World أو World Elite)",
-   "howToUse": "اطلب من carrefouregypt.com بحد أدنى 1000 جنيه، وأدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. الخصم بحد أقصى 200 جنيه، طلب واحد في الشهر، ولا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
+   "minAmount": 1000,
+   "cap": 200,
+   "appliesTo": [
+    "أونلاين فقط على carrefouregypt.com",
+    "طلب واحد في الشهر"
+   ],
+   "howToUse": "أدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
    "validTo": "2026-12-31",
    "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers"
   },
@@ -37,7 +49,14 @@
    "source": "bank",
    "bank": "CIB",
    "title": "تقسيط 6 شهور بدون فوائد على مشتريات فتح الله ماركت ببطاقات CIB الائتمانية",
-   "howToUse": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات على 6 شهور بدون فوائد. العرض من 1 نوفمبر 2026 حتى 31 ديسمبر 2026.",
+   "months": 6,
+   "interestFree": true,
+   "minAmount": 500,
+   "appliesTo": [
+    "داخل المتجر فقط عبر CIB POS",
+    "القاهرة، الإسكندرية، مرسى مطروح، البحيرة، طنطا"
+   ],
+   "howToUse": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات.",
    "validTo": "2026-12-31",
    "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers"
   }
