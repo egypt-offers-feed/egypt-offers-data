@@ -584,7 +584,8 @@
      "deliveryPhone": null
     }
    ],
-   "branchListSource": "Google Maps search results, collected 2026-12-06"
+   "branchListSource": "Google Maps search results, collected 2026-12-06",
+   "branchListNote": "Branches.aspx is a province>city cascade; not driven yet (2026-12-07)"
   },
   {
    "store": "الفرجاني",
@@ -787,7 +788,8 @@
      "deliveryPhone": null
     }
    ],
-   "branchListSource": "Google Maps search results, collected 2026-12-06"
+   "branchListSource": "Google Maps search results, collected 2026-12-06",
+   "branchListNote": "elfergany.com/branches shows only the support number 19631 and no branch list (2026-12-07)"
   },
   {
    "store": "لولو",
@@ -864,7 +866,8 @@
      "deliveryPhone": null
     }
    ],
-   "branchListSource": "Google Maps search results, collected 2026-12-06"
+   "branchListSource": "Google Maps search results, collected 2026-12-06",
+   "branchListNote": "store-locator timed out on fetch; not yet tried in browser (2026-12-07)"
   },
   {
    "store": "كارفور",
@@ -1219,7 +1222,8 @@
      "deliveryPhone": null
     }
    ],
-   "branchListSource": "Google Maps search results, collected 2026-12-06"
+   "branchListSource": "Google Maps search results, collected 2026-12-06",
+   "branchListNote": "storelocator returns an Akamai \"Service Unavailable - DNS failure\" page from this browser (2026-12-07)"
   },
   {
    "store": "سعودي ماركت",
@@ -1457,7 +1461,8 @@
      "deliveryPhone": null
     }
    ],
-   "branchListSource": "Google Maps search results, collected 2026-12-06"
+   "branchListSource": "Google Maps search results, collected 2026-12-06",
+   "branchListNote": "official site publishes delivery zones (city>area>district), not a branch address list (checked seoudisupermarket.com/ar/stores 2026-12-07)"
   },
   {
    "store": "بيم",
@@ -1887,7 +1892,8 @@
      "deliveryPhone": null
     }
    ],
-   "branchListSource": "Google Maps search results, collected 2026-12-06"
+   "branchListSource": "Google Maps search results, collected 2026-12-06",
+   "branchListNote": "branch locator is a governorate>district server postback cascade on bim.eg; district step could not be driven without resetting the page (2026-12-07)"
   },
   {
    "store": "كازيون",
@@ -3620,7 +3626,8 @@
      "placeId": "ChIJ97wMcAAbWBQRRrw0lnz1w4U"
     }
    ],
-   "branchListSource": "Google Maps search results, collected 2026-12-06"
+   "branchListSource": "Google Maps search results, collected 2026-12-06",
+   "branchListNote": "select-my-branch requires a location search or geolocation; shows \"No stores found in your area\" without one (2026-12-07)"
   },
   {
    "store": "خير زمان",
@@ -5065,7 +5072,8 @@
      "deliveryPhone": null
     }
    ],
-   "branchListSource": "Google Maps search results, collected 2026-12-06"
+   "branchListSource": "Google Maps search results, collected 2026-12-06",
+   "branchListNote": "/en/store-locator renders an empty page shell (2026-12-07)"
   },
   {
    "store": "سبينس",
