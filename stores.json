@@ -155,6 +155,17 @@
       "branches": null,
       "source": "https://spinneys-egypt.com/ar",
       "note": "deals page at /ar/deals lists product prices without end dates; dated flyers are published by aggregators"
+    },
+    {
+      "store": "سراي ماركت",
+      "nameEn": "Sarai Market",
+      "website": "https://saraimarket.com",
+      "phone": "16471",
+      "phoneKind": "hotline (tel: link on the site)",
+      "delivery": "Yes: order through the Sarai Market Star app (iOS and Android); the site says delivery depends on the user's location and points to WhatsApp 01225666684 and Telegram for contact",
+      "branches": "https://saraimarket.com/#branches-section",
+      "source": "https://saraimarket.com/",
+      "note": "Chain since 1947, Alexandria and Cairo; site says 12+ branches, the branch list on the page has 11 (Alexandria 6, Cairo 3, North Coast 2). One family of formats: Sarai Market, Sarai Fresh, Sarai Home, private label. No flyer images on the official site: its magazine page /magla draws product cards from checker.saraimarket.com/GetMagla?branchId=N (ItemName, OldPrice, NewPrice, Barcode, product image), and returned no items on 2026-12-06. Official offers channel on Telegram t.me/SaraiMarketOffers; Facebook and Instagram linked from the site."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "note": "Where each store's dated offers actually come from, checked on 2026-12-05. dated=true means that page shows offers with announced start and end dates; null means the store page exists but I did not confirm dated catalogues there.",
  "priority": [
   "official site",
@@ -187,6 +187,50 @@
    "cadence": "filloffer shows a 10-day catalogue (2-11 November); the site's own deals page changes with product prices and carries no dates",
    "liveOfferChecked": "no dated offer on the official site on 2026-12-05; filloffer lists 2-11 November 2026, which is already past",
    "note": "weakest dated coverage of the six"
+  },
+  {
+   "store": "سراي ماركت",
+   "officialSite": "https://saraimarket.com",
+   "officialOffersPage": "https://saraimarket.com/magla",
+   "facebook": "https://www.facebook.com/saraimarket",
+   "instagram": "https://www.instagram.com/saraimarkett",
+   "aggregators": [
+    {
+     "name": "fullflyer",
+     "url": "https://www.fullflyer.com/eg-en-offers/sarai-market",
+     "dated": true
+    },
+    {
+     "name": "marketvice",
+     "url": "https://www.marketvice.com/eg-en/sarai-market/catalogs",
+     "dated": true
+    },
+    {
+     "name": "wfrha",
+     "url": "https://www.wfrha.com/eg-en",
+     "dated": true
+    },
+    {
+     "name": "ilofo",
+     "url": "https://eg.ilofo.com/sarai-market/catalogs",
+     "dated": true
+    },
+    {
+     "name": "masralyoum",
+     "url": "https://www.masralyoum.net/",
+     "dated": true
+    }
+   ],
+   "datedSources": [
+    "official magazine",
+    "fullflyer",
+    "marketvice",
+    "wfrha",
+    "masralyoum"
+   ],
+   "cadence": "weekly, Thursday to the following Saturday; the last issue ran 26 Nov - 5 Dec 2026 with 38 pages",
+   "liveOfferChecked": "none live on 2026-12-06: the official GetMagla API returned an empty list for branchId 1-15, and the last aggregator issue ended 5 Dec",
+   "note": "ilofo store page is stale, newest catalog 29 Sep - 5 Oct 2026; tsawq has no Sarai page; 3orood's newest Sarai post is 23 Jan 2024; the official site has no flyer images, only the product-card magazine"
   }
  ]
 }
