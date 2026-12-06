@@ -184716,7 +184716,10 @@
   "srcPage": "fl224",
   "flyerFile": "flyers/fl224.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s67.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "zahran-edd9b278",
@@ -184735,7 +184738,10 @@
   "srcPage": "fl224",
   "flyerFile": "flyers/fl224.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s67.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "zahran-4058b4f7",
@@ -184754,7 +184760,10 @@
   "srcPage": "fl224",
   "flyerFile": "flyers/fl224.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s67.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "zahran-69f20ad2",
@@ -184773,7 +184782,10 @@
   "srcPage": "fl224",
   "flyerFile": "flyers/fl224.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s67.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "zahran-89f24999",
@@ -184792,7 +184804,10 @@
   "srcPage": "fl224",
   "flyerFile": "flyers/fl224.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s67.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "zahran-8dc9f49a",
@@ -184811,7 +184826,10 @@
   "srcPage": "fl224",
   "flyerFile": "flyers/fl224.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s67.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "zahran-78ca87b5",
@@ -184830,7 +184848,10 @@
   "srcPage": "fl224",
   "flyerFile": "flyers/fl224.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s67.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "zahran-d45958b1",
@@ -184849,7 +184870,10 @@
   "srcPage": "fl224",
   "flyerFile": "flyers/fl224.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s67.webp",
+  "imgCol": 7,
+  "imgRow": 0
  },
  {
   "id": "metro-22c3b073",
