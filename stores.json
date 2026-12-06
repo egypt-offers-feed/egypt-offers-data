@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-05",
- "note": "Only fields read from the store's own official site. null = not verified, do not guess.",
+ "note": "Only fields read from the store's own official site, or from the branch's own Google Maps entry (addressSource: google_maps). null = not verified, do not guess.",
  "stores": [
   {
    "store": "أولاد رجب",
@@ -20,10 +20,12 @@
     },
     {
      "name": "أولاد رجب",
-     "address": null,
+     "address": "8 Abou Bakr El-Sedeek, El-Bostan, Heliopolis, Cairo Governorate 4470001, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A3%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x145815917ff35d8d:0xaf27be38a9804168!8m2!3d30.1058975!4d31.3254372!16s%2Fg%2F11c1rt6222!19sChIJjV3zf5EVWBQRaEGAqTi-J68?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "010 11186954",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJtaCSf5EVWBQRGBDdOVkXt2I"
     },
     {
      "name": "أولاد رجب",
@@ -90,10 +92,12 @@
     },
     {
      "name": "اولاد رجب التجمع الخامس",
-     "address": null,
+     "address": "13 Street 17, New Cairo 1, Cairo Governorate 4723115, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8+%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9+%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%E2%80%AD/data=!4m7!3m6!1s0x14583cc1b2ed2cdb:0xc33dddc280964d46!8m2!3d30.0080671!4d31.4265656!16s%2Fg%2F124swy4bz!19sChIJ2yztssE8WBQRRk2WgMLdPcM?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "010 09196695",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJe9U-bME8WBQRn-3N15Jna08"
     },
     {
      "name": "سوبر ماركت اولاد رجب",
@@ -174,10 +178,12 @@
     },
     {
      "name": "اولاد رجب للخضروات",
-     "address": null,
+     "address": "2F4H+FH5, New Cairo 1, Cairo Governorate 4725063, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8+%D9%84%D9%84%D8%AE%D8%B6%D8%B1%D9%88%D8%A7%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x145823b775c2793f:0x947158a78c9642e0!8m2!3d30.0062176!4d31.4788997!16s%2Fg%2F11rttl9fl8!19sChIJP3nCdbcjWBQR4EKWjKdYcZQ?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "012 79125522",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJP3nCdbcjWBQR4EKWjKdYcZQ"
     },
     {
      "name": "اولاد رجب",
@@ -195,10 +201,12 @@
     },
     {
      "name": "اولاد رجب",
-     "address": null,
+     "address": "45 Masnaa Al Warak, Al Izab, El Sharabia, Cairo Governorate 4361063, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x145840761a787d31:0xb3d8521e50858a61!8m2!3d30.0827209!4d31.2618989!16s%2Fg%2F1tg3d87n!19sChIJMX14GnZAWBQRYYqFUB5S2LM?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJMX14GnZAWBQRYYqFUB5S2LM"
     },
     {
      "name": "محلات اولاد الحاج رجب لبيع الخضار والفاكهة",
@@ -244,17 +252,21 @@
     },
     {
      "name": "اولاد رجب",
-     "address": null,
+     "address": "49R2+CPW, Al Khosous, El Marg, Cairo Governorate 4630423, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x145814271b18bdfd:0xeebcc1c3ca74c19f!8m2!3d30.1411154!4d31.3518289!16s%2Fg%2F1v6gb318!19sChIJ_b0YGycUWBQRn8F0ysPBvO4?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ3_vdGicUWBQRT5OLxxwoOnE"
     },
     {
      "name": "اولاد رجب",
-     "address": null,
+     "address": "25QQ+4RG, Boulaq Ad Dakrour, Boulaq Al Dakrour, Giza Governorate 3740614, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x145846b6dfcab43b:0xf6ab629a488e3b4d!8m2!3d30.0378142!4d31.1895656!16s%2Fg%2F11b5phqyth!19sChIJO7TK37ZGWBQRTTuOSJpiq_Y?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJK8HRUyZHWBQRh52AW1eMIPU"
     },
     {
      "name": "أولاد رجب",
@@ -335,24 +347,30 @@
     },
     {
      "name": "اولاد رجب",
-     "address": null,
+     "address": "582M+GQ8, Al Marg Al Qebleyah, El Marg, Cairo Governorate 4611426, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x1458143e4977fa83:0x3315dd47889331af!8m2!3d30.1512826!4d31.3344382!16s%2Fg%2F1tcwztcw!19sChIJg_p3ST4UWBQRrzGTiEfdFTM?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "012 10682399",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJg_p3ST4UWBQRrzGTiEfdFTM"
     },
     {
      "name": "أولاد الحاج رجب للخضروات والفاكهة",
-     "address": null,
+     "address": "28QM+V2R, Al Hadiqah Ad Dawleyah, Nasr City, Cairo Governorate 4441221, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A3%D9%88%D9%84%D8%A7%D8%AF+%D8%A7%D9%84%D8%AD%D8%A7%D8%AC+%D8%B1%D8%AC%D8%A8+%D9%84%D9%84%D8%AE%D8%B6%D8%B1%D9%88%D8%A7%D8%AA+%D9%88%D8%A7%D9%84%D9%81%D8%A7%D9%83%D9%87%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14583e8d42ed3fe9:0x70e9f1322155e637!8m2!3d30.0397215!4d31.3325588!16s%2Fg%2F11g6bkvr2s!19sChIJ6T_tQo0-WBQRN-ZVITLx6XA?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 26706006",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ4zv1Qo0-WBQRNx-jKbg4osc"
     },
     {
      "name": "الهرم عند ولد رجب",
-     "address": null,
+     "address": "26VP+Q78, Qasr Ad Dobarah, Qasr El Nil, Cairo Governorate 4272077, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%84%D9%87%D8%B1%D9%85+%D8%B9%D9%86%D8%AF+%D9%88%D9%84%D8%AF+%D8%B1%D8%AC%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x145841000bf3df2d:0xe3b77bb4b487bccd!8m2!3d30.0444196!4d31.2357116!16s%2Fg%2F11ylt9pvtz!19sChIJLd_zCwBBWBQRzbyHtLR7t-M?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJJWglbIdBWBQRjdmrrJ4_DzI"
     },
     {
      "name": "اولاد رجب Awlad Ragab",
@@ -377,10 +395,12 @@
     },
     {
      "name": "البان أولاد رجب",
-     "address": null,
+     "address": "585C+WJH, Al Khosous, Khusus, Al-Qalyubia Governorate 6232732, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%84%D8%A8%D8%A7%D9%86+%D8%A3%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x14581468ea33162f:0xdf4a4fb4becb6a9f!8m2!3d30.1598062!4d31.3216221!16s%2Fg%2F1thlkc82!19sChIJLxYz6mgUWBQRn2rLvrRPSt8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJLxYz6mgUWBQRn2rLvrRPSt8"
     },
     {
      "name": "زيوت اولاد رجب",
@@ -412,10 +432,12 @@
     },
     {
      "name": "اولاد رجب",
-     "address": null,
+     "address": "46QQ+8PV, Manti, Shubra El Kheima 1, Al-Qalyubia Governorate 6215418, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x14586aea84c73479:0x160449d145dc4c1a!8m2!3d30.1383684!4d31.2392897!16s%2Fg%2F1vzsj4nt!19sChIJeTTHhOpqWBQRGkzcRdFJBBY?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJeTTHhOpqWBQRGkzcRdFJBBY"
     },
     {
      "name": "اولاد رجب",
@@ -503,10 +525,12 @@
     },
     {
      "name": "عطارة أولاد رجب",
-     "address": null,
+     "address": "5897+46X, Al Khosous, Khusus, Al-Qalyubia Governorate 6233002, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B9%D8%B7%D8%A7%D8%B1%D8%A9+%D8%A3%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x145815002cce8363:0x276251881e1f02cd!8m2!3d30.168091!4d31.3132084!16s%2Fg%2F11zybhcwq5!19sChIJY4POLAAVWBQRzQIfHohRYic?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "011 53212703",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJJdxpRGMUWBQRfzVwfkbbnhU"
     },
     {
      "name": "أولاد رجب",
@@ -524,10 +548,12 @@
     },
     {
      "name": "اولاد رجب",
-     "address": null,
+     "address": "5CP6+J94, As Salam Al Gharbeyah, Qesm as Salam, Cairo Governorate, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x145810fa83984ad3:0x9677ed31514d4697!8m2!3d30.1865238!4d31.4109513!16s%2Fg%2F1tf2p666!19sChIJ00qYg_oQWBQRl0ZNUTHtd5Y?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ02yfg_oQWBQRdI9JnoG_PHw"
     },
     {
      "name": "اولاد رجب",
@@ -600,10 +626,12 @@
     },
     {
      "name": "فرجاني ماركت مصر الجديده",
-     "address": null,
+     "address": "38RF+93W, El-Montaza, Heliopolis, Cairo Governorate 4460244, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%81%D8%B1%D8%AC%D8%A7%D9%86%D9%8A+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D9%85%D8%B5%D8%B1+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D9%87%E2%80%AD/data=!4m7!3m6!1s0x14583f006a43cd6f:0xc2b4ff3b4aeb0c89!8m2!3d30.0909837!4d31.322709!16s%2Fg%2F11lnjmkz80!19sChIJb81DagA_WBQRiQzrSjv_tMI?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJsXo4ewA_WBQRWpOHIVq7ung"
     },
     {
      "name": "الفرجاني",
@@ -656,10 +684,12 @@
     },
     {
      "name": "مخازن شركة الفرجاني ماركت",
-     "address": null,
+     "address": "47XW+53, Arab Al Hoson, Shubra El Kheima 2, Al-Qalyubia Governorate 6227230, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AE%D8%A7%D8%B2%D9%86+%D8%B4%D8%B1%D9%83%D8%A9+%D8%A7%D9%84%D9%81%D8%B1%D8%AC%D8%A7%D9%86%D9%8A+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x145815003922d84f:0xedd453cc44143726!8m2!3d30.147975!4d31.295131!16s%2Fg%2F11ygzk5f5p!19sChIJT9giOQAVWBQRJjcURMxT1O0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJT9giOQAVWBQRJjcURMxT1O0"
     },
     {
      "name": "ادارة الفرجاني Fergany Office",
@@ -670,10 +700,12 @@
     },
     {
      "name": "الفرجاني",
-     "address": null,
+     "address": "3928+F68, Al Asherah, Nasr City, Cairo Governorate 4442516, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%84%D9%81%D8%B1%D8%AC%D8%A7%D9%86%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x14583d71452807d9:0x6fe9b1f75dbb54c6!8m2!3d30.0511704!4d31.3655847!16s%2Fg%2F11v0bqp4qy!19sChIJ2QcoRXE9WBQRxlS7Xfex6W8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ2QcoRXE9WBQRxlS7Xfex6W8"
     },
     {
      "name": "الفرجاني ماركت",
@@ -733,10 +765,12 @@
     },
     {
      "name": "ماركت الفرجاني",
-     "address": null,
+     "address": "8MRV+V2V, 10th of Rammadan Second, Al-Sharqia Governorate 7053104, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D9%84%D9%81%D8%B1%D8%AC%D8%A7%D9%86%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x14f801004b334ae3:0x1afec983c25e6888!8m2!3d30.3422303!4d31.6925508!16s%2Fg%2F11xw3x7w26!19sChIJ40ozSwAB-BQRiGhewoPJ_ho?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ40ozSwAB-BQRiGhewoPJ_ho"
     },
     {
      "name": "شقق سكنية برج سوبر ماركت الفرجاني",
@@ -794,10 +828,12 @@
     },
     {
      "name": "LuLu Hypermarket - LuLu Mall Fifth Settlement",
-     "address": null,
+     "address": "2C4H+7FJ, New Cairo 1, Cairo Governorate 4723116, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/LuLu+Hypermarket+-+LuLu+Mall+Fifth+Settlement/data=!4m7!3m6!1s0x14583d003e0cc411:0x4702111d968ce65b!8m2!3d30.0057054!4d31.4285689!16s%2Fg%2F11yjhjn0l9!19sChIJEcQMPgA9WBQRW-aMlh0RAkc?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "011 49971882",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJEcQMPgA9WBQRW-aMlh0RAkc"
     },
     {
      "name": "هايبر ماركت لولو",
@@ -1051,17 +1087,21 @@
     },
     {
      "name": "كارفور المعادي",
-     "address": null,
+     "address": "X8J9+M46، زهراء، قسم المعادي، محافظة القاهرة‬ 4236002, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B1%D9%81%D9%88%D8%B1+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x1458390035392727:0x25ed55e211a7e498!8m2!3d29.9818!4d31.3175!16s%2Fg%2F11nqwss_tk!19sChIJJyc5NQA5WBQRmOSnEeJV7SU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJedZkwxo5WBQROwLygma6ejc"
     },
     {
      "name": "Carrefour Express",
-     "address": null,
+     "address": "X76H+M6P, Maadi as Sarayat Al Gharbeyah, Maadi, Cairo Governorate 4213052, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Carrefour+Express/data=!4m7!3m6!1s0x145839d432d08a95:0x462a2c57576046a5!8m2!3d29.9617199!4d31.2780694!16s%2Fg%2F11ffmkc_ct!19sChIJlYrQMtQ5WBQRpUZgV1csKkY?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "015 54563946",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJlYrQMtQ5WBQRpUZgV1csKkY"
     },
     {
      "name": "كارفور الشروق",
@@ -1072,10 +1112,12 @@
     },
     {
      "name": "كارفور الحي الترفيهي",
-     "address": null,
+     "address": "6FJ4+G9, Obour, Al-Qalyubia Governorate 6360223, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B1%D9%81%D9%88%D8%B1+%D8%A7%D9%84%D8%AD%D9%8A+%D8%A7%D9%84%D8%AA%D8%B1%D9%81%D9%8A%D9%87%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x14580531f0ebebe9:0xa11cb8ffa22a4444!8m2!3d30.2311997!4d31.4558453!16s%2Fg%2F11s6fnjz1q!19sChIJ6evr8DEFWBQRREQqov-4HKE?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ6evr8DEFWBQRREQqov-4HKE"
     },
     {
      "name": "كارفور حلوان",
@@ -1086,10 +1128,12 @@
     },
     {
      "name": "كارفور",
-     "address": null,
+     "address": "3CGJ+3G, Nasr City, Cairo Governorate 4457020, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B1%D9%81%D9%88%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x1458170040b26c55:0xb2ef991c74c2b969!8m2!3d30.074921!4d31.431685!16s%2Fg%2F11z2x807kq!19sChIJVWyyQAAXWBQRabnCdByZ77I?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "012 23972501",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJVWyyQAAXWBQRabnCdByZ77I"
     },
     {
      "name": "سوبر ماركت ميني كارفور",
@@ -1121,10 +1165,12 @@
     },
     {
      "name": "Carrefour Market Vitali Mall",
-     "address": null,
+     "address": "2F9W+39Q, New Cairo 1, Cairo Governorate 4727415, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Carrefour+Market+Vitali+Mall/data=!4m7!3m6!1s0x14582314a2ecb1e9:0xb0c24a629711f5e8!8m2!3d30.0176143!4d31.4971124!16s%2Fg%2F11vhy3w13n!19sChIJ6bHsohQjWBQR6PURl2JKwrA?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ6bHsohQjWBQR6PURl2JKwrA"
     },
     {
      "name": "كارفور طريق الواحات",
@@ -1135,10 +1181,12 @@
     },
     {
      "name": "كارفور ماركت اول سيزونز بارك",
-     "address": null,
+     "address": "3MH8+9RF, Second New Cairo, Cairo Governorate 4771460, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B1%D9%81%D9%88%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D9%88%D9%84+%D8%B3%D9%8A%D8%B2%D9%88%D9%86%D8%B2+%D8%A8%D8%A7%D8%B1%D9%83%E2%80%AD/data=!4m7!3m6!1s0x1457f592cd82a09d:0xd6c1670aaa957b78!8m2!3d30.078173!4d31.6670795!16s%2Fg%2F11jsh46964!19sChIJnaCCzZL1VxQReHuVqgpnwdY?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJq1FQatH1VxQRRTv2UhDPDbo"
     },
     {
      "name": "كارفور",
@@ -1149,10 +1197,12 @@
     },
     {
      "name": "كارفور ماركت",
-     "address": null,
+     "address": "XW9X+J8W, First 6th of October, Giza Governorate 3232701, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B1%D9%81%D9%88%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x145857006a6936e5:0xf4813c03a6a0cbdf!8m2!3d29.9690766!4d30.948259!16s%2Fg%2F11vprwh5h6!19sChIJ5TZpagBXWBQR38ugpgM8gfQ?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJWytIDwBXWBQRDJlTKkFFJ5Y"
     },
     {
      "name": "منطقة تسليمات البضائع والمواد الغذائيه لماركت كارفور مول مصر",
@@ -1232,10 +1282,12 @@
     },
     {
      "name": "سوبر ماركت سعودي فرع واترواى",
-     "address": null,
+     "address": "2FRG+C5P, New Cairo 1, Cairo Governorate 4740211, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%B3%D8%B9%D9%88%D8%AF%D9%8A+%D9%81%D8%B1%D8%B9+%D9%88%D8%A7%D8%AA%D8%B1%D9%88%D8%A7%D9%89%E2%80%AD/data=!4m7!3m6!1s0x14582290dda93451:0x3e9769ad338d61db!8m2!3d30.0410848!4d31.4754616!16s%2Fg%2F11cm_vhk6v!19sChIJUTSp3ZAiWBQR22GNM61plz4?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 26183521",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJUTSp3ZAiWBQR22GNM61plz4"
     },
     {
      "name": "Seoudi Super Market",
@@ -1253,10 +1305,12 @@
     },
     {
      "name": "سعودي سوبرماركت",
-     "address": null,
+     "address": "3W4V+43W, Second Al Sheikh Zayed, Giza Governorate 3240011, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D8%B9%D9%88%D8%AF%D9%8A+%D8%B3%D9%88%D8%A8%D8%B1%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x145859b2d8c08881:0xd5d68a7c998fb4cb!8m2!3d30.0553736!4d30.9427055!16s%2Fg%2F11by_gw9rg!19sChIJgYjA2LJZWBQRy7SPmXyK1tU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 38578342",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJgYjA2LJZWBQRy7SPmXyK1tU"
     },
     {
      "name": "سوبرماركت سعودي - فرع دريم لاند",
@@ -1288,10 +1342,12 @@
     },
     {
      "name": "سوبر ماركت سعودي",
-     "address": null,
+     "address": "7JR2+5CJ, Attaka, Suez Governorate 8124201, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x1456f1a0a3fc6be9:0x3ddd30fed587b4aa!8m2!3d29.2904685!4d32.6010131!16s%2Fg%2F11c464x13r!19sChIJ6Wv8o6DxVhQRqrSH1f4w3T0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "011 14812759",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ6Wv8o6DxVhQRqrSH1f4w3T0"
     },
     {
      "name": "Seoudi Supermarket - Maadi 2 Branch",
@@ -1379,10 +1435,12 @@
     },
     {
      "name": "سعودي ماركت",
-     "address": null,
+     "address": "XGWW+8RW, New Cairo 1, Cairo Governorate 4762040, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D8%B9%D9%88%D8%AF%D9%8A+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x145821003ac93ae7:0x45f99cea17b4351a!8m2!3d29.994825!4d31.5462699!16s%2Fg%2F11z_b02q4t!19sChIJ5zrJOgAhWBQRGjW0F-qc-UU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ5zrJOgAhWBQRGjW0F-qc-UU"
     },
     {
      "name": "سعودي ماركت مراسي",
@@ -1475,10 +1533,12 @@
     },
     {
      "name": "بيم",
-     "address": null,
+     "address": "3786+5QG, Al Qbeisi, Daher, Cairo Governorate 4330431, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D9%85%E2%80%AD/data=!4m7!3m6!1s0x145840802c1b67e7:0x85374ea51fca8edc!8m2!3d30.0654273!4d31.2619545!16s%2Fg%2F11cs9lxmxz!19sChIJ52cbLIBAWBQR3I7KH6VON4U?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "015 332340",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ52cbLIBAWBQR3I7KH6VON4U"
     },
     {
      "name": "بيم",
@@ -1489,17 +1549,21 @@
     },
     {
      "name": "بيم شارع علان",
-     "address": null,
+     "address": "37QX+8QW, El-Zaytoun Sharkeya, Zeitoun, Cairo Governorate 4520131, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D9%85+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%B9%D9%84%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14583fcfceaa5cab:0x20fc0ffc25b01459!8m2!3d30.088363!4d31.2994634!16s%2Fg%2F11cmw84xjx!19sChIJq1yqzs8_WBQRWRSwJfwP_CA?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "011 42012001",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJq1yqzs8_WBQRWRSwJfwP_CA"
     },
     {
      "name": "بيم ماركت جسر السويس",
-     "address": null,
+     "address": "4839+HXC, El-Zaytoun El-Bahareya, Zeitoun, Cairo Governorate 4521433, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D9%85+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%AC%D8%B3%D8%B1+%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%E2%80%AD/data=!4m7!3m6!1s0x1458157da0c90e07:0x47668fcf1d497149!8m2!3d30.1039414!4d31.31989!16s%2Fg%2F11g2w4h01_!19sChIJBw7JoH0VWBQRSXFJHc-PZkc?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "012 01662543",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJBw7JoH0VWBQRSXFJHc-PZkc"
     },
     {
      "name": "بيم ماركت شارع طوسون",
@@ -1601,10 +1665,12 @@
     },
     {
      "name": "بيم",
-     "address": null,
+     "address": "6 نوال، Al Agouzah, Giza Governorate 3753103, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D9%85%E2%80%AD/data=!4m7!3m6!1s0x1458412972ac58f9:0x7ef5f3cff019e13!8m2!3d30.0457511!4d31.2132652!16s%2Fg%2F11dxnyt_5z!19sChIJ-ViscilBWBQRE54B_zxf7wc?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "015 332340",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJdfiqEilBWBQRxLYdz4raNJ4"
     },
     {
      "name": "بيم ماركت النزهة",
@@ -1643,10 +1709,12 @@
     },
     {
      "name": "بيم",
-     "address": null,
+     "address": "48FP+Q3H, AZ Zahraa WA Masaken Al Helmeyah, Ain Shams, Cairo Governorate 4542315, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D9%85%E2%80%AD/data=!4m7!3m6!1s0x145815c91bd5e0af:0x15737f2cb102b32e!8m2!3d30.1244295!4d31.335222!16s%2Fg%2F11fz02lh20!19sChIJr-DVG8kVWBQRLrMCsSx_cxU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJr-DVG8kVWBQRLrMCsSx_cxU"
     },
     {
      "name": "بيم",
@@ -1713,10 +1781,12 @@
     },
     {
      "name": "بيم ماركت",
-     "address": null,
+     "address": "4648+92R, Warraq Al Arab, Al Warak, Giza Governorate 3863801, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D9%85+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x145841cb641aaf0f:0x48569e6831ddaaef!8m2!3d30.1059995!4d31.2150148!16s%2Fg%2F11c2nmpk73!19sChIJD68aZMtBWBQR76rdMWieVkg?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "015 332340",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJD68aZMtBWBQR76rdMWieVkg"
     },
     {
      "name": "Bim - بيم",
@@ -1865,10 +1935,12 @@
     },
     {
      "name": "فرع كازيون",
-     "address": null,
+     "address": "377F+X2M, Bein Al Ganayen, El Weili, Cairo Governorate 4390201, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%81%D8%B1%D8%B9+%D9%83%D8%A7%D8%B2%D9%8A%D9%88%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14583f45e5227245:0x3dda89b65734ba19!8m2!3d30.0649641!4d31.2725381!16s%2Fg%2F11nffx_xd9!19sChIJRXIi5UU_WBQRGbo0V7aJ2j0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJRXIi5UU_WBQRGbo0V7aJ2j0"
     },
     {
      "name": "كازيون ماركت",
@@ -1879,24 +1951,30 @@
     },
     {
      "name": "كازيون ماركت",
-     "address": null,
+     "address": "477W+FPG, Al Amireyah Ash Shamaleyah, Amreya, Cairo Governorate 4513150, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B2%D9%8A%D9%88%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x1458151b86732c8b:0x55e306de523483b7!8m2!3d30.1136735!4d31.2968385!16s%2Fg%2F11g2xrs5nv!19sChIJiyxzhhsVWBQRt4M0Ut4G41U?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 21287500",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJiyxzhhsVWBQRt4M0Ut4G41U"
     },
     {
      "name": "كازيون",
-     "address": null,
+     "address": "3964+8HJ, Al Mintaqah as Sādisah, Nasr City, Cairo Governorate 4450454, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B2%D9%8A%D9%88%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14583ddf05a1b3e7:0xa23ce4e0faf81827!8m2!3d30.060859!4d31.3563987!16s%2Fg%2F11cnsn96qd!19sChIJ57OhBd89WBQRJxj4-uDkPKI?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ57OhBd89WBQRJxj4-uDkPKI"
     },
     {
      "name": "كازيون ماركت",
-     "address": null,
+     "address": "4859+7C, El-Zaytoun El-Bahareya, Zeitoun, Cairo Governorate 4521406, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B2%D9%8A%D9%88%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x1458159a67b1c4c1:0x2b6e900c93302443!8m2!3d30.1082714!4d31.3186402!16s%2Fg%2F1tmmb4bw!19sChIJwcSxZ5oVWBQRQyQwkwyQbis?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "010 95355177",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJwcSxZ5oVWBQRQyQwkwyQbis"
     },
     {
      "name": "Kazyon",
@@ -1921,10 +1999,12 @@
     },
     {
      "name": "كازيون",
-     "address": null,
+     "address": "48CM+WP, AZ Zahraa WA Masaken Al Helmeyah, Ain Shams, Cairo Governorate 4542310, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B2%D9%8A%D9%88%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145815c8857b0c7d:0x1c6acd006dcd6534!8m2!3d30.122143!4d31.3343918!16s%2Fg%2F11b76lkjkv!19sChIJfQx7hcgVWBQRNGXNbQDNahw?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 21287500",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJfQx7hcgVWBQRNGXNbQDNahw"
     },
     {
      "name": "كازيون",
@@ -1949,10 +2029,12 @@
     },
     {
      "name": "Kazyon",
-     "address": null,
+     "address": "4844+5M, AZ Zaytoun Al Gharbeyah, Zeitoun, Cairo Governorate 4521013, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Kazyon/data=!4m7!3m6!1s0x14581578f438d0a7:0xa2fbfc12d000efd3!8m2!3d30.1053861!4d31.3066997!16s%2Fg%2F11c18_kr6q!19sChIJp9A49HgVWBQR0-8A0BL8-6I?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 21287500",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJp9A49HgVWBQR0-8A0BL8-6I"
     },
     {
      "name": "كازيون",
@@ -1963,10 +2045,12 @@
     },
     {
      "name": "Kazyon",
-     "address": null,
+     "address": "37G2+PG, At Teraa Al Boulaqeyah, Shubra, Cairo Governorate 4343303, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Kazyon/data=!4m7!3m6!1s0x1458407b4cfb663d:0x472ee88610880d02!8m2!3d30.0768468!4d31.2513549!16s%2Fg%2F11cnt9vpvg!19sChIJPWb7THtAWBQRAg2IEIboLkc?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 21287500",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJPWb7THtAWBQRAg2IEIboLkc"
     },
     {
      "name": "كازيون",
@@ -2033,17 +2117,21 @@
     },
     {
      "name": "Kazyon",
-     "address": null,
+     "address": "36Q6+6F, Warraq Al Arab, Imbaba, Giza Governorate 3853851, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Kazyon/data=!4m7!3m6!1s0x145841ac20329143:0xd5e963461682b0d!8m2!3d30.0880437!4d31.2112594!16s%2Fg%2F11cnbs3ndb!19sChIJQ5EyIKxBWBQRDStoYTSWXg0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 21287500",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJQ5EyIKxBWBQRDStoYTSWXg0"
     },
     {
      "name": "Kazyon",
-     "address": null,
+     "address": "26MQ+GP, El-Sayeda Zainab, El Sayeda Zeinab, Cairo Governorate 4262060, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Kazyon/data=!4m7!3m6!1s0x145840cabbbcd7f5:0xd78d276f9230c666!8m2!3d30.0337443!4d31.2392967!16s%2Fg%2F11cpmp21hp!19sChIJ9de8u8pAWBQRZsYwkm8njdc?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "010 05462006",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ9de8u8pAWBQRZsYwkm8njdc"
     },
     {
      "name": "كازيون",
@@ -2103,17 +2191,21 @@
     },
     {
      "name": "كازيون ماركت",
-     "address": null,
+     "address": "28WG+QC, Al Hay as Sabea, Qesm Than Madinet Nasr, Cairo Governorate 4434072, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B2%D9%8A%D9%88%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14583f09ed925c63:0x677e29f6841d5270!8m2!3d30.0469338!4d31.3260599!16s%2Fg%2F11q7tzb6_w!19sChIJY1yS7Qk_WBQRcFIdhPYpfmc?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 21287500",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJY1yS7Qk_WBQRcFIdhPYpfmc"
     },
     {
      "name": "كازيون ماركت",
-     "address": null,
+     "address": "29XH+3J, Al Hay Al Asher, Nasr City, Cairo Governorate 4442441, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B2%D9%8A%D9%88%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14583e5fa469b7df:0x69f2be2bfc1beeb7!8m2!3d30.0476031!4d31.3791192!16s%2Fg%2F11c51rlzv8!19sChIJ37dppF8-WBQRt-4b_Cu-8mk?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "010 05462006",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ37dppF8-WBQRt-4b_Cu-8mk"
     },
     {
      "name": "Kazyon - كازيون",
@@ -2152,17 +2244,21 @@
     },
     {
      "name": "كازيون",
-     "address": null,
+     "address": "25RW+JCC, Ad Doqi, Dokki, Giza Governorate 3751053, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B2%D9%8A%D9%88%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145846cadbfa329d:0x9aef81afec2f7bf6!8m2!3d30.0415482!4d31.1960342!16s%2Fg%2F11cn6fwd6v!19sChIJnTL628pGWBQR9nsv7K-B75o?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "010 05462006",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJnTL628pGWBQR9nsv7K-B75o"
     },
     {
      "name": "Kazyon",
-     "address": null,
+     "address": "35JW+PCC, Luxor, Al Munirah, Imbaba, Giza Governorate 3852003, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Kazyon/data=!4m7!3m6!1s0x1458410bf5e83da3:0xe0c0a4c60e2baef3!8m2!3d30.0815954!4d31.195874!16s%2Fg%2F11c1mzm2_t!19sChIJoz3o9QtBWBQR864rDsakwOA?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 21287500",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJW3e6EQtBWBQRITsIRjwvDAE"
     },
     {
      "name": "كازيون ماركت",
@@ -2187,17 +2283,21 @@
     },
     {
      "name": "كازيون ماركت",
-     "address": null,
+     "address": "29QF+J2G, Al Hay Al Asher, Nasr City, Cairo Governorate 4442321, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B2%D9%8A%D9%88%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14583dcb4a4a107b:0x87b54ad8a22b555d!8m2!3d30.0390438!4d31.3725605!16s%2Fg%2F11cm38h1rh!19sChIJexBKSss9WBQRXVUrothKtYc?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 21287500",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJexBKSss9WBQRXVUrothKtYc"
     },
     {
      "name": "كازيون ماركت",
-     "address": null,
+     "address": "3685+7R, Madinet Al Eelam, Agouza, Giza Governorate 3755158, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B2%D9%8A%D9%88%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14584119673ee945:0x4f33901569a539b6!8m2!3d30.0657419!4d31.2095987!16s%2Fg%2F11cnbl4tf6!19sChIJRek-ZxlBWBQRtjmlaRWQM08?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 21287500",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJRek-ZxlBWBQRtjmlaRWQM08"
     },
     {
      "name": "كازيون ماركت",
@@ -2215,10 +2315,12 @@
     },
     {
      "name": "كازيون",
-     "address": null,
+     "address": "26Q2+JM, Ad Doqi, Dokki, Giza Governorate 3751201, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B2%D9%8A%D9%88%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145846cc450556a5:0xa254d67f3def31c0!8m2!3d30.03907!4d31.201705!16s%2Fg%2F11c20fhy8w!19sChIJpVYFRcxGWBQRwDHvPX_WVKI?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 21287500",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJpVYFRcxGWBQRwDHvPX_WVKI"
     }
    ],
    "branchListSource": "Google Maps search results, collected 2026-12-06"
@@ -2288,10 +2390,12 @@
     },
     {
      "name": "أسواق عبد الله العثيم",
-     "address": null,
+     "address": "28QV+6C7, Al Manteqah Ath Thamenah, Nasr City, Cairo Governorate 4441304, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A3%D8%B3%D9%88%D8%A7%D9%82+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D9%87+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85%E2%80%AD/data=!4m7!3m6!1s0x14583e856fd8b803:0x5bffd6f9616b38b2!8m2!3d30.0380488!4d31.3435354!16s%2Fg%2F11g0202swp!19sChIJA7jYb4U-WBQRsjhrYfnW_1s?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJA7jYb4U-WBQRsjhrYfnW_1s"
     },
     {
      "name": "أسواق عبد الله العثيم",
@@ -2309,10 +2413,12 @@
     },
     {
      "name": "العثيم ابن سندر",
-     "address": null,
+     "address": "38W4+49W, El-Zaytoun Sharkeya, Zeitoun, Cairo Governorate 4520180, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85+%D8%A7%D8%A8%D9%86+%D8%B3%D9%86%D8%AF%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x14583fb6a04f3bf9:0x85f07a35ff6a1ebc!8m2!3d30.0953632!4d31.3059412!16s%2Fg%2F11hzy83rwr!19sChIJ-TtPoLY_WBQRvB5q_zV68IU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ-TtPoLY_WBQRvB5q_zV68IU"
     },
     {
      "name": "سوبر ماركت اسواق عبدالله العثيم فرع عدن",
@@ -2386,10 +2492,12 @@
     },
     {
      "name": "اسواق عبد الله العثيم",
-     "address": null,
+     "address": "382P+F2P, Al Hadiqah Ad Dawleyah, Nasr City, Cairo Governorate 4441455, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D8%B3%D9%88%D8%A7%D9%82+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D9%87+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85%E2%80%AD/data=!4m7!3m6!1s0x14583f0006b8f473:0x9d0bf07d87c9f00c!8m2!3d30.0512087!4d31.3350935!16s%2Fg%2F11w_f89zf6!19sChIJc_S4BgA_WBQRDPDJh33wC50?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJc_S4BgA_WBQRDPDJh33wC50"
     },
     {
      "name": "اسواق العثيم",
@@ -2407,10 +2515,12 @@
     },
     {
      "name": "أسواق العثيم مصر - ناصر الثورة",
-     "address": null,
+     "address": "255Q+F9Q, Al Omraneyah Al Gharbeyah, El Omraniya, Giza Governorate 3546231, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A3%D8%B3%D9%88%D8%A7%D9%82+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85+%D9%85%D8%B5%D8%B1+-+%D9%86%D8%A7%D8%B5%D8%B1+%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x145847006df99a71:0xbe8238a95d2d0534!8m2!3d30.0087221!4d31.1884986!16s%2Fg%2F11y8_r47qt!19sChIJcZr5bQBHWBQRNAUtXak4gr4?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "012 78620142",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJcZr5bQBHWBQRNAUtXak4gr4"
     },
     {
      "name": "أسواق عبد الله العثيم",
@@ -2421,10 +2531,12 @@
     },
     {
      "name": "أسواق عبدالله العثيم",
-     "address": null,
+     "address": "3936+CQ6, Al Asherah, Nasr City, Cairo Governorate 4442534, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A3%D8%B3%D9%88%D8%A7%D9%82+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85%E2%80%AD/data=!4m7!3m6!1s0x14583da4a781e4f9:0x228d43341dccb362!8m2!3d30.0535358!4d31.3619029!16s%2Fg%2F11fk3chpj1!19sChIJ-eSBp6Q9WBQRYrPMHTRDjSI?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ-eSBp6Q9WBQRYrPMHTRDjSI"
     },
     {
      "name": "اسواق عبدالله العثيم فرع العمرانية",
@@ -2442,17 +2554,21 @@
     },
     {
      "name": "اسواق العثيم",
-     "address": null,
+     "address": "256G+9J4, Kafr Tohormos, Boulaq Al Dakrour, Giza Governorate 3710501, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D8%B3%D9%88%D8%A7%D9%82+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85%E2%80%AD/data=!4m7!3m6!1s0x1458470022e7e479:0x2dc7c62e3f821cbe!8m2!3d30.0108496!4d31.1765468!16s%2Fg%2F11y7yb0xng!19sChIJeeTnIgBHWBQRvhyCPy7Gxy0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJS9NmNIFGWBQR7YzH4sxUx54"
     },
     {
      "name": "Al Othaim Market",
-     "address": null,
+     "address": "X5P6+C7X, Al Thalatheni, Al Kom Al Akhdar, El Omraniya, Giza Governorate 3530550, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Al+Othaim+Market/data=!4m7!3m6!1s0x145845e60d8be3bb:0xf5987861a9c46038!8m2!3d29.9859374!4d31.1606489!16s%2Fg%2F11fx2tctsq!19sChIJu-OLDeZFWBQROGDEqWF4mPU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJv7Y0EuZFWBQRd8zmbSwuFbQ"
     },
     {
      "name": "العثيم ماركت كورنيش المعصرة",
@@ -2463,10 +2579,12 @@
     },
     {
      "name": "أسواق عبد الله العثيم - فرع ١٥ مايو",
-     "address": null,
+     "address": "R9H9+5V6, 15 May City, Cairo Governorate 4051114, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A3%D8%B3%D9%88%D8%A7%D9%82+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D9%87+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85+-+%D9%81%D8%B1%D8%B9+%D9%A1%D9%A5+%D9%85%D8%A7%D9%8A%D9%88%E2%80%AD/data=!4m7!3m6!1s0x145833e5d347888b:0x4070750e886c1edd!8m2!3d29.8279193!4d31.3696548!16s%2Fg%2F11dylvjt6d!19sChIJi4hH0-UzWBQR3R5siA51cEA?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJi4hH0-UzWBQR3R5siA51cEA"
     },
     {
      "name": "أسواق عبدالله العثيم فرع سكوير وان",
@@ -2477,17 +2595,21 @@
     },
     {
      "name": "اسواق العثيم",
-     "address": null,
+     "address": "V72G+6G6, Madinet Al Badrashin, Badrshein, Giza Governorate 3367541, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D8%B3%D9%88%D8%A7%D9%82+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85%E2%80%AD/data=!4m7!3m6!1s0x1458357c333ddc7d:0xc412d0bf05be4f6b!8m2!3d29.8508798!4d31.2761654!16s%2Fg%2F11lh663k3w!19sChIJfdw9M3w1WBQRa0--Bb_QEsQ?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "011 27283613",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJmQ6PYpw1WBQRPk6uBcaw_hs"
     },
     {
      "name": "اسواق عبد الله العثيم الفسطاط",
-     "address": null,
+     "address": "263R+4WG, Kom Ghorab, Old Cairo, Cairo Governorate 4243201, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D8%B3%D9%88%D8%A7%D9%82+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D9%87+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85+%D8%A7%D9%84%D9%81%D8%B3%D8%B7%D8%A7%D8%B7%E2%80%AD/data=!4m7!3m6!1s0x145847006d77216f:0xbe083a748b89b823!8m2!3d30.0028172!4d31.2423129!16s%2Fg%2F11m59rvw5s!19sChIJbyF3bQBHWBQRI7iJi3Q6CL4?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJbyF3bQBHWBQRI7iJi3Q6CL4"
     },
     {
      "name": "ماركت عبدالله العثيم شارع التلاتينى قليوب",
@@ -2512,10 +2634,12 @@
     },
     {
      "name": "اسواق عبد الله العثيم حدائق اكتوبر",
-     "address": null,
+     "address": "V3V6+JFX, First 6th of October, October Gardens, Giza Governorate 3276006, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D8%B3%D9%88%D8%A7%D9%82+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D9%87+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85+%D8%AD%D8%AF%D8%A7%D8%A6%D9%82+%D8%A7%D9%83%D8%AA%D9%88%D8%A8%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x145853003452e937:0x4345712444d408be!8m2!3d29.8941021!4d31.0612426!16s%2Fg%2F11ybhv8t07!19sChIJN-lSNABTWBQRvgjURCRxRUM?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJN-lSNABTWBQRvgjURCRxRUM"
     },
     {
      "name": "أسواق العثيم مصر - التعاون",
@@ -2540,10 +2664,12 @@
     },
     {
      "name": "اسواق عبد الله العثيم زهراء العمرانية",
-     "address": null,
+     "address": "X6R3+G4Q, Al Omraneyah Al Gharbeyah, El Omraniya, Giza Governorate 3543201, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D8%B3%D9%88%D8%A7%D9%82+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D9%87+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85+%D8%B2%D9%87%D8%B1%D8%A7%D8%A1+%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x145847000f0871d1:0x57dbdb2d8db68ee3!8m2!3d29.9913256!4d31.2028731!16s%2Fg%2F11m59sfr_q!19sChIJ0XEIDwBHWBQR4462jS3b21c?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ0XEIDwBHWBQR4462jS3b21c"
     },
     {
      "name": "أسواق عبدالله العثيم",
@@ -2554,10 +2680,12 @@
     },
     {
      "name": "أسواق عبدالله العثيم",
-     "address": null,
+     "address": "2F7X+VJM, New Cairo 1, Cairo Governorate 4727321, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A3%D8%B3%D9%88%D8%A7%D9%82+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85%E2%80%AD/data=!4m7!3m6!1s0x1458225090dd9487:0xdd16bf2dfab1e993!8m2!3d30.0146782!4d31.4989165!16s%2Fg%2F11fy2pzp8h!19sChIJh5TdkFAiWBQRk-mx-i2_Ft0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "011 28545960",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJG-9ADwAjWBQRrtqy6vbKJjI"
     }
    ],
    "branchListSource": "Google Maps search results, collected 2026-12-06"
@@ -2575,10 +2703,12 @@
    "branchList": [
     {
      "name": "بيت الجملة ماركت اللوتس - Beit Elgomla",
-     "address": null,
+     "address": "28RM+6HP, Al Hadiqah Ad Dawleyah, Nasr City, Cairo Governorate 4441242, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D9%84%D9%84%D9%88%D8%AA%D8%B3+-+Beit+Elgomla%E2%80%AD/data=!4m7!3m6!1s0x14583f004d063aab:0x334bd8e7df05fc2d!8m2!3d30.0406377!4d31.3343395!16s%2Fg%2F11myd0h7cn!19sChIJqzoGTQA_WBQRLfwF3-fYSzM?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJqzoGTQA_WBQRLfwF3-fYSzM"
     },
     {
      "name": "بيت الجملة - Beit Elgomla",
@@ -2603,10 +2733,12 @@
     },
     {
      "name": "بيت الجملة",
-     "address": null,
+     "address": "398Q+746, Nasr City, Cairo Governorate 4455010, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14583d0072211421:0xa439dee81db0d7e6!8m2!3d30.0653837!4d31.388032!16s%2Fg%2F11zg0m5xcc!19sChIJIRQhcgA9WBQR5tewHejeOaQ?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJIRQhcgA9WBQR5tewHejeOaQ"
     },
     {
      "name": "بيت الجملة سوبر ماركت المعادي",
@@ -2743,10 +2875,12 @@
     },
     {
      "name": "بيت الجملة",
-     "address": null,
+     "address": "H2C2+M8Q مطعم الروف أعلي سبيس مول بجوار باريس بلازا، Qism Shebeen El-Kom, Shibin el Kom, Menofia Governorate 6131410, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14f7d777f7a7a00f:0x95ddbf393ed9c8f3!8m2!3d30.5717015!4d31.0008145!16s%2Fg%2F11tjcyrr4j!19sChIJD6Cn93fX9xQR88jZPjm_3ZU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "010 01544403",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJY3cVLwDX9xQR2MUYlopPqrQ"
     },
     {
      "name": "بيت الجمله ماركت- Beit Algomla market",
@@ -2757,10 +2891,12 @@
     },
     {
      "name": "سوبر ماركت بيت الجملة - بير مسعود",
-     "address": null,
+     "address": "7X8Q+W3X, Sidi Beshr Bahri, Montaza 1, Alexandria Governorate 5517263, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9+-+%D8%A8%D9%8A%D8%B1+%D9%85%D8%B3%D8%B9%D9%88%D8%AF%E2%80%AD/data=!4m7!3m6!1s0x14f5db5e6eddf171:0x7b0e0561def05a81!8m2!3d31.2673658!4d29.9877308!16s%2Fg%2F11h7fmlgsn!19sChIJcfHdbl7b9RQRgVrw3mEFDns?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJcfHdbl7b9RQRgVrw3mEFDns"
     },
     {
      "name": "بيبولتجارة الجملة",
@@ -2771,10 +2907,12 @@
     },
     {
      "name": "مخازن بيت الجملة",
-     "address": null,
+     "address": "VJH8+WFJ, Hod Sakrah WA Abu Hamad, Borg El Arab, Alexandria Governorate 5222043, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AE%D8%A7%D8%B2%D9%86+%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14f58900102e3309:0x7357d3adc384ae66!8m2!3d30.8797597!4d29.6160726!16s%2Fg%2F11zyn3l0t9!19sChIJCTMuEACJ9RQRZq6Ew63TV3M?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJgdxOxBGI9RQRFWB0v5x3C1Y"
     },
     {
      "name": "بيت الجملة",
@@ -2792,10 +2930,12 @@
     },
     {
      "name": "بيت الجملة bayt aljumla",
-     "address": null,
+     "address": "W3W2+28V, First 6th of October, 6th of October City (3), Giza Governorate 3281314, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9+bayt+aljumla%E2%80%AD/data=!4m7!3m6!1s0x145851418ad77b65:0xb161bd000aeaa6c2!8m2!3d29.945105!4d31.0508112!16s%2Fg%2F11jjk3w00_!19sChIJZXvXikFRWBQRwqbqCgC9YbE?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJZXvXikFRWBQRwqbqCgC9YbE"
     },
     {
      "name": "اسواق الجملة",
@@ -3008,10 +3148,12 @@
     },
     {
      "name": "أسواق فتح الله فرع أمواج",
-     "address": null,
+     "address": "XMRH+5R7, El Alamein, Marsa Matrouh Governorate 5062023, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A3%D8%B3%D9%88%D8%A7%D9%82+%D9%81%D8%AA%D8%AD+%D8%A7%D9%84%D9%84%D9%87+%D9%81%D8%B1%D8%B9+%D8%A3%D9%85%D9%88%D8%A7%D8%AC%E2%80%AD/data=!4m7!3m6!1s0x145ffda02c5b4fc7:0x625bc309e9d42aba!8m2!3d30.9904175!4d28.6795391!16s%2Fg%2F11hzmyc24s!19sChIJx09bLKD9XxQRuirU6QnDW2I?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "010 30007970",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJx09bLKD9XxQRuirU6QnDW2I"
     },
     {
      "name": "اسواق فتح الله للجملة نيس",
@@ -3105,10 +3247,12 @@
     },
     {
      "name": "مترو",
-     "address": null,
+     "address": "36PX+C8X, El Barad, El Sahel, Cairo Governorate 4352115, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AA%D8%B1%D9%88%E2%80%AD/data=!4m7!3m6!1s0x1458406e61dae897:0x6c2ec728e1d0dbd6!8m2!3d30.0861079!4d31.2483673!16s%2Fg%2F1tfwsfph!19sChIJl-jaYW5AWBQR1tvQ4SjHLmw?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJl-jaYW5AWBQR1tvQ4SjHLmw"
     },
     {
      "name": "مترو ماركت",
@@ -3252,10 +3396,12 @@
     },
     {
      "name": "مترو",
-     "address": null,
+     "address": "4797+C24, Bahtim, Shubra El Kheima 2, Al-Qalyubia Governorate 6220187, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AA%D8%B1%D9%88%E2%80%AD/data=!4m7!3m6!1s0x14586aad35673229:0x60a9e98ff4e1e137!8m2!3d30.118521!4d31.2625392!16s%2Fg%2F1tg52lqx!19sChIJKTJnNa1qWBQRN-Hh9I_pqWA?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "012 74587778",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJbeZeNa1qWBQR1Pfsasxh84s"
     },
     {
      "name": "Metro Elharam",
@@ -3273,10 +3419,12 @@
     },
     {
      "name": "مترو إكسبريس",
-     "address": null,
+     "address": "388M+WR9, Al Manteqah Al Oula, Nasr City, Cairo Governorate 4450233, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AA%D8%B1%D9%88+%D8%A5%D9%83%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%E2%80%AD/data=!4m7!3m6!1s0x14583e6b0704fa25:0x7e9e4317336cb762!8m2!3d30.0672871!4d31.334608!16s%2Fg%2F11c1qb2wc_!19sChIJJfoEB2s-WBQRYrdsMxdDnn4?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "011 14111105",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJJfoEB2s-WBQRYrdsMxdDnn4"
     },
     {
      "name": "مترو ماركت",
@@ -3301,17 +3449,21 @@
     },
     {
      "name": "ميني مترو",
-     "address": null,
+     "address": "8 Abdel Azim Wazeer St, Al Golf, Nasr City, Cairo Governorate 4451215, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D9%8A%D9%86%D9%8A+%D9%85%D8%AA%D8%B1%D9%88%E2%80%AD/data=!4m7!3m6!1s0x14583fa85edf0941:0x54212dc2d31f4347!8m2!3d30.074621!4d31.3374234!16s%2Fg%2F11qpsr5qv2!19sChIJQQnfXqg_WBQRR0Mf08ItIVQ?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "012 72167650",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJxdiYURE-WBQRGgThilc_HjA"
     },
     {
      "name": "سوبر ماركت مترو",
-     "address": null,
+     "address": "493F+8MM, Sheraton Al Matar, El Nozha, Cairo Governorate 4471212, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D9%85%D8%AA%D8%B1%D9%88%E2%80%AD/data=!4m7!3m6!1s0x145817007b2b6395:0xb6e2f15c6afa6b93!8m2!3d30.1033499!4d31.374175!16s%2Fg%2F11vm7ltv6z!19sChIJlWMrewAXWBQRk2v6alzx4rY?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJo4UESAAXWBQR7uT6s2MMwpg"
     },
     {
      "name": "Metro Market",
@@ -3371,38 +3523,48 @@
     },
     {
      "name": "Metro Market El Shorouk City",
-     "address": null,
+     "address": "4JP7+Q8M, El Shorouk, Cairo Governorate 4922102, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Metro+Market+El+Shorouk+City/data=!4m7!3m6!1s0x14581d9c692a7b57:0xc8cc3c95e0a4d7c4!8m2!3d30.1369699!4d31.6132826!16s%2Fg%2F11cmn3d5wv!19sChIJV3sqaZwdWBQRxNek4JU8zMg?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "012 11161442",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJV3sqaZwdWBQRxNek4JU8zMg"
     },
     {
      "name": "ادارة مترو ماركت",
-     "address": null,
+     "address": "X86C+M9Q، X86C+M89،، معادي السرايات الغربية،، Tura, Cairo Governorate 4064122, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A9+%D9%85%D8%AA%D8%B1%D9%88+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x145839a5bd68c011:0xfb8413b55d564d4f!8m2!3d29.962193!4d31.321414!16s%2Fg%2F12lk4kb8x!19sChIJEcBovaU5WBQRT01WXbUThPs?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJIVVumaU5WBQRuOukaaWHzl4"
     },
     {
      "name": "مترو",
-     "address": null,
+     "address": "26Q6+7CH Dokki Square, El Tahrir, Ad Doqi, Dokki, Giza Governorate 3750285, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AA%D8%B1%D9%88%E2%80%AD/data=!4m7!3m6!1s0x145847c94b62f84d:0xf3336061ca7f8ae7!8m2!3d30.0382232!4d31.2114114!16s%2Fg%2F11t5xp4_52!19sChIJTfhiS8lHWBQR54p_ymFgM_M?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJGVOw45dHWBQRqmwPy3-0pM4"
     },
     {
      "name": "سوبر ماركت مترو",
-     "address": null,
+     "address": "44CJ+9HX, Madinet Osim, Ossim, Giza Governorate 3671650, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D9%85%D8%AA%D8%B1%D9%88%E2%80%AD/data=!4m7!3m6!1s0x1458433a3db5dfc5:0xa29a2472739aedfc!8m2!3d30.1209966!4d31.131475!16s%2Fg%2F11lp9k0tjc!19sChIJxd-1PTpDWBQR_O2ac3IkmqI?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJxd-1PTpDWBQR_O2ac3IkmqI"
     },
     {
      "name": "مترو ماركت",
-     "address": null,
+     "address": "4J3Q+54C, Second New Cairo, Cairo Governorate 4771604, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AA%D8%B1%D9%88+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x1457f6052fb82fa1:0x68147ea83b54967f!8m2!3d30.1029325!4d31.6377683!16s%2Fg%2F11xgwdnvc!19sChIJoS-4LwX2VxQRf5ZUO6h-FGg?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJoS-4LwX2VxQRf5ZUO6h-FGg"
     },
     {
      "name": "مترو اكسبريس",
@@ -3434,10 +3596,12 @@
     },
     {
      "name": "محطة مترو المعادي",
-     "address": null,
+     "address": "Maadi Metro Station, Maadi Al Khabiri Ash Sharqeyah, Maadi, Cairo Governorate 4211129, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AD%D8%B7%D8%A9+%D9%85%D8%AA%D8%B1%D9%88+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x145847f41b672bd7:0x7357392bdd40f39b!8m2!3d29.9603028!4d31.2576431!16s%2Fg%2F1td8wdwh!19sChIJ1ytnG_RHWBQRm_NA3Ss5V3M?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ1ytnG_RHWBQRm_NA3Ss5V3M"
     },
     {
      "name": "مينى ماركت مترو المنيب",
@@ -3448,10 +3612,12 @@
     },
     {
      "name": "مترو ماركت",
-     "address": null,
+     "address": "5FV6+G3F, Obour, Al-Qalyubia Governorate 6360134, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AA%D8%B1%D9%88+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14581b00437de415:0x78cf9580bed72f25!8m2!3d30.1938086!4d31.4601614!16s%2Fg%2F11m5rlsfjc!19sChIJFeR9QwAbWBQRJS_XvoCVz3g?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ97wMcAAbWBQRRrw0lnz1w4U"
     }
    ],
    "branchListSource": "Google Maps search results, collected 2026-12-06"
@@ -3482,10 +3648,12 @@
     },
     {
      "name": "سوبر ماركت خير زمان",
-     "address": null,
+     "address": "36CW+RWX, Al Teraa Al Bolakia, El-Attar, Shubra, Cairo Governorate 4342116, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14584114cba80e89:0xbf3e46fdde223a43!8m2!3d30.0721215!4d31.2473653!16s%2Fg%2F11cmhgbgjt!19sChIJiQ6oyxRBWBQRQzoi3v1GPr8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJb1ErMABBWBQR9TWpF8lhYYM"
     },
     {
      "name": "خير زمان",
@@ -3545,10 +3713,12 @@
     },
     {
      "name": "خير زمان ماركت",
-     "address": null,
+     "address": "X9J3+RV6, Al Hay Al Asher, El Mokattam, Cairo Governorate 4416105, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14583b160d732677:0xa2afe0d7c75ffe39!8m2!3d29.9820312!4d31.3546331!16s%2Fg%2F11h1yf998f!19sChIJdyZzDRY7WBQROf5fx9fgr6I?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJdyZzDRY7WBQROf5fx9fgr6I"
     },
     {
      "name": "ألبان خير زمان",
@@ -3727,10 +3897,12 @@
     },
     {
      "name": "خير زمان",
-     "address": null,
+     "address": "4 Ramela Boolak, Boulaq Num.1, Bulaq, Cairo Governorate 4311301, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145841aa2f9f85a5:0xf1ada90293252e45!8m2!3d30.0695486!4d31.2276597!16s%2Fg%2F11h5rym96j!19sChIJpYWfL6pBWBQRRS4lkwKprfE?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJQ7hsY_pAWBQRj09D1HZUnNA"
     },
     {
      "name": "خير زمان، فرع شارع رقم 10، المعادي",
@@ -3811,10 +3983,12 @@
     },
     {
      "name": "سوبر ماركت خير زمان",
-     "address": null,
+     "address": "٥٢ El-Shaikh Ahmed El-Sawy, Al Mintaqah as Sādisah, Nasr City, Cairo Governorate 4450445, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14583f0023795b25:0xffde8eecab5c2604!8m2!3d30.0577436!4d31.3534104!16s%2Fg%2F11zc3p29ms!19sChIJJVt5IwA_WBQRBCZcq-yO3v8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ8yQ7O3Y-WBQRPlAeVb_mf9s"
     },
     {
      "name": "خير زمان ترابلس",
@@ -3909,10 +4083,12 @@
     },
     {
      "name": "خير زمان",
-     "address": null,
+     "address": "29 Khaled Ibn Al Walid, Berket an Nasr, Al Salam First, Cairo Governorate 4642166, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145816c2a1a78cbd:0xc3d32c8b6c90e8c4!8m2!3d30.139043!4d31.387215!16s%2Fg%2F11cn6b2867!19sChIJvYynocIWWBQRxOiQbIss08M?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJpWI-ocIWWBQRkA82ZkjZI6s"
     },
     {
      "name": "سوبر ماركت أسواق خير زمان",
@@ -3930,10 +4106,12 @@
     },
     {
      "name": "خضروات وفواكه خير زمان الأصلى",
-     "address": null,
+     "address": "1 Farouk Hamid, Al Marg Al Bahreyah, El Marg, Cairo Governorate 4611632, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%AE%D8%B6%D8%B1%D9%88%D8%A7%D8%AA+%D9%88%D9%81%D9%88%D8%A7%D9%83%D9%87+%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86+%D8%A7%D9%84%D8%A3%D8%B5%D9%84%D9%89%E2%80%AD/data=!4m7!3m6!1s0x14581415a2438c77:0x722f19ccd5aef3d3!8m2!3d30.1541545!4d31.3346539!16s%2Fg%2F11h8fccg5h!19sChIJd4xDohUUWBQR0_Ou1cwZL3I?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "011 58808333",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJcX8joxUUWBQRthf-gouEImQ"
     },
     {
      "name": "ماركت خير زمان عمرو جنيدي",
@@ -3944,24 +4122,30 @@
     },
     {
      "name": "سوبر ماركت خير زمان",
-     "address": null,
+     "address": "X52W+RR9, Nazlet Al Ashtar, Abu El Numrus, Giza Governorate 3383174, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x1458490068f534e3:0x4df21d51d258097a!8m2!3d29.9520459!4d31.1970821!16s%2Fg%2F11yy0dz1rw!19sChIJ4zT1aABJWBQReglY0lEd8k0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJdXzVDwBJWBQRnDGdsPKNkJU"
     },
     {
      "name": "سوبر ماركت خير زمان",
-     "address": null,
+     "address": "W6R3+62V, Nazlet Al Ashtar, Abu El Numrus, Giza Governorate 3371431, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145849003257d9bb:0x4bf2333f073fa299!8m2!3d29.9406029!4d31.2025563!16s%2Fg%2F11yyvjfj8l!19sChIJu9lXMgBJWBQRmaI_Bz8z8ks?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJP4HIdQBJWBQR1KbGfQJVOF0"
     },
     {
      "name": "سوبر ماركت خير زمان",
-     "address": null,
+     "address": "X52W+RR9, Nazlet Al Ashtar, Abu El Numrus, Giza Governorate 3383174, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145849000fd57c75:0x95908df2b09d319c!8m2!3d29.9520451!4d31.1971018!16s%2Fg%2F11yxzt5bfk!19sChIJdXzVDwBJWBQRnDGdsPKNkJU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJdXzVDwBJWBQRnDGdsPKNkJU"
     },
     {
      "name": "خير زمان ماركت",
@@ -3993,10 +4177,12 @@
     },
     {
      "name": "ماركت خير زمان عرب الشعاره",
-     "address": null,
+     "address": "57XC+GXH, Al Gaafrah, Shibin el-Qanater, Al-Qalyubia Governorate 6331336, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86+%D8%B9%D8%B1%D8%A8+%D8%A7%D9%84%D8%B4%D8%B9%D8%A7%D8%B1%D9%87%E2%80%AD/data=!4m7!3m6!1s0x145813001c83eaed:0xea33649d11c37871!8m2!3d30.198812!4d31.2724626!16s%2Fg%2F11zf3zwdl7!19sChIJ7eqDHAATWBQRcXjDEZ1kM-o?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ7eqDHAATWBQRcXjDEZ1kM-o"
     },
     {
      "name": "خير زمان ابوحديد",
@@ -4021,10 +4207,12 @@
     },
     {
      "name": "خير زمان",
-     "address": null,
+     "address": "7GRGWV4G+CP",
      "mapsUrl": "https://www.google.com/maps/place/%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14585658ff289873:0x9be207303ae29a41!8m2!3d26.9061!4d30.8768375!16s%2Fg%2F1tdst1h7!19sChIJc5go_1hWWBQRQZriOjAH4ps?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "02 38379385",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "GhIJ1edqK_bnOkARCWgibHjgPkA"
     },
     {
      "name": "خير زمان حديقة الورد",
@@ -4035,10 +4223,12 @@
     },
     {
      "name": "سوبر ماركت خير زمان",
-     "address": null,
+     "address": "9632+5FG, Toukh City, Toukh, Al-Qalyubia Governorate 6440512, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145873bd953d45af:0xf01b7884414b273d!8m2!3d30.352948!4d31.2012028!16s%2Fg%2F11gh9ncj9k!19sChIJr0U9lb1zWBQRPSdLQYR4G_A?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "012 20358112",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJr0U9lb1zWBQRPSdLQYR4G_A"
     },
     {
      "name": "خير زمان بدر",
@@ -4049,10 +4239,12 @@
     },
     {
      "name": "خير زمان الحي الثامن",
-     "address": null,
+     "address": "7F7P+726, Obour, Al-Qalyubia Governorate 6362212, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86+%D8%A7%D9%84%D8%AD%D9%8A+%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145805b101266fb9:0xe9a41016d97f7d83!8m2!3d30.263155!4d31.4850115!16s%2Fg%2F11vl9ddhqq!19sChIJuW8mAbEFWBQRg31_2RYQpOk?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJuW8mAbEFWBQRg31_2RYQpOk"
     }
    ],
    "branchListSource": "Google Maps search results, collected 2026-12-06"
@@ -4104,10 +4296,12 @@
     },
     {
      "name": "زهران ماركت التجمع الخامس",
-     "address": null,
+     "address": "2F6R+J38, New Cairo 1, Cairo Governorate 4726310, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B2%D9%87%D8%B1%D8%A7%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9+%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%E2%80%AD/data=!4m7!3m6!1s0x1458230058c16939:0x8c7b2340667225cd!8m2!3d30.0120525!4d31.4897005!16s%2Fg%2F11vy3n_p31!19sChIJOWnBWAAjWBQRzSVyZkAje4w?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "010 65689769",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJOWnBWAAjWBQRzSVyZkAje4w"
     },
     {
      "name": "اسواق زهران",
@@ -4265,10 +4459,12 @@
     },
     {
      "name": "سوبر ماركت احمد زهران",
-     "address": null,
+     "address": "45M9+79X, Saqil, Ossim, Giza Governorate 3677361, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D8%AD%D9%85%D8%AF+%D8%B2%D9%87%D8%B1%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145842006407c331:0x4293f79a3436a474!8m2!3d30.1332471!4d31.1684838!16s%2Fg%2F11dxmfq6c5!19sChIJMcMHZABCWBQRdKQ2NJr3k0I?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "011 21902000",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJMcMHZABCWBQRdKQ2NJr3k0I"
     },
     {
      "name": "زهران ماركت العالمين",
@@ -4279,17 +4475,21 @@
     },
     {
      "name": "زهران-أجهزة كهربائية",
-     "address": null,
+     "address": "38CP+63C, Al Golf, Nasr City, Cairo Governorate 4451205, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B2%D9%87%D8%B1%D8%A7%D9%86-%D8%A3%D8%AC%D9%87%D8%B2%D8%A9+%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14583e14c3ecb805:0xffbdf39ba4fc39c!8m2!3d30.0705512!4d31.3351337!16s%2Fg%2F1tv57_5b!19sChIJBbjswxQ-WBQRnMNPujnf-w8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJBbjswxQ-WBQRnMNPujnf-w8"
     },
     {
      "name": "زهران",
-     "address": null,
+     "address": "R8RR+9MG, Helwan, Cairo Governorate 4036345, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B2%D9%87%D8%B1%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145836a7c5b16dfd:0x551173f3a879c3b2!8m2!3d29.840947!4d31.3416986!16s%2Fg%2F1tz2vvsc!19sChIJ_W2xxac2WBQRssN5qPNzEVU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ_W2xxac2WBQRssN5qPNzEVU"
     },
     {
      "name": "زهران ماركت أمواچ",
@@ -4356,10 +4556,12 @@
     },
     {
      "name": "Zahran market",
-     "address": null,
+     "address": "8346+JP9, Santris, Ashmoun, Menofia Governorate 6032256, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Zahran+market/data=!4m7!3m6!1s0x1458650cf3b16c29:0xc9da7f9faae591cd!8m2!3d30.306547!4d31.0618526!16s%2Fg%2F11ng0tb1s_!19sChIJKWyx8wxlWBQRzZHlqp9_2sk?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJKWyx8wxlWBQRzZHlqp9_2sk"
     },
     {
      "name": "زهران ماركت",
@@ -4370,10 +4572,12 @@
     },
     {
      "name": "زهران ماركت",
-     "address": null,
+     "address": "V8JF+4P8, Al Gharaqah, Aga, Dakahlia Governorate 7534636, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B2%D9%87%D8%B1%D8%A7%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14f79705564491c9:0x7b8a3dffdbcffc0a!8m2!3d30.880555!4d31.3249189!16s%2Fg%2F11trm7y244!19sChIJyZFEVgWX9xQRCvzP2_89ins?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "015 50720758",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJnfuVC-KW9xQR0WndXdkA24k"
     },
     {
      "name": "معارض زهران - فرع المنصورة Zahran",
@@ -4398,10 +4602,12 @@
     },
     {
      "name": "هايبر ماركت زهران",
-     "address": null,
+     "address": "8346+PQ, Santris, Ashmoun, Menofia Governorate 6032416, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%87%D8%A7%D9%8A%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%B2%D9%87%D8%B1%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145865000a45eed7:0xa827da326f4bbfb0!8m2!3d30.306802!4d31.0618899!16s%2Fg%2F11zck57m1w!19sChIJ1-5FCgBlWBQRsL9LbzLaJ6g?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ1-5FCgBlWBQRsL9LbzLaJ6g"
     },
     {
      "name": "Zahran Store Mit Ghamr",
@@ -4412,10 +4618,12 @@
     },
     {
      "name": "Zahran Square - ميدان زهران",
-     "address": null,
+     "address": "2F7Q+2X7, New Cairo 1, Cairo Governorate 4726310, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Zahran+Square+-+%D9%85%D9%8A%D8%AF%D8%A7%D9%86+%D8%B2%D9%87%D8%B1%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14582300609a2f1b:0xd96f4941e9b6fce0!8m2!3d30.0119619!4d31.4892264!16s%2Fg%2F11vxq5f_r1!19sChIJGy-aYAAjWBQR4Py26UFJb9k?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJGy-aYAAjWBQR4Py26UFJb9k"
     },
     {
      "name": "اشرف زهران",
@@ -4433,10 +4641,12 @@
     },
     {
      "name": "زهران ماركت",
-     "address": null,
+     "address": "HGH6+GCG, An Nahal (Include Al Mabraz), Zagazig 1, Al-Sharqia Governorate 7133101, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B2%D9%87%D8%B1%D8%A7%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14f7f100630c7a75:0x6ff2330f8c957695!8m2!3d30.5788225!4d31.511024!16s%2Fg%2F11zys9ckqt!19sChIJdXoMYwDx9xQRlXaVjA8z8m8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJdXoMYwDx9xQRlXaVjA8z8m8"
     },
     {
      "name": "هايير ماركت زهران",
@@ -4461,10 +4671,12 @@
     },
     {
      "name": "Zahran Market",
-     "address": null,
+     "address": "XQ65+332, El Alamein, Marsa Matrouh Governorate 5062407, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Zahran+Market/data=!4m7!3m6!1s0x145ffc7af9a602c3:0xb5618d3aabfd4d75!8m2!3d30.9600374!4d28.7574686!16s%2Fg%2F11fx9ks6d4!19sChIJwwKm-Xr8XxQRdU39qzqNYbU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "012 05043496",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ56ar-Xr8XxQRrRhKp4u-hlM"
     },
     {
      "name": "زهران ماركت",
@@ -4475,17 +4687,21 @@
     },
     {
      "name": "زهران ماركت",
-     "address": null,
+     "address": "P68V+6GM, Madinet Zefta, Zefta, Gharbia Governorate 6663020, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B2%D9%87%D8%B1%D8%A7%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14f7c188f018b15f:0x7827e652ffdd5fc9!8m2!3d30.7155818!4d31.2437954!16s%2Fg%2F11j392x5k7!19sChIJX7EY8IjB9xQRyV_d_1LmJ3g?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "010 12022252",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJX7EY8IjB9xQRyV_d_1LmJ3g"
     },
     {
      "name": "ماركت زهران",
-     "address": null,
+     "address": "HGH6+C86, An Nahal (Include Al Mabraz), Zagazig 1, Al-Sharqia Governorate 7132170, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%B2%D9%87%D8%B1%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14f7fbfa4b106427:0x8c2ed7f8568a20aa!8m2!3d30.5785181!4d31.5109241!16s%2Fg%2F11t2cgv86_!19sChIJJ2QQS_r79xQRqiCKVvjXLow?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJJ6eZci_x9xQRC5miU-Hvwns"
     },
     {
      "name": "سوبر ماركت والبان زهران",
@@ -4503,17 +4719,21 @@
     },
     {
      "name": "سوبر ماركت المتميز احمد زهران",
-     "address": null,
+     "address": "V65H+8J9, Saqarah, Badrshein, Giza Governorate 3355354, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D9%84%D9%85%D8%AA%D9%85%D9%8A%D8%B2+%D8%A7%D8%AD%D9%85%D8%AF+%D8%B2%D9%87%D8%B1%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14584b37480fd383:0xc88df22f08de84a!8m2!3d29.8582904!4d31.2291149!16s%2Fg%2F11p09nxhvz!19sChIJg9MPSDdLWBQRSuiN8CLfiAw?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJg9MPSDdLWBQRSuiN8CLfiAw"
     },
     {
      "name": "زهران ماركت فرع قرية البقدونس",
-     "address": null,
+     "address": "243W+M58, Sindsis, El Mahalla El Kubra, Gharbia Governorate 6772270, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B2%D9%87%D8%B1%D8%A7%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D9%81%D8%B1%D8%B9+%D9%82%D8%B1%D9%8A%D8%A9+%D8%A7%D9%84%D8%A8%D9%82%D8%AF%D9%88%D9%86%D8%B3%E2%80%AD/data=!4m7!3m6!1s0x14f7a591ca816b33:0x98361a0bcc48511e!8m2!3d31.004173!4d31.1454442!16s%2Fg%2F11svygdsf0!19sChIJM2uBypGl9xQRHlFIzAsaNpg?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJjRU-CPOk9xQRUHwsT4rIQP8"
     },
     {
      "name": "البان زهران",
@@ -4531,10 +4751,12 @@
     },
     {
      "name": "المعلم ممدوح زهران",
-     "address": null,
+     "address": "66X4+VC2 فرحة اولاد النص، Sendeyon, Qalyub, Al-Qalyubia Governorate 6317712, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85+%D9%85%D9%85%D8%AF%D9%88%D8%AD+%D8%B2%D9%87%D8%B1%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14586d002b6718ed:0x228506158090b955!8m2!3d30.2496349!4d31.2060236!16s%2Fg%2F11zbqp2knm!19sChIJ7RhnKwBtWBQRVbmQgBUGhSI?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJt9eWEgBtWBQRUNy_pbod8JE"
     },
     {
      "name": "Zahran store Montazah",
@@ -4545,10 +4767,12 @@
     },
     {
      "name": "مجموعة زهران",
-     "address": null,
+     "address": "R28R+FFH, Marina El Alamein, Marsa Matrouh Governorate 5081001, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9+%D8%B2%D9%87%D8%B1%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145fed343f1fd569:0xe8624cdeac35a329!8m2!3d30.815887!4d29.041447!16s%2Fg%2F1ts6d8g6!19sChIJadUfPzTtXxQRKaM1rN5MYug?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ690jOjTtXxQR1RqUekGY6L8"
     },
     {
      "name": "Zahran Market Al Alamin",
@@ -4580,10 +4804,12 @@
     },
     {
      "name": "٨٤ مقابل زهران ماركت الكيلو Le Sable",
-     "address": null,
+     "address": "R5CH+R7C, El Hamam, Marsa Matrouh Governorate 5074664, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%A8%D9%A4+%D9%85%D9%82%D8%A7%D8%A8%D9%84+%D8%B2%D9%87%D8%B1%D8%A7%D9%86+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D9%84%D9%83%D9%8A%D9%84%D9%88+Le+Sable%E2%80%AD/data=!4m7!3m6!1s0x145f8e3148ad87d1:0x4d1976ae97f03282!8m2!3d30.8220743!4d29.1786609!16s%2Fg%2F11fx_4jcm5!19sChIJ0YetSDGOXxQRgjLwl652GU0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "012 27381729",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJUVbFdQCPXxQRVzO09oswUzQ"
     },
     {
      "name": "زهران",
@@ -4594,10 +4820,12 @@
     },
     {
      "name": "زهران منزل وليد ابراهيم عبد الدايم",
-     "address": null,
+     "address": "6XMX+XX, Al Helaqi, Kafr el-Sheikh, Kafr El-Sheikh Governorate 6878432, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B2%D9%87%D8%B1%D8%A7%D9%86+%D9%85%D9%86%D8%B2%D9%84+%D9%88%D9%84%D9%8A%D8%AF+%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D8%AF%D8%A7%D9%8A%D9%85%E2%80%AD/data=!4m7!3m6!1s0x14f7079e202a74d1:0xe1fbdf27b578dd5e!8m2!3d31.235373!4d30.999513!16s%2Fg%2F11khc4ctm8!19sChIJ0XQqIJ4H9xQRXt14tSff--E?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "6232+698",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJz8qsfgAH9xQR0VyJRv90L18"
     }
    ],
    "branchListSource": "Google Maps search results, collected 2026-12-06"
@@ -4614,17 +4842,21 @@
    "branchList": [
     {
      "name": "Hyper One Sheikh Zayed",
-     "address": null,
+     "address": "22JC+2PX, First Al Sheikh Zayed, Giza Governorate 3245513, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Hyper+One+Sheikh+Zayed/data=!4m7!3m6!1s0x14585b002e8aff79:0xa339dd1008defdd2!8m2!3d30.0301505!4d31.0218634!16s%2Fg%2F11zd4jxnm9!19sChIJef-KLgBbWBQR0v3eCBDdOaM?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJef-KLgBbWBQR0v3eCBDdOaM"
     },
     {
      "name": "هايبر وان الشيخ زايد",
-     "address": null,
+     "address": "22JC+3FV, First Al Sheikh Zayed, Giza Governorate 3245513, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%87%D8%A7%D9%8A%D8%A8%D8%B1+%D9%88%D8%A7%D9%86+%D8%A7%D9%84%D8%B4%D9%8A%D8%AE+%D8%B2%D8%A7%D9%8A%D8%AF%E2%80%AD/data=!4m7!3m6!1s0x14585b0026c7d643:0x959d351b28502672!8m2!3d30.030234!4d31.0211839!16s%2Fg%2F11zx37q_y2!19sChIJQ9bHJgBbWBQRciZQKBs1nZU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "015 15359538",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJQ9bHJgBbWBQRciZQKBs1nZU"
     },
     {
      "name": "هايبر وان",
@@ -4635,10 +4867,12 @@
     },
     {
      "name": "هايبروان",
-     "address": null,
+     "address": "4Q73+P7, Badr, Cairo Governorate 4956010, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%87%D8%A7%D9%8A%D8%A8%D8%B1%D9%88%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x1457f1000e4f78fb:0x38fb044c421ba720!8m2!3d30.1085646!4d31.7497681!16s%2Fg%2F11y8t48bcx!19sChIJ-3hPDgDxVxQRIKcbQkwE-zg?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ-3hPDgDxVxQRIKcbQkwE-zg"
     },
     {
      "name": "هايبر وان - فرع السليمانية.",
@@ -4656,17 +4890,21 @@
     },
     {
      "name": "كوبري المشاه أمام هايبر وان الشيخ زايد",
-     "address": null,
+     "address": "22HC+MR8 Hyper One, First Al Sheikh Zayed, Giza Governorate 3245514, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%83%D9%88%D8%A8%D8%B1%D9%8A+%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%87+%D8%A3%D9%85%D8%A7%D9%85+%D9%87%D8%A7%D9%8A%D8%A8%D8%B1+%D9%88%D8%A7%D9%86+%D8%A7%D9%84%D8%B4%D9%8A%D8%AE+%D8%B2%D8%A7%D9%8A%D8%AF%E2%80%AD/data=!4m7!3m6!1s0x14585b62e7cb8e27:0xa0602a304f8f50e8!8m2!3d30.0286375!4d31.0216727!16s%2Fg%2F11rpzwr54t!19sChIJJ47L52JbWBQR6FCPTzAqYKA?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJA0eQHcRbWBQRuBjA_IfVgH8"
     },
     {
      "name": "Hyper One",
-     "address": null,
+     "address": "22HF+R55 مدخل 1، 26th of July Corridor, First Al Sheikh Zayed, Giza Governorate 3248010, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Hyper+One/data=!4m7!3m6!1s0x14585a5cd7f072a5:0x4f5565131c1cac7b!8m2!3d30.02927!4d31.02272!16s%2Fg%2F11ftn9wb6s!19sChIJpXLw11xaWBQRe6wcHBNlVU8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJVVXF21xaWBQRiZ6hJnvxn-s"
     },
     {
      "name": "Hyper one ..1..",
@@ -4677,31 +4915,39 @@
     },
     {
      "name": "Hyper One-26th of July Corridor",
-     "address": null,
+     "address": "Hyper One-26th of July Corridor, First 6th of October, First Al Sheikh Zayed, Giza Governorate 3248010, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Hyper+One-26th+of+July+Corridor/data=!4m7!3m6!1s0x14585a5cddee60c9:0x71279b9689e41cf9!8m2!3d30.029426!4d31.023421!16s%2Fg%2F11hz1_7v1b!19sChIJyWDu3VxaWBQR-RzkiZabJ3E?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJyWDu3VxaWBQR-RzkiZabJ3E"
     },
     {
      "name": "هايبر وان",
-     "address": null,
+     "address": "QF25+XVM, Dairab Negm, Diyarb Negm, Al-Sharqia Governorate 7207027, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%87%D8%A7%D9%8A%D8%A8%D8%B1+%D9%88%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14f78d9388bd5fcb:0xb4ce7d76016d3cf7!8m2!3d30.7524652!4d31.4596847!16s%2Fg%2F11j018ggfb!19sChIJy1-9iJON9xQR9zxtAXZ9zrQ?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": "010 60962301",
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJy1-9iJON9xQR9zxtAXZ9zrQ"
     },
     {
      "name": "موقف ميكروباص هايبر وان",
-     "address": null,
+     "address": "22HC+JPC, First Al Sheikh Zayed, Giza Governorate 3245514, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D9%88%D9%82%D9%81+%D9%85%D9%8A%D9%83%D8%B1%D9%88%D8%A8%D8%A7%D8%B5+%D9%87%D8%A7%D9%8A%D8%A8%D8%B1+%D9%88%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14585b857848978f:0xa96d62289b891fed!8m2!3d30.0276183!4d31.0197355!16s%2Fg%2F11ssbjkq1j!19sChIJj5dIeIVbWBQR7R-Jmyhibak?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJj5dIeIVbWBQR7R-Jmyhibak"
     },
     {
      "name": "Hyper One",
-     "address": null,
+     "address": "Hyper One, First 6th of October, Giza Governorate 3292620, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Hyper+One/data=!4m7!3m6!1s0x14585a5d3076d981:0xac5fd21a5b2f6cb9!8m2!3d30.02846!4d31.02274!16s%2Fg%2F11ftn9t453!19sChIJgdl2MF1aWBQRuWwvWxrSX6w?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJgdl2MF1aWBQRuWwvWxrSX6w"
     },
     {
      "name": "هـايبر وان / Hyper One",
@@ -4726,10 +4972,12 @@
     },
     {
      "name": "مسجد هايبر وان",
-     "address": null,
+     "address": "22JC+932 Hyperone Mosque, El-Nozha, First Al Sheikh Zayed, Giza Governorate 3245513, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AC%D8%AF+%D9%87%D8%A7%D9%8A%D8%A8%D8%B1+%D9%88%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14585a4312358479:0x2cb0c8bcdcd2432a!8m2!3d30.031004!4d31.0201158!16s%2Fg%2F11bvtfwsvk!19sChIJeYQ1EkNaWBQRKkPS3LzIsCw?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJpWzVE0NaWBQRosvHmjFEbIQ"
     },
     {
      "name": "Elbadrawi Home (Hyper One Zayed)",
@@ -4747,17 +4995,21 @@
     },
     {
      "name": "باركنج هايبر وان",
-     "address": null,
+     "address": "22JC+G4Q, First Al Sheikh Zayed, Giza Governorate 3245513, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D8%A7%D8%B1%D9%83%D9%86%D8%AC+%D9%87%D8%A7%D9%8A%D8%A8%D8%B1+%D9%88%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14585b6240a2773b:0x4571ac32c99a89e!8m2!3d30.0313262!4d31.0203542!16s%2Fg%2F11s_v_vs45!19sChIJO3eiQGJbWBQRnqiZLMMaVwQ?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJO3eiQGJbWBQRnqiZLMMaVwQ"
     },
     {
      "name": "مسجد هايبر وان",
-     "address": null,
+     "address": "6PVG+7PQ, 10th of Ramadan City 1, Al-Sharqia Governorate 7067101, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AC%D8%AF+%D9%87%D8%A7%D9%8A%D8%A8%D8%B1+%D9%88%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x1457fd98648a5d0f:0x9d7d48cbd3ea7345!8m2!3d30.2432198!4d31.7268627!16s%2Fg%2F11rkg8rl1t!19sChIJD12KZJj9VxQRRXPq08tIfZ0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJD12KZJj9VxQRRXPq08tIfZ0"
     },
     {
      "name": "كوبرى مشاه هايبر وان و جهاز مدينة العاشر من رمضان",
@@ -4768,10 +5020,12 @@
     },
     {
      "name": "هايبر وان",
-     "address": null,
+     "address": "3X55+4J4، عشر، قسم الشيخ، زايد،، محافظة الجيزة 3240502, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D9%87%D8%A7%D9%8A%D8%A8%D8%B1+%D9%88%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145859000c060b47:0xaff5c439d0ecc827!8m2!3d30.0575!4d30.9592222!16s%2Fg%2F11_0881gp5!19sChIJRwsGDABZWBQRJ8js0DnE9a8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJf_V09aNZWBQRR-hqD2OgU_Q"
     },
     {
      "name": "اورانج هايبر وان الشيخ زايد",
@@ -4796,10 +5050,12 @@
     },
     {
      "name": "شادر هايبروان الجديد",
-     "address": null,
+     "address": "3264+4HR, First Al Sheikh Zayed, Giza Governorate 3246221, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B4%D8%A7%D8%AF%D8%B1+%D9%87%D8%A7%D9%8A%D8%A8%D8%B1%D9%88%D8%A7%D9%86+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%E2%80%AD/data=!4m7!3m6!1s0x14585b0026eaf2f7:0x95ca6a81a61104!8m2!3d30.0603558!4d31.0064009!16s%2Fg%2F11xd1_fxb9!19sChIJ9_LqJgBbWBQRBBGmgWrKlQA?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ9_LqJgBbWBQRBBGmgWrKlQA"
     },
     {
      "name": "NBE ATM - Hyper One Sulaymaniyah - هايبر وان السليمانية",
@@ -4865,10 +5121,12 @@
     },
     {
      "name": "سبينس النزهة الجديدة",
-     "address": null,
+     "address": "49JM+F4C, Taha Hussein Rd, Huckstep, El Nozha, Cairo Governorate 4473221, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D8%A8%D9%8A%D9%86%D8%B3+%D8%A7%D9%84%D9%86%D8%B2%D9%87%D8%A9+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x145817003ce8caef:0x3fa21cba3d4f737b!8m2!3d30.1312271!4d31.382748!16s%2Fg%2F11wtjsxlk4!19sChIJ78roPAAXWBQRe3NPPbocoj8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJtd1VRwAXWBQRUJ3eGJh5ACg"
     },
     {
      "name": "سبينيس سوبرماركت - الهرم",
@@ -4886,10 +5144,12 @@
     },
     {
      "name": "Spinneys Hypermarket - New Cairo",
-     "address": null,
+     "address": "2FHW+PHV, Second New Cairo, Cairo Governorate 4741001, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Spinneys+Hypermarket+-+New+Cairo/data=!4m7!3m6!1s0x14582266d8477285:0x8a1223807ffdea70!8m2!3d30.0293559!4d31.4964295!16s%2Fg%2F11c1p7hwdx!19sChIJhXJH2GYiWBQRcOr9f4AjEoo?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJhXJH2GYiWBQRcOr9f4AjEoo"
     },
     {
      "name": "سبينس بيرل ديس رويس",
@@ -4928,17 +5188,21 @@
     },
     {
      "name": "Spinneys",
-     "address": null,
+     "address": "2GX8+PFW, Second New Cairo, Cairo Governorate 4752102, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Spinneys/data=!4m7!3m6!1s0x1458190060fcc945:0xc90c8b21218b1968!8m2!3d30.048709!4d31.516838!16s%2Fg%2F11z3p9cbdy!19sChIJRcn8YAAZWBQRaBmLISGLDMk?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJRcn8YAAZWBQRaBmLISGLDMk"
     },
     {
      "name": "سبينس",
-     "address": null,
+     "address": "59 Abdel Hakim Al-Rifai St، Al Asherah, Nasr City, Cairo Governorate 4442516, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D8%A8%D9%8A%D9%86%D8%B3%E2%80%AD/data=!4m7!3m6!1s0x14583d000aa03ed3:0x958c6798b7ce46a8!8m2!3d30.051085!4d31.3655989!16s%2Fg%2F11yrrstpwm!19sChIJ0z6gCgA9WBQRqEbOt5hnjJU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJAQAAANA9WBQRTkMOqfFBqQA"
     },
     {
      "name": "سبينيس - مزار مول",
@@ -4949,10 +5213,12 @@
     },
     {
      "name": "Spinneys",
-     "address": null,
+     "address": "2GX8+PFW, Second New Cairo, Cairo Governorate 4752102, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/Spinneys/data=!4m7!3m6!1s0x145819000a6d755d:0x1d05378ffb0d0f85!8m2!3d30.0485708!4d31.5167358!16s%2Fg%2F11z3xnthh6!19sChIJXXVtCgAZWBQRhQ8N-483BR0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJXXVtCgAZWBQRhQ8N-483BR0"
     },
     {
      "name": "Spinneys",
@@ -4984,10 +5250,12 @@
     },
     {
      "name": "سوبر ماركت سبينس",
-     "address": null,
+     "address": "3643+47Q, Gazirat Mit Oqbah, Agouza, Giza Governorate 3752701, Egypt",
      "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%B3%D8%A8%D9%8A%D9%86%D8%B3%E2%80%AD/data=!4m7!3m6!1s0x145841007a1f4fab:0xd6bfc0d9115baab7!8m2!3d30.0553263!4d31.2032286!16s%2Fg%2F11xv88tr_v!19sChIJq08fegBBWBQRt6pbEdnAv9Y?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
      "phone": null,
-     "deliveryPhone": null
+     "deliveryPhone": null,
+     "addressSource": "google_maps",
+     "placeId": "ChIJ7UAeUgBBWBQRL5KrxxApUu8"
     }
    ],
    "branchListSource": "Google Maps search results, collected 2026-12-06"
