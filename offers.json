@@ -201659,7 +201659,10 @@
   "pricePer100ml": 4.5,
   "pricePerPiece": 179.95,
   "unitPrice": 44.9875,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s96.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "spinneys-8c6b1585",
@@ -201684,7 +201687,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 10.66,
   "unitPrice": 10.66,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s96.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "spinneys-36ac0038",
@@ -201714,7 +201720,10 @@
   "pricePer100g": 16.12,
   "pricePerPiece": 99.95,
   "unitPrice": 161.2097,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s96.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "spinneys-ba4e67e7",
@@ -201739,7 +201748,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 12.66,
   "unitPrice": 12.66,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s96.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "spinneys-7ea5c64f",
@@ -201769,7 +201781,10 @@
   "pricePer100ml": 15.21,
   "pricePerPiece": 69.95,
   "unitPrice": 152.0652,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s96.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "spinneys-ef28fc26",
@@ -201799,7 +201814,10 @@
   "pricePer100ml": 13.03,
   "pricePerPiece": 59.95,
   "unitPrice": 130.3261,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s96.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "spinneys-bb76e7d5",
@@ -201848,7 +201866,10 @@
   "pricePer100ml": 18.88,
   "pricePerPiece": 84.95,
   "unitPrice": 188.7778,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s96.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "spinneys-7dce7d0c",
