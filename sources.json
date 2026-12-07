@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "note": "Where each store's dated offers actually come from, checked on 2026-12-05. dated=true means that page shows offers with announced start and end dates; null means the store page exists but I did not confirm dated catalogues there.",
  "priority": [
   "official site",
@@ -231,6 +231,24 @@
    "cadence": "weekly, Thursday to the following Saturday; the last issue ran 26 Nov - 5 Dec 2026 with 38 pages",
    "liveOfferChecked": "none live on 2026-12-06: the official GetMagla API returned an empty list for branchId 1-15, and the last aggregator issue ended 5 Dec",
    "note": "ilofo store page is stale, newest catalog 29 Sep - 5 Oct 2026; tsawq has no Sarai page; 3orood's newest Sarai post is 23 Jan 2024; the official site has no flyer images, only the product-card magazine"
+  },
+  {
+   "store": "جملة ماركت",
+   "officialSite": null,
+   "officialOffersPage": null,
+   "facebook": null,
+   "instagram": null,
+   "aggregators": [
+    {
+     "name": "wowdeals",
+     "url": "https://www.wowdeals.me/eg/gomla-market/catalogs",
+     "dated": null
+    }
+   ],
+   "datedSources": [],
+   "cadence": null,
+   "liveOfferChecked": "2026-12-07: index reachable, no live catalogues listed; store has no offers at the moment per the user",
+   "note": "offers-free for now; check the wowdeals index every run and take the first dated catalogue that appears"
   }
  ]
 }
