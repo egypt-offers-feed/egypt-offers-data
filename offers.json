@@ -78565,9 +78565,9 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   2.75,
+   5.85,
    77.64,
-   21.9,
+   29.27,
    95.12
   ],
   "srcBoxScore": 1.0,
@@ -78600,9 +78600,9 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   20.66,
+   29.27,
    77.64,
-   44.01,
+   51.31,
    95.12
   ],
   "srcBoxScore": 1.0,
@@ -78635,9 +78635,9 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   42.7,
+   51.31,
    77.64,
-   66.12,
+   73.35,
    95.12
   ],
   "srcBoxScore": 1.0,
@@ -78670,9 +78670,9 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   64.74,
+   73.35,
    77.64,
-   90.91,
+   94.35,
    95.12
   ],
   "srcBoxScore": 1.0,
