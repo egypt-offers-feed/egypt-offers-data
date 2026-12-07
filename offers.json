@@ -79694,7 +79694,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   7.02,
+   9.28,
+   48.23,
+   49.32
+  ]
  },
  {
   "id": "bim-6dc6359e26",
@@ -79715,7 +79721,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   57.08,
+   17.09,
+   89.44,
+   45.65
+  ]
  },
  {
   "id": "bim-bbde654dbd",
@@ -79736,7 +79748,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   14.96,
+   54.44,
+   42.43,
+   91.55
+  ]
  },
  {
   "id": "bim-c4964ed26f",
@@ -79757,7 +79775,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   51.28,
+   55.18,
+   81.5,
+   91.55
+  ]
  },
  {
   "id": "bim-938f1ecaa0",
@@ -79778,7 +79802,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   34.49,
+   16.85,
+   58.3,
+   56.64
+  ]
  },
  {
   "id": "bim-8a1df73cab",
@@ -79799,7 +79829,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   65.93,
+   20.02,
+   98.9,
+   57.91
+  ]
  },
  {
   "id": "bim-4316df8dd6",
@@ -79820,7 +79856,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   5.49,
+   59.08,
+   35.71,
+   90.58
+  ]
  },
  {
   "id": "bim-9de9271d46",
@@ -79841,7 +79883,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   49.15,
+   57.37,
+   96.15,
+   80.32
+  ]
  },
  {
   "id": "bim-dc4c3d5212",
@@ -79862,7 +79910,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   9.16,
+   18.07,
+   35.41,
+   59.47
+  ]
  },
  {
   "id": "bim-65a64611c4",
@@ -79883,7 +79937,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   39.99,
+   20.51,
+   63.19,
+   59.47
+  ]
  },
  {
   "id": "bim-43d8c4b851",
@@ -79904,7 +79964,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   67.16,
+   21.0,
+   91.27,
+   59.47
+  ]
  },
  {
   "id": "bim-d4a3e6f102",
@@ -79925,7 +79991,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   13.13,
+   58.59,
+   29.3,
+   93.21
+  ]
  },
  {
   "id": "bim-72c83b4506",
@@ -79946,7 +80018,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   39.07,
+   61.52,
+   61.05,
+   93.07
+  ]
  },
  {
   "id": "bim-90402eb5fd",
@@ -79967,7 +80045,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   66.24,
+   66.16,
+   88.52,
+   92.63
+  ]
  },
  {
   "id": "kazyon-8cc117c49d",
