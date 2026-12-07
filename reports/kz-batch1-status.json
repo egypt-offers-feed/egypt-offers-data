@@ -18,6 +18,10 @@
  "validation": "0 failures: no dup image, no oldPrice<=price, all dates + flyerId/pageNo/srcBox present",
  "box_fixes_this_pass": "9 (p19 c1,c2 + p21 c1-c7 widened to include captions), re-placed in s241 cells 37-45",
  "preview_pdf": "/downloads/tmp/prev/preview.pdf (21 pages) sent to parent 18:40",
- "committed": false,
- "next": "await Moataz approval on preview -> commit + push main -> web agent build+deploy"
+ "committed": true,
+ "next": "web agent: full build + deploy to awfar.pages.dev",
+ "commit": "63daf27edfa8304f6725b773782ae126f88a3f17",
+ "branch": "publish/2026-12-06 -> main",
+ "pushed_at": "2026-12-07T18:49",
+ "review": "Moataz reviewed the 21-page preview: \"تمام بنسبة ٨٠٪، في بعض الإزاحات الغلط ولكنها مقبولة بشكل مبدئي. اعتمدي الشغل\" — approved with minor box misalignments accepted temporarily; revisit if he names a page"
 }
