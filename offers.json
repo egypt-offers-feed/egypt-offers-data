@@ -43792,7 +43792,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   7.81,
+   44.43,
+   29.3,
+   58.59
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "zahran-f41b43e6",
@@ -43826,7 +43835,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   30.47,
+   44.43,
+   50.98,
+   58.59
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "zahran-a4c208cc",
@@ -43860,7 +43878,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   51.56,
+   44.43,
+   72.07,
+   58.59
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "zahran-9449c30e",
@@ -43894,7 +43921,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   73.05,
+   44.43,
+   93.55,
+   58.59
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "zahran-690b62a2",
@@ -43928,7 +43964,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   7.81,
+   59.08,
+   29.3,
+   73.24
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "zahran-79b76aff",
@@ -43962,7 +44007,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   30.47,
+   59.08,
+   50.98,
+   73.24
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "zahran-3d0b2483",
@@ -43996,7 +44050,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   51.56,
+   59.08,
+   72.07,
+   73.24
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "zahran-ba23c968",
@@ -44030,7 +44093,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   73.05,
+   59.08,
+   93.55,
+   73.24
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 7,
+  "imgRow": 0
  },
  {
   "id": "zahran-7a2d7d5d",
@@ -44064,7 +44136,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   7.81,
+   74.22,
+   29.3,
+   88.38
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 8,
+  "imgRow": 0
  },
  {
   "id": "zahran-6baa4bbf",
@@ -44098,7 +44179,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   30.47,
+   74.22,
+   50.98,
+   88.38
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 9,
+  "imgRow": 0
  },
  {
   "id": "zahran-49decbfd",
@@ -44132,7 +44222,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   51.56,
+   74.22,
+   72.07,
+   88.38
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 10,
+  "imgRow": 0
  },
  {
   "id": "zahran-cf68463c",
@@ -44166,7 +44265,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   73.05,
+   74.22,
+   93.55,
+   88.38
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 11,
+  "imgRow": 0
  },
  {
   "id": "zahran-d38b9192",
