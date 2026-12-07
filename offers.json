@@ -12417,7 +12417,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   34.38,
+   48.32,
+   63.12,
+   64.72
+  ]
  },
  {
   "id": "hyper-989d88f242",
@@ -12644,7 +12650,13 @@
   "pricePerPiece": 40.95,
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_confident_match",
-  "srcBoxScore": 0.5713
+  "srcBoxScore": 0.5713,
+  "srcBox": [
+   41.25,
+   80.23,
+   66.88,
+   96.63
+  ]
  },
  {
   "id": "hyper-bbf5c62147",
@@ -15007,7 +15019,7 @@
  {
   "id": "hyper-090dc71009",
   "store": "هايبر بنده",
-  "name": "مماير محشي أرز 1كجم",
+  "name": "ممبار محشي أرز 1كجم",
   "price": 219.95,
   "oldPrice": 434.95,
   "startDate": "2026-12-02",
@@ -16024,7 +16036,13 @@
   "imgRow": 1,
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_confident_match",
-  "srcBoxScore": 0.6176
+  "srcBoxScore": 0.6176,
+  "srcBox": [
+   50.0,
+   1.77,
+   96.25,
+   26.15
+  ]
  },
  {
   "id": "hyper-402b90f7c1",
@@ -16301,7 +16319,13 @@
   "pricePerPiece": 14.99,
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_confident_match",
-  "srcBoxScore": 0.6918
+  "srcBoxScore": 0.6918,
+  "srcBox": [
+   9.38,
+   82.89,
+   87.5,
+   95.3
+  ]
  },
  {
   "id": "hyper-27bd4b4c45",
@@ -17348,7 +17372,13 @@
   "pricePerPiece": 64.95,
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_confident_match",
-  "srcBoxScore": 0.7075
+  "srcBoxScore": 0.7075,
+  "srcBox": [
+   5.62,
+   25.89,
+   36.25,
+   46.45
+  ]
  },
  {
   "id": "hyper-bb75de79f0",
@@ -17685,7 +17715,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   5.0,
+   80.23,
+   36.25,
+   96.63
+  ]
  },
  {
   "id": "hyper-4975dc0204",
