@@ -107887,7 +107887,7 @@
   "store": "العثيم",
   "name": "أطياب بانية دجاج عادي / حار",
   "price": 179.95,
-  "oldPrice": 235.0,
+  "oldPrice": 235.95,
   "size": "1 كجم",
   "category": "لحوم ودواجن وأسماك",
   "srcPage": "fl612",
@@ -107896,10 +107896,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 4,
+  "imgRow": 1,
+  "srcBox": [
+   85,
+   935,
+   640,
+   1215
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -107908,7 +107918,7 @@
   "store": "العثيم",
   "name": "أطياب ناجتس دجاج عادي / حار",
   "price": 199.95,
-  "oldPrice": 250.0,
+  "oldPrice": 250.95,
   "size": "1 كجم",
   "category": "لحوم ودواجن وأسماك",
   "srcPage": "fl612",
@@ -107917,10 +107927,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 5,
+  "imgRow": 1,
+  "srcBox": [
+   770,
+   935,
+   1330,
+   1210
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -107929,7 +107949,7 @@
   "store": "العثيم",
   "name": "أطياب بيف برجر",
   "price": 271.95,
-  "oldPrice": 364.0,
+  "oldPrice": 364.95,
   "size": "1 كجم",
   "category": "لحوم ودواجن وأسماك",
   "srcPage": "fl612",
@@ -107938,10 +107958,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 6,
+  "imgRow": 1,
+  "srcBox": [
+   130,
+   1300,
+   600,
+   1735
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -107950,7 +107980,7 @@
   "store": "العثيم",
   "name": "أطياب ستربس دجاج عادي / حار",
   "price": 285.95,
-  "oldPrice": 342.0,
+  "oldPrice": 342.95,
   "size": "1 كجم",
   "category": "لحوم ودواجن وأسماك",
   "srcPage": "fl612",
@@ -107959,10 +107989,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 7,
+  "imgRow": 1,
+  "srcBox": [
+   770,
+   1393,
+   1330,
+   1705
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
