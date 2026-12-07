@@ -103200,7 +103200,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   7.02,
+   9.28,
+   48.23,
+   49.32
+  ]
  },
  {
   "image": "",
@@ -103221,7 +103227,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   57.08,
+   17.09,
+   89.44,
+   45.65
+  ]
  },
  {
   "image": "",
@@ -103242,7 +103254,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   14.96,
+   54.44,
+   42.43,
+   91.55
+  ]
  },
  {
   "image": "",
@@ -103263,7 +103281,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   51.28,
+   55.18,
+   81.5,
+   91.55
+  ]
  },
  {
   "image": "",
@@ -103284,7 +103308,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   8.85,
+   17.33,
+   25.64,
+   57.91
+  ]
  },
  {
   "image": "",
@@ -103305,7 +103335,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   34.49,
+   16.85,
+   58.3,
+   56.64
+  ]
  },
  {
   "image": "",
@@ -103326,7 +103362,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   65.93,
+   20.02,
+   98.9,
+   57.91
+  ]
  },
  {
   "image": "",
@@ -103347,7 +103389,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   5.49,
+   59.08,
+   35.71,
+   90.58
+  ]
  },
  {
   "image": "",
@@ -103368,7 +103416,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   49.15,
+   57.37,
+   96.15,
+   80.32
+  ]
  },
  {
   "image": "",
@@ -103389,7 +103443,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   9.16,
+   18.07,
+   35.41,
+   59.47
+  ]
  },
  {
   "image": "",
@@ -103410,7 +103470,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   39.99,
+   20.51,
+   63.19,
+   59.47
+  ]
  },
  {
   "image": "",
@@ -103431,7 +103497,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   67.16,
+   21.0,
+   91.27,
+   59.47
+  ]
  },
  {
   "image": "",
@@ -103452,7 +103524,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   13.13,
+   58.59,
+   29.3,
+   93.21
+  ]
  },
  {
   "image": "",
@@ -103473,7 +103551,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   39.07,
+   61.52,
+   61.05,
+   93.07
+  ]
  },
  {
   "image": "",
@@ -103494,7 +103578,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   66.24,
+   66.16,
+   88.52,
+   92.63
+  ]
  },
  {
   "image": "",
