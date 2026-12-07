@@ -103799,7 +103799,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   5.83,
+   33.75,
+   99.17,
+   86.88
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 3,
+  "imgRow": 10
  },
  {
   "image": "",
@@ -103820,7 +103829,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   5.83,
+   33.75,
+   99.17,
+   86.88
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 4,
+  "imgRow": 10
  },
  {
   "image": "",
