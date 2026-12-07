@@ -18409,9 +18409,9 @@
   "unitBasis": "لتر",
   "srcPage": "fl127",
   "flyerFile": "flyers/fl127.jpg",
-  "imgSheet": "sheets/s01.webp",
-  "imgCol": 7,
-  "imgRow": 9,
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 0,
+  "imgRow": 5,
   "qtyText": "1لتر",
   "packSize": 1000.0,
   "packUnit": "ml",
@@ -18424,7 +18424,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_confident_match",
   "srcBoxScore": 0.6409,
-  "oldPriceStatus": "not_printed"
+  "oldPriceStatus": "not_printed",
+  "srcBox": [
+   0.56,
+   38.37,
+   29.26,
+   67.85
+  ]
  },
  {
   "id": "lulu2-d375d39a4b",
@@ -21991,8 +21997,8 @@
   "unitBasis": "كجم",
   "srcPage": "fl126",
   "flyerFile": "flyers/fl126.jpg",
-  "imgSheet": "sheets/s09.webp",
-  "imgCol": 2,
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 11,
   "imgRow": 4,
   "qtyText": "500جم",
   "packSize": 500.0,
@@ -22005,7 +22011,13 @@
   "pricePerPiece": 47.95,
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_confident_match",
-  "srcBoxScore": 0.6226
+  "srcBoxScore": 0.6226,
+  "srcBox": [
+   66.37,
+   29.78,
+   100.0,
+   56.44
+  ]
  },
  {
   "id": "lulu2-4c47ff49da",
@@ -22831,7 +22843,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   0.81,
+   28.15,
+   24.0,
+   56.53
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 10,
+  "imgRow": 4
  },
  {
   "id": "lulu2-82b4f25b14",
