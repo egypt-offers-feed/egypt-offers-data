@@ -77244,10 +77244,18 @@
   "alsoAt": [],
   "srcPage": "fl472",
   "flyerFile": "flyers/fl472.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   3.1,
+   1.71,
+   49.59,
+   25.78
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 8,
+  "imgRow": 5
  },
  {
   "id": "hyper-a1e89faa4a",
@@ -77265,10 +77273,18 @@
   "alsoAt": [],
   "srcPage": "fl472",
   "flyerFile": "flyers/fl472.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   51.31,
+   1.71,
+   97.8,
+   25.78
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 9,
+  "imgRow": 5
  },
  {
   "id": "hyper-a7dae144ac",
@@ -77286,10 +77302,18 @@
   "alsoAt": [],
   "srcPage": "fl472",
   "flyerFile": "flyers/fl472.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   3.1,
+   25.98,
+   49.59,
+   46.14
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 10,
+  "imgRow": 5
  },
  {
   "id": "hyper-27d92c691e",
@@ -77307,10 +77331,18 @@
   "alsoAt": [],
   "srcPage": "fl472",
   "flyerFile": "flyers/fl472.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   51.31,
+   25.98,
+   97.8,
+   46.14
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 11,
+  "imgRow": 5
  },
  {
   "id": "hyper-57766a9f91",
@@ -77339,10 +77371,18 @@
   "pricePerPiece": 45.99,
   "unitPrice": 459.9,
   "unitBasis": "لتر",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   3.79,
+   48.83,
+   34.44,
+   65.19
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 0,
+  "imgRow": 6
  },
  {
   "id": "hyper-ad7b890786",
@@ -77371,10 +77411,18 @@
   "pricePerPiece": 59.95,
   "unitPrice": 599.5,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   38.22,
+   48.83,
+   65.43,
+   65.19
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 1,
+  "imgRow": 6
  },
  {
   "id": "hyper-cc968b703e",
@@ -77403,15 +77451,23 @@
   "pricePerPiece": 99.95,
   "unitPrice": 499.75,
   "unitBasis": "لتر",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   69.9,
+   48.83,
+   96.76,
+   65.19
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 2,
+  "imgRow": 6
  },
  {
   "id": "hyper-38fa80f815",
   "store": "هايبر بنده",
-  "name": "موكس مجموعة العناية بالفم للاطفال",
+  "name": "فوكس مجموعة العناية بالفم للاطفال",
   "price": 79.95,
   "oldPrice": 89.95,
   "startDate": "2026-12-06",
@@ -77424,10 +77480,19 @@
   "alsoAt": [],
   "srcPage": "fl472",
   "flyerFile": "flyers/fl472.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   3.79,
+   65.43,
+   37.53,
+   81.79
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 3,
+  "imgRow": 6,
+  "nameNote": "المطبوع: فوكس مجموعة العناية بالفم (للاطفال) (كان: موكس)"
  },
  {
   "id": "hyper-b7b726dfea",
@@ -77451,10 +77516,18 @@
   "pricePerPiece": 18.48,
   "unitPrice": 18.48,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   38.22,
+   65.43,
+   65.43,
+   81.79
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 4,
+  "imgRow": 6
  },
  {
   "id": "hyper-992f8811ea",
@@ -77472,15 +77545,23 @@
   "alsoAt": [],
   "srcPage": "fl472",
   "flyerFile": "flyers/fl472.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   69.9,
+   65.43,
+   96.76,
+   81.79
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 5,
+  "imgRow": 6
  },
  {
   "id": "hyper-580b965b1e",
   "store": "هايبر بنده",
-  "name": "ديتول صابون كول 120 جم × 6 قطع",
+  "name": "ديتول صابون كول 120 جم × 4 قطع",
   "price": 189.95,
   "oldPrice": 220.95,
   "startDate": "2026-12-06",
@@ -77489,7 +77570,7 @@
   "endType": "date",
   "category": "منظفات المنزل",
   "image": "",
-  "size": "6×120 جم",
+  "size": "4×120 جم",
   "alsoAt": [],
   "srcPage": "fl472",
   "flyerFile": "flyers/fl472.webp",
@@ -77504,10 +77585,19 @@
   "pricePerPiece": 31.66,
   "unitPrice": 263.8194,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   3.79,
+   81.05,
+   37.53,
+   97.41
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 6,
+  "imgRow": 6,
+  "nameNote": "المطبوع: ديتول صابون كول ١٢٠ جم ٤ قطع (كان: 6 قطع) — شارة «٤ قطع» مطبوعة على الكارت"
  },
  {
   "id": "hyper-e48b545cac",
@@ -77536,10 +77626,18 @@
   "pricePerPiece": 89.95,
   "unitPrice": 1285.0,
   "unitBasis": "لتر",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   38.22,
+   81.05,
+   65.43,
+   97.41
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 7,
+  "imgRow": 6
  },
  {
   "id": "hyper-4b7a910ac2",
@@ -77568,10 +77666,18 @@
   "pricePerPiece": 64.95,
   "unitPrice": 927.8571,
   "unitBasis": "لتر",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   69.9,
+   79.69,
+   96.76,
+   97.41
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 8,
+  "imgRow": 6
  },
  {
   "id": "hyper-bce2923724",
