@@ -247,7 +247,7 @@
    ],
    "datedSources": [],
    "cadence": null,
-   "liveOfferChecked": "2026-12-07: index reachable, no live catalogues listed; store has no offers at the moment per the user",
+   "liveOfferChecked": "2026-12-07: store has no offers at the moment per the user; index recorded so each run checks for the first dated catalogue",
    "note": "offers-free for now; check the wowdeals index every run and take the first dated catalogue that appears"
   }
  ]

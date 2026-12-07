@@ -5311,7 +5311,7 @@
    "delivery": null,
    "branches": null,
    "source": "https://www.wowdeals.me/eg/gomla-market/catalogs",
-   "note": "No offers at the moment (user, 2026-12-07). Catalogue index https://www.wowdeals.me/eg/gomla-market/catalogs held no live catalogues when checked on 2026-12-07; check it each run and add offers once a dated catalogue appears. Store entry carries no aggregator-derived prices or branches."
+   "note": "No offers at the moment (user, 2026-12-07). The wowdeals catalogue index in source is recorded so every run checks it and picks up the first dated catalogue automatically. Entry carries no aggregator-derived prices or branches."
   }
  ]
 }
