@@ -85824,11 +85824,21 @@
   "alsoAt": [],
   "srcPage": "fl511",
   "flyerFile": "flyers/fl511.webp",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
   "imgReason": "no_source_cell",
-  "oldPriceStatus": "not_printed"
+  "oldPriceStatus": "not_printed",
+  "srcBox": [
+   100,
+   730,
+   600,
+   1190
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 11,
+  "imgRow": 1
  },
  {
   "id": "othaim-7b30210c29",
@@ -85846,11 +85856,21 @@
   "alsoAt": [],
   "srcPage": "fl511",
   "flyerFile": "flyers/fl511.webp",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
   "imgReason": "no_source_cell",
-  "oldPriceStatus": "not_printed"
+  "oldPriceStatus": "not_printed",
+  "srcBox": [
+   870,
+   730,
+   1450,
+   1190
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 0,
+  "imgRow": 2
  },
  {
   "id": "othaim-7e6e3516c6",
@@ -85868,11 +85888,21 @@
   "alsoAt": [],
   "srcPage": "fl511",
   "flyerFile": "flyers/fl511.webp",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
   "imgReason": "no_source_cell",
-  "oldPriceStatus": "not_printed"
+  "oldPriceStatus": "not_printed",
+  "srcBox": [
+   520,
+   1255,
+   1405,
+   1770
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 1,
+  "imgRow": 2
  },
  {
   "id": "othaim-cee5777192",
