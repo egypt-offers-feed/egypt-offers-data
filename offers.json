@@ -52988,10 +52988,18 @@
   "pricePerPiece": 99.99,
   "unitPrice": 199.98,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 9,
+  "imgRow": 4,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   5.8,
+   4.6,
+   31.2,
+   23.2
+  ]
  },
  {
   "id": "metro-b5b3c615",
@@ -53022,10 +53030,18 @@
   "pricePerPiece": 84.99,
   "unitPrice": 169.98,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 10,
+  "imgRow": 4,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   31.8,
+   4.6,
+   57.1,
+   23.2
+  ]
  },
  {
   "id": "metro-99c4ad4a",
@@ -53056,10 +53072,18 @@
   "pricePerPiece": 35.99,
   "unitPrice": 35.99,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 11,
+  "imgRow": 4,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   5.8,
+   23.8,
+   31.2,
+   41.8
+  ]
  },
  {
   "id": "metro-d9743386",
@@ -53129,10 +53153,18 @@
   "pricePerPiece": 49.99,
   "unitPrice": 99.98,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 0,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   5.8,
+   42.3,
+   31.2,
+   60.2
+  ]
  },
  {
   "id": "metro-6c546485",
@@ -53158,10 +53190,18 @@
   "pricePerPiece": 9.0,
   "unitPrice": 9.0,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 1,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   31.8,
+   42.3,
+   57.1,
+   60.2
+  ]
  },
  {
   "id": "metro-02c8fb66",
@@ -53231,10 +53271,18 @@
   "pricePerPiece": 104.99,
   "unitPrice": 262.475,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 2,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   31.8,
+   60.7,
+   57.1,
+   79.1
+  ]
  },
  {
   "id": "metro-54e2d99f",
@@ -53265,10 +53313,18 @@
   "pricePerPiece": 67.99,
   "unitPrice": 84.9875,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 3,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   5.8,
+   79.6,
+   31.2,
+   97.3
+  ]
  },
  {
   "id": "metro-3bd10ae9",
@@ -53299,10 +53355,18 @@
   "pricePerPiece": 799.99,
   "unitPrice": 799.99,
   "unitBasis": "لتر",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 4,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   31.8,
+   79.6,
+   57.1,
+   97.3
+  ]
  },
  {
   "id": "metro-b9209159",
@@ -53333,10 +53397,18 @@
   "pricePerPiece": 32.99,
   "unitPrice": 32.99,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 5,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   61.9,
+   14.0,
+   93.1,
+   32.1
+  ]
  },
  {
   "id": "metro-047e5354",
@@ -53367,10 +53439,18 @@
   "pricePerPiece": 28.5,
   "unitPrice": 28.5,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 6,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   61.9,
+   34.3,
+   93.1,
+   53.5
+  ]
  },
  {
   "id": "metro-e903721f",
@@ -53401,10 +53481,18 @@
   "pricePerPiece": 69.0,
   "unitPrice": 276.0,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 7,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   61.9,
+   55.6,
+   93.1,
+   71.0
+  ]
  },
  {
   "id": "metro-8f3a5309",
@@ -53435,10 +53523,18 @@
   "pricePerPiece": 71.99,
   "unitPrice": 719.9,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 8,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   61.9,
+   72.8,
+   93.1,
+   94.8
+  ]
  },
  {
   "id": "metro-8c996f27",
@@ -55715,10 +55811,18 @@
   "pricePerPiece": 184.99,
   "unitPrice": 1479.92,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 9,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   30.1,
+   4.8,
+   50.3,
+   22.9
+  ]
  },
  {
   "id": "metro-2d900761",
@@ -55749,10 +55853,18 @@
   "pricePerPiece": 169.99,
   "unitPrice": 9443.8889,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 10,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   4.4,
+   23.2,
+   24.5,
+   41.4
+  ]
  },
  {
   "id": "metro-98e0e101",
@@ -55822,10 +55934,18 @@
   "pricePerPiece": 145.99,
   "unitPrice": 2517.069,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 11,
+  "imgRow": 5,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   4.4,
+   41.7,
+   24.5,
+   59.8
+  ]
  },
  {
   "id": "metro-d0a6ef2d",
@@ -55895,10 +56015,18 @@
   "pricePerPiece": 41.99,
   "unitPrice": 419.9,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 0,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   4.4,
+   60.2,
+   24.5,
+   78.4
+  ]
  },
  {
   "id": "metro-14fde40a",
@@ -55918,10 +56046,18 @@
   "flyerFile": "flyers/fl249.jpg",
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 1,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   30.1,
+   60.2,
+   50.3,
+   78.4
+  ]
  },
  {
   "id": "metro-ec19a435",
@@ -55952,10 +56088,18 @@
   "pricePerPiece": 174.99,
   "unitPrice": 43747.5,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 8,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   63.6,
+   58.8,
+   94.5,
+   79.9
+  ]
  },
  {
   "id": "metro-47a9a5b9",
@@ -55986,10 +56130,18 @@
   "pricePerPiece": 23.99,
   "unitPrice": 1115.814,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 2,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   3.7,
+   79.0,
+   24.5,
+   96.1
+  ]
  },
  {
   "id": "metro-7d874e31",
@@ -56020,10 +56172,18 @@
   "pricePerPiece": 21.99,
   "unitPrice": 1221.6667,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 3,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   25.2,
+   79.0,
+   45.4,
+   96.1
+  ]
  },
  {
   "id": "metro-70ca0aff",
@@ -56054,10 +56214,18 @@
   "pricePerPiece": 44.99,
   "unitPrice": 1124.75,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 4,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   46.1,
+   79.0,
+   66.5,
+   96.1
+  ]
  },
  {
   "id": "metro-133bfff8",
@@ -56088,10 +56256,18 @@
   "pricePerPiece": 37.0,
   "unitPrice": 925.0,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 5,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   66.9,
+   79.0,
+   87.3,
+   96.1
+  ]
  },
  {
   "id": "metro-f9c68b03",
@@ -56122,10 +56298,18 @@
   "pricePerPiece": 164.95,
   "unitPrice": 1541.5888,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 6,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   61.3,
+   14.1,
+   92.5,
+   34.8
+  ]
  },
  {
   "id": "metro-6bef83ec",
@@ -56156,10 +56340,18 @@
   "pricePerPiece": 199.99,
   "unitPrice": 7407.037,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 7,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   61.3,
+   34.9,
+   92.5,
+   58.3
+  ]
  },
  {
   "id": "metro-51caa3a7",
