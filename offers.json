@@ -185130,7 +185130,10 @@
   "srcPage": "fl223",
   "flyerFile": "flyers/fl223.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s126.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "zahran-05cea31e",
@@ -185149,7 +185152,10 @@
   "srcPage": "fl223",
   "flyerFile": "flyers/fl223.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s126.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "zahran-761f6983",
@@ -185168,7 +185174,10 @@
   "srcPage": "fl223",
   "flyerFile": "flyers/fl223.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s126.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "zahran-db9b6559",
@@ -185187,7 +185196,10 @@
   "srcPage": "fl223",
   "flyerFile": "flyers/fl223.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s126.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "zahran-3414f213",
@@ -185217,7 +185229,10 @@
   "pricePer100ml": 114.27,
   "pricePerPiece": 7999.0,
   "unitPrice": 1142.7143,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s126.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "zahran-eb9b46ed",
@@ -185236,7 +185251,10 @@
   "srcPage": "fl223",
   "flyerFile": "flyers/fl223.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s126.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "zahran-b93663ab",
@@ -185255,7 +185273,10 @@
   "srcPage": "fl223",
   "flyerFile": "flyers/fl223.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s126.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "zahran-6837fff3",
@@ -185285,7 +185306,10 @@
   "pricePer100ml": 152.88,
   "pricePerPiece": 2599.0,
   "unitPrice": 1528.8235,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "imgSheet": "sheets/s126.webp",
+  "imgCol": 7,
+  "imgRow": 0
  },
  {
   "id": "zahran-f427f459",
