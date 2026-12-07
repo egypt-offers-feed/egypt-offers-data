@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-07",
-  "note": "Only fields read from the store's own official site, or from the branch's own Google Maps entry (addressSource: google_maps). null = not verified, do not guess.",
+  "note": "Only fields read from the store's own official site, or from the branch's own Google Maps entry (addressSource: google_maps). null = not verified, do not guess. Branch rows added or completed from Moataz's WowDeals branch file (7 Dec 2026) carry branchSource/addressSource/phoneSource/mapsUrlSource: 'wowdeals' or 'wowdeals_search'; those map links are address searches, not place pins, and those phones are the store hotline, not branch lines. Rows without wowdeals markers are unchanged.",
   "stores": [
     {
       "store": "أولاد رجب",
@@ -894,6 +894,30 @@
           "citySource": "maps",
           "lat": 30.1496652,
           "lng": 31.2790142
+        },
+        {
+          "name": "Hadayek Helwan",
+          "address": "32 Hassan Hosny Street, near Hadayek Helwan Metro Station",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hadayek%20Helwan%2C%2032%20Hassan%20Hosny%20Street%2C%20near%20Hadayek%20Helwan%20Metro%20Station%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "01025555312",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "El Zaher",
+          "address": "14 El Barade Street, El Zaher",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Zaher%2C%2014%20El%20Barade%20Street%2C%20El%20Zaher%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "01013566652",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -937,12 +961,14 @@
           "name": "سوبر ماركت الفرجاني",
           "address": "15 Rod Al Farag",
           "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D9%84%D9%81%D8%B1%D8%AC%D8%A7%D9%86%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x145841d50d784617:0xf79362c65fba1504!8m2!3d30.0811531!4d31.2381081!16s%2Fg%2F11hdvt_lxp!19sChIJF0Z4DdVBWBQRBBW6X8Zik_c?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "19631",
           "deliveryPhone": null,
           "city": "القاهرة",
           "citySource": "maps",
           "lat": 30.0811531,
-          "lng": 31.2381081
+          "lng": 31.2381081,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "سوبر ماركت الفرجاني",
@@ -959,12 +985,14 @@
           "name": "سوبر ماركت الفرجاني",
           "address": "79 كوبري أحمد عرابي",
           "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D9%84%D9%81%D8%B1%D8%AC%D8%A7%D9%86%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x145841449517db77:0xe9085eff516ea301!8m2!3d30.0687953!4d31.1983959!16s%2Fg%2F11kpvc6tkg!19sChIJd9sXlURBWBQRAaNuUf9eCOk?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "19631",
           "deliveryPhone": null,
           "city": "الجيزة",
           "citySource": "maps",
           "lat": 30.0687953,
-          "lng": 31.1983959
+          "lng": 31.1983959,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "فرجاني ماركت مصر الجديده",
@@ -992,25 +1020,28 @@
         },
         {
           "name": "الفرجاني ماركت",
-          "address": "يغلق عند الساعة ٢ ص",
+          "address": "Inside Gloria Mall, 6th of October City",
           "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%84%D9%81%D8%B1%D8%AC%D8%A7%D9%86%D9%8A+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x1458571ec8f578f5:0x880c80beb94f13e!8m2!3d29.9601897!4d30.9209172!16s%2Fg%2F11k60zh94w!19sChIJ9Xj1yB5XWBQRPvGU6wvIgAg?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
           "phone": "010 10035765",
           "deliveryPhone": null,
           "city": "السادس من أكتوبر",
           "citySource": "maps",
           "lat": 29.9601897,
-          "lng": 30.9209172
+          "lng": 30.9209172,
+          "addressSource": "wowdeals"
         },
         {
           "name": "سوبر ماركت الفرجاني",
           "address": "العروبه",
           "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D9%84%D9%81%D8%B1%D8%AC%D8%A7%D9%86%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x145845a166c36a65:0x2e1704a9035e5328!8m2!3d29.985412!4d31.168238!16s%2Fg%2F11jpwths9t!19sChIJZWrDZqFFWBQRKFNeA6kEFy4?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "19631",
           "deliveryPhone": null,
           "city": "الجيزة",
           "citySource": "maps",
           "lat": 29.985412,
-          "lng": 31.168238
+          "lng": 31.168238,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "الفرجاني ماركت",
@@ -1097,12 +1128,14 @@
           "name": "الفرجاني ماركت",
           "address": "منشية التحرير",
           "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%84%D9%81%D8%B1%D8%AC%D8%A7%D9%86%D9%8A+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x145815000a8a69b3:0xdf1c5517f646cbe6!8m2!3d30.1187097!4d31.3311397!16s%2Fg%2F11nqrflddp!19sChIJs2mKCgAVWBQR5stG9hdVHN8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "19631",
           "deliveryPhone": null,
           "city": "القاهرة",
           "citySource": "maps",
           "lat": 30.1187097,
-          "lng": 31.3311397
+          "lng": 31.3311397,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "اسواق نورالايمان والفرجاني",
@@ -1215,6 +1248,126 @@
           "citySource": "maps",
           "lat": 30.2345986,
           "lng": 31.4682627
+        },
+        {
+          "name": "Bahtim – El Shabrawy Street",
+          "address": "El Shabrawy Street, Bahtim, Shubra El Kheima",
+          "city": "بهتيم",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bahtim%20%E2%80%93%20El%20Shabrawy%20Street%2C%20El%20Shabrawy%20Street%2C%20Bahtim%2C%20Shubra%20El%20Kheima%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19631",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Helwan",
+          "address": "Helwan",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Helwan%2C%20Helwan%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19631",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Ain Shams – Ahmed Esmat Street",
+          "address": "Ahmed Esmat Street, Ain Shams",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ain%20Shams%20%E2%80%93%20Ahmed%20Esmat%20Street%2C%20Ahmed%20Esmat%20Street%2C%20Ain%20Shams%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19631",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "New Nozha",
+          "address": "New Nozha",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New%20Nozha%2C%20New%20Nozha%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19631",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Ain Shams – El Naam",
+          "address": "El Naam, Ain Shams",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ain%20Shams%20%E2%80%93%20El%20Naam%2C%20El%20Naam%2C%20Ain%20Shams%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19631",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Zahraa Ain Shams",
+          "address": "Zahraa Ain Shams",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zahraa%20Ain%20Shams%2C%20Zahraa%20Ain%20Shams%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19631",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Alf Maskan – Ahmed Ismail Street",
+          "address": "Ahmed Ismail Street, Alf Maskan",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Alf%20Maskan%20%E2%80%93%20Ahmed%20Ismail%20Street%2C%20Ahmed%20Ismail%20Street%2C%20Alf%20Maskan%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19631",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "El Matareya",
+          "address": "El Matareya",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Matareya%2C%20El%20Matareya%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19631",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Faisal – Faculty of Physical Education",
+          "address": "Faisal, near the Faculty of Physical Education",
+          "city": "الجيزة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Faisal%20%E2%80%93%20Faculty%20of%20Physical%20Education%2C%20Faisal%2C%20near%20the%20Faculty%20of%20Physical%20Education%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19631",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Faisal – El Eshreen",
+          "address": "El Eshreen, Faisal",
+          "city": "الجيزة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Faisal%20%E2%80%93%20El%20Eshreen%2C%20El%20Eshreen%2C%20Faisal%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19631",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -1435,12 +1588,14 @@
           "name": "كارفور",
           "address": "CFC Mall, الطريق الدائري",
           "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B1%D9%81%D9%88%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x14583d03000c78c5:0x95c465cea21eb5db!8m2!3d30.0282343!4d31.4070448!16s%2Fg%2F1pt_1c61_!19sChIJxXgMAAM9WBQR27Ueos5lxJU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16061",
           "deliveryPhone": null,
           "city": "مدينة القاهرة الجديدة",
           "citySource": "maps",
           "lat": 30.0282343,
-          "lng": 31.4070448
+          "lng": 31.4070448,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "Carrefour Market",
@@ -1490,12 +1645,14 @@
           "name": "كارفور ماركت",
           "address": "محمود سامي",
           "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B1%D9%81%D9%88%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x145846f3db976c23:0x26a3a43f8505fbfc!8m2!3d30.008201!4d31.1991745!16s%2Fg%2F11cn3vbr_j!19sChIJI2yX2_NGWBQR_PsFhT-koyY?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16061",
           "deliveryPhone": null,
           "city": "الجيزة",
           "citySource": "maps",
           "lat": 30.008201,
-          "lng": 31.1991745
+          "lng": 31.1991745,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "كارفور",
@@ -1545,12 +1702,14 @@
           "name": "كارفور داندى مول",
           "address": "Carrefour، 28 طريق القاهرة الإسكندرية الصحراوي",
           "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B1%D9%81%D9%88%D8%B1+%D8%AF%D8%A7%D9%86%D8%AF%D9%89+%D9%85%D9%88%D9%84%E2%80%AD/data=!4m7!3m6!1s0x14585ba3de0b0cdd:0x9de5e3fb5c0274f6!8m2!3d30.0631941!4d31.027472!16s%2Fg%2F1td7wcb_!19sChIJ3QwL3qNbWBQR9nQCXPvj5Z0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16061",
           "deliveryPhone": null,
           "city": "الشيخ زايد",
           "citySource": "maps",
           "lat": 30.0631941,
-          "lng": 31.027472
+          "lng": 31.027472,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "Carrefour Degla Market",
@@ -1567,12 +1726,14 @@
           "name": "كارفور ماركت",
           "address": "Diaa str. intersect with Haram Str, 230 Al Haram, Oula Al Haram, El Talbia, Zizenia Mall, الهرم",
           "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B1%D9%81%D9%88%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14584678016da70b:0x8c4c338719e231d2!8m2!3d29.9984554!4d31.1716054!16s%2Fg%2F11c3_9g_w6!19sChIJC6dtAXhGWBQR0jHiGYczTIw?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16061",
           "deliveryPhone": null,
           "city": "الجيزة",
           "citySource": "maps",
           "lat": 29.9984554,
-          "lng": 31.1716054
+          "lng": 31.1716054,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "استلامات كارفور شارع الاهرام مصر الجديدة",
@@ -1688,14 +1849,16 @@
           "name": "كارفور المعادي",
           "address": "X8J9+M46، زهراء، قسم المعادي، محافظة القاهرة‬ 4236002, Egypt",
           "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B1%D9%81%D9%88%D8%B1+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x1458390035392727:0x25ed55e211a7e498!8m2!3d29.9818!4d31.3175!16s%2Fg%2F11nqwss_tk!19sChIJJyc5NQA5WBQRmOSnEeJV7SU?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16061",
           "deliveryPhone": null,
           "addressSource": "google_maps",
           "placeId": "ChIJedZkwxo5WBQROwLygma6ejc",
           "city": "القاهرة",
           "citySource": "maps",
           "lat": 29.9818,
-          "lng": 31.3175
+          "lng": 31.3175,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "Carrefour Express",
@@ -1714,12 +1877,14 @@
           "name": "كارفور الشروق",
           "address": "SkyMall",
           "mapsUrl": "https://www.google.com/maps/place/%D9%83%D8%A7%D8%B1%D9%81%D9%88%D8%B1+%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82%E2%80%AD/data=!4m7!3m6!1s0x14581d24b75e8077:0x1b52fd1fdece20fd!8m2!3d30.1746848!4d31.5944283!16s%2Fg%2F1pp2ty5ly!19sChIJd4BetyQdWBQR_SDO3h_9Uhs?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16061",
           "deliveryPhone": null,
           "city": "العبور",
           "citySource": "maps",
           "lat": 30.1746848,
-          "lng": 31.5944283
+          "lng": 31.5944283,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "كارفور الحي الترفيهي",
@@ -1884,6 +2049,39 @@
           "citySource": "maps",
           "lat": 30.1997707,
           "lng": 31.6751438
+        },
+        {
+          "name": "Seven Stars Mall",
+          "address": "Seven Stars Mall, Ferial Square, Al Fanadek Street, opposite Old Cataract Hotel, Aswan",
+          "city": "أسوان",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Seven%20Stars%20Mall%2C%20Seven%20Stars%20Mall%2C%20Ferial%20Square%2C%20Al%20Fanadek%20Street%2C%20opposite%20Old%20Cataract%20Hotel%2C%20Aswan%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16061",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Nile View Mall",
+          "address": "Kamal El-Deen Hussein Street, Nile View Mall",
+          "city": "بنها",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nile%20View%20Mall%2C%20Kamal%20El-Deen%20Hussein%20Street%2C%20Nile%20View%20Mall%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16061",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Orouba Mall – Damanhur",
+          "address": "Orouba Mall (City Mall), Cairo–Alexandria Agricultural Road, Damanhur, Beheira",
+          "city": "دمنهور",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Orouba%20Mall%20%E2%80%93%20Damanhur%2C%20Orouba%20Mall%20%28City%20Mall%29%2C%20Cairo%E2%80%93Alexandria%20Agricultural%20Road%2C%20Damanhur%2C%20Beheira%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -2260,6 +2458,18 @@
           "citySource": "maps",
           "lat": 30.8546234,
           "lng": 28.9503623
+        },
+        {
+          "name": "District 5 Mall",
+          "address": "District 5 Mall, Katameya–Ain Sokhna Road, New Katameya",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=District%205%20Mall%2C%20District%205%20Mall%2C%20Katameya%E2%80%93Ain%20Sokhna%20Road%2C%20New%20Katameya%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16176",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -2936,6 +3146,78 @@
           "citySource": "maps",
           "lat": 30.0473996,
           "lng": 31.3972746
+        },
+        {
+          "name": "10th of Ramadan – District 4",
+          "address": "No. 133/134, District 4",
+          "city": "العاشر من رمضان",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=10th%20of%20Ramadan%20%E2%80%93%20District%204%2C%20No.%20133/134%2C%20District%204%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Smouha – Ahmed Farouk Street",
+          "address": "24 Ahmed Farouk Ali Ezzat Street, Smouha",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smouha%20%E2%80%93%20Ahmed%20Farouk%20Street%2C%2024%20Ahmed%20Farouk%20Ali%20Ezzat%20Street%2C%20Smouha%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Sidi Bishr – Khaled Ibn Al Walid Street",
+          "address": "75 Khaled Ibn Al Walid Street, next to Al Ahrar School, Montaza",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sidi%20Bishr%20%E2%80%93%20Khaled%20Ibn%20Al%20Walid%20Street%2C%2075%20Khaled%20Ibn%20Al%20Walid%20Street%2C%20next%20to%20Al%20Ahrar%20School%2C%20Montaza%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Sidi Bishr – Amr Ibn Al Aas Street",
+          "address": "28 Amr Ibn Al Aas Street, off Gamal Abdel Nasser Street, Sidi Bishr",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sidi%20Bishr%20%E2%80%93%20Amr%20Ibn%20Al%20Aas%20Street%2C%2028%20Amr%20Ibn%20Al%20Aas%20Street%2C%20off%20Gamal%20Abdel%20Nasser%20Street%2C%20Sidi%20Bishr%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Sidi Bishr – 17th Street",
+          "address": "66 Tanzim, 17th Street, Sidi Bishr",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sidi%20Bishr%20%E2%80%93%2017th%20Street%2C%2066%20Tanzim%2C%2017th%20Street%2C%20Sidi%20Bishr%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Bakous – El Fath Street",
+          "address": "79 El Fath Street, Bakous",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bakous%20%E2%80%93%20El%20Fath%20Street%2C%2079%20El%20Fath%20Street%2C%20Bakous%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Moharram Bek – El Mansha Street",
+          "address": "26 El Mansha Street, Moharram Bek",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moharram%20Bek%20%E2%80%93%20El%20Mansha%20Street%2C%2026%20El%20Mansha%20Street%2C%20Moharram%20Bek%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Dokki – Lotfy Hassouna Street",
+          "address": "30 Lotfy Hassouna Street, Dokki",
+          "city": "الجيزة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dokki%20%E2%80%93%20Lotfy%20Hassouna%20Street%2C%2030%20Lotfy%20Hassouna%20Street%2C%20Dokki%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -3610,6 +3892,42 @@
           "citySource": "address",
           "lat": 30.03907,
           "lng": 31.201705
+        },
+        {
+          "name": "Saft El Laban",
+          "address": "259C+FPJ, Saft El Laban, Boulaq El Dakrour",
+          "city": "بولاق الدكرور",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Saft%20El%20Laban%2C%20259C%2BFPJ%2C%20Saft%20El%20Laban%2C%20Boulaq%20El%20Dakrour%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19609",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Sheikh Zayed",
+          "address": "2XXG+JG, Second Sheikh Zayed, 3241225",
+          "city": "الجيزة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sheikh%20Zayed%2C%202XXG%2BJG%2C%20Second%20Sheikh%20Zayed%2C%203241225%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "02 21287500",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Al Haram – Al Kom Al Akhdar",
+          "address": "X5Q6+XH, Al Kom Al Akhdar, Al Haram",
+          "city": "الجيزة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Al%20Haram%20%E2%80%93%20Al%20Kom%20Al%20Akhdar%2C%20X5Q6%2BXH%2C%20Al%20Kom%20Al%20Akhdar%2C%20Al%20Haram%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19609",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -3686,6 +4004,33 @@
           "citySource": "maps",
           "lat": 29.9614895,
           "lng": 31.2471794
+        },
+        {
+          "name": "Nasr City – Makram Ebeid",
+          "address": "El Nasr Road at Makram Ebeid Street, next to Nasr City First Police Station, Nasr City",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nasr%20City%20%E2%80%93%20Makram%20Ebeid%2C%20El%20Nasr%20Road%20at%20Makram%20Ebeid%20Street%2C%20next%20to%20Nasr%20City%20First%20Police%20Station%2C%20Nasr%20City%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Nasr City – Ricon Plaza Mall",
+          "address": "Inside Ricon Plaza Mall, Youssef Abbas Street, near Cairo International Stadium, Nasr City",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nasr%20City%20%E2%80%93%20Ricon%20Plaza%20Mall%2C%20Inside%20Ricon%20Plaza%20Mall%2C%20Youssef%20Abbas%20Street%2C%20near%20Cairo%20International%20Stadium%2C%20Nasr%20City%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "6th of October – El Horreya Square",
+          "address": "Central Spine, El Horreya Square, next to Cityscape Mall, 6th of October",
+          "city": "الجيزة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=6th%20of%20October%20%E2%80%93%20El%20Horreya%20Square%2C%20Central%20Spine%2C%20El%20Horreya%20Square%2C%20next%20to%20Cityscape%20Mall%2C%206th%20of%20October%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -3738,12 +4083,14 @@
           "name": "أسواق العثيم - ميدان تريومف",
           "address": "تريومف، 130 النزهة",
           "mapsUrl": "https://www.google.com/maps/place/%D8%A3%D8%B3%D9%88%D8%A7%D9%82+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85+-+%D9%85%D9%8A%D8%AF%D8%A7%D9%86+%D8%AA%D8%B1%D9%8A%D9%88%D9%85%D9%81%E2%80%AD/data=!4m7!3m6!1s0x145815005d2f15fb:0x9c448a95a7e7735e!8m2!3d30.1012976!4d31.3429115!16s%2Fg%2F11vx49qy2f!19sChIJ-xUvXQAVWBQRXnPnp5WKRJw?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "19279",
           "deliveryPhone": null,
           "city": "القاهرة",
           "citySource": "maps",
           "lat": 30.1012976,
-          "lng": 31.3429115
+          "lng": 31.3429115,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "أسواق عبد الله العثيم",
@@ -4290,12 +4637,14 @@
           "name": "بيت الجملة سوبر ماركت المعادي",
           "address": "58 ش مصر حلوان الزراعي",
           "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9+%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x1458477427ca3c35:0x73c22ccea9873c87!8m2!3d29.9587438!4d31.2512013!16s%2Fg%2F11mng13zt8!19sChIJNTzKJ3RHWBQRhzyHqc4swnM?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "15677",
           "deliveryPhone": null,
           "city": "القاهرة",
           "citySource": "maps",
           "lat": 29.9587438,
-          "lng": 31.2512013
+          "lng": 31.2512013,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "بيت الجملة",
@@ -4601,6 +4950,30 @@
           "citySource": "maps",
           "lat": 29.9609954,
           "lng": 31.3052747
+        },
+        {
+          "name": "Wardian – Al Qaffal Street",
+          "address": "Al Qaffal Street, Wardian, Mina El Basal",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wardian%20%E2%80%93%20Al%20Qaffal%20Street%2C%20Al%20Qaffal%20Street%2C%20Wardian%2C%20Mina%20El%20Basal%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "15677",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Ard El Golf – Heliopolis",
+          "address": "29 Sheikh Mohamed Abdallah Deraz Street, Ard El Golf, Heliopolis",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ard%20El%20Golf%20%E2%80%93%20Heliopolis%2C%2029%20Sheikh%20Mohamed%20Abdallah%20Deraz%20Street%2C%20Ard%20El%20Golf%2C%20Heliopolis%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "15677",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -4801,12 +5174,14 @@
           "name": "أسواق فتح الله فرع طنطا",
           "address": "الاشرف",
           "mapsUrl": "https://www.google.com/maps/place/%D8%A3%D8%B3%D9%88%D8%A7%D9%82+%D9%81%D8%AA%D8%AD+%D8%A7%D9%84%D9%84%D9%87+%D9%81%D8%B1%D8%B9+%D8%B7%D9%86%D8%B7%D8%A7%E2%80%AD/data=!4m7!3m6!1s0x14f7c9771aae68e3:0xc18f60ddba06491f!8m2!3d30.79775!4d31.0013454!16s%2Fg%2F11b70gr38s!19sChIJ42iuGnfJ9xQRH0kGut1gj8E?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "15260",
           "deliveryPhone": null,
           "city": "طنطا",
           "citySource": "maps",
           "lat": 30.79775,
-          "lng": 31.0013454
+          "lng": 31.0013454,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "NBE ATM - Fathalla Market El Obour Buildings - سوبر ماركت فتح الله عمارات العبور",
@@ -4999,14 +5374,17 @@
         },
         {
           "name": "اسواق فتح الله ماركت كفر الدوار 2",
-          "address": "يغلق عند الساعة ١ ص",
+          "address": "El Mahkama Street",
           "mapsUrl": "https://www.google.com/maps/place/%D8%A7%D8%B3%D9%88%D8%A7%D9%82+%D9%81%D8%AA%D8%AD+%D8%A7%D9%84%D9%84%D9%87+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D9%83%D9%81%D8%B1+%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%B1+2%E2%80%AD/data=!4m7!3m6!1s0x14f5df4aa3ad6bdb:0x10287b5545575ed8!8m2!3d31.1433339!4d30.1277857!16s%2Fg%2F11rgx9zrpn!19sChIJ22uto0rf9RQR2F5XRVV7KBA?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "15260",
           "deliveryPhone": null,
           "city": "البحيرة",
           "citySource": "maps",
           "lat": 31.1433339,
-          "lng": 30.1277857
+          "lng": 30.1277857,
+          "addressSource": "wowdeals",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "فتح الله جمله ماركت",
@@ -5018,6 +5396,102 @@
           "citySource": "maps",
           "lat": 31.27074,
           "lng": 30.0037465
+        },
+        {
+          "name": "Smouha 1",
+          "address": "Behind Alexandria Security Directorate, Smouha",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smouha%201%2C%20Behind%20Alexandria%20Security%20Directorate%2C%20Smouha%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "15260",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Smouha 2",
+          "address": "Edmond Fremon Street, Ali Ibn Abi Talib Square, Smouha",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smouha%202%2C%20Edmond%20Fremon%20Street%2C%20Ali%20Ibn%20Abi%20Talib%20Square%2C%20Smouha%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "15260",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Badr City – Downtown Mall",
+          "address": "Inside Downtown Mall, Downtown, Badr City, Cairo",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Badr%20City%20%E2%80%93%20Downtown%20Mall%2C%20Inside%20Downtown%20Mall%2C%20Downtown%2C%20Badr%20City%2C%20Cairo%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "15260",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Al Rehab – The Yard Mall",
+          "address": "Inside The Yard Mall, Al Sadat Axis, Gate 6, Al Rehab, New Cairo",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Al%20Rehab%20%E2%80%93%20The%20Yard%20Mall%2C%20Inside%20The%20Yard%20Mall%2C%20Al%20Sadat%20Axis%2C%20Gate%206%2C%20Al%20Rehab%2C%20New%20Cairo%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "15260",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Damanhur 1 – Al Nafoura Square",
+          "address": "Building 1, Al Andalus Towers, El Geish Street, Al Nafoura Square",
+          "city": "دمنهور",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Damanhur%201%20%E2%80%93%20Al%20Nafoura%20Square%2C%20Building%201%2C%20Al%20Andalus%20Towers%2C%20El%20Geish%20Street%2C%20Al%20Nafoura%20Square%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "15260",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Damanhur 2 – Sag Plaza Mall",
+          "address": "Ground floor, Unit GF013, Block B, Sag Plaza Mall, Abdel Salam El Shazly Street, opposite Damanhur Social Club",
+          "city": "دمنهور",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Damanhur%202%20%E2%80%93%20Sag%20Plaza%20Mall%2C%20Ground%20floor%2C%20Unit%20GF013%2C%20Block%20B%2C%20Sag%20Plaza%20Mall%2C%20Abdel%20Salam%20El%20Shazly%20Street%2C%20opposite%20Damanhur%20Social%20Club%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "15260",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Kafr El Dawwar 1",
+          "address": "New bridge entrance, New Kafr El Dawwar entrance",
+          "city": "كفر الدوار",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kafr%20El%20Dawwar%201%2C%20New%20bridge%20entrance%2C%20New%20Kafr%20El%20Dawwar%20entrance%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "15260",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Tanta 1 – Saeed Street",
+          "address": "Saeed Street",
+          "city": "طنطا",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanta%201%20%E2%80%93%20Saeed%20Street%2C%20Saeed%20Street%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "15260",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -5651,6 +6125,18 @@
           "citySource": "address",
           "lat": 30.1938086,
           "lng": 31.4601614
+        },
+        {
+          "name": "Madinaty – B1",
+          "address": "B1, beside the medical center, Madinaty",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madinaty%20%E2%80%93%20B1%2C%20B1%2C%20beside%20the%20medical%20center%2C%20Madinaty%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19619",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -6228,14 +6714,16 @@
           "name": "سوبر ماركت خير زمان",
           "address": "٥٢ El-Shaikh Ahmed El-Sawy, Al Mintaqah as Sādisah, Nasr City, Cairo Governorate 4450445, Egypt",
           "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%AE%D9%8A%D8%B1+%D8%B2%D9%85%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14583f0023795b25:0xffde8eecab5c2604!8m2!3d30.0577436!4d31.3534104!16s%2Fg%2F11zc3p29ms!19sChIJJVt5IwA_WBQRBCZcq-yO3v8?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16007",
           "deliveryPhone": null,
           "addressSource": "google_maps",
           "placeId": "ChIJ8yQ7O3Y-WBQRPlAeVb_mf9s",
           "city": "القاهرة",
           "citySource": "address",
           "lat": 30.0577436,
-          "lng": 31.3534104
+          "lng": 31.3534104,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "خير زمان ترابلس",
@@ -6628,6 +7116,18 @@
           "citySource": "address",
           "lat": 30.263155,
           "lng": 31.4850115
+        },
+        {
+          "name": "Sheraton Residences – Saqr Qoraish",
+          "address": "59 Saqr Qoraish Buildings, Sheraton Residences, Heliopolis",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sheraton%20Residences%20%E2%80%93%20Saqr%20Qoraish%2C%2059%20Saqr%20Qoraish%20Buildings%2C%20Sheraton%20Residences%2C%20Heliopolis%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16007",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -7527,6 +8027,30 @@
           "citySource": "address",
           "lat": 31.235373,
           "lng": 30.999513
+        },
+        {
+          "name": "Syria Street",
+          "address": "Syria Street, Roushdy, Alexandria",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Syria%20Street%2C%20Syria%20Street%2C%20Roushdy%2C%20Alexandria%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19866",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Kafr Abdo",
+          "address": "32 Ahmed Abd El Aziz Street, Kafr Abdo, Alexandria",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kafr%20Abdo%2C%2032%20Ahmed%20Abd%20El%20Aziz%20Street%2C%20Kafr%20Abdo%2C%20Alexandria%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "19866",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "Google Maps search results, collected 2026-12-06",
@@ -7558,14 +8082,16 @@
           "name": "Hyper One Sheikh Zayed",
           "address": "22JC+2PX, First Al Sheikh Zayed, Giza Governorate 3245513, Egypt",
           "mapsUrl": "https://www.google.com/maps/place/Hyper+One+Sheikh+Zayed/data=!4m7!3m6!1s0x14585b002e8aff79:0xa339dd1008defdd2!8m2!3d30.0301505!4d31.0218634!16s%2Fg%2F11zd4jxnm9!19sChIJef-KLgBbWBQR0v3eCBDdOaM?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16404",
           "deliveryPhone": null,
           "addressSource": "google_maps",
           "placeId": "ChIJef-KLgBbWBQR0v3eCBDdOaM",
           "city": "الجيزة",
           "citySource": "address",
           "lat": 30.0301505,
-          "lng": 31.0218634
+          "lng": 31.0218634,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "هايبر وان الشيخ زايد",
@@ -7606,14 +8132,17 @@
         },
         {
           "name": "هايبر وان - فرع السليمانية.",
-          "address": "يغلق عند الساعة ١٢ ص",
+          "address": "Cairo–Alexandria Desert Road, near Al Solaimaneyah, New Sphinx City, Giza",
           "mapsUrl": "https://www.google.com/maps/place/%D9%87%D8%A7%D9%8A%D8%A8%D8%B1+%D9%88%D8%A7%D9%86+-+%D9%81%D8%B1%D8%B9+%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%D9%8A%D8%A9.%E2%80%AD/data=!4m7!3m6!1s0x1458f46cb26f38cb:0x80f7271ac1384ce!8m2!3d30.1627817!4d30.8204196!16s%2Fg%2F11c594b832!19sChIJyzhvsmz0WBQRzoQTrHFyDwg?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16404",
           "deliveryPhone": null,
           "city": "الجيزة",
           "citySource": "maps",
           "lat": 30.1627817,
-          "lng": 30.8204196
+          "lng": 30.8204196,
+          "addressSource": "wowdeals",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "هايبر وان",
@@ -7922,12 +8451,14 @@
           "name": "سبينيس - مدينه نصر",
           "address": "3 عبد الحميد لطفي",
           "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D8%A8%D9%8A%D9%86%D9%8A%D8%B3+-+%D9%85%D8%AF%D9%8A%D9%86%D9%87+%D9%86%D8%B5%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x14583fa01643880b:0x9dc120e38a35a954!8m2!3d30.0496252!4d31.3501723!16s%2Fg%2F11ryqtn_22!19sChIJC4hDFqA_WBQRVKk1iuMgwZ0?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16005",
           "deliveryPhone": null,
           "city": "القاهرة",
           "citySource": "maps",
           "lat": 30.0496252,
-          "lng": 31.3501723
+          "lng": 31.3501723,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "Spinneys",
@@ -7944,23 +8475,27 @@
           "name": "Spinneys Hypermarket - New Cairo",
           "address": "Banks Center St",
           "mapsUrl": "https://www.google.com/maps/place/Spinneys+Hypermarket+-+New+Cairo/data=!4m7!3m6!1s0x14583cddb55ae7c7:0x5b08f44759b64698!8m2!3d30.0184227!4d31.4253807!16s%2Fg%2F11c5wlcw_y!19sChIJx-datd08WBQRmEa2WUf0CFs?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16005",
           "deliveryPhone": null,
           "city": "القاهرة",
           "citySource": "maps",
           "lat": 30.0184227,
-          "lng": 31.4253807
+          "lng": 31.4253807,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "سبينيس المقطم",
           "address": "9th 9",
           "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D8%A8%D9%8A%D9%86%D9%8A%D8%B3+%D8%A7%D9%84%D9%85%D9%82%D8%B7%D9%85%E2%80%AD/data=!4m7!3m6!1s0x145838b663a165c3:0xd03e7711859ffc68!8m2!3d30.0149135!4d31.2829934!16s%2Fg%2F11c53d26v1!19sChIJw2WhY7Y4WBQRaPyfhRF3PtA?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16005",
           "deliveryPhone": null,
           "city": "القاهرة",
           "citySource": "maps",
           "lat": 30.0149135,
-          "lng": 31.2829934
+          "lng": 31.2829934,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "سبينيس مدينة الشروق",
@@ -8002,12 +8537,14 @@
           "name": "سبينيس سوبرماركت - الهرم",
           "address": "46 الهرم",
           "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D8%A8%D9%8A%D9%86%D9%8A%D8%B3+%D8%B3%D9%88%D8%A8%D8%B1%D9%85%D8%A7%D8%B1%D9%83%D8%AA+-+%D8%A7%D9%84%D9%87%D8%B1%D9%85%E2%80%AD/data=!4m7!3m6!1s0x14584594a042980b:0x8d27083d1464d7b8!8m2!3d29.9891951!4d31.1471891!16s%2Fg%2F11dyp0syy2!19sChIJC5hCoJRFWBQRuNdkFD0IJ40?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16005",
           "deliveryPhone": null,
           "city": "الجيزة",
           "citySource": "maps",
           "lat": 29.9891951,
-          "lng": 31.1471891
+          "lng": 31.1471891,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "Spinneys",
@@ -8071,12 +8608,14 @@
           "name": "Spinneys Maadi",
           "address": "opposite to Maadi Grand Mall, Street 250",
           "mapsUrl": "https://www.google.com/maps/place/Spinneys+Maadi/data=!4m7!3m6!1s0x14583945ba6610d5:0xbce160da0067a901!8m2!3d29.966387!4d31.2699486!16s%2Fg%2F11qxv9gxl1!19sChIJ1RBmukU5WBQRAalnANpg4bw?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16005",
           "deliveryPhone": null,
           "city": "القاهرة",
           "citySource": "maps",
           "lat": 29.966387,
-          "lng": 31.2699486
+          "lng": 31.2699486,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "سبينيس - الجيزة",
@@ -8121,12 +8660,14 @@
           "name": "سبينيس - مزار مول",
           "address": "البستان",
           "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D8%A8%D9%8A%D9%86%D9%8A%D8%B3+-+%D9%85%D8%B2%D8%A7%D8%B1+%D9%85%D9%88%D9%84%E2%80%AD/data=!4m7!3m6!1s0x145859a33a273313:0x1e6c7a6678e03e1f!8m2!3d30.0540383!4d30.9601188!16s%2Fg%2F11ddx4s_84!19sChIJEzMnOqNZWBQRHz7geGZ6bB4?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16005",
           "deliveryPhone": null,
           "city": "الشيخ زايد",
           "citySource": "maps",
           "lat": 30.0540383,
-          "lng": 30.9601188
+          "lng": 30.9601188,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "Spinneys",
@@ -8179,12 +8720,14 @@
           "name": "Spinneys",
           "address": "Estrada Mall، البستان",
           "mapsUrl": "https://www.google.com/maps/place/Spinneys/data=!4m7!3m6!1s0x145859004b6cc0b5:0xcaf2be31d912b67e!8m2!3d30.0214931!4d30.9826216!16s%2Fg%2F11vy9y99nl!19sChIJtcBsSwBZWBQRfrYS2TG-8so?authuser=0&hl=ar&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-          "phone": null,
+          "phone": "16005",
           "deliveryPhone": null,
           "city": "الشيخ زايد",
           "citySource": "maps",
           "lat": 30.0214931,
-          "lng": 30.9826216
+          "lng": 30.9826216,
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)"
         },
         {
           "name": "سبينس المهندسين - جزيرة العرب",
@@ -8199,6 +8742,126 @@
           "citySource": "maps",
           "lat": 30.0553263,
           "lng": 31.2032286
+        },
+        {
+          "name": "Mansoura",
+          "address": "Awad Allah Tower, El Geish Street, Umm Kulthum Square, Mansoura",
+          "city": "المنصورة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mansoura%2C%20Awad%20Allah%20Tower%2C%20El%20Geish%20Street%2C%20Umm%20Kulthum%20Square%2C%20Mansoura%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16005",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Cityscape Mall – New Minya",
+          "address": "Next to Banque Misr, New Minya",
+          "city": "المنيا",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cityscape%20Mall%20%E2%80%93%20New%20Minya%2C%20Next%20to%20Banque%20Misr%2C%20New%20Minya%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16005",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Smouha",
+          "address": "364 El Naql & El Handasa Street, next to Smouha Club, Alexandria",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smouha%2C%20364%20El%20Naql%20%26%20El%20Handasa%20Street%2C%20next%20to%20Smouha%20Club%2C%20Alexandria%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16005",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Gleem",
+          "address": "Mostafa Fahmy Street, San Stefano, El Raml 1, Alexandria",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gleem%2C%20Mostafa%20Fahmy%20Street%2C%20San%20Stefano%2C%20El%20Raml%201%2C%20Alexandria%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16005",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Hub 50 Mall – Zahraa Maadi",
+          "address": "Zahraa Al Maadi, Cairo",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hub%2050%20Mall%20%E2%80%93%20Zahraa%20Maadi%2C%20Zahraa%20Al%20Maadi%2C%20Cairo%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16005",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Enawalks Mall",
+          "address": "Narges, Fifth Settlement, New Cairo",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Enawalks%20Mall%2C%20Narges%2C%20Fifth%20Settlement%2C%20New%20Cairo%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16005",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "The Gray Mall",
+          "address": "Nasr Road, New Cairo",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Gray%20Mall%2C%20Nasr%20Road%2C%20New%20Cairo%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16005",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Dokki",
+          "address": "7 Al Sadd Al Aali Street, Finney Square, Dokki, Giza",
+          "city": "الجيزة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dokki%2C%207%20Al%20Sadd%20Al%20Aali%20Street%2C%20Finney%20Square%2C%20Dokki%2C%20Giza%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16005",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Cityscape Mall – 6th of October",
+          "address": "Freedom Square, 6th of October City",
+          "city": "الجيزة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cityscape%20Mall%20%E2%80%93%206th%20of%20October%2C%20Freedom%20Square%2C%206th%20of%20October%20City%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16005",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "Swell Lake",
+          "address": "Waslet Dahshur Road, opposite Palm Parks, 6th of October City, Giza",
+          "city": "الجيزة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Swell%20Lake%2C%20Waslet%20Dahshur%20Road%2C%20opposite%20Palm%20Parks%2C%206th%20of%20October%20City%2C%20Giza%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16005",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
         }
       ],
       "branchListSource": "https://spinneys-egypt.com/ar/stores (official list, 32 branches, checked 2026-12-07); plus Google Maps for the rest",
@@ -8338,8 +9001,8 @@
           "address": "المنتزة",
           "phone": "03/5801082 - 03/5801083 - 03/5801085 - 01022477781",
           "mapsUrl": "https://maps.app.goo.gl/cHguyJfzokUYNTdZA",
-          "city": null,
-          "citySource": "not printed on the branch page",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
           "lat": 31.2806467,
           "lng": 30.0146946
         },
@@ -8368,8 +9031,8 @@
           "address": "جناكليس",
           "phone": "03/5848813 - 03/5848814 - 03/5848815 - 03/5848816 - 01022477782",
           "mapsUrl": "https://maps.app.goo.gl/HjMnJGE9U1x7NWBMA",
-          "city": null,
-          "citySource": "not printed on the branch page",
+          "city": "الإسكندرية",
+          "citySource": "wowdeals",
           "lat": 31.2435375,
           "lng": 29.9692695
         },
@@ -8488,8 +9151,8 @@
           "address": "المنصورة",
           "phone": "050/2361624 - 01000018769",
           "mapsUrl": "https://maps.app.goo.gl/r19kTB9FKZkqACtAA",
-          "city": null,
-          "citySource": "not printed on the branch page",
+          "city": "المنصورة",
+          "citySource": "wowdeals",
           "lat": 31.0472407,
           "lng": 31.3761977
         },
@@ -8715,7 +9378,32 @@
       "branches": null,
       "source": "https://www.wowdeals.me/eg/royal-house-supermarket",
       "note": "Egyptian supermarket chain (رويال هاوس - Royal House, since 2001). No official site found; the wowdeals catalogue page the user sent is used as the store page. Offers come from its dated catalogues (10 Days Offers, Monthly Offers). Branches and phones to be taken from Google Maps.",
-      "branchList": null,
+      "branchList": [
+        {
+          "name": "Roxy – Heliopolis",
+          "address": "6 El Athary Mohamed Ibn Nafea Street, Roxy, Heliopolis",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Roxy%20%E2%80%93%20Heliopolis%2C%206%20El%20Athary%20Mohamed%20Ibn%20Nafea%20Street%2C%20Roxy%2C%20Heliopolis%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16821",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        },
+        {
+          "name": "El Shorouk – Terrace Mall",
+          "address": "Ground floor, Terrace Mall, El Sadat Road, El Shorouk City",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Shorouk%20%E2%80%93%20Terrace%20Mall%2C%20Ground%20floor%2C%20Terrace%20Mall%2C%20El%20Sadat%20Road%2C%20El%20Shorouk%20City%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "16821",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
+        }
+      ],
       "branchListSource": null,
       "sourceKind": "aggregator:wowdeals.me",
       "sourceUrl": "https://wowdeals.me",
@@ -8978,13 +9666,14 @@
           "name": "مصر الجديدة",
           "address": "93شارع فريد سميكة - بجوار نادي الطيران - خلف الكلية الحربية - مصر الجديدة",
           "phone": "15795",
-          "mapsUrl": null,
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Heliopolis%2C%2093%20Farid%20Semeika%20Street%2C%20off%20Ammar%20Ibn%20Yasser%20Street%2C%20Heliopolis%2C%20Cairo%2C%20Egypt",
           "city": "القاهرة",
           "citySource": "official branch page",
           "lat": null,
           "lng": null,
           "coordSource": null,
-          "coordNote": "embed is a country map, not a place"
+          "coordNote": "embed is a country map, not a place",
+          "mapsUrlSource": "wowdeals_search"
         },
         {
           "name": "سوليمار شارمنج ان",
@@ -9038,25 +9727,27 @@
           "name": "الرحاب السوق الشرقي",
           "address": "محلات رقم 49 و 51 و 53 و55 السوق الشرقي مدينه الرحاب",
           "phone": "15795",
-          "mapsUrl": null,
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Al%20Rehab%20%E2%80%93%20Eastern%20Market%2C%20Shop%2049%2C%20Eastern%20Market%2C%20Al%20Rehab%20City%2C%20New%20Cairo%2C%20Egypt",
           "city": "القاهرة",
           "citySource": "official branch page",
           "lat": null,
           "lng": null,
           "coordSource": null,
-          "coordNote": "embed is a country map, not a place"
+          "coordNote": "embed is a country map, not a place",
+          "mapsUrlSource": "wowdeals_search"
         },
         {
           "name": "استاشن",
           "address": "مدخل قرية دلتا شارم - شارع السلام - شرم الشيخ",
           "phone": "01205705707",
-          "mapsUrl": null,
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Delta%20Sharm%20%E2%80%93%20Station%2C%20Entrance%20to%20Delta%20Sharm%20Resort%2C%20El%20Salam%20Road%2C%20Sharm%20El%20Sheikh%2C%20Egypt",
           "city": "شرم الشيخ",
           "citySource": "official branch page",
           "lat": null,
           "lng": null,
           "coordSource": null,
-          "coordNote": "coordinates 30.109,31.347 fall outside شرم الشيخ"
+          "coordNote": "coordinates 30.109,31.347 fall outside شرم الشيخ",
+          "mapsUrlSource": "wowdeals_search"
         },
         {
           "name": "بلو باي",
@@ -9189,6 +9880,18 @@
           "lng": null,
           "coordSource": null,
           "coordNote": "embed is a country map, not a place"
+        },
+        {
+          "name": "Mokattam – Street 9",
+          "address": "Street 9, opposite Al Andalus Garden, Mokattam, Cairo",
+          "city": "القاهرة",
+          "citySource": "wowdeals",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mokattam%20%E2%80%93%20Street%209%2C%20Street%209%2C%20opposite%20Al%20Andalus%20Garden%2C%20Mokattam%2C%20Cairo%2C%20Egypt",
+          "mapsUrlSource": "wowdeals_search",
+          "phone": "15795",
+          "phoneSource": "wowdeals",
+          "phoneKind": "store hotline (WowDeals store page)",
+          "branchSource": "wowdeals"
         }
       ]
     }
