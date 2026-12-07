@@ -67252,7 +67252,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   25.0,
+   29.17,
+   62.96,
+   63.19
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 3,
+  "imgRow": 2
  },
  {
   "id": "spinneys-e341ef98",
@@ -68276,7 +68285,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   30.56,
+   74.65,
+   66.67,
+   98.61
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 4,
+  "imgRow": 2
  },
  {
   "id": "spinneys-ccd22a61",
@@ -68349,9 +68367,17 @@
   "unitPrice": 711.0556,
   "unitBasis": "لتر",
   "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   23.89,
+   1.81,
+   60.56,
+   30.83
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 5,
+  "imgRow": 2
  },
  {
   "id": "spinneys-60e995b2",
@@ -73414,7 +73440,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   10.19,
+   18.4,
+   46.3,
+   31.6
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 5,
+  "imgRow": 1
  },
  {
   "id": "spinneys-5ffaa2bb",
@@ -73448,7 +73483,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   50.0,
+   18.4,
+   88.89,
+   31.6
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 6,
+  "imgRow": 1
  },
  {
   "id": "spinneys-3bd2f6ce",
@@ -73482,7 +73526,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   10.19,
+   33.33,
+   46.3,
+   48.61
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 7,
+  "imgRow": 1
  },
  {
   "id": "spinneys-14773c45",
@@ -73516,7 +73569,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   50.0,
+   33.33,
+   88.89,
+   48.61
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 8,
+  "imgRow": 1
  },
  {
   "id": "spinneys-5771a023",
@@ -73550,7 +73612,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   10.19,
+   53.82,
+   46.3,
+   67.01
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 9,
+  "imgRow": 1
  },
  {
   "id": "spinneys-b553cbee",
@@ -73579,7 +73650,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   50.0,
+   53.82,
+   88.89,
+   67.01
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 10,
+  "imgRow": 1
  },
  {
   "id": "spinneys-8caf7c44",
@@ -73613,7 +73693,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   7.41,
+   67.71,
+   46.3,
+   81.25
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 11,
+  "imgRow": 1
  },
  {
   "id": "spinneys-8dc69f3a",
@@ -73642,7 +73731,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   50.93,
+   66.81,
+   96.76,
+   82.78
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 0,
+  "imgRow": 2
  },
  {
   "id": "spinneys-786e23ce",
@@ -73671,7 +73769,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   4.17,
+   82.29,
+   46.3,
+   97.22
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 1,
+  "imgRow": 2
  },
  {
   "id": "spinneys-a60ac3ba",
@@ -73705,7 +73812,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   50.0,
+   82.29,
+   88.89,
+   97.22
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 2,
+  "imgRow": 2
  },
  {
   "id": "spinneys-dd027aea",
@@ -122106,12 +122222,16 @@
   "qtyText": "وجبة دجاجة كاملة شهد 1 كجم",
   "unitPrice": 317,
   "pricePerPiece": 317,
-  "imgSheet": "sheets/s197.webp",
-  "imgCol": 0,
-  "imgRow": 1,
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_confident_match",
-  "srcBoxScore": 0.7453
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 6,
+  "imgRow": 2,
+  "srcBoxStatus": "manual",
+  "srcBox": [
+   50.93,
+   66.81,
+   96.76,
+   82.78
+  ]
  },
  {
   "store": "سبينس",
