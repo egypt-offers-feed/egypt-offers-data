@@ -79122,7 +79122,7 @@
  {
   "id": "hyper-1f01a097eb",
   "store": "هايبر بنده",
-  "name": "مود شاور جيل أنواع 750 مل",
+  "name": "مود شاور جيل أنواع 750 جم",
   "price": 89.95,
   "oldPrice": 124.95,
   "startDate": "2026-12-06",
@@ -79149,7 +79149,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   11.5,
+   41.26,
+   28.58,
+   62.99
+  ]
  },
  {
   "id": "hyper-3d360e90fb",
@@ -79181,7 +79187,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   31.96,
+   41.26,
+   48.9,
+   62.99
+  ]
  },
  {
   "id": "hyper-d9a60e2892",
@@ -79213,7 +79225,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   51.86,
+   41.26,
+   68.94,
+   62.99
+  ]
  },
  {
   "id": "hyper-e8b1c0e28b",
@@ -79245,7 +79263,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   71.76,
+   41.26,
+   88.77,
+   62.99
+  ]
  },
  {
   "id": "hyper-d21163b62f",
@@ -79277,7 +79301,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   16.46,
+   68.12,
+   32.16,
+   87.4
+  ]
  },
  {
   "id": "hyper-aa51725653",
@@ -79309,7 +79339,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   34.16,
+   68.12,
+   49.86,
+   87.4
+  ]
  },
  {
   "id": "hyper-f1f9eea7f5",
@@ -79341,7 +79377,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   51.72,
+   68.12,
+   67.49,
+   87.4
+  ]
  },
  {
   "id": "hyper-136be7afaf",
@@ -79362,7 +79404,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   69.97,
+   68.12,
+   85.67,
+   87.4
+  ]
  },
  {
   "id": "hyper-89c3159e58",
