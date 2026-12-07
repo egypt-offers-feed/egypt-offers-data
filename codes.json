@@ -9,7 +9,7 @@
    "source": "bank",
    "bank": "CIB",
    "code": "MA15",
-   "title": "خصم 15% بحد أقصى 150 جنيه على كارفور أونلاين (بطاقة CIB البلاتينية)",
+   "title": "خصم يصل إلى 20% بحد أقصى 150 جنيه على كارفور أونلاين (بطاقة CIB البلاتينية)",
    "minAmount": 1000,
    "cap": 150,
    "appliesTo": [
@@ -31,7 +31,7 @@
    "source": "bank",
    "bank": "CIB",
    "code": "MA20",
-   "title": "خصم 20% بحد أقصى 200 جنيه على كارفور أونلاين (بطاقة CIB World أو World Elite)",
+   "title": "خصم يصل إلى 20% بحد أقصى 200 جنيه على كارفور أونلاين (بطاقة CIB World أو World Elite)",
    "minAmount": 1000,
    "cap": 200,
    "appliesTo": [
