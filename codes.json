@@ -65,6 +65,30 @@
    "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
    "verified": true,
    "howTo": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات."
+  },
+  {
+   "type": "installment",
+   "store": "هايبر وان",
+   "stores": [
+    "هايبر وان"
+   ],
+   "source": "bank",
+   "bank": "CIB",
+   "title": "تقسيط 12 شهر بدون فوائد على مشتريات هايبر وان ببطاقات CIB الائتمانية",
+   "months": 12,
+   "interestFree": true,
+   "minAmount": 500,
+   "appliesTo": [
+    "داخل المتجر فقط عبر CIB POS وبالبطاقة الفعلية",
+    "بطاقات CIB الائتمانية فقط",
+    "لا يُجمع مع أي عرض آخر",
+    "القاهرة، الجيزة، الإسكندرية"
+   ],
+   "howToUse": "ادفع ببطاقة CIB الائتمانية في هايبر وان واطلب تقسيط المشتريات على 12 شهر بدون فوائد.",
+   "validTo": "2026-12-31",
+   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
+   "verified": true,
+   "howTo": "ادفع ببطاقة CIB الائتمانية في هايبر وان واطلب تقسيط المشتريات على 12 شهر بدون فوائد."
   }
  ]
 }
