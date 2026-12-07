@@ -19,3 +19,10 @@ Every product image is a crop of the WHOLE tile as printed on the flyer:
 
 Not a product-only cutout on a whitened background. Applies to every store and every flyer.
 Reference crops approved by Moataz: flyers/fl236.jpg tiles (مترو ماركت), December 2026.
+
+## Offers sourced from a store's own social post
+Some offers come from a store's official Instagram post rather than a flyer page. Those records
+carry the post URL in srcWeb and no flyer page, so srcPage and the image fields are empty.
+Two things to keep in mind when reading them (Kazyon, 7-8 December 2026, is the first case):
+- The posters print no currency symbol. EGP is inferred from the store's Egypt pricing, not printed.
+- Produce items carry a 1 ك marker on the poster, so their price is per kilo; the name says 1 ك.
