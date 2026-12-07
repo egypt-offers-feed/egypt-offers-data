@@ -8745,8 +8745,8 @@
    "sourceNote": "official site has an offers section per region but the pages are empty (logo and one 2026 image only); dated flyers come from wowdeals",
    "officialSite": "https://bassemmarket.com",
    "officialOffersPage": "https://bassemmarket.com/ar/Offer_cat/%d8%b9%d8%b1%d9%88%d8%b6-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-2/",
-   "branchListSource": "https://bassemmarket.com/ar/Branch/ pages 1-4 (official list, 36 branches, checked 2026-12-07)",
-   "branchListNote": "the official branch pages print no Google Maps link, so lat/lng are absent rather than guessed; city is the governorate group the branch is listed under",
+   "branchListSource": "https://bassemmarket.com/ar/Branch/ pages 1-4 and each branch own page (checked 2026-12-07)",
+   "branchListNote": "coordinates read from the Google Maps embed on each branch own page on bassemmarket.com; a branch stays null when the embed is a country map, its place name is not Bassem Market, or its coordinates fall outside the branch city",
    "note": "Egyptian grocery chain (باسم ماركت - Bassem Market, since 1986); branches in Cairo, North Coast, Ain Sokhna, Ras Sedr and Sharm El Sheikh. Added 2026-12-07 on the user link.",
    "catalogues": [
     {
@@ -8761,9 +8761,13 @@
      "name": "دلتا شارم",
      "address": "قرية دلتا شارم - شارع السلام - شرم الشيخ",
      "phone": "01287113000 - 2025 داخلي",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d8%af%d9%84%d8%aa%d8%a7-%d8%b4%d8%a7%d8%b1%d9%85/",
      "city": "شرم الشيخ",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 27.886739682717998,
+     "lng": 34.30389308493397,
+     "mapsPlace": "Bassem Market Delta Sharm",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "جراند اوشن",
@@ -8771,135 +8775,204 @@
      "phone": "15795",
      "mapsUrl": null,
      "city": "العين السخنة",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "coordinates 29.361,32.571 fall outside العين السخنة"
     },
     {
      "name": "موسي كوست",
      "address": "موسي كوست - راس سدر",
      "phone": "01210164040",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d9%85%d9%88%d8%b3%d9%8a-%d9%83%d9%88%d8%b3%d8%aa/",
      "city": "رأس سدر",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 29.837406981958065,
+     "lng": 32.62536381511024,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "الدبلوماسيين 2",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 57",
      "phone": "01273117022 - 2525",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d8%a7%d9%84%d8%af%d8%a8%d9%84%d9%88%d9%85%d8%a7%d8%b3%d9%8a%d9%8a%d9%86-2/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 31.01048848154131,
+     "lng": 29.61084001513816,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "قناة السويس",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 64",
      "phone": "0464120663",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d9%82%d9%86%d8%a7%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%8a%d8%b3/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.87310178158845,
+     "lng": 29.342210715134833,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "مارابيلا",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 67",
      "phone": "0464121158",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d9%85%d8%a7%d8%b1%d8%a7%d8%a8%d9%8a%d9%84%d8%a7/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.871916781588975,
+     "lng": 29.33561121513487,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "الرواد",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 68",
      "phone": "0464120173",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d8%a7%d9%84%d8%b1%d9%88%d8%a7%d8%af/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.868976581589827,
+     "lng": 29.325279315134672,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "الكروان",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 70",
      "phone": "01224589770",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d8%a7%d9%84%d9%83%d8%b1%d9%88%d8%a7%d9%86/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.86625288159076,
+     "lng": 29.314725415134586,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "كازابيانكا",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 72",
      "phone": "01210162020",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d8%ac%d8%b1%d9%8a%d9%86-duplicate-1/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.858974781593314,
+     "lng": 29.299340015134494,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "جرين",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 74",
      "phone": "15795",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d8%ac%d8%b1%d9%8a%d9%86/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.843817981598693,
+     "lng": 29.25161381513423,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "مينا 3",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 75",
      "phone": "01205705703",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d9%85%d9%8a%d9%86%d8%a7-3/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.838657681600328,
+     "lng": 29.24235551513404,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "الزهور",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 80",
      "phone": "01227553227",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d8%a7%d9%84%d8%b2%d9%87%d9%88%d8%b1/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.82165818160624,
+     "lng": 29.15984571513357,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "لونج بيتش",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 84",
      "phone": "01210163030",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d9%84%d9%88%d9%86%d8%ac-%d8%a8%d9%8a%d8%aa%d8%b4/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.816784281607802,
+     "lng": 29.134538915133536,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "جرين بيتش",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 88",
      "phone": "0464106688",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d9%85%d8%a7%d8%b1%d9%8a%d9%86%d8%a7-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-1-duplicate-1/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "mapsPlace": "Supermarket spokesman",
+     "coordSource": null,
+     "coordNote": "embed place is 'Supermarket spokesman', not Bassem Market"
     },
     {
      "name": "مارينا بوابة 1",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 91",
      "phone": "15795",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d9%85%d8%a7%d8%b1%d9%8a%d9%86%d8%a7-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-1/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.817358181607684,
+     "lng": 29.047023915133444,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "مارينا بوابة 2",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 94",
      "phone": "15795",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d9%85%d8%a7%d8%b1%d9%8a%d9%86%d8%a7-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-5-duplicate-1/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.82263618160594,
+     "lng": 29.026001115133727,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "مارينا بوابة 4",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 97",
      "phone": "15795",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d9%85%d8%a7%d8%b1%d9%8a%d9%86%d8%a7-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-4/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.827505381604315,
+     "lng": 28.980278815133854,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "مارينا بوابة 5",
      "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 101",
      "phone": "01227604778",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d9%85%d8%a7%d8%b1%d9%8a%d9%86%d8%a7-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-5/",
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 30.838655981600198,
+     "lng": 28.967307715133966,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "مصر الجديدة",
@@ -8907,15 +8980,23 @@
      "phone": "15795",
      "mapsUrl": null,
      "city": "القاهرة",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "embed is a country map, not a place"
     },
     {
      "name": "سوليمار شارمنج ان",
      "address": "شارع الفنار - خلف فندق شارمنج ان - هضبة ام السيد - شرم الشيخ",
      "phone": "01275410717",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d8%b3%d9%88%d9%84%d9%8a%d9%85%d8%a7%d8%b1-%d8%b4%d8%a7%d8%b1%d9%85%d9%86%d8%ac-%d8%a7%d9%86/",
      "city": "شرم الشيخ",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 27.8703057,
+     "lng": 34.316575,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "امباير ريزورت",
@@ -8923,7 +9004,11 @@
      "phone": "15795",
      "mapsUrl": null,
      "city": "العين السخنة",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "embed is a country map, not a place"
     },
     {
      "name": "لاسرينا",
@@ -8931,7 +9016,11 @@
      "phone": "01200350683",
      "mapsUrl": null,
      "city": "رأس سدر",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "embed is a country map, not a place"
     },
     {
      "name": "الرحاب السوق القديم",
@@ -8939,7 +9028,11 @@
      "phone": "15795",
      "mapsUrl": null,
      "city": "القاهرة",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "embed is a country map, not a place"
     },
     {
      "name": "الرحاب السوق الشرقي",
@@ -8947,7 +9040,11 @@
      "phone": "15795",
      "mapsUrl": null,
      "city": "القاهرة",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "embed is a country map, not a place"
     },
     {
      "name": "استاشن",
@@ -8955,7 +9052,11 @@
      "phone": "01205705707",
      "mapsUrl": null,
      "city": "شرم الشيخ",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "coordinates 30.109,31.347 fall outside شرم الشيخ"
     },
     {
      "name": "بلو باي",
@@ -8963,7 +9064,11 @@
      "phone": "15795",
      "mapsUrl": null,
      "city": "العين السخنة",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "embed is a country map, not a place"
     },
     {
      "name": "نزهة بيتش",
@@ -8971,7 +9076,11 @@
      "phone": "01286330087",
      "mapsUrl": null,
      "city": "رأس سدر",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "embed is a country map, not a place"
     },
     {
      "name": "رويال بيتش",
@@ -8979,7 +9088,11 @@
      "phone": "01220983730",
      "mapsUrl": null,
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "coordinates 31.086,27.975 fall outside الساحل الشمالي"
     },
     {
      "name": "روزا مول",
@@ -8987,7 +9100,11 @@
      "phone": "01275872962",
      "mapsUrl": null,
      "city": "شرم الشيخ",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "embed is a country map, not a place"
     },
     {
      "name": "أميجو 3",
@@ -8995,15 +9112,23 @@
      "phone": "15795",
      "mapsUrl": null,
      "city": "العين السخنة",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "coordinates 30.109,31.347 fall outside العين السخنة"
     },
     {
      "name": "القرية الهولندية",
      "address": "قرية القرية الهولندية - راس سدر",
      "phone": "01286433006",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d8%a7%d9%84%d9%82%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d9%87%d9%88%d9%84%d9%86%d8%af%d9%8a%d8%a9/",
      "city": "رأس سدر",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 29.737619381994953,
+     "lng": 32.69509591510798,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "ماونتن فيو",
@@ -9011,15 +9136,23 @@
      "phone": "01050552828",
      "mapsUrl": null,
      "city": "الساحل الشمالي",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "coordinates 29.184,32.632 fall outside الساحل الشمالي"
     },
     {
      "name": "تيماركروز",
      "address": "قرية تيماركروز - راس سدر",
      "phone": "01275868010",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d8%aa%d9%8a%d9%85%d8%a7%d8%b1%d9%83%d8%b1%d9%88%d8%b2/",
      "city": "رأس سدر",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 29.716944182002674,
+     "lng": 32.70069171510752,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "مارينا سدر ريزورت",
@@ -9027,15 +9160,23 @@
      "phone": "01200359104",
      "mapsUrl": null,
      "city": "رأس سدر",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "embed place is 'MARINA SUDR RESORT', not Bassem Market"
     },
     {
      "name": "لاسيندا راس سدر",
      "address": "الكيلو231 - راس سدر",
      "phone": "01212027881",
-     "mapsUrl": null,
+     "mapsUrl": "https://bassemmarket.com/ar/Branch/%d9%84%d8%a7%d8%b3%d9%8a%d9%86%d8%af%d8%a7-%d8%b1%d8%a7%d8%b3-%d8%b3%d8%af%d8%b1/",
      "city": "رأس سدر",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": 29.377959482129548,
+     "lng": 32.82728161509952,
+     "mapsPlace": "Bassem Market",
+     "coordSource": "store branch page Google Maps embed"
     },
     {
      "name": "براديس",
@@ -9043,7 +9184,11 @@
      "phone": "Prev",
      "mapsUrl": null,
      "city": "رأس سدر",
-     "citySource": "official branch page"
+     "citySource": "official branch page",
+     "lat": null,
+     "lng": null,
+     "coordSource": null,
+     "coordNote": "embed is a country map, not a place"
     }
    ]
   }
