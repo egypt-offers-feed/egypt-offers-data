@@ -48045,10 +48045,18 @@
   "pricePerPiece": 749.99,
   "unitPrice": 749.99,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 8,
+  "imgRow": 1,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   5.8,
+   4.6,
+   31.2,
+   34.3
+  ]
  },
  {
   "id": "metro-845f3ea2",
@@ -48107,10 +48115,18 @@
   "flyerFile": "flyers/fl229.jpg",
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 9,
+  "imgRow": 1,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   5.8,
+   34.8,
+   31.2,
+   64.8
+  ]
  },
  {
   "id": "metro-4e78d607",
@@ -48158,10 +48174,18 @@
   "flyerFile": "flyers/fl229.jpg",
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 10,
+  "imgRow": 1,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   4.5,
+   66.3,
+   57.4,
+   95.8
+  ]
  },
  {
   "id": "metro-d39b709f",
@@ -48181,10 +48205,18 @@
   "flyerFile": "flyers/fl229.jpg",
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 11,
+  "imgRow": 1,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   65.6,
+   15.6,
+   95.8,
+   52.4
+  ]
  },
  {
   "id": "metro-5718fb81",
@@ -48215,10 +48247,18 @@
   "pricePerPiece": 644.99,
   "unitPrice": 644.99,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 0,
+  "imgRow": 2,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   65.6,
+   52.6,
+   95.8,
+   95.2
+  ]
  },
  {
   "id": "metro-947ba764",
