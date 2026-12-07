@@ -178041,7 +178041,10 @@
   "qtyBasis": "name",
   "pricePerPiece": 7.95,
   "unitPrice": 7.95,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "imgSheet": "sheets/s130.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "zahran-118b9b1b",
