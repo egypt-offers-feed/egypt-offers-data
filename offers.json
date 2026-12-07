@@ -75809,10 +75809,18 @@
   "alsoAt": [],
   "srcPage": "fl468",
   "flyerFile": "flyers/fl468.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   3.1,
+   1.71,
+   49.24,
+   24.17
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 5,
+  "imgRow": 3
  },
  {
   "id": "hyper-f479928625",
@@ -75830,10 +75838,18 @@
   "alsoAt": [],
   "srcPage": "fl468",
   "flyerFile": "flyers/fl468.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   51.1,
+   1.71,
+   97.25,
+   24.17
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 6,
+  "imgRow": 3
  },
  {
   "id": "hyper-326c5d4d9d",
@@ -75862,15 +75878,23 @@
   "pricePerPiece": 217.95,
   "unitPrice": 72.65,
   "unitBasis": "لتر",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   3.1,
+   24.41,
+   35.33,
+   46.14
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 7,
+  "imgRow": 3
  },
  {
   "id": "hyper-73e1f4997b",
   "store": "هايبر بنده",
-  "name": "برسيل جيل للغسالات الأوتوماتيك 2.9 كجم + جل بلاك 880 جم",
+  "name": "برسيل جيل للغسالات الاوتوماتيك 3.9 كجم + جل بلاك 880 جم",
   "price": 369.95,
   "oldPrice": 417.95,
   "startDate": "2026-12-06",
@@ -75879,14 +75903,24 @@
   "endType": "date",
   "category": "منظفات المنزل",
   "image": "",
-  "size": "2.9 كجم + 880 جم",
+  "size": "3.9 كجم + 880 جم",
   "alsoAt": [],
   "srcPage": "fl468",
   "flyerFile": "flyers/fl468.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   32.23,
+   24.41,
+   65.29,
+   46.29
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 8,
+  "imgRow": 3,
+  "qtyText": "3.9 كجم + 880 جم",
+  "sizeNote": "المطبوع: برسيل جيل للغسالات الاوتوماتيك ٣,٩ كجم + جل بلاك ٨٨٠ جم (كان 2.9 كجم)"
  },
  {
   "id": "hyper-061a67b495",
@@ -75915,10 +75949,18 @@
   "pricePerPiece": 444.95,
   "unitPrice": 55.6187,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   65.77,
+   24.41,
+   97.25,
+   46.29
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 9,
+  "imgRow": 3
  },
  {
   "id": "hyper-45fb135964",
@@ -75947,15 +75989,23 @@
   "pricePerPiece": 299.95,
   "unitPrice": 99.9833,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   6.2,
+   50.29,
+   53.03,
+   66.89
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 10,
+  "imgRow": 3
  },
  {
   "id": "hyper-b45255d9d5",
   "store": "هايبر بنده",
-  "name": "اوكسي معلم اقمشة 3 لتر",
+  "name": "اوكسي منعم اقمشة 3 لتر",
   "price": 179.95,
   "oldPrice": 193.95,
   "startDate": "2026-12-06",
@@ -75979,15 +76029,24 @@
   "pricePerPiece": 179.95,
   "unitPrice": 59.9833,
   "unitBasis": "لتر",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   60.61,
+   48.83,
+   94.9,
+   65.82
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 11,
+  "imgRow": 3,
+  "nameNote": "المطبوع: اوكسى منعم اقمشة ٣ لتر (كان: معلم)"
  },
  {
   "id": "hyper-afa8d6e0c6",
   "store": "هايبر بنده",
-  "name": "بريل سائل تنظيف اطباق 2 كجم + جنرال 4 زجاجات 1.75 لتر",
+  "name": "بريل سائل تنظيف اطباق 2.5 كجم + جنرال 4 زجاجات 730 جم",
   "price": 134.95,
   "oldPrice": 159.95,
   "startDate": "2026-12-06",
@@ -75996,14 +76055,24 @@
   "endType": "date",
   "category": "منظفات المنزل",
   "image": "",
-  "size": "2 كجم + 4×1.75 لتر",
+  "size": "2.5 كجم + 4×730 جم",
   "alsoAt": [],
   "srcPage": "fl468",
   "flyerFile": "flyers/fl468.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   6.89,
+   68.36,
+   53.03,
+   83.4
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 0,
+  "imgRow": 4,
+  "qtyText": "2.5 كجم + 4×730 جم",
+  "sizeNote": "المطبوع: بريل سائل تنظيف اطباق ٢,٥ ك + جنرال ٤ زجاجات ٧٣٠ جم (كان 2 كجم + 4×1.75 لتر)"
  },
  {
   "id": "hyper-a3c53dffa4",
@@ -76032,10 +76101,18 @@
   "pricePerPiece": 124.95,
   "unitPrice": 31.2375,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   59.78,
+   66.89,
+   98.48,
+   82.91
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 1,
+  "imgRow": 4
  },
  {
   "id": "hyper-c488fac8c5",
@@ -76049,19 +76126,29 @@
   "endType": "date",
   "category": "منظفات المنزل",
   "image": "",
-  "size": "",
+  "size": "3×عمل",
   "alsoAt": [],
   "srcPage": "fl468",
   "flyerFile": "flyers/fl468.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   15.84,
+   83.98,
+   55.44,
+   96.29
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 2,
+  "imgRow": 4,
+  "qtyText": "3×عمل",
+  "sizeNote": "المطبوع: بليدج ملمع موبيليا ٣×عمل"
  },
  {
   "id": "hyper-88f111da8a",
   "store": "هايبر بنده",
-  "name": "جل يد معطر 460 مل",
+  "name": "جليد معطر 460 مل",
   "price": 54.95,
   "oldPrice": 60.95,
   "startDate": "2026-12-06",
@@ -76085,10 +76172,19 @@
   "pricePerPiece": 54.95,
   "unitPrice": 119.4565,
   "unitBasis": "لتر",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   58.54,
+   83.98,
+   98.48,
+   97.27
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 3,
+  "imgRow": 4,
+  "nameNote": "المطبوع: جليد معطر ٤٦٠ مل (كان: جل يد معطر)"
  },
  {
   "id": "hyper-13cc0c5345",
