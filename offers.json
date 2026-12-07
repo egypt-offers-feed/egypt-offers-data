@@ -105686,7 +105686,7 @@
   "name": "لبنيتا حليب كامل الدسم",
   "price": 22.95,
   "oldPrice": 26.0,
-  "size": "650 جم",
+  "size": "450 مل",
   "category": "ألبان وأجبان",
   "srcPage": "fl606",
   "flyerFile": "flyers/fl606.jpg",
@@ -105694,10 +105694,21 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   45,
+   350,
+   480,
+   760
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 2,
+  "imgRow": 2,
+  "sizeNote": "printed pack 450 ml / caption 450 جم (was 650 جم)"
  },
  {
   "image": "",
@@ -105715,10 +105726,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   40,
+   810,
+   485,
+   1320
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 3,
+  "imgRow": 2
  },
  {
   "image": "",
@@ -105736,10 +105757,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   45,
+   1350,
+   485,
+   1840
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 4,
+  "imgRow": 2
  },
  {
   "image": "",
@@ -106838,7 +106869,7 @@
   "name": "اللحيمي لحم مفروم",
   "price": 116.95,
   "oldPrice": 127.0,
-  "size": "300 جم",
+  "size": "500 جم",
   "category": "لحوم ودواجن وأسماك",
   "srcPage": "fl609",
   "flyerFile": "flyers/fl609.jpg",
@@ -106859,7 +106890,8 @@
    480,
    790
   ],
-  "srcBoxScore": 1.0
+  "srcBoxScore": 1.0,
+  "sizeNote": "printed caption 500 جم (was 300 جم)"
  },
  {
   "image": "",
