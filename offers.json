@@ -109632,10 +109632,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 6,
+  "imgRow": 9,
+  "srcBox": [
+   22,
+   290,
+   510,
+   515
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -109653,10 +109663,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 7,
+  "imgRow": 9,
+  "srcBox": [
+   22,
+   515,
+   510,
+   805
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -109665,7 +109685,7 @@
   "store": "العثيم",
   "name": "نوتيلا كريمة شيكولاتة",
   "price": 381.45,
-  "oldPrice": 424.0,
+  "oldPrice": 340.0,
   "size": "1 كجم",
   "category": "سكر وحلويات",
   "srcPage": "fl618",
@@ -109674,10 +109694,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 8,
+  "imgRow": 9,
+  "srcBox": [
+   22,
+   805,
+   510,
+   1135
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -109695,10 +109725,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 9,
+  "imgRow": 9,
+  "srcBox": [
+   22,
+   1085,
+   510,
+   1305
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -109716,10 +109756,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 10,
+  "imgRow": 9,
+  "srcBox": [
+   22,
+   1295,
+   510,
+   1630
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -109737,10 +109787,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 11,
+  "imgRow": 9,
+  "srcBox": [
+   22,
+   1460,
+   510,
+   1812
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
