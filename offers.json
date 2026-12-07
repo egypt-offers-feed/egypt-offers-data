@@ -207869,7 +207869,10 @@
   "pricePer100g": 9.4,
   "pricePerPiece": 93.95,
   "unitPrice": 93.95,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s123.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "spinneys-8fb033d0",
@@ -207899,7 +207902,10 @@
   "pricePer100g": 13.99,
   "pricePerPiece": 139.95,
   "unitPrice": 139.95,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s123.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "spinneys-0003d2ca",
@@ -207929,7 +207935,10 @@
   "pricePer100g": 48.99,
   "pricePerPiece": 489.95,
   "unitPrice": 489.95,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s123.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "spinneys-0726cec0",
@@ -207959,7 +207968,10 @@
   "pricePer100g": 57.0,
   "pricePerPiece": 569.95,
   "unitPrice": 569.95,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s123.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "spinneys-1c27477c",
