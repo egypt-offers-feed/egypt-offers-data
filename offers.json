@@ -50118,7 +50118,7 @@
  {
   "id": "metro-354de69c",
   "store": "مترو ماركت",
-  "name": "خبز مترو بني بان 5 قطع معبأ",
+  "name": "خبز مترو بيتي بان 4 قطع معبأ",
   "price": 24.99,
   "oldPrice": 36.75,
   "startDate": "2026-12-01",
@@ -50155,7 +50155,7 @@
  {
   "id": "metro-8a5a2093",
   "store": "مترو ماركت",
-  "name": "خبز مترو بانز برجر أبيض 6 قطع معبأ",
+  "name": "خبز مترو بانز برجر ابيض 6 قطع معبأ",
   "price": 39.99,
   "oldPrice": 58.95,
   "startDate": "2026-12-01",
@@ -50192,7 +50192,7 @@
  {
   "id": "metro-df1151d8",
   "store": "مترو ماركت",
-  "name": "خبز مترو ميني بيتي بان 10 قطع معبأ",
+  "name": "خبز مترو ميني بيتي بان 10 قطعه معبأ",
   "price": 29.99,
   "oldPrice": 39.95,
   "startDate": "2026-12-01",
@@ -50435,10 +50435,10 @@
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
   "srcBox": [
-   35.9,
-   47.4,
-   59.6,
-   54.1
+   31.8,
+   42.3,
+   57.1,
+   60.2
   ],
   "qtyText": "1",
   "packCount": 1,
@@ -50446,9 +50446,12 @@
   "pricePerPiece": 32.95,
   "unitPrice": 32.95,
   "unitBasis": "قطعة",
-  "imgSheet": "sheets/s241.webp",
+  "imgSheet": "sheets/s242.webp",
   "imgCol": 9,
-  "imgRow": 7
+  "imgRow": 6,
+  "srcBoxStatus": "matched",
+  "srcBoxScore": 1.0,
+  "srcBoxReason": null
  },
  {
   "id": "metro-156df111",
@@ -53104,10 +53107,10 @@
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
   "srcBox": [
-   39.6,
-   29.1,
-   53.8,
-   40.4
+   31.8,
+   23.8,
+   57.1,
+   41.8
   ],
   "qtyText": "500جم",
   "packSize": 500.0,
@@ -53120,9 +53123,12 @@
   "pricePerPiece": 69.99,
   "unitPrice": 139.98,
   "unitBasis": "كجم",
-  "imgSheet": "sheets/s241.webp",
-  "imgCol": 1,
-  "imgRow": 8
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 11,
+  "imgRow": 6,
+  "srcBoxStatus": "matched",
+  "srcBoxScore": 1.0,
+  "srcBoxReason": null
  },
  {
   "id": "metro-f18ab5da",
@@ -53222,10 +53228,10 @@
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
   "srcBox": [
-   19.2,
-   68.1,
-   25.9,
-   74.3
+   31.8,
+   42.3,
+   57.1,
+   60.2
   ],
   "qtyText": "500مل",
   "packSize": 500.0,
@@ -53238,9 +53244,12 @@
   "pricePerPiece": 399.99,
   "unitPrice": 799.98,
   "unitBasis": "لتر",
-  "imgSheet": "sheets/s241.webp",
-  "imgCol": 2,
-  "imgRow": 8
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 10,
+  "imgRow": 6,
+  "srcBoxStatus": "matched",
+  "srcBoxScore": 1.0,
+  "srcBoxReason": null
  },
  {
   "id": "metro-41f7f65c",
@@ -55762,10 +55771,10 @@
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
   "srcBox": [
-   17.8,
-   10.5,
-   26.8,
-   17.5
+   3.7,
+   4.8,
+   24.5,
+   22.9
   ],
   "qtyText": "17جم",
   "packSize": 17.0,
@@ -55778,9 +55787,12 @@
   "pricePerPiece": 144.99,
   "unitPrice": 8528.8235,
   "unitBasis": "كجم",
-  "imgSheet": "sheets/s241.webp",
-  "imgCol": 9,
-  "imgRow": 8
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 0,
+  "imgRow": 7,
+  "srcBoxStatus": "matched",
+  "srcBoxScore": 1.0,
+  "srcBoxReason": null
  },
  {
   "id": "metro-2105b3dd",
@@ -55885,10 +55897,10 @@
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
   "srcBox": [
-   48.6,
    30.1,
-   61.4,
-   34.8
+   23.2,
+   50.3,
+   41.4
   ],
   "qtyText": "20جم",
   "packSize": 20.0,
@@ -55901,9 +55913,12 @@
   "pricePerPiece": 164.99,
   "unitPrice": 8249.5,
   "unitBasis": "كجم",
-  "imgSheet": "sheets/s241.webp",
-  "imgCol": 10,
-  "imgRow": 8
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 1,
+  "imgRow": 7,
+  "srcBoxStatus": "matched",
+  "srcBoxScore": 1.0,
+  "srcBoxReason": null
  },
  {
   "id": "metro-17b2a27a",
@@ -55966,10 +55981,10 @@
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
   "srcBox": [
-   39.9,
-   48.3,
-   54.4,
-   55.6
+   30.1,
+   41.7,
+   50.3,
+   59.8
   ],
   "qtyText": "40جم",
   "packSize": 40.0,
@@ -55982,9 +55997,12 @@
   "pricePerPiece": 149.99,
   "unitPrice": 3749.75,
   "unitBasis": "كجم",
-  "imgSheet": "sheets/s241.webp",
-  "imgCol": 11,
-  "imgRow": 8
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 2,
+  "imgRow": 7,
+  "srcBoxStatus": "matched",
+  "srcBoxScore": 1.0,
+  "srcBoxReason": null
  },
  {
   "id": "metro-6f1d7ad4",
@@ -60424,10 +60442,10 @@
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
   "srcBox": [
-   47.3,
-   28.8,
-   55.2,
-   38.7
+   31.8,
+   23.8,
+   57.1,
+   41.8
   ],
   "qtyText": "150مل",
   "packSize": 150.0,
@@ -60440,9 +60458,12 @@
   "pricePerPiece": 199.95,
   "unitPrice": 1333.0,
   "unitBasis": "لتر",
-  "imgSheet": "sheets/s241.webp",
-  "imgCol": 8,
-  "imgRow": 9
+  "imgSheet": "sheets/s242.webp",
+  "imgCol": 3,
+  "imgRow": 7,
+  "srcBoxStatus": "matched",
+  "srcBoxScore": 1.0,
+  "srcBoxReason": null
  },
  {
   "id": "metro-ec63d739",
