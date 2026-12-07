@@ -5932,7 +5932,7 @@
   "image": "",
   "size": "",
   "alsoAt": [],
-  "unitPrice": 28.75,
+  "unitPrice": 9.58,
   "unitBasis": "كجم",
   "sizeX": "1.2 كجم",
   "srcPage": "fl55",
@@ -5956,9 +5956,9 @@
   "pricePer100g": 0.96,
   "pricePerPiece": 3.83,
   "unitType": "وزن",
-  "sizeValue": 400.0,
+  "sizeValue": 1200.0,
   "sizeUnit": "g",
-  "productKey": "خير طعام ملح ناعم|0.4kg"
+  "productKey": "خير طعام ملح ناعم|1.2kg"
  },
  {
   "id": "hyper-d7c56136cc",
@@ -6243,7 +6243,7 @@
   "image": "",
   "size": "",
   "alsoAt": [],
-  "unitPrice": 446.43,
+  "unitPrice": 89.29,
   "unitBasis": "كجم",
   "sizeX": "350 جم",
   "srcPage": "fl56",
@@ -6267,9 +6267,9 @@
   "pricePer100g": 8.93,
   "pricePerPiece": 6.25,
   "unitType": "وزن",
-  "sizeValue": 70.0,
+  "sizeValue": 350.0,
   "sizeUnit": "g",
-  "productKey": "اندومي نودلز|0.07kg"
+  "productKey": "اندومي نودلز|0.35kg"
  },
  {
   "id": "hyper-f248a2edbe",
@@ -6539,7 +6539,7 @@
   "image": "",
   "size": "",
   "alsoAt": [],
-  "unitPrice": 69.95,
+  "unitPrice": 34.98,
   "unitBasis": "كجم",
   "sizeX": "2 كجم",
   "srcPage": "fl56",
@@ -6565,9 +6565,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.8039,
   "unitType": "وزن",
-  "sizeValue": 1000.0,
+  "sizeValue": 2000.0,
   "sizeUnit": "g",
-  "productKey": "ارز ريحانه فاخر مصري|1kg"
+  "productKey": "ارز ريحانه فاخر مصري|2kg"
  },
  {
   "id": "hyper-fc12b6d137",
@@ -7218,7 +7218,7 @@
   "image": "",
   "size": "",
   "alsoAt": [],
-  "unitPrice": 28.95,
+  "unitPrice": 14.47,
   "unitBasis": "لتر",
   "sizeX": "2 لتر",
   "srcPage": "fl57",
@@ -7246,9 +7246,9 @@
   "imgCol": 1,
   "imgRow": 0,
   "unitType": "حجم",
-  "sizeValue": 1000.0,
+  "sizeValue": 2000.0,
   "sizeUnit": "ml",
-  "productKey": "ابيض خل هنيه|1l"
+  "productKey": "ابيض خل هنيه|2l"
  },
  {
   "id": "hyper-9b202c424b",
@@ -8408,12 +8408,12 @@
   "totalUnit": "g",
   "pricePer100g": 99.97,
   "pricePerPiece": 29.99,
-  "unitPrice": 4998.33,
+  "unitPrice": 999.67,
   "unitBasis": "كجم",
   "unitType": "وزن",
-  "sizeValue": 30.0,
+  "sizeValue": 150.0,
   "sizeUnit": "g",
-  "productKey": "جلاكسي شيكولاته فري|0.03kg"
+  "productKey": "جلاكسي شيكولاته فري|0.15kg"
  },
  {
   "id": "hyper-60dcc85ddd",
@@ -9692,12 +9692,12 @@
   "totalUnit": "g",
   "pricePer100g": 17.49,
   "pricePerPiece": 13.99,
-  "unitPrice": 1749.37,
+  "unitPrice": 174.94,
   "unitBasis": "كجم",
   "unitType": "وزن",
-  "sizeValue": 80.0,
+  "sizeValue": 800.0,
   "sizeUnit": "g",
-  "productKey": "اوريو بسكويت|0.08kg"
+  "productKey": "اوريو بسكويت|0.8kg"
  },
  {
   "id": "hyper-856fc736c7",
@@ -10203,7 +10203,7 @@
   "image": "",
   "size": "",
   "alsoAt": [],
-  "unitPrice": 0.999,
+  "unitPrice": null,
   "unitBasis": "قطعة",
   "sizeX": "50 قطعة",
   "srcPage": "fl65",
@@ -10274,7 +10274,7 @@
   "image": "",
   "size": "",
   "alsoAt": [],
-  "unitPrice": 1.7475,
+  "unitPrice": null,
   "unitBasis": "قطعة",
   "sizeX": "20 قطعة",
   "srcPage": "fl65",
@@ -11606,12 +11606,12 @@
   "totalUnit": "g",
   "pricePer100g": 7.14,
   "pricePerPiece": 7.5,
-  "unitPrice": 856.67,
+  "unitPrice": 71.39,
   "unitBasis": "كجم",
   "unitType": "وزن",
-  "sizeValue": 105.0,
+  "sizeValue": 1260.0,
   "sizeUnit": "g",
-  "productKey": "زبادي طبيعي لايت مراعي|0.105kg"
+  "productKey": "زبادي طبيعي لايت مراعي|1.26kg"
  },
  {
   "id": "hyper-cb74ed3997",
@@ -12125,7 +12125,7 @@
   "image": "",
   "size": "1.5كجم",
   "alsoAt": [],
-  "unitPrice": 19.55,
+  "unitPrice": 293.3,
   "unitBasis": "كجم",
   "srcPage": "fl68",
   "flyerFile": "flyers/fl68.webp",
@@ -12152,9 +12152,9 @@
   "imgCol": 10,
   "imgRow": 0,
   "unitType": "وزن",
-  "sizeValue": 22500.0,
+  "sizeValue": 1500.0,
   "sizeUnit": "g",
-  "productKey": "اطياب برجر بيف|22.5kg"
+  "productKey": "اطياب برجر بيف|1.5kg"
  },
  {
   "id": "hyper-989d88f242",
@@ -13467,7 +13467,7 @@
   "image": "",
   "size": "1كجم",
   "alsoAt": [],
-  "unitPrice": 11.6,
+  "unitPrice": 289.95,
   "unitBasis": "كجم",
   "srcPage": "fl72",
   "srcBox": [
@@ -13490,9 +13490,9 @@
   "pricePer100g": 28.99,
   "pricePerPiece": 11.6,
   "unitType": "وزن",
-  "sizeValue": 25000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "اطياب دوج هوت|25kg"
+  "productKey": "اطياب دوج هوت|1kg"
  },
  {
   "id": "hyper-bdc4cf3ff6",
@@ -17919,7 +17919,7 @@
   "image": "",
   "size": "100مل",
   "alsoAt": [],
-  "unitPrice": 2499.5,
+  "unitPrice": null,
   "unitBasis": "لتر",
   "srcPage": "fl82",
   "flyerFile": "flyers/fl82.webp",
@@ -20668,7 +20668,7 @@
   "size": "19جم",
   "alsoAt": [],
   "flyer": "lulu-seasonal",
-  "unitPrice": 5734.21,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "srcPage": "fl132",
   "srcBox": [
@@ -20748,7 +20748,7 @@
   "size": "",
   "alsoAt": [],
   "flyer": "lulu-seasonal",
-  "unitPrice": 1.1975,
+  "unitPrice": null,
   "unitBasis": "قطعة",
   "sizeX": "20 قطعة",
   "srcPage": "fl132",
@@ -21016,12 +21016,12 @@
   "totalUnit": "g",
   "pricePer100g": 21.11,
   "pricePerPiece": 38.0,
-  "unitPrice": 633.33,
+  "unitPrice": 211.11,
   "unitBasis": "كجم",
   "unitType": "وزن",
-  "sizeValue": 180.0,
+  "sizeValue": 540.0,
   "sizeUnit": "g",
-  "productKey": "بسكويت روتس شوفان متنوع مجانا|0.18kg"
+  "productKey": "بسكويت روتس شوفان متنوع مجانا|0.54kg"
  },
  {
   "id": "lulu2-d8d0f71827",
@@ -21708,7 +21708,7 @@
    }
   ],
   "flyer": "lulu-seasonal",
-  "unitPrice": 13.88,
+  "unitPrice": 166.58,
   "unitBasis": "لتر",
   "srcPage": "fl134",
   "srcBox": [
@@ -21722,9 +21722,9 @@
   "imgCol": 6,
   "imgRow": 0,
   "unitType": "حجم",
-  "sizeValue": 7200.0,
+  "sizeValue": 600.0,
   "sizeUnit": "ml",
-  "productKey": "ايلانو شرب طبيعيه مياه|7.2l"
+  "productKey": "ايلانو شرب طبيعيه مياه|0.6l"
  },
  {
   "id": "lulu2-5defd42575",
@@ -22911,7 +22911,7 @@
   "size": "1كجم",
   "alsoAt": [],
   "flyer": "lulu-seasonal",
-  "unitPrice": 17.08,
+  "unitPrice": 204.95,
   "unitBasis": "كجم",
   "srcPage": "fl137",
   "srcBox": [
@@ -22934,9 +22934,9 @@
   "pricePer100g": 20.5,
   "pricePerPiece": 17.08,
   "unitType": "وزن",
-  "sizeValue": 12000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "بقري دوج ميتكو هوت|12kg"
+  "productKey": "بقري دوج ميتكو هوت|1kg"
  },
  {
   "id": "lulu2-8d4067c2d9",
@@ -23079,7 +23079,7 @@
   "size": "1كجم",
   "alsoAt": [],
   "flyer": "lulu-seasonal",
-  "unitPrice": 19.58,
+  "unitPrice": 234.95,
   "unitBasis": "كجم",
   "srcPage": "fl137",
   "flyerFile": "flyers/fl137.jpg",
@@ -23105,9 +23105,9 @@
    67.73
   ],
   "unitType": "وزن",
-  "sizeValue": 12000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "بارد حار حلواني دجاج مقلي وجبه|12kg"
+  "productKey": "بارد حار حلواني دجاج مقلي وجبه|1kg"
  },
  {
   "id": "lulu2-dafcccc96a",
@@ -25498,7 +25498,7 @@
   "image": "",
   "size": "",
   "alsoAt": [],
-  "unitPrice": 1.2495,
+  "unitPrice": null,
   "unitBasis": "قطعة",
   "sizeX": "20 قطعة",
   "srcPage": "fl25",
@@ -26500,7 +26500,7 @@
   "image": "",
   "size": "",
   "alsoAt": [],
-  "unitPrice": 819.96,
+  "unitPrice": 204.99,
   "unitBasis": "لتر",
   "sizeX": "1 لتر",
   "srcPage": "fl27",
@@ -26525,9 +26525,9 @@
   "pricePerPiece": 51.25,
   "oldPriceStatus": "not_printed",
   "unitType": "حجم",
-  "sizeValue": 250.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "ml",
-  "productKey": "ريدبل طاقه مشروب|0.25l"
+  "productKey": "ريدبل طاقه مشروب|1l"
  },
  {
   "id": "carrefour-b8b51b9073",
@@ -26628,7 +26628,7 @@
   "image": "",
   "size": "",
   "alsoAt": [],
-  "unitPrice": 46.63,
+  "unitPrice": 23.32,
   "unitBasis": "لتر",
   "sizeX": "600 مل",
   "srcPage": "fl27",
@@ -26654,9 +26654,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9722,
   "unitType": "حجم",
-  "sizeValue": 300.0,
+  "sizeValue": 600.0,
   "sizeUnit": "ml",
-  "productKey": "شعير فاموس مشروب|0.3l"
+  "productKey": "شعير فاموس مشروب|0.6l"
  },
  {
   "id": "carrefour-2dfdfcf4a9",
@@ -26759,7 +26759,7 @@
     "id": "lulu2-e4b294aab3"
    }
   ],
-  "unitPrice": 69.99,
+  "unitPrice": 5.83,
   "unitBasis": "لتر",
   "srcPage": "fl27",
   "srcBox": [
@@ -26782,9 +26782,9 @@
   "pricePer100ml": 0.58,
   "pricePerPiece": 8.75,
   "unitType": "حجم",
-  "sizeValue": 1500.0,
+  "sizeValue": 18000.0,
   "sizeUnit": "ml",
-  "productKey": "ايلانو طبيعيه مياه|1.5l"
+  "productKey": "ايلانو طبيعيه مياه|18l"
  },
  {
   "id": "carrefour-99dce69ed3",
@@ -27807,15 +27807,15 @@
   "totalUnit": "g",
   "pricePer100g": 6.59,
   "pricePerPiece": 6.92,
-  "unitPrice": 790.38,
+  "unitPrice": 65.87,
   "unitBasis": "كجم",
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_confident_match",
   "srcBoxScore": 0.5503,
   "unitType": "وزن",
-  "sizeValue": 105.0,
+  "sizeValue": 1260.0,
   "sizeUnit": "g",
-  "productKey": "جهينه زبادي طبيعي لايت|0.105kg"
+  "productKey": "جهينه زبادي طبيعي لايت|1.26kg"
  },
  {
   "id": "carrefour-3a94f8e58b",
@@ -27888,7 +27888,7 @@
   "totalUnit": "g",
   "pricePer100g": 7.78,
   "pricePerPiece": 8.17,
-  "unitPrice": 466.57,
+  "unitPrice": 77.76,
   "unitBasis": "كجم",
   "srcBox": [
    26.8,
@@ -27899,9 +27899,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9753,
   "unitType": "وزن",
-  "sizeValue": 105.0,
+  "sizeValue": 630.0,
   "sizeUnit": "g",
-  "productKey": "زبادي طبيعي لايت مراعي|0.105kg"
+  "productKey": "زبادي طبيعي لايت مراعي|0.63kg"
  },
  {
   "id": "carrefour-eba42381d1",
@@ -28848,12 +28848,12 @@
   "totalUnit": "ml",
   "pricePer100ml": 5.33,
   "pricePerPiece": 160.0,
-  "unitPrice": 106.66,
+  "unitPrice": 53.33,
   "unitBasis": "لتر",
   "unitType": "حجم",
-  "sizeValue": 3000.0,
+  "sizeValue": 6000.0,
   "sizeUnit": "ml",
-  "productKey": "بلس سايل غسيل فيبا|3l"
+  "productKey": "بلس سايل غسيل فيبا|6l"
  },
  {
   "id": "carrefour-76d01df730",
@@ -29809,12 +29809,12 @@
   "totalUnit": "ml",
   "pricePer100ml": 8.5,
   "pricePerPiece": 42.49,
-  "unitPrice": 169.98,
+  "unitPrice": 84.99,
   "unitBasis": "لتر",
   "unitType": "حجم",
-  "sizeValue": 500.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "ml",
-  "productKey": "ديفا سايل صابون للايدي|0.5l"
+  "productKey": "ديفا سايل صابون للايدي|1l"
  },
  {
   "id": "carrefour-6190697ef7",
@@ -31044,7 +31044,8 @@
   "unitType": "عدد",
   "sizeValue": 2.0,
   "sizeUnit": "pack",
-  "productKey": "عرض فتال مخده ملايه|2pack"
+  "productKey": "عرض فتال مخده ملايه|2pack",
+  "unitPrice": null
  },
  {
   "id": "lulupm-dee4a3c852",
@@ -31145,7 +31146,7 @@
   "size": "",
   "alsoAt": [],
   "flyer": "lulu-parkmall",
-  "unitPrice": 757.27,
+  "unitPrice": 189.32,
   "unitBasis": "كجم",
   "sizeX": "660 جم",
   "srcPage": "fl142",
@@ -31169,9 +31170,9 @@
   "pricePer100g": 18.93,
   "pricePerPiece": 31.24,
   "unitType": "وزن",
-  "sizeValue": 165.0,
+  "sizeValue": 660.0,
   "sizeUnit": "g",
-  "productKey": "صابون لوكس متنوع|0.165kg"
+  "productKey": "صابون لوكس متنوع|0.66kg"
  },
  {
   "id": "lulupm-dd1809e654",
@@ -36397,7 +36398,7 @@
   "totalUnit": "g",
   "pricePer100g": 8.33,
   "pricePerPiece": 8.33,
-  "unitPrice": 999.5,
+  "unitPrice": 83.29,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s72.webp",
   "imgCol": 2,
@@ -36411,9 +36412,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9465,
   "unitType": "وزن",
-  "sizeValue": 100.0,
+  "sizeValue": 1200.0,
   "sizeUnit": "g",
-  "productKey": "زيادي لايت مراعي|0.1kg"
+  "productKey": "زيادي لايت مراعي|1.2kg"
  },
  {
   "id": "zahran-102c060c",
@@ -37084,7 +37085,7 @@
   "totalUnit": "g",
   "pricePer100g": 19.79,
   "pricePerPiece": 9.9,
-  "unitPrice": 9.9,
+  "unitPrice": 197.95,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s59.webp",
   "imgCol": 1,
@@ -37098,9 +37099,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9713,
   "unitType": "وزن",
-  "sizeValue": 20000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "بقري دوج فرانك مجمد مراعي هوت|20kg"
+  "productKey": "بقري دوج فرانك مجمد مراعي هوت|1kg"
  },
  {
   "id": "zahran-5110d9dc",
@@ -39745,7 +39746,7 @@
   "totalUnit": "g",
   "pricePer100g": 2350.0,
   "pricePerPiece": 94.0,
-  "unitPrice": 23500.0,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s78.webp",
   "imgCol": 5,
@@ -41665,7 +41666,7 @@
   "totalUnit": "g",
   "pricePer100g": 736.11,
   "pricePerPiece": 13.25,
-  "unitPrice": 7361.11,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s62.webp",
   "imgCol": 1,
@@ -41755,7 +41756,7 @@
   "totalUnit": "g",
   "pricePer100g": 583.33,
   "pricePerPiece": 70.0,
-  "unitPrice": 5833.33,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s62.webp",
   "imgCol": 3,
@@ -41800,7 +41801,7 @@
   "totalUnit": "g",
   "pricePer100g": 1172.73,
   "pricePerPiece": 129.0,
-  "unitPrice": 11727.27,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s62.webp",
   "imgCol": 4,
@@ -41890,7 +41891,7 @@
   "totalUnit": "g",
   "pricePer100g": 894.12,
   "pricePerPiece": 152.0,
-  "unitPrice": 8941.18,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s129.webp",
   "imgCol": 0,
@@ -41935,7 +41936,7 @@
   "totalUnit": "g",
   "pricePer100g": 1420.0,
   "pricePerPiece": 142.0,
-  "unitPrice": 14200.0,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s62.webp",
   "imgCol": 6,
@@ -42835,7 +42836,7 @@
   "totalUnit": "g",
   "pricePer100g": 1.62,
   "pricePerPiece": 1.3,
-  "unitPrice": 162.5,
+  "unitPrice": 16.25,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s83.webp",
   "imgCol": 7,
@@ -42849,9 +42850,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9722,
   "unitType": "وزن",
-  "sizeValue": 80.0,
+  "sizeValue": 800.0,
   "sizeUnit": "g",
-  "productKey": "اوريو بسكويت شوكولاته كريمه مجانا محشو|0.08kg"
+  "productKey": "اوريو بسكويت شوكولاته كريمه مجانا محشو|0.8kg"
  },
  {
   "id": "zahran-d2d91ae1",
@@ -43821,7 +43822,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 47.0,
   "pricePerPiece": 156.67,
-  "unitPrice": 156.67,
+  "unitPrice": 470.0,
   "unitBasis": "لتر",
   "imgSheet": "sheets/s64.webp",
   "imgCol": 8,
@@ -43835,9 +43836,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9682,
   "unitType": "حجم",
-  "sizeValue": 3000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "ml",
-  "productKey": "تواليت هاري|3l"
+  "productKey": "تواليت هاري|1l"
  },
  {
   "id": "zahran-8c089e49",
@@ -43866,7 +43867,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 16.67,
   "pricePerPiece": 250.0,
-  "unitPrice": 83.33,
+  "unitPrice": 166.67,
   "unitBasis": "لتر",
   "imgSheet": "sheets/s64.webp",
   "imgCol": 9,
@@ -43880,9 +43881,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9867,
   "unitType": "حجم",
-  "sizeValue": 6000.0,
+  "sizeValue": 3000.0,
   "sizeUnit": "ml",
-  "productKey": "ديتول ماك متعدد منظف وان|6l"
+  "productKey": "ديتول ماك متعدد منظف وان|3l"
  },
  {
   "id": "zahran-f46d8687",
@@ -45060,7 +45061,7 @@
   "packCount": 10,
   "qtyBasis": "name",
   "pricePerPiece": 13.6,
-  "unitPrice": 13.6,
+  "unitPrice": null,
   "unitBasis": "قطعة",
   "imgSheet": "sheets/s85.webp",
   "imgCol": 8,
@@ -45100,7 +45101,7 @@
   "packCount": 10,
   "qtyBasis": "name",
   "pricePerPiece": 10.0,
-  "unitPrice": 10.0,
+  "unitPrice": null,
   "unitBasis": "قطعة",
   "imgSheet": "sheets/s85.webp",
   "imgCol": 9,
@@ -48534,7 +48535,7 @@
   "packCount": 1,
   "qtyBasis": "name",
   "pricePerPiece": 94.99,
-  "unitPrice": 94.99,
+  "unitPrice": null,
   "unitBasis": "قطعة",
   "imgSheet": "sheets/s56.webp",
   "imgCol": 11,
@@ -54548,7 +54549,7 @@
   "totalUnit": "g",
   "pricePer100g": 27.5,
   "pricePerPiece": 45.83,
-  "unitPrice": 45.83,
+  "unitPrice": 274.99,
   "unitBasis": "كجم",
   "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
@@ -54565,9 +54566,9 @@
   ],
   "srcBoxScore": 1.0,
   "unitType": "وزن",
-  "sizeValue": 6000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "اطياب ناجتس|6kg"
+  "productKey": "اطياب ناجتس|1kg"
  },
  {
   "id": "metro-da19b60c",
@@ -54774,7 +54775,7 @@
   "totalUnit": "g",
   "pricePer100g": 31.5,
   "pricePerPiece": 15.75,
-  "unitPrice": 15.75,
+  "unitPrice": 314.99,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s56.webp",
   "imgCol": 11,
@@ -54788,9 +54789,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9812,
   "unitType": "وزن",
-  "sizeValue": 20000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "اطياب برجر بيف|20kg"
+  "productKey": "اطياب برجر بيف|1kg"
  },
  {
   "id": "metro-b3d1ea1a",
@@ -54825,15 +54826,15 @@
   "totalUnit": "g",
   "pricePer100g": 29.3,
   "pricePerPiece": 14.65,
-  "unitPrice": 14.65,
+  "unitPrice": 292.99,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s56.webp",
   "imgCol": 10,
   "imgRow": 8,
   "unitType": "وزن",
-  "sizeValue": 20000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "اطياب بيف دوج هوت|20kg"
+  "productKey": "اطياب بيف دوج هوت|1kg"
  },
  {
   "id": "metro-e8347b96",
@@ -57500,7 +57501,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 0.46,
   "pricePerPiece": 1.85,
-  "unitPrice": 27.71,
+  "unitPrice": 4.62,
   "unitBasis": "لتر",
   "srcBoxStatus": "matched",
   "srcBoxReason": null,
@@ -57515,9 +57516,9 @@
    97.6
   ],
   "unitType": "حجم",
-  "sizeValue": 2400.0,
+  "sizeValue": 14400.0,
   "sizeUnit": "ml",
-  "productKey": "حليب شيكولاته فراوله مجفف مراعي موز|2.4l"
+  "productKey": "حليب شيكولاته فراوله مجفف مراعي موز|14.4l"
  },
  {
   "id": "metro-b3e7d2d7",
@@ -57596,10 +57597,10 @@
    97.6
   ],
   "unitType": "حجم",
-  "sizeValue": 6000.0,
+  "sizeValue": 1500.0,
   "sizeUnit": "ml",
-  "productKey": "حليب دسم كامل مراعي|6l",
-  "unitPrice": 44.67,
+  "productKey": "حليب دسم كامل مراعي|1.5l",
+  "unitPrice": 178.67,
   "unitBasis": "لتر"
  },
  {
@@ -58561,7 +58562,7 @@
   "totalUnit": "g",
   "pricePer100g": 2857.07,
   "pricePerPiece": 399.99,
-  "unitPrice": 28570.71,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s56.webp",
   "imgCol": 6,
@@ -58739,7 +58740,7 @@
   "totalUnit": "g",
   "pricePer100g": 2185.64,
   "pricePerPiece": 305.99,
-  "unitPrice": 21856.43,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s56.webp",
   "imgCol": 3,
@@ -58923,7 +58924,7 @@
   "totalUnit": "g",
   "pricePer100g": 852.88,
   "pricePerPiece": 144.99,
-  "unitPrice": 8528.82,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s242.webp",
   "imgCol": 0,
@@ -59009,7 +59010,7 @@
   "totalUnit": "g",
   "pricePer100g": 944.39,
   "pricePerPiece": 169.99,
-  "unitPrice": 9443.89,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "srcBoxStatus": "matched",
   "srcBoxReason": null,
@@ -59061,7 +59062,7 @@
   "totalUnit": "g",
   "pricePer100g": 824.95,
   "pricePerPiece": 164.99,
-  "unitPrice": 8249.5,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s242.webp",
   "imgCol": 1,
@@ -59274,7 +59275,7 @@
   "totalUnit": "g",
   "pricePer100g": 4374.75,
   "pricePerPiece": 174.99,
-  "unitPrice": 43747.5,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "srcBoxStatus": "matched",
   "srcBoxReason": null,
@@ -59550,7 +59551,7 @@
   "totalUnit": "g",
   "pricePer100g": 740.7,
   "pricePerPiece": 199.99,
-  "unitPrice": 7407.04,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "srcBoxStatus": "matched",
   "srcBoxReason": null,
@@ -59636,7 +59637,7 @@
   "totalUnit": "g",
   "pricePer100g": 1085.57,
   "pricePerPiece": 75.99,
-  "unitPrice": 10855.71,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s56.webp",
   "imgCol": 10,
@@ -59875,7 +59876,7 @@
   "totalUnit": "g",
   "pricePer100g": 837.37,
   "pricePerPiece": 66.99,
-  "unitPrice": 8373.75,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s56.webp",
   "imgCol": 11,
@@ -60098,7 +60099,7 @@
   "totalUnit": "g",
   "pricePer100g": 1349.95,
   "pricePerPiece": 269.99,
-  "unitPrice": 13499.5,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s56.webp",
   "imgCol": 10,
@@ -60189,7 +60190,7 @@
   "sizeValue": 12.0,
   "sizeUnit": "g",
   "productKey": "بسكويت شوكولاته فنجرز كادبوري كراميل|0.012kg",
-  "unitPrice": 7082.5,
+  "unitPrice": null,
   "unitBasis": "كجم"
  },
  {
@@ -60304,7 +60305,7 @@
   "totalUnit": "g",
   "pricePer100g": 76.18,
   "pricePerPiece": 13.71,
-  "unitPrice": 444.4,
+  "unitPrice": 761.83,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s57.webp",
   "imgCol": 3,
@@ -60318,9 +60319,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9789,
   "unitType": "وزن",
-  "sizeValue": 216.0,
+  "sizeValue": 126.0,
   "sizeUnit": "g",
-  "productKey": "اوريو بسكويت|0.216kg"
+  "productKey": "اوريو بسكويت|0.126kg"
  },
  {
   "id": "metro-f19e3abd",
@@ -60614,7 +60615,8 @@
   "unitType": "عدد",
   "sizeValue": 6.0,
   "sizeUnit": "pack",
-  "productKey": "بسكويت شمعدان عليه نواعم|6pack"
+  "productKey": "بسكويت شمعدان عليه نواعم|6pack",
+  "unitPrice": null
  },
  {
   "id": "metro-7b206149",
@@ -60739,7 +60741,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 783.33,
   "pricePerPiece": 11.75,
-  "unitPrice": 7833.33,
+  "unitPrice": null,
   "unitBasis": "لتر",
   "imgSheet": "sheets/s57.webp",
   "imgCol": 7,
@@ -60997,7 +60999,7 @@
   "totalUnit": "g",
   "pricePer100g": 796.26,
   "pricePerPiece": 214.99,
-  "unitPrice": 7962.59,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s56.webp",
   "imgCol": 11,
@@ -64011,7 +64013,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 16.25,
   "pricePerPiece": 162.47,
-  "unitPrice": 324.95,
+  "unitPrice": 162.47,
   "unitBasis": "لتر",
   "srcBoxStatus": "matched",
   "srcBoxReason": null,
@@ -64026,9 +64028,9 @@
    32.4
   ],
   "unitType": "حجم",
-  "sizeValue": 1000.0,
+  "sizeValue": 2000.0,
   "sizeUnit": "ml",
-  "productKey": "ديتول سايل صابون|1l"
+  "productKey": "ديتول سايل صابون|2l"
  },
  {
   "id": "metro-13de2a9c",
@@ -64657,7 +64659,7 @@
   "totalUnit": "g",
   "pricePer100g": 1978.12,
   "pricePerPiece": 94.95,
-  "unitPrice": 19781.25,
+  "unitPrice": null,
   "unitBasis": "كجم",
   "srcBoxStatus": "matched",
   "srcBoxReason": null,
@@ -64908,7 +64910,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 239.9,
   "pricePerPiece": 119.95,
-  "unitPrice": 2399.0,
+  "unitPrice": null,
   "unitBasis": "لتر",
   "srcBoxStatus": "matched",
   "srcBoxReason": null,
@@ -65166,7 +65168,7 @@
   "sizeValue": 40.0,
   "sizeUnit": "ml",
   "productKey": "اسنان تنظيف سينسوداين عميق معجون هديه|0.04l",
-  "unitPrice": 2498.75,
+  "unitPrice": null,
   "unitBasis": "لتر"
  },
  {
@@ -66335,7 +66337,7 @@
   "sizeValue": 6.0,
   "sizeUnit": "g",
   "productKey": "تواليت جينرال منظف|0.006kg",
-  "unitPrice": 32491.67,
+  "unitPrice": null,
   "unitBasis": "كجم"
  },
  {
@@ -67071,7 +67073,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 279.8,
   "pricePerPiece": 1399.0,
-  "unitPrice": 2798.0,
+  "unitPrice": null,
   "unitBasis": "لتر",
   "srcBoxStatus": "matched",
   "srcBoxReason": null,
@@ -67364,7 +67366,7 @@
   "sizeValue": 20.0,
   "sizeUnit": "pack",
   "productKey": "سفره سم فتح مفارش|20pack",
-  "unitPrice": 24.99,
+  "unitPrice": null,
   "unitBasis": "قطعة"
  },
  {
@@ -67992,7 +67994,8 @@
   "unitType": "عدد",
   "sizeValue": 25.0,
   "sizeUnit": "pack",
-  "productKey": "سم قمامه مترو|25pack"
+  "productKey": "سم قمامه مترو|25pack",
+  "unitPrice": null
  },
  {
   "id": "metro-dad9587e",
@@ -68103,7 +68106,8 @@
   "unitType": "عدد",
   "sizeValue": 20.0,
   "sizeUnit": "pack",
-  "productKey": "سفره سم مترو مفارش|20pack"
+  "productKey": "سفره سم مترو مفارش|20pack",
+  "unitPrice": null
  },
  {
   "id": "metro-f2665bf2",
@@ -68175,7 +68179,8 @@
   "unitType": "عدد",
   "sizeValue": 10.0,
   "sizeUnit": "pack",
-  "productKey": "سم قمامه مترو|10pack"
+  "productKey": "سم قمامه مترو|10pack",
+  "unitPrice": null
  },
  {
   "id": "metro-d828c502",
@@ -69479,7 +69484,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 10.41,
   "pricePerPiece": 18.74,
-  "unitPrice": 416.39,
+  "unitPrice": 104.1,
   "unitBasis": "لتر",
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
@@ -69495,9 +69500,9 @@
   "imgCol": 0,
   "imgRow": 0,
   "unitType": "حجم",
-  "sizeValue": 180.0,
+  "sizeValue": 720.0,
   "sizeUnit": "ml",
-  "productKey": "جلاد سبراي|0.18l"
+  "productKey": "جلاد سبراي|0.72l"
  },
  {
   "id": "spinneys-29466871",
@@ -69526,7 +69531,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 396.47,
   "pricePerPiece": 114.97,
-  "unitPrice": 7929.31,
+  "unitPrice": null,
   "unitBasis": "لتر",
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
@@ -69542,9 +69547,9 @@
   "imgCol": 1,
   "imgRow": 0,
   "unitType": "حجم",
-  "sizeValue": 29.0,
+  "sizeValue": 58.0,
   "sizeUnit": "ml",
-  "productKey": "اوتوماتيك جلاد غير معطر|0.029l"
+  "productKey": "اوتوماتيك جلاد غير معطر|0.058l"
  },
  {
   "id": "spinneys-46765abd",
@@ -69573,7 +69578,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 112.03,
   "pricePerPiece": 32.49,
-  "unitPrice": 4481.03,
+  "unitPrice": 1120.26,
   "unitBasis": "لتر",
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
@@ -69589,9 +69594,9 @@
   "imgCol": 2,
   "imgRow": 0,
   "unitType": "حجم",
-  "sizeValue": 29.0,
+  "sizeValue": 116.0,
   "sizeUnit": "ml",
-  "productKey": "اوتوماتيك جلاد غير معطر|0.029l"
+  "productKey": "اوتوماتيك جلاد غير معطر|0.116l"
  },
  {
   "id": "spinneys-94b49666",
@@ -69620,7 +69625,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 1689.48,
   "pricePerPiece": 489.95,
-  "unitPrice": 16894.83,
+  "unitPrice": null,
   "unitBasis": "لتر",
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
@@ -71178,7 +71183,7 @@
   "totalUnit": "g",
   "pricePer100g": 18.74,
   "pricePerPiece": 29.99,
-  "unitPrice": 749.69,
+  "unitPrice": 187.42,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s95.webp",
   "imgCol": 0,
@@ -71192,9 +71197,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9435,
   "unitType": "وزن",
-  "sizeValue": 160.0,
+  "sizeValue": 640.0,
   "sizeUnit": "g",
-  "productKey": "دورو صابون|0.16kg"
+  "productKey": "دورو صابون|0.64kg"
  },
  {
   "id": "spinneys-fdb6e8fa",
@@ -74122,7 +74127,7 @@
   "totalUnit": "g",
   "pricePer100g": 16.1,
   "pricePerPiece": 8.46,
-  "unitPrice": 1932.6,
+  "unitPrice": 161.05,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s105.webp",
   "imgCol": 1,
@@ -74136,9 +74141,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9868,
   "unitType": "وزن",
-  "sizeValue": 52.52,
+  "sizeValue": 630.24,
   "sizeUnit": "g",
-  "productKey": "اوريو بسكويت دوم كريمه ليمون محشو|0.05252kg"
+  "productKey": "اوريو بسكويت دوم كريمه ليمون محشو|0.63024kg"
  },
  {
   "id": "spinneys-f79f0204",
@@ -74432,7 +74437,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 0.58,
   "pricePerPiece": 8.75,
-  "unitPrice": 69.97,
+  "unitPrice": 5.83,
   "unitBasis": "لتر",
   "imgSheet": "sheets/s106.webp",
   "imgCol": 0,
@@ -74446,9 +74451,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9602,
   "unitType": "حجم",
-  "sizeValue": 1500.0,
+  "sizeValue": 18000.0,
   "sizeUnit": "ml",
-  "productKey": "ايلانو مياه|1.5l"
+  "productKey": "ايلانو مياه|18l"
  },
  {
   "id": "spinneys-525954da",
@@ -74477,7 +74482,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 5.07,
   "pricePerPiece": 12.67,
-  "unitPrice": 152.0,
+  "unitPrice": 50.67,
   "unitBasis": "لتر",
   "imgSheet": "sheets/s106.webp",
   "imgCol": 1,
@@ -74491,9 +74496,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9606,
   "unitType": "حجم",
-  "sizeValue": 250.0,
+  "sizeValue": 750.0,
   "sizeUnit": "ml",
-  "productKey": "توب سن عصير مختلفه|0.25l"
+  "productKey": "توب سن عصير مختلفه|0.75l"
  },
  {
   "id": "spinneys-12a58d06",
@@ -74522,7 +74527,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 3.44,
   "pricePerPiece": 8.08,
-  "unitPrice": 103.19,
+  "unitPrice": 34.4,
   "unitBasis": "لتر",
   "imgSheet": "sheets/s106.webp",
   "imgCol": 2,
@@ -74536,9 +74541,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.957,
   "unitType": "حجم",
-  "sizeValue": 235.0,
+  "sizeValue": 705.0,
   "sizeUnit": "ml",
-  "productKey": "تفاح جهينه جوافه عنب كلاسيك كوكتيل|0.235l"
+  "productKey": "تفاح جهينه جوافه عنب كلاسيك كوكتيل|0.705l"
  },
  {
   "id": "spinneys-3512239a",
@@ -74567,7 +74572,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 3.58,
   "pricePerPiece": 8.42,
-  "unitPrice": 107.45,
+  "unitPrice": 35.82,
   "unitBasis": "لتر",
   "imgSheet": "sheets/s106.webp",
   "imgCol": 3,
@@ -74581,9 +74586,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9356,
   "unitType": "حجم",
-  "sizeValue": 235.0,
+  "sizeValue": 705.0,
   "sizeUnit": "ml",
-  "productKey": "جهينه عصير كلاسيك مختلفه|0.235l"
+  "productKey": "جهينه عصير كلاسيك مختلفه|0.705l"
  },
  {
   "id": "spinneys-17783551",
@@ -75709,7 +75714,7 @@
   "totalUnit": "g",
   "pricePer100g": 73.42,
   "pricePerPiece": 13.95,
-  "unitPrice": 2202.63,
+  "unitPrice": 734.21,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s108.webp",
   "imgCol": 2,
@@ -75723,9 +75728,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9266,
   "unitType": "وزن",
-  "sizeValue": 19.0,
+  "sizeValue": 57.0,
   "sizeUnit": "g",
-  "productKey": "شاي كرك كوفينيا|0.019kg"
+  "productKey": "شاي كرك كوفينيا|0.057kg"
  },
  {
   "id": "spinneys-765f1e05",
@@ -77111,7 +77116,7 @@
   "totalUnit": "g",
   "pricePer100g": 3.74,
   "pricePerPiece": 14.95,
-  "unitPrice": 112.12,
+  "unitPrice": 37.38,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s112.webp",
   "imgCol": 4,
@@ -77125,9 +77130,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9342,
   "unitType": "وزن",
-  "sizeValue": 400.0,
+  "sizeValue": 1200.0,
   "sizeUnit": "g",
-  "productKey": "مختلفه مطبخ مكرونه|0.4kg"
+  "productKey": "مختلفه مطبخ مكرونه|1.2kg"
  },
  {
   "id": "spinneys-f91d21bb",
@@ -78097,7 +78102,7 @@
   "totalUnit": "g",
   "pricePer100g": 5.81,
   "pricePerPiece": 23.25,
-  "unitPrice": 116.25,
+  "unitPrice": 58.12,
   "unitBasis": "كجم",
   "imgSheet": "sheets/s114.webp",
   "imgCol": 4,
@@ -78111,9 +78116,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9217,
   "unitType": "وزن",
-  "sizeValue": 400.0,
+  "sizeValue": 800.0,
   "sizeUnit": "g",
-  "productKey": "جرين مفرومه ملوخيه هاوس|0.4kg"
+  "productKey": "جرين مفرومه ملوخيه هاوس|0.8kg"
  },
  {
   "id": "spinneys-5677ac29",
@@ -81960,7 +81965,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 94.97,
   "pricePerPiece": 189.95,
-  "unitPrice": 759.8,
+  "unitPrice": 949.75,
   "unitBasis": "لتر",
   "imgSheet": "sheets/s210.webp",
   "imgCol": 2,
@@ -81974,9 +81979,9 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9714,
   "unitType": "حجم",
-  "sizeValue": 250.0,
+  "sizeValue": 200.0,
   "sizeUnit": "ml",
-  "productKey": "بودي جين زي سبلاش|0.25l"
+  "productKey": "بودي جين زي سبلاش|0.2l"
  },
  {
   "id": "hyper-74cb230b4f",
@@ -82175,7 +82180,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 249.95,
   "pricePerPiece": 249.95,
-  "unitPrice": 2499.5,
+  "unitPrice": null,
   "unitBasis": "لتر",
   "imgSheet": "sheets/s210.webp",
   "imgCol": 7,
@@ -82349,7 +82354,7 @@
   "sizeValue": 50.0,
   "sizeUnit": "ml",
   "productKey": "اطفال شامبو مجانا نونو|0.05l",
-  "unitPrice": 2199.0,
+  "unitPrice": null,
   "unitBasis": "لتر"
  },
  {
@@ -82720,7 +82725,7 @@
   "totalUnit": "g",
   "pricePer100g": 26.38,
   "pricePerPiece": 31.66,
-  "unitPrice": 395.73,
+  "unitPrice": 263.82,
   "unitBasis": "كجم",
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
@@ -82736,9 +82741,9 @@
   "imgRow": 6,
   "nameNote": "المطبوع: ديتول صابون كول ١٢٠ جم ٤ قطع (كان: 6 قطع) — شارة «٤ قطع» مطبوعة على الكارت",
   "unitType": "وزن",
-  "sizeValue": 480.0,
+  "sizeValue": 720.0,
   "sizeUnit": "g",
-  "productKey": "ديتول صابون كول|0.48kg"
+  "productKey": "ديتول صابون كول|0.72kg"
  },
  {
   "id": "hyper-e48b545cac",
@@ -84426,7 +84431,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 234.95,
   "pricePerPiece": 234.95,
-  "unitPrice": 2349.5,
+  "unitPrice": null,
   "unitBasis": "لتر",
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
@@ -84471,7 +84476,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 369.95,
   "pricePerPiece": 369.95,
-  "unitPrice": 3699.5,
+  "unitPrice": null,
   "unitBasis": "لتر",
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
@@ -84517,7 +84522,7 @@
   "pricePer100ml": 11.99,
   "pricePerPiece": 89.95,
   "unitPrice": 119.93,
-  "unitBasis": "كجم",
+  "unitBasis": "لتر",
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
@@ -84531,10 +84536,10 @@
   "imgSheet": "sheets/s249.webp",
   "imgCol": 2,
   "imgRow": 2,
-  "unitType": "وزن",
+  "unitType": "حجم",
   "sizeValue": 750.0,
-  "sizeUnit": "g",
-  "productKey": "جيل شاور مود|0.75kg"
+  "sizeUnit": "ml",
+  "productKey": "جيل شاور مود|0.75l"
  },
  {
   "id": "hyper-3d360e90fb",
@@ -84867,7 +84872,7 @@
   "totalUnit": "ml",
   "pricePer100ml": 219.97,
   "pricePerPiece": 439.95,
-  "unitPrice": 2199.75,
+  "unitPrice": null,
   "unitBasis": "لتر",
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
@@ -88988,10 +88993,10 @@
   ],
   "srcBoxScore": 1.0,
   "unitType": "وزن",
-  "sizeValue": 20000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "برجر بقري ميتكو|20kg",
-  "unitPrice": 12.35,
+  "productKey": "برجر بقري ميتكو|1kg",
+  "unitPrice": 246.95,
   "unitBasis": "كجم"
  },
  {
@@ -89057,10 +89062,10 @@
    560
   ],
   "unitType": "وزن",
-  "sizeValue": 20000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "برجر بقري حلواتي|20kg",
-  "unitPrice": 14.0,
+  "productKey": "برجر بقري حلواتي|1kg",
+  "unitPrice": 279.95,
   "unitBasis": "كجم"
  },
  {
@@ -89121,10 +89126,10 @@
    1205
   ],
   "unitType": "وزن",
-  "sizeValue": 20000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "اطياب برجر بقري|20kg",
-  "unitPrice": 13.6,
+  "productKey": "اطياب برجر بقري|1kg",
+  "unitPrice": 271.95,
   "unitBasis": "كجم"
  },
  {
@@ -89249,10 +89254,10 @@
    875
   ],
   "unitType": "وزن",
-  "sizeValue": 25000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "برجر بقري مراعي|25kg",
-  "unitPrice": 5.04,
+  "productKey": "برجر بقري مراعي|1kg",
+  "unitPrice": 125.95,
   "unitBasis": "كجم"
  },
  {
@@ -89894,10 +89899,10 @@
   ],
   "oldPriceStatus": "not_printed",
   "unitType": "وزن",
-  "sizeValue": 20000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "برجر بقري كاتشينج لحيمي|20kg",
-  "unitPrice": 6.25,
+  "productKey": "برجر بقري كاتشينج لحيمي|1kg",
+  "unitPrice": 124.95,
   "unitBasis": "كجم"
  },
  {
@@ -94894,7 +94899,7 @@
   "sizeValue": 40.0,
   "sizeUnit": "ml",
   "productKey": "هارييك|0.04l",
-  "unitPrice": 2448.75,
+  "unitPrice": null,
   "unitBasis": "لتر"
  },
  {
@@ -96145,10 +96150,10 @@
   ],
   "oldPriceStatus": "not_printed",
   "unitType": "حجم",
-  "sizeValue": 24000.0,
+  "sizeValue": 6000.0,
   "sizeUnit": "ml",
-  "productKey": "بابيا تواليت طبقات لفات مجانا ورق|24l",
-  "unitPrice": 2.91,
+  "productKey": "بابيا تواليت طبقات لفات مجانا ورق|6l",
+  "unitPrice": 11.66,
   "unitBasis": "لتر"
  },
  {
@@ -97323,10 +97328,10 @@
   "pageNo": 2,
   "dateSrc": "p01 date line",
   "unitType": "وزن",
-  "sizeValue": 40000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "برجر خير زمان|40kg",
-  "unitPrice": 6.37,
+  "productKey": "برجر خير زمان|1kg",
+  "unitPrice": 254.95,
   "unitBasis": "كجم"
  },
  {
@@ -98836,10 +98841,10 @@
   "pageNo": 5,
   "dateSrc": "p01 date line",
   "unitType": "وزن",
-  "sizeValue": 20000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "برجر توالي شرقيه|20kg",
-  "unitPrice": 9.25,
+  "productKey": "برجر توالي شرقيه|1kg",
+  "unitPrice": 184.99,
   "unitBasis": "كجم"
  },
  {
@@ -101233,7 +101238,8 @@
   "unitType": "عدد",
   "sizeValue": 10.0,
   "sizeUnit": "pack",
-  "productKey": "تسبريسو تواب قهوه كيسول موندي نيكولا|10pack"
+  "productKey": "تسبريسو تواب قهوه كيسول موندي نيكولا|10pack",
+  "unitPrice": null
  },
  {
   "image": "",
@@ -101266,7 +101272,8 @@
   "unitType": "عدد",
   "sizeValue": 10.0,
   "sizeUnit": "pack",
-  "productKey": "بوكام تسبريسو تواب قهوه كيسول نيكولا|10pack"
+  "productKey": "بوكام تسبريسو تواب قهوه كيسول نيكولا|10pack",
+  "unitPrice": null
  },
  {
   "image": "",
@@ -101538,10 +101545,10 @@
   "pageNo": 11,
   "dateSrc": "p01 date line",
   "unitType": "حجم",
-  "sizeValue": 6000.0,
+  "sizeValue": 1500.0,
   "sizeUnit": "ml",
-  "productKey": "دسم كامل لبن مراعي|6l",
-  "unitPrice": 14.33,
+  "productKey": "دسم كامل لبن مراعي|1.5l",
+  "unitPrice": 57.33,
   "unitBasis": "لتر"
  },
  {
@@ -101578,10 +101585,10 @@
   "pageNo": 11,
   "dateSrc": "p01 date line",
   "unitType": "حجم",
-  "sizeValue": 6000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "ml",
-  "productKey": "جهينه دسم كامل لبن|6l",
-  "unitPrice": 14.0,
+  "productKey": "جهينه دسم كامل لبن|1l",
+  "unitPrice": 84.0,
   "unitBasis": "لتر"
  },
  {
@@ -102266,7 +102273,8 @@
   "unitType": "عدد",
   "sizeValue": 6.0,
   "sizeUnit": "pack",
-  "productKey": "بسكويت شمعدان عليه نوام|6pack"
+  "productKey": "بسكويت شمعدان عليه نوام|6pack",
+  "unitPrice": null
  },
  {
   "image": "",
@@ -106866,7 +106874,7 @@
   "sizeValue": 90.0,
   "sizeUnit": "ml",
   "productKey": "اكسيس برفان|0.09l",
-  "unitPrice": 3332.78,
+  "unitPrice": null,
   "unitBasis": "لتر"
  },
  {
@@ -108125,10 +108133,10 @@
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.975,
   "unitType": "حجم",
-  "sizeValue": 12000.0,
+  "sizeValue": 600.0,
   "sizeUnit": "ml",
-  "productKey": "ايلانو طبيعيه مياه|12l",
-  "unitPrice": 8.75,
+  "productKey": "ايلانو طبيعيه مياه|0.6l",
+  "unitPrice": 175.0,
   "unitBasis": "لتر"
  },
  {
@@ -124711,7 +124719,8 @@
   "unitType": "عدد",
   "sizeValue": 3.0,
   "sizeUnit": "pack",
-  "productKey": "جدا خاص دريم سوفت طويل عرض مولبيد|3pack"
+  "productKey": "جدا خاص دريم سوفت طويل عرض مولبيد|3pack",
+  "unitPrice": null
  },
  {
   "image": "",
@@ -126238,7 +126247,7 @@
   "image": "",
   "size": "1كيلو",
   "alsoAt": [],
-  "unitPrice": 28.32,
+  "unitPrice": 84.95,
   "unitBasis": "كجم",
   "srcWeb": "https://www.awladragab.com/ar/DetailsOffers.aspx?enc=jVmq/e7AEXjEQ0YBQCftgw==",
   "qtyText": "1كيلو",
@@ -126265,9 +126274,9 @@
   "srcBoxScore": 0.9443,
   "oldPriceStatus": "not_printed",
   "unitType": "وزن",
-  "sizeValue": 3000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "بلطي سمك|3kg"
+  "productKey": "بلطي سمك|1kg"
  },
  {
   "id": "ragab-56833648f4",
@@ -127408,7 +127417,7 @@
   "image": "",
   "size": "20 قطعة 1 كيلو",
   "alsoAt": [],
-  "unitPrice": 6.4,
+  "unitPrice": 127.99,
   "unitBasis": "كجم",
   "srcWeb": "https://www.awladragab.com/ar/DetailsOffers.aspx?enc=jVmq/e7AEXjEQ0YBQCftgw==",
   "qtyText": "20 قطعة 1 كيلو",
@@ -127435,9 +127444,9 @@
   "srcBoxScore": 0.9572,
   "oldPriceStatus": "not_printed",
   "unitType": "وزن",
-  "sizeValue": 20000.0,
+  "sizeValue": 1000.0,
   "sizeUnit": "g",
-  "productKey": "برجر بيف مراعي|20kg"
+  "productKey": "برجر بيف مراعي|1kg"
  },
  {
   "id": "ragab-a314849e91",
@@ -136063,7 +136072,7 @@
   "srcPage": "beg04",
   "flyerFile": "flyers/fl682.jpg",
   "qtyText": "ديتول منطف ارضيات ١٠ مل انواع",
-  "unitPrice": 10995.0,
+  "unitPrice": null,
   "pricePerPiece": 109.95,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 0,
@@ -136139,7 +136148,7 @@
   "srcPage": "beg04",
   "flyerFile": "flyers/fl682.jpg",
   "qtyText": "جنرال منطف ارضيات ٣ مل * ٣ ق",
-  "unitPrice": 13327.78,
+  "unitPrice": null,
   "pricePerPiece": 119.95,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 2,
@@ -136215,7 +136224,7 @@
   "srcPage": "beg04",
   "flyerFile": "flyers/fl682.jpg",
   "qtyText": "برسيل جيل اوتوماتيك ٣ لتر انواع + جيل بلاك ٨٨ مل",
-  "unitPrice": 4317.61,
+  "unitPrice": null,
   "pricePerPiece": 379.95,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 4,
@@ -136481,7 +136490,7 @@
   "srcPage": "beg06",
   "flyerFile": "flyers/fl684.jpg",
   "qtyText": "جلاسي ملمع زجاج رشاش ٦٥٠ مل + غير انقضاحي ١ مل",
-  "unitPrice": 59950.0,
+  "unitPrice": null,
   "pricePerPiece": 59.95,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 11,
@@ -137203,7 +137212,7 @@
   "srcPage": "beg09",
   "flyerFile": "flyers/fl687.jpg",
   "qtyText": "كيت كات شيكولاتة دارك ميلك ١٢ جم",
-  "unitPrice": 15000.0,
+  "unitPrice": null,
   "pricePerPiece": 180.0,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 6,
@@ -137317,7 +137326,7 @@
   "srcPage": "beg10",
   "flyerFile": "flyers/fl688.jpg",
   "qtyText": "البطل شيبس بالملح والملح ستيكس حار ٨ جم",
-  "unitPrice": 6250.0,
+  "unitPrice": null,
   "pricePerPiece": 50.0,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 9,
@@ -137355,7 +137364,7 @@
   "srcPage": "beg10",
   "flyerFile": "flyers/fl688.jpg",
   "qtyText": "اولكر بسكويت شاي ٦ جم",
-  "unitPrice": 9166.67,
+  "unitPrice": null,
   "pricePerPiece": 55.0,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 10,
@@ -137431,7 +137440,7 @@
   "srcPage": "beg10",
   "flyerFile": "flyers/fl688.jpg",
   "qtyText": "اولكر بسكويت فينجر ٨ جم",
-  "unitPrice": 6875.0,
+  "unitPrice": null,
   "pricePerPiece": 55.0,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 0,
@@ -137583,7 +137592,7 @@
   "srcPage": "beg11",
   "flyerFile": "flyers/fl689.jpg",
   "qtyText": "ميلكي سملة بقري طبيعي ٩٠ جم",
-  "unitPrice": 5888.89,
+  "unitPrice": null,
   "pricePerPiece": 530.0,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 4,
@@ -138382,7 +138391,7 @@
   "srcPage": "beg15",
   "flyerFile": "flyers/fl693.jpg",
   "qtyText": "نسلة مياه طبيعية ١.٥ لتر * ١٢ مل",
-  "unitPrice": 9166.67,
+  "unitPrice": null,
   "pricePerPiece": 110.0,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 1,
@@ -138762,7 +138771,7 @@
   "srcPage": "beg17",
   "flyerFile": "flyers/fl695.jpg",
   "qtyText": "بونجورنو قهوة بريكي ساده ١٨ جم",
-  "unitPrice": 9944.44,
+  "unitPrice": null,
   "pricePerPiece": 179.0,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 11,
@@ -139142,7 +139151,7 @@
   "srcPage": "beg18",
   "flyerFile": "flyers/fl696.jpg",
   "qtyText": "بونجورنو قهوة بريكي ساده ٨ جم",
-  "unitPrice": 10625.0,
+  "unitPrice": null,
   "pricePerPiece": 85.0,
   "imgSheet": "sheets/s209.webp",
   "imgCol": 9,
@@ -143257,7 +143266,7 @@
   "sizeValue": 90.0,
   "sizeUnit": "g",
   "productKey": "دافيدوف نسكافيه|0.09kg",
-  "unitPrice": 5776.67,
+  "unitPrice": null,
   "unitBasis": "كجم"
  },
  {
@@ -145956,10 +145965,10 @@
   "imgRow": 6,
   "oldPriceStatus": "not_printed",
   "unitType": "حجم",
-  "sizeValue": 18000.0,
+  "sizeValue": 1500.0,
   "sizeUnit": "ml",
-  "productKey": "اوه مياه|18l",
-  "unitPrice": 4.99,
+  "productKey": "اوه مياه|1.5l",
+  "unitPrice": 59.93,
   "unitBasis": "لتر"
  },
  {
@@ -145989,10 +145998,10 @@
   "imgRow": 6,
   "oldPriceStatus": "not_printed",
   "unitType": "حجم",
-  "sizeValue": 12000.0,
+  "sizeValue": 600.0,
   "sizeUnit": "ml",
-  "productKey": "اوه مياه|12l",
-  "unitPrice": 7.49,
+  "productKey": "اوه مياه|0.6l",
+  "unitPrice": 149.83,
   "unitBasis": "لتر"
  },
  {
@@ -150341,7 +150350,7 @@
   "sizeValue": 100.0,
   "sizeUnit": "ml",
   "productKey": "اوتوماتيك بيشي غسالات مسحوق|0.1l",
-  "unitPrice": 3349.9,
+  "unitPrice": null,
   "unitBasis": "لتر"
  },
  {
