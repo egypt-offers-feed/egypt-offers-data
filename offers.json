@@ -79035,7 +79035,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   11.36,
+   24.41,
+   71.97,
+   49.32
+  ]
  },
  {
   "id": "hyper-f8549b2d15",
@@ -79067,7 +79073,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   12.74,
+   49.07,
+   31.68,
+   93.51
+  ]
  },
  {
   "id": "hyper-6043193e37",
@@ -79099,7 +79111,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   70.25,
+   49.07,
+   95.73,
+   93.51
+  ]
  },
  {
   "id": "hyper-1f01a097eb",
