@@ -8307,19 +8307,403 @@
   {
    "store": "جملة ماركت",
    "nameEn": "Gomla Market",
-   "website": null,
-   "phone": null,
-   "phoneKind": null,
+   "website": "https://gomlamarket.com",
+   "phone": "03-4702803 / 03-4702804",
+   "phoneKind": "head office (site header and contact block); WhatsApp 201022229074 linked from the site",
    "delivery": null,
-   "branches": null,
-   "source": "https://www.wowdeals.me/eg/gomla-market/catalogs",
-   "note": "No offers at the moment (user, 2026-12-07). The wowdeals catalogue index in source is recorded so every run checks it and picks up the first dated catalogue automatically. Entry carries no aggregator-derived prices or branches.",
-   "sourceKind": "none",
-   "sourceUrl": null,
-   "sourceNote": "offers-free for now; check the wowdeals index every run and take the first dated catalogue that appears",
-   "officialSite": null,
+   "branches": "https://gomlamarket.com/branches",
+   "source": "https://gomlamarket.com/branches",
+   "note": "Egyptian grocery chain (جملة ماركت - Gomla Market), Fathallah Group; branches across Alexandria, Cairo, Mansoura and the Red Sea. Carried since 2026-12-07 at the user request.",
+   "sourceKind": "aggregator:wowdeals.me",
+   "sourceUrl": "https://www.wowdeals.me/eg/gomla-market/catalogs",
+   "sourceNote": "official site has no dated offers page (the magazine link on the home page is a PDF dated March 2025); wowdeals carries one catalogue, Weekend Fruit & Vegetable 3-5 Dec 2026, which ended before 2026-12-07",
+   "officialSite": "https://gomlamarket.com",
    "officialOffersPage": null,
-   "catalogues": []
+   "catalogues": [
+    {
+     "flyer": "gomla-weekend-fruit-vegetable-3-december",
+     "url": "https://www.wowdeals.me/eg/gomla-market/catalogs/weekend-fruit-vegetable-offers-3-december",
+     "sourceKind": "aggregator:wowdeals.me",
+     "offers": 0,
+     "note": "3-5 Dec 2026, ended; 10 pages, not cut"
+    }
+   ],
+   "facebook": "https://www.facebook.com/Gomlamarket.Retailcompany",
+   "instagram": "https://www.instagram.com/gomlamarketofficial/",
+   "branchListSource": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+   "branchListNote": "branch addresses are printed as area names only, so city is left null rather than guessed; the page also carries a head-office row at the Kilo 28 address",
+   "branchList": [
+    {
+     "name": "المنتزة",
+     "address": "المنتزة",
+     "phone": "03/5801082 - 03/5801083 - 03/5801085 - 01022477781",
+     "mapsUrl": "https://maps.app.goo.gl/cHguyJfzokUYNTdZA",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.2806467,
+     "lng": 30.0146946
+    },
+    {
+     "name": "الابراهيميه",
+     "address": "الابراهيميه",
+     "phone": "03/5906870 - 03/5906880 - 01022477785",
+     "mapsUrl": "https://maps.app.goo.gl/vMchsQEVskUscMA39",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.2133933,
+     "lng": 29.9286347
+    },
+    {
+     "name": "البيطاش (بيانكى)",
+     "address": "البيطاش (بيانكى)",
+     "phone": "03/4141036 - 03/4140964  - 01001388330",
+     "mapsUrl": "https://maps.app.goo.gl/MZNGVhAjYDjvK69p9",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.1242038,
+     "lng": 29.777531
+    },
+    {
+     "name": "جناكليس",
+     "address": "جناكليس",
+     "phone": "03/5848813 - 03/5848814 - 03/5848815 - 03/5848816 - 01022477782",
+     "mapsUrl": "https://maps.app.goo.gl/HjMnJGE9U1x7NWBMA",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.2435375,
+     "lng": 29.9692695
+    },
+    {
+     "name": "روز جاردن",
+     "address": "روز جاردن",
+     "phone": "03/4702801 - 03/4702802 -  01022477787",
+     "mapsUrl": "https://maps.app.goo.gl/RHUEDJ4QZnV571sz8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.0514783,
+     "lng": 29.7983165
+    },
+    {
+     "name": "سان ستيفانو",
+     "address": "سان ستيفانو",
+     "phone": "03/5842001 - 03/5842002 - 5842003 - 01022477780",
+     "mapsUrl": "https://maps.app.goo.gl/VJUVuY63Fxpo6nqL7",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.2465362,
+     "lng": 29.9667263
+    },
+    {
+     "name": "محرم بك",
+     "address": "محرم بك",
+     "phone": "03/4975402 - 03/4975403 - 01022477784",
+     "mapsUrl": "https://maps.app.goo.gl/RqPSu7yfUTwMgWR49",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.1903887,
+     "lng": 29.9199815
+    },
+    {
+     "name": "وابور المياه",
+     "address": "وابور المياه",
+     "phone": "03/4868723 - 01022477783",
+     "mapsUrl": "https://maps.app.goo.gl/8mqAjnwgSbtrcqGD8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.1999415,
+     "lng": 29.922972
+    },
+    {
+     "name": "العصافرة",
+     "address": "العصافرة",
+     "phone": "03/5545941 - 03/5406410 - 03/5545410 - 01001388331",
+     "mapsUrl": "https://maps.app.goo.gl/k2apCmfrTAH8114D7",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.2706226,
+     "lng": 30.003544
+    },
+    {
+     "name": "الفراعنة",
+     "address": "الفراعنة",
+     "phone": "03/4833851 - 03/4833852 - 01022477786",
+     "mapsUrl": "https://maps.app.goo.gl/XZAHCrQiSPQLR5Ab8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.2008547,
+     "lng": 29.9109697
+    },
+    {
+     "name": "سبورتينج",
+     "address": "سبورتينج",
+     "phone": "03/5901706 - 01000099238",
+     "mapsUrl": "https://maps.app.goo.gl/fsJ7CAXHQdMVwjwe9",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.2179134,
+     "lng": 29.9289764
+    },
+    {
+     "name": "المنشا",
+     "address": "المنشا",
+     "phone": "01067399000 - 034967362",
+     "mapsUrl": "https://maps.app.goo.gl/zhu8sZLUxcBMwkNX9",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.1812347,
+     "lng": 29.9042442
+    },
+    {
+     "name": "راغب",
+     "address": "راغب",
+     "phone": "03/3630066 - 03/3630077 - 03/3630088 - 01094004002",
+     "mapsUrl": "https://maps.app.goo.gl/w5y3PpnTKz6ujmii8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.1812347,
+     "lng": 29.9042442
+    },
+    {
+     "name": "برج العرب",
+     "address": "برج العرب",
+     "phone": "03/4599036 -03/4599026 - 03/4599024 - 01000177082",
+     "mapsUrl": "https://maps.app.goo.gl/PKEWSUoPi3twYYsc8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 30.8903541,
+     "lng": 29.5843734
+    },
+    {
+     "name": "الجمرك",
+     "address": "الجمرك",
+     "phone": "03/4868322 - 03/4868658 - 01099995070",
+     "mapsUrl": "https://maps.app.goo.gl/UkPjLaMhrozErMj4A",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.1979239,
+     "lng": 29.8834426
+    },
+    {
+     "name": "المنصورة",
+     "address": "المنصورة",
+     "phone": "050/2361624 - 01000018769",
+     "mapsUrl": "https://maps.app.goo.gl/r19kTB9FKZkqACtAA",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.0472407,
+     "lng": 31.3761977
+    },
+    {
+     "name": "صلاح سالم",
+     "address": "صلاح سالم",
+     "phone": "02/20823341 - 01001320707",
+     "mapsUrl": "https://maps.app.goo.gl/D4oSpVEJThpzrTRk8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 30.0493743,
+     "lng": 31.2746281
+    },
+    {
+     "name": "حلميه الزيتون",
+     "address": "حلميه الزيتون",
+     "phone": "02/26524015 - 02/26524016 - 01018181836",
+     "mapsUrl": "https://maps.app.goo.gl/iRsuxgjmWVwhnu9Y7",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 30.1097297,
+     "lng": 31.3094872
+    },
+    {
+     "name": "مارينا",
+     "address": "مارينا",
+     "phone": "01011163777",
+     "mapsUrl": "https://maps.app.goo.gl/EeZNDbW93VRkLJNy8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 30.8287798,
+     "lng": 28.9715847
+    },
+    {
+     "name": "الكيلو 40 الساحل الشمالي",
+     "address": "الكيلو 40 الساحل الشمالي",
+     "phone": "03/4303522 - 03/4303524 - 03/4303525 - 01024443050",
+     "mapsUrl": "https://maps.app.goo.gl/Q1D6BHMs5XefWSzE8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 30.978222,
+     "lng": 29.5734606
+    },
+    {
+     "name": "الادارة العامة",
+     "address": "الادارة العامة",
+     "phone": "03/4702804 - 03/4702803 - 03/4702125 - 03/4704995 - 01227912090 - 01065503800 - 01022477798",
+     "mapsUrl": "https://maps.app.goo.gl/RHUEDJ4QZnV571sz8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.0514783,
+     "lng": 29.7983165
+    },
+    {
+     "name": "الغردقة (العروسة)",
+     "address": "الغردقة (العروسة)",
+     "phone": "065/3450312 - 01096822226",
+     "mapsUrl": "https://maps.app.goo.gl/oUAGCCxfgH3E1AKY6",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 27.2217382,
+     "lng": 33.8386916
+    },
+    {
+     "name": "كورنيش ميامي",
+     "address": "كورنيش ميامي",
+     "phone": "03/5576861 - 03/5576860 - 03/5576859 - 01022477797",
+     "mapsUrl": "https://maps.app.goo.gl/8WiXAawUXTfdfLXs8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.2709242,
+     "lng": 29.9976127
+    },
+    {
+     "name": "جرين تاورز",
+     "address": "جرين تاورز",
+     "phone": "01020700093 - 03/4201014 - 03/4201015 - 03/4201016",
+     "mapsUrl": "https://maps.app.goo.gl/b7P7uBE3dMh5h6iG7",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.203263,
+     "lng": 29.9637743
+    },
+    {
+     "name": "الهرم (سهل حمزة)",
+     "address": "الهرم (سهل حمزة)",
+     "phone": "02/237721318  - 02/237721407",
+     "mapsUrl": "https://maps.app.goo.gl/2AbsXopFPtnqQCLi6",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 29.9921497,
+     "lng": 31.1549987
+    },
+    {
+     "name": "خالد ابن الوليد",
+     "address": "خالد ابن الوليد",
+     "phone": "01020500093",
+     "mapsUrl": "https://maps.app.goo.gl/KRLQYC387E8zFpwV9",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.2654173,
+     "lng": 29.9887242
+    },
+    {
+     "name": "بشاير الخير",
+     "address": "بشاير الخير",
+     "phone": "01011211215",
+     "mapsUrl": "https://maps.app.goo.gl/yTy61hjSXswHc6uh8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.162642,
+     "lng": 29.8885832
+    },
+    {
+     "name": "الغردقة (الكوثر)",
+     "address": "الغردقة (الكوثر)",
+     "phone": "01011117560",
+     "mapsUrl": "https://maps.app.goo.gl/PH5DR5CzEvvE9uAG6",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 27.2004057,
+     "lng": 33.8229316
+    },
+    {
+     "name": "التجمع",
+     "address": "التجمع",
+     "phone": "01070998883",
+     "mapsUrl": "https://maps.app.goo.gl/4TqJYBzjK1PmUHHM8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 29.9989126,
+     "lng": 31.4712935
+    },
+    {
+     "name": "جسر السويس",
+     "address": "جسر السويس",
+     "phone": "01022477798",
+     "mapsUrl": "https://maps.app.goo.gl/p9U1i3SNSiphUghR9",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 30.0974369,
+     "lng": 31.3127878
+    },
+    {
+     "name": "محطه الرمل",
+     "address": "محطه الرمل",
+     "phone": "03-4801766 / +02-0103336487",
+     "mapsUrl": "https://maps.app.goo.gl/wcsiTM211snJssuq9",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 31.1986177,
+     "lng": 29.9020983
+    },
+    {
+     "name": "الهرم (مشعل)",
+     "address": "الهرم (مشعل)",
+     "phone": null,
+     "mapsUrl": "https://maps.app.goo.gl/eC87tG8zKVwoKBnt5",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 29.9890074,
+     "lng": 31.1462057
+    },
+    {
+     "name": "٦ اكتوبر",
+     "address": "٦ اكتوبر",
+     "phone": "010 50919990",
+     "mapsUrl": "https://maps.app.goo.gl/ajUN4jLE9bWLCc7w9",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 29.9737754,
+     "lng": 30.9565285
+    },
+    {
+     "name": "حدائق الاهرام",
+     "address": "حدائق الاهرام",
+     "phone": "03-4702803",
+     "mapsUrl": "https://maps.app.goo.gl/YdAmvdn9nMmuonzQA",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 29.9834205,
+     "lng": 31.0999053
+    },
+    {
+     "name": "جملة ماركت الزقازيق",
+     "address": "جملة ماركت الزقازيق",
+     "phone": "01018880206",
+     "mapsUrl": "https://maps.app.goo.gl/s4HrCD7xBmqJXitG8",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 30.568011,
+     "lng": 31.5104403
+    },
+    {
+     "name": "جملة ماركت السيدة زينب",
+     "address": "جملة ماركت السيدة زينب",
+     "phone": "01022477787",
+     "mapsUrl": "https://maps.app.goo.gl/MActKPNh9kxgjmLRA",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 30.035445,
+     "lng": 31.2470608
+    },
+    {
+     "name": "جملة ماركت - العلمين",
+     "address": "جملة ماركت - العلمين",
+     "phone": null,
+     "mapsUrl": "https://maps.app.goo.gl/NMyvu7kTuRSpim517",
+     "city": null,
+     "citySource": "not printed on the branch page",
+     "lat": 30.8519907,
+     "lng": 28.9046057
+    }
+   ]
   },
   {
    "store": "رويال هاوس",
@@ -8344,6 +8728,322 @@
      "url": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/10-days-offers-december",
      "sourceKind": "aggregator:wowdeals.me",
      "offers": 36
+    }
+   ]
+  },
+  {
+   "store": "باسم ماركت",
+   "nameEn": "Bassem Market",
+   "website": "https://bassemmarket.com",
+   "phone": "15795",
+   "phoneKind": "hotline printed on most branch rows of the official branch pages",
+   "delivery": null,
+   "branches": "https://bassemmarket.com/ar/Branch/",
+   "source": "https://bassemmarket.com/ar/Branch/",
+   "sourceKind": "aggregator:wowdeals.me",
+   "sourceUrl": "https://www.wowdeals.me/eg/bassem-market/catalogs",
+   "sourceNote": "official site has an offers section per region but the pages are empty (logo and one 2026 image only); dated flyers come from wowdeals",
+   "officialSite": "https://bassemmarket.com",
+   "officialOffersPage": "https://bassemmarket.com/ar/Offer_cat/%d8%b9%d8%b1%d9%88%d8%b6-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-2/",
+   "branchListSource": "https://bassemmarket.com/ar/Branch/ pages 1-4 (official list, 36 branches, checked 2026-12-07)",
+   "branchListNote": "the official branch pages print no Google Maps link, so lat/lng are absent rather than guessed; city is the governorate group the branch is listed under",
+   "note": "Egyptian grocery chain (باسم ماركت - Bassem Market, since 1986); branches in Cairo, North Coast, Ain Sokhna, Ras Sedr and Sharm El Sheikh. Added 2026-12-07 on the user link.",
+   "catalogues": [
+    {
+     "flyer": "bassem-christmas-cairo",
+     "url": "https://www.wowdeals.me/eg/bassem-market/catalogs/christmas-offers-cairo-branches",
+     "sourceKind": "aggregator:wowdeals.me",
+     "offers": 0
+    }
+   ],
+   "branchList": [
+    {
+     "name": "دلتا شارم",
+     "address": "قرية دلتا شارم - شارع السلام - شرم الشيخ",
+     "phone": "01287113000 - 2025 داخلي",
+     "mapsUrl": null,
+     "city": "شرم الشيخ",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "جراند اوشن",
+     "address": "العين السخنة مدخل قرية جراند اوشن طريق الزعفرانة بعد بورتو السخنة ب 12 كم",
+     "phone": "15795",
+     "mapsUrl": null,
+     "city": "العين السخنة",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "موسي كوست",
+     "address": "موسي كوست - راس سدر",
+     "phone": "01210164040",
+     "mapsUrl": null,
+     "city": "رأس سدر",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "الدبلوماسيين 2",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 57",
+     "phone": "01273117022 - 2525",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "قناة السويس",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 64",
+     "phone": "0464120663",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "مارابيلا",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 67",
+     "phone": "0464121158",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "الرواد",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 68",
+     "phone": "0464120173",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "الكروان",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 70",
+     "phone": "01224589770",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "كازابيانكا",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 72",
+     "phone": "01210162020",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "جرين",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 74",
+     "phone": "15795",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "مينا 3",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 75",
+     "phone": "01205705703",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "الزهور",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 80",
+     "phone": "01227553227",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "لونج بيتش",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 84",
+     "phone": "01210163030",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "جرين بيتش",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 88",
+     "phone": "0464106688",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "مارينا بوابة 1",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 91",
+     "phone": "15795",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "مارينا بوابة 2",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 94",
+     "phone": "15795",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "مارينا بوابة 4",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 97",
+     "phone": "15795",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "مارينا بوابة 5",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 101",
+     "phone": "01227604778",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "مصر الجديدة",
+     "address": "93شارع فريد سميكة - بجوار نادي الطيران - خلف الكلية الحربية - مصر الجديدة",
+     "phone": "15795",
+     "mapsUrl": null,
+     "city": "القاهرة",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "سوليمار شارمنج ان",
+     "address": "شارع الفنار - خلف فندق شارمنج ان - هضبة ام السيد - شرم الشيخ",
+     "phone": "01275410717",
+     "mapsUrl": null,
+     "city": "شرم الشيخ",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "امباير ريزورت",
+     "address": "العين السخنة مدخل قرية امباير ريزورت طريق الزعفرانة بعد بورتو السخنة ب 24 كم",
+     "phone": "15795",
+     "mapsUrl": null,
+     "city": "العين السخنة",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "لاسرينا",
+     "address": "بعد مدخل موسي كوست - راس سدر",
+     "phone": "01200350683",
+     "mapsUrl": null,
+     "city": "رأس سدر",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "الرحاب السوق القديم",
+     "address": "محل رقم 358 - 359 السوق القديم بوابة 6 الرحاب",
+     "phone": "15795",
+     "mapsUrl": null,
+     "city": "القاهرة",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "الرحاب السوق الشرقي",
+     "address": "محلات رقم 49 و 51 و 53 و55 السوق الشرقي مدينه الرحاب",
+     "phone": "15795",
+     "mapsUrl": null,
+     "city": "القاهرة",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "استاشن",
+     "address": "مدخل قرية دلتا شارم - شارع السلام - شرم الشيخ",
+     "phone": "01205705707",
+     "mapsUrl": null,
+     "city": "شرم الشيخ",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "بلو باي",
+     "address": "العين السخنة مدخل قرية بلو باي طريق الزعفرانة بعد بورتو السخنة ب 30 كم",
+     "phone": "15795",
+     "mapsUrl": null,
+     "city": "العين السخنة",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "نزهة بيتش",
+     "address": "قرية نزهة بيتش - راس سدر",
+     "phone": "01286330087",
+     "mapsUrl": null,
+     "city": "رأس سدر",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "رويال بيتش",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 200",
+     "phone": "01220983730",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "روزا مول",
+     "address": "روزا مول - أمام فندق سونيستا - نماباي",
+     "phone": "01275872962",
+     "mapsUrl": null,
+     "city": "شرم الشيخ",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "أميجو 3",
+     "address": "العين السخنة مدخل قرية أميجو 3 طريق السويس ( السخنة ماركت سابقا)",
+     "phone": "15795",
+     "mapsUrl": null,
+     "city": "العين السخنة",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "القرية الهولندية",
+     "address": "قرية القرية الهولندية - راس سدر",
+     "phone": "01286433006",
+     "mapsUrl": null,
+     "city": "رأس سدر",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "ماونتن فيو",
+     "address": "طريق اسكندرية مطروح الصحراوي - الكيلو 185",
+     "phone": "01050552828",
+     "mapsUrl": null,
+     "city": "الساحل الشمالي",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "تيماركروز",
+     "address": "قرية تيماركروز - راس سدر",
+     "phone": "01275868010",
+     "mapsUrl": null,
+     "city": "رأس سدر",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "مارينا سدر ريزورت",
+     "address": "قريه مارينا سدر - راس سدر",
+     "phone": "01200359104",
+     "mapsUrl": null,
+     "city": "رأس سدر",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "لاسيندا راس سدر",
+     "address": "الكيلو231 - راس سدر",
+     "phone": "01212027881",
+     "mapsUrl": null,
+     "city": "رأس سدر",
+     "citySource": "official branch page"
+    },
+    {
+     "name": "براديس",
+     "address": "براديس - راس سدر",
+     "phone": "Prev",
+     "mapsUrl": null,
+     "city": "رأس سدر",
+     "citySource": "official branch page"
     }
    ]
   }

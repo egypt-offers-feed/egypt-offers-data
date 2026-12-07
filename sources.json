@@ -234,21 +234,33 @@
   },
   {
    "store": "جملة ماركت",
-   "officialSite": null,
+   "officialSite": "https://gomlamarket.com",
    "officialOffersPage": null,
-   "facebook": null,
-   "instagram": null,
+   "facebook": "https://www.facebook.com/Gomlamarket.Retailcompany",
+   "instagram": "https://www.instagram.com/gomlamarketofficial/",
    "aggregators": [
     {
      "name": "wowdeals",
-     "url": "https://www.wowdeals.me/eg/gomla-market/catalogs",
-     "dated": null
+     "url": "https://www.wowdeals.me/eg/gomla-market/catalogs"
     }
    ],
    "datedSources": [],
    "cadence": null,
    "liveOfferChecked": "2026-12-07: store has no offers at the moment per the user; index recorded so each run checks for the first dated catalogue",
    "note": "offers-free for now; check the wowdeals index every run and take the first dated catalogue that appears"
+  },
+  {
+   "store": "باسم ماركت",
+   "officialSite": "https://bassemmarket.com",
+   "officialOffersPage": "https://bassemmarket.com/ar/Offer_cat/%d8%b9%d8%b1%d9%88%d8%b6-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-2/",
+   "facebook": null,
+   "instagram": null,
+   "aggregators": [
+    {
+     "name": "wowdeals",
+     "url": "https://www.wowdeals.me/eg/bassem-market/catalogs"
+    }
+   ]
   }
  ]
 }
