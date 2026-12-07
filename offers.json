@@ -185107,7 +185107,10 @@
   "srcPage": "fl222",
   "flyerFile": "flyers/fl222.jpg",
   "flyer": "zahran-bigsaving",
-  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december"
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/big-saving-3-december",
+  "imgSheet": "sheets/s128.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "zahran-4e86b875",
