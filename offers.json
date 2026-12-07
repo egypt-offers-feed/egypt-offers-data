@@ -78294,10 +78294,18 @@
   "pricePerPiece": 28.16,
   "unitPrice": 28.16,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   22.73,
+   21.0,
+   46.14,
+   39.79
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 2,
+  "imgRow": 8
  },
  {
   "id": "hyper-aa5e057c3e",
@@ -78321,10 +78329,18 @@
   "pricePerPiece": 25.99,
   "unitPrice": 25.99,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   55.1,
+   21.0,
+   75.76,
+   39.06
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 3,
+  "imgRow": 8
  },
  {
   "id": "hyper-17447713ab",
@@ -78348,10 +78364,18 @@
   "pricePerPiece": 5.41,
   "unitPrice": 5.41,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   7.92,
+   45.9,
+   26.86,
+   57.86
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 4,
+  "imgRow": 8
  },
  {
   "id": "hyper-332842c697",
@@ -78369,10 +78393,18 @@
   "alsoAt": [],
   "srcPage": "fl475",
   "flyerFile": "flyers/fl475.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   33.06,
+   45.9,
+   52.34,
+   57.86
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 5,
+  "imgRow": 8
  },
  {
   "id": "hyper-38d3de264f",
@@ -78390,10 +78422,18 @@
   "alsoAt": [],
   "srcPage": "fl475",
   "flyerFile": "flyers/fl475.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   68.18,
+   45.9,
+   85.4,
+   57.86
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 6,
+  "imgRow": 8
  },
  {
   "id": "hyper-fe6575f7d1",
@@ -78417,10 +78457,18 @@
   "pricePerPiece": 9.58,
   "unitPrice": 9.58,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   13.09,
+   58.59,
+   29.61,
+   76.17
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 7,
+  "imgRow": 8
  },
  {
   "id": "hyper-9311b15ab1",
@@ -78444,10 +78492,18 @@
   "pricePerPiece": 18.32,
   "unitPrice": 18.32,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   37.19,
+   58.59,
+   55.79,
+   76.17
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 8,
+  "imgRow": 8
  },
  {
   "id": "hyper-bcf45996fe",
@@ -78471,10 +78527,18 @@
   "pricePerPiece": 10.83,
   "unitPrice": 10.83,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   68.18,
+   58.59,
+   86.09,
+   76.17
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 9,
+  "imgRow": 8
  },
  {
   "id": "hyper-ad431dc378",
@@ -78498,10 +78562,18 @@
   "pricePerPiece": 6.25,
   "unitPrice": 6.25,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   10.67,
+   76.66,
+   25.14,
+   95.21
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 10,
+  "imgRow": 8
  },
  {
   "id": "hyper-e6fed915c5",
@@ -78525,10 +78597,18 @@
   "pricePerPiece": 5.31,
   "unitPrice": 5.31,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   28.24,
+   76.66,
+   44.77,
+   95.21
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 11,
+  "imgRow": 8
  },
  {
   "id": "hyper-050df07801",
@@ -78552,10 +78632,18 @@
   "pricePerPiece": 6.9,
   "unitPrice": 6.9,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   56.13,
+   76.66,
+   70.94,
+   95.21
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 0,
+  "imgRow": 9
  },
  {
   "id": "hyper-f67f171150",
@@ -78579,10 +78667,18 @@
   "pricePerPiece": 6.21,
   "unitPrice": 6.21,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   73.69,
+   76.66,
+   88.84,
+   95.21
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 1,
+  "imgRow": 9
  },
  {
   "id": "hyper-4ba8df84c2",
