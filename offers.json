@@ -106200,17 +106200,27 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 0,
+  "imgRow": 7,
+  "srcBox": [
+   22,
+   292,
+   505,
+   612
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
   "alsoAt": [],
   "srcWeb": "https://3orood.info/عروض-العثيم-مصر-7-ديسمبر-2026/",
   "store": "العثيم",
-  "name": "العابد صدور بط محمر وزن",
+  "name": "العابد صدور بط مجمد وزن",
   "price": 117.95,
   "oldPrice": 125.0,
   "size": "وزن",
@@ -106221,10 +106231,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 1,
+  "imgRow": 7,
+  "srcBox": [
+   22,
+   415,
+   505,
+   785
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -106242,17 +106262,27 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 2,
+  "imgRow": 7,
+  "srcBox": [
+   22,
+   792,
+   505,
+   1040
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
   "alsoAt": [],
   "srcWeb": "https://3orood.info/عروض-العثيم-مصر-7-ديسمبر-2026/",
   "store": "العثيم",
-  "name": "شهدة بانية بيتي",
+  "name": "شهد بانية بيتي",
   "price": 229.95,
   "oldPrice": 315.0,
   "size": "800 جم",
@@ -106263,17 +106293,27 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 3,
+  "imgRow": 7,
+  "srcBox": [
+   22,
+   1040,
+   505,
+   1295
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
   "alsoAt": [],
   "srcWeb": "https://3orood.info/عروض-العثيم-مصر-7-ديسمبر-2026/",
   "store": "العثيم",
-  "name": "شيكيتا دجاج مقلي",
+  "name": "شيكينتا دجاج مقلي",
   "price": 168.95,
   "oldPrice": 209.0,
   "size": "12 قطعة",
@@ -106284,10 +106324,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 4,
+  "imgRow": 7,
+  "srcBox": [
+   22,
+   1345,
+   505,
+   1560
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -106305,10 +106355,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 5,
+  "imgRow": 7,
+  "srcBox": [
+   22,
+   1490,
+   505,
+   1840
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
