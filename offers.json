@@ -103769,7 +103769,16 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   4.17,
+   33.88,
+   95.83,
+   89.38
+  ],
+  "imgSheet": "sheets/s247.webp",
+  "imgCol": 2,
+  "imgRow": 10
  },
  {
   "image": "",
