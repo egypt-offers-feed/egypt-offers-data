@@ -104854,10 +104854,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 4,
+  "imgRow": 0,
+  "srcBox": [
+   10,
+   282,
+   470,
+   790
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -104875,10 +104885,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 5,
+  "imgRow": 0,
+  "srcBox": [
+   10,
+   800,
+   470,
+   1315
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -104896,10 +104916,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 6,
+  "imgRow": 0,
+  "srcBox": [
+   10,
+   1385,
+   470,
+   1840
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -104945,10 +104975,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 7,
+  "imgRow": 0,
+  "srcBox": [
+   518,
+   610,
+   915,
+   900
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
