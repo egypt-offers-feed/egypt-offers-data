@@ -24770,7 +24770,16 @@
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
   "imgReason": "no_source_cell",
-  "oldPriceStatus": "not_printed"
+  "oldPriceStatus": "not_printed",
+  "srcBox": [
+   50.41,
+   24.02,
+   98.07,
+   47.61
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 4,
+  "imgRow": 1
  },
  {
   "id": "carrefour-93ad1a1382",
@@ -28731,7 +28740,16 @@
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
   "imgReason": "no_source_cell",
-  "oldPriceStatus": "not_printed"
+  "oldPriceStatus": "not_printed",
+  "srcBox": [
+   2.62,
+   47.61,
+   50.76,
+   71.53
+  ],
+  "imgSheet": "sheets/s248.webp",
+  "imgCol": 5,
+  "imgRow": 1
  },
  {
   "id": "carrefour-e107bd1588",
