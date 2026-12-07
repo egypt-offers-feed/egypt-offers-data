@@ -77682,9 +77682,9 @@
  {
   "id": "hyper-bce2923724",
   "store": "هايبر بنده",
-  "name": "فليفيتا منعم ومعطر ملابس 3 كجم أنواع روائح",
+  "name": "فليفيتا منعم ومعطر ملابس 3 كجم 4 روائح",
   "price": 194.95,
-  "oldPrice": 235.95,
+  "oldPrice": 233.95,
   "startDate": "2026-12-06",
   "endDate": "2026-12-15",
   "dateText": "من 6 إلى 15 ديسمبر 2026",
@@ -77706,15 +77706,24 @@
   "pricePerPiece": 194.95,
   "unitPrice": 64.9833,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   2.75,
+   41.26,
+   50.28,
+   58.35
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 9,
+  "imgRow": 6,
+  "nameNote": "المطبوع: فلفيتا منعم ومعطر ملابس ٣ اكجم ٤ روائح (كان: أنواع روائح)"
  },
  {
   "id": "hyper-c7d981f32b",
   "store": "هايبر بنده",
-  "name": "فيبا دش 3 كجم + ملح 0.5 كجم + رينز 750 مل",
+  "name": "فيبا دش 1 كجم + ملح 0.5 كجم + رينز 750 مل",
   "price": 409.95,
   "oldPrice": 479.95,
   "startDate": "2026-12-06",
@@ -77723,14 +77732,23 @@
   "endType": "date",
   "category": "منظفات المنزل",
   "image": "",
-  "size": "",
+  "size": "1 كجم + 0.5 كجم + 750 مل",
   "alsoAt": [],
   "srcPage": "fl473",
   "flyerFile": "flyers/fl473.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   51.31,
+   41.26,
+   96.42,
+   58.35
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 10,
+  "imgRow": 6,
+  "nameNote": "المطبوع: فيبا دش ١ اكجم + ملح ٠.٥ اكجم + رينز ٧٥٠ مل (كان: 3 كجم)"
  },
  {
   "id": "hyper-adb180f658",
@@ -77759,17 +77777,25 @@
   "pricePerPiece": 86.95,
   "unitPrice": 173.9,
   "unitBasis": "لتر",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   2.75,
+   64.7,
+   46.83,
+   76.42
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 11,
+  "imgRow": 6
  },
  {
   "id": "hyper-02b84d9aee",
   "store": "هايبر بنده",
   "name": "فليفيتا سائل مزيل البقع العنيدة 1 كجم",
   "price": 159.95,
-  "oldPrice": 189.95,
+  "oldPrice": 180.95,
   "startDate": "2026-12-06",
   "endDate": "2026-12-15",
   "dateText": "من 6 إلى 15 ديسمبر 2026",
@@ -77791,15 +77817,24 @@
   "pricePerPiece": 159.95,
   "unitPrice": 159.95,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   51.31,
+   64.7,
+   96.42,
+   76.66
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 0,
+  "imgRow": 7,
+  "nameNote": "السعر القديم المطبوع 180.95 (كان 189.95)؛ ذيل الكابشن المطبوع غير واضح"
  },
  {
   "id": "hyper-8963d49616",
   "store": "هايبر بنده",
-  "name": "ماكسيل منظف ارضيات 1.8 كجم أنواع",
+  "name": "ماكسيل منظف ارضيات 1.8 كجم 4 انواع",
   "price": 79.95,
   "oldPrice": 120.95,
   "startDate": "2026-12-06",
@@ -77823,31 +77858,49 @@
   "pricePerPiece": 79.95,
   "unitPrice": 44.4167,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   2.75,
+   76.9,
+   35.81,
+   95.21
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 1,
+  "imgRow": 7,
+  "nameNote": "المطبوع: ماكسيل منظف ارضيات ١.٨ اكجم ٤ انواع"
  },
  {
   "id": "hyper-273f1d6306",
   "store": "هايبر بنده",
-  "name": "ماكسيل افران 500 مل + متخصص 1 لتر",
+  "name": "ماكسيل افران 500 مل + متخصص 700 مل",
   "price": 169.95,
-  "oldPrice": 197.95,
+  "oldPrice": 193.95,
   "startDate": "2026-12-06",
   "endDate": "2026-12-15",
   "dateText": "من 6 إلى 15 ديسمبر 2026",
   "endType": "date",
   "category": "منظفات المنزل",
   "image": "",
-  "size": "",
+  "size": "500 مل + 700 مل",
   "alsoAt": [],
   "srcPage": "fl473",
   "flyerFile": "flyers/fl473.webp",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   35.47,
+   76.9,
+   68.53,
+   95.21
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 2,
+  "imgRow": 7,
+  "nameNote": "المطبوع: ماكسيل افران ٥٠٠ مل + متخصص ٧٠٠ مل (كان: 1 لتر)؛ السعر القديم 193.95 (كان 197.95)"
  },
  {
   "id": "hyper-4ff296b7e2",
@@ -77876,10 +77929,19 @@
   "pricePerPiece": 139.95,
   "unitPrice": 139.95,
   "unitBasis": "لتر",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "imgStatus": "sheet",
+  "srcBox": [
+   68.53,
+   76.9,
+   96.42,
+   95.21
+  ],
+  "srcBoxScore": 1.0,
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 3,
+  "imgRow": 7,
+  "nameNote": "المطبوع: ديفاتول رشاش مطهر عام ١٠٠٠ مل؛ ذيل الكابشن غير واضح"
  },
  {
   "id": "hyper-3214304a4f",
