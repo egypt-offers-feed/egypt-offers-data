@@ -110098,10 +110098,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 6,
+  "imgRow": 10,
+  "srcBox": [
+   10,
+   272,
+   468,
+   500
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -110119,10 +110129,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 7,
+  "imgRow": 10,
+  "srcBox": [
+   10,
+   500,
+   468,
+   785
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -110140,10 +110160,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 8,
+  "imgRow": 10,
+  "srcBox": [
+   10,
+   780,
+   468,
+   1075
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -110161,10 +110191,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 9,
+  "imgRow": 10,
+  "srcBox": [
+   10,
+   1065,
+   468,
+   1305
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -110182,10 +110222,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s244.webp",
+  "imgCol": 10,
+  "imgRow": 10,
+  "srcBox": [
+   10,
+   1420,
+   468,
+   1830
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
