@@ -105221,7 +105221,7 @@
   "store": "العثيم",
   "name": "فريكو جبنة فلمنك",
   "price": 162.95,
-  "oldPrice": 192.0,
+  "oldPrice": 192.5,
   "size": "250 جم",
   "category": "ألبان وأجبان",
   "srcPage": "fl605",
@@ -105230,10 +105230,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 8,
+  "imgRow": 0,
+  "srcBox": [
+   10,
+   288,
+   480,
+   790
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
@@ -105251,17 +105261,27 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 9,
+  "imgRow": 0,
+  "srcBox": [
+   10,
+   860,
+   480,
+   1305
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
   "alsoAt": [],
   "srcWeb": "https://3orood.info/عروض-العثيم-مصر-7-ديسمبر-2026/",
   "store": "العثيم",
-  "name": "جينة فلمنك رويال مستورد",
+  "name": "جبنة فلمنك رويال مستورد",
   "price": 132.95,
   "oldPrice": 157.0,
   "size": "250 جم",
@@ -105272,17 +105292,27 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 10,
+  "imgRow": 0,
+  "srcBox": [
+   10,
+   1340,
+   480,
+   1545
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
   "alsoAt": [],
   "srcWeb": "https://3orood.info/عروض-العثيم-مصر-7-ديسمبر-2026/",
   "store": "العثيم",
-  "name": "جينة جودا رويال مستورد",
+  "name": "جبنة جودا رويال مستورد",
   "price": 122.95,
   "oldPrice": 150.0,
   "size": "250 جم",
@@ -105293,10 +105323,20 @@
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 حتى 19 ديسمبر 2026",
-  "srcBoxStatus": "unresolved",
+  "srcBoxStatus": "matched",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "imgSheet": "sheets/s245.webp",
+  "imgCol": 11,
+  "imgRow": 0,
+  "srcBox": [
+   10,
+   1545,
+   480,
+   1805
+  ],
+  "srcBoxScore": 1.0
  },
  {
   "image": "",
