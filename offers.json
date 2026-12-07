@@ -78519,15 +78519,15 @@
   "srcPage": "kheir-zaman/year-end-savings-december",
   "flyerFile": "magazines/kheir-zaman/year-end-savings-december/p09.jpg",
   "id": "kheirzaman-75cccd845f",
-  "imgSheet": "sheets/s239.webp",
-  "imgCol": 8,
-  "imgRow": 9,
+  "imgSheet": "sheets/s241.webp",
+  "imgCol": 3,
+  "imgRow": 4,
   "startDate": "2026-12-01",
   "endDate": "2026-12-10",
   "dateText": "العروض سارية من ١/١٢/٢٠٢٦ إلى ١٠/١٢/٢٠٢٦ أو حتى نفاد الكمية",
   "endType": "until_stock",
   "srcBox": [
-   534,
+   565,
    419,
    705,
    641
@@ -84272,9 +84272,9 @@
   "startDate": "2026-12-06",
   "endDate": "2026-12-16",
   "dateText": "من 6 إلى 16 ديسمبر 2026",
-  "imgSheet": "sheets/s139.webp",
-  "imgCol": 1,
-  "imgRow": 0
+  "imgSheet": "sheets/s241.webp",
+  "imgCol": 2,
+  "imgRow": 4
  },
  {
   "image": "",
@@ -84472,9 +84472,9 @@
   "startDate": "2026-12-06",
   "endDate": "2026-12-16",
   "dateText": "من 6 إلى 16 ديسمبر 2026",
-  "imgSheet": "sheets/s139.webp",
-  "imgCol": 11,
-  "imgRow": 0
+  "imgSheet": "sheets/s241.webp",
+  "imgCol": 10,
+  "imgRow": 3
  },
  {
   "image": "",
@@ -84492,9 +84492,9 @@
   "startDate": "2026-12-06",
   "endDate": "2026-12-16",
   "dateText": "من 6 إلى 16 ديسمبر 2026",
-  "imgSheet": "sheets/s139.webp",
-  "imgCol": 0,
-  "imgRow": 1
+  "imgSheet": "sheets/s241.webp",
+  "imgCol": 11,
+  "imgRow": 3
  },
  {
   "image": "",
@@ -84512,9 +84512,9 @@
   "startDate": "2026-12-06",
   "endDate": "2026-12-16",
   "dateText": "من 6 إلى 16 ديسمبر 2026",
-  "imgSheet": "sheets/s139.webp",
-  "imgCol": 1,
-  "imgRow": 1
+  "imgSheet": "sheets/s241.webp",
+  "imgCol": 0,
+  "imgRow": 4
  },
  {
   "image": "",
@@ -84532,9 +84532,9 @@
   "startDate": "2026-12-06",
   "endDate": "2026-12-16",
   "dateText": "من 6 إلى 16 ديسمبر 2026",
-  "imgSheet": "sheets/s139.webp",
-  "imgCol": 2,
-  "imgRow": 1
+  "imgSheet": "sheets/s241.webp",
+  "imgCol": 1,
+  "imgRow": 4
  },
  {
   "image": "",
