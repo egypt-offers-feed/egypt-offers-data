@@ -77965,18 +77965,7 @@
   "pricePerPiece": 0.53,
   "unitPrice": 0.53,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "matched",
-  "imgStatus": "sheet",
-  "srcBox": [
-   13.09,
-   22.22,
-   37.19,
-   63.48
-  ],
-  "srcBoxScore": 1.0,
-  "imgSheet": "sheets/s245.webp",
-  "imgCol": 4,
-  "imgRow": 7
+  "imgStatus": "none"
  },
  {
   "id": "hyper-2a98e006b9",
@@ -78000,18 +77989,7 @@
   "pricePerPiece": 0.09,
   "unitPrice": 0.09,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "matched",
-  "imgStatus": "sheet",
-  "srcBox": [
-   37.53,
-   22.22,
-   60.95,
-   63.48
-  ],
-  "srcBoxScore": 1.0,
-  "imgSheet": "sheets/s245.webp",
-  "imgCol": 5,
-  "imgRow": 7
+  "imgStatus": "none"
  },
  {
   "id": "hyper-333fad7e58",
@@ -78035,18 +78013,7 @@
   "pricePerPiece": 0.06,
   "unitPrice": 0.06,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "matched",
-  "imgStatus": "sheet",
-  "srcBox": [
-   61.29,
-   22.22,
-   85.06,
-   63.48
-  ],
-  "srcBoxScore": 1.0,
-  "imgSheet": "sheets/s245.webp",
-  "imgCol": 6,
-  "imgRow": 7
+  "imgStatus": "none"
  },
  {
   "id": "hyper-0bb6609239",
@@ -78064,18 +78031,7 @@
   "alsoAt": [],
   "srcPage": "fl474",
   "flyerFile": "flyers/fl474.webp",
-  "srcBoxStatus": "matched",
-  "imgStatus": "sheet",
-  "srcBox": [
-   5.17,
-   63.48,
-   23.07,
-   77.88
-  ],
-  "srcBoxScore": 1.0,
-  "imgSheet": "sheets/s245.webp",
-  "imgCol": 7,
-  "imgRow": 7
+  "imgStatus": "none"
  },
  {
   "id": "hyper-44eca86adb",
@@ -78093,18 +78049,7 @@
   "alsoAt": [],
   "srcPage": "fl474",
   "flyerFile": "flyers/fl474.webp",
-  "srcBoxStatus": "matched",
-  "imgStatus": "sheet",
-  "srcBox": [
-   26.38,
-   63.48,
-   44.77,
-   77.88
-  ],
-  "srcBoxScore": 1.0,
-  "imgSheet": "sheets/s245.webp",
-  "imgCol": 8,
-  "imgRow": 7
+  "imgStatus": "none"
  },
  {
   "id": "hyper-e2b1a122f3",
@@ -78128,18 +78073,7 @@
   "pricePerPiece": 10.75,
   "unitPrice": 10.75,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "matched",
-  "imgStatus": "sheet",
-  "srcBox": [
-   49.24,
-   63.48,
-   69.56,
-   77.88
-  ],
-  "srcBoxScore": 1.0,
-  "imgSheet": "sheets/s245.webp",
-  "imgCol": 9,
-  "imgRow": 7
+  "imgStatus": "none"
  },
  {
   "id": "hyper-02acf06d1a",
@@ -78163,18 +78097,7 @@
   "pricePerPiece": 12.49,
   "unitPrice": 12.49,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "matched",
-  "imgStatus": "sheet",
-  "srcBox": [
-   71.97,
-   63.48,
-   92.98,
-   77.88
-  ],
-  "srcBoxScore": 1.0,
-  "imgSheet": "sheets/s245.webp",
-  "imgCol": 10,
-  "imgRow": 7
+  "imgStatus": "none"
  },
  {
   "id": "hyper-319d3409ff",
@@ -78198,18 +78121,7 @@
   "pricePerPiece": 1.0,
   "unitPrice": 1.0,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "matched",
-  "imgStatus": "sheet",
-  "srcBox": [
-   5.85,
-   77.88,
-   33.75,
-   94.73
-  ],
-  "srcBoxScore": 1.0,
-  "imgSheet": "sheets/s245.webp",
-  "imgCol": 11,
-  "imgRow": 7
+  "imgStatus": "none"
  },
  {
   "id": "hyper-9222bbe475",
@@ -78227,18 +78139,7 @@
   "alsoAt": [],
   "srcPage": "fl474",
   "flyerFile": "flyers/fl474.webp",
-  "srcBoxStatus": "matched",
-  "imgStatus": "sheet",
-  "srcBox": [
-   34.78,
-   77.88,
-   62.33,
-   94.73
-  ],
-  "srcBoxScore": 1.0,
-  "imgSheet": "sheets/s245.webp",
-  "imgCol": 0,
-  "imgRow": 8
+  "imgStatus": "none"
  },
  {
   "id": "hyper-5696ea9f80",
@@ -78256,18 +78157,7 @@
   "alsoAt": [],
   "srcPage": "fl474",
   "flyerFile": "flyers/fl474.webp",
-  "srcBoxStatus": "matched",
-  "imgStatus": "sheet",
-  "srcBox": [
-   62.67,
-   77.88,
-   93.66,
-   94.73
-  ],
-  "srcBoxScore": 1.0,
-  "imgSheet": "sheets/s245.webp",
-  "imgCol": 1,
-  "imgRow": 8
+  "imgStatus": "none"
  },
  {
   "id": "hyper-d2a151084a",
