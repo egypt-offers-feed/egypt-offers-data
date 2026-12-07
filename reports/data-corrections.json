@@ -1,0 +1,156 @@
+[
+ {
+  "date": "2026-12-07",
+  "kind": "merge_garbled_record",
+  "flyerId": "fl524",
+  "page": "p03",
+  "old_id": "kheirzaman-bb5d35a808",
+  "old_name": "مسلي بلدي ألبان بقري نقي 450 جرام",
+  "old_price": 64.99,
+  "old_oldPrice": 73.99,
+  "new_name": "عسل بلدي ألبانيا بري فري 500 جرام",
+  "new_price": 649.99,
+  "new_oldPrice": 726.99,
+  "why": "old pipeline misread the card (649.99 -> 64.99) and garbled the name; same card confirmed visually on p03"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "merge_garbled_record",
+  "flyerId": "fl524",
+  "page": "p03",
+  "old_id": "kheirzaman-fceb404d90",
+  "old_name": "زيت زيتون لاروس 250 جرام",
+  "old_price": 39.99,
+  "old_oldPrice": 45.99,
+  "new_name": "زيت ابيض 700 جرام",
+  "new_price": 39.99,
+  "new_oldPrice": 64.99,
+  "why": "old record name/oldPrice did not match the printed card; same price 39.99 and same position, confirmed visually on p03"
+ },
+ {
+  "id": "kheirzaman-744a42449c",
+  "store": "خير زمان",
+  "field": "price/oldPrice",
+  "old": [
+   32.9,
+   63.9
+  ],
+  "new": [
+   24.9,
+   34.9
+  ],
+  "source": "magazines/kheir-zaman/year-end-savings-december/p16.jpg (flyer fl537)",
+  "note": "القراءة القديمة للأسعار كانت غلط؛ التصحيح من صورة الصفحة نفسها"
+ },
+ {
+  "id": "kheirzaman-86b0f2c9aa",
+  "store": "خير زمان",
+  "field": "price/oldPrice",
+  "old": [
+   339.0,
+   599.0
+  ],
+  "new": [
+   339.0,
+   699.0
+  ],
+  "source": "magazines/kheir-zaman/year-end-savings-december/p16.jpg (flyer fl537)",
+  "note": "القراءة القديمة للأسعار كانت غلط؛ التصحيح من صورة الصفحة نفسها"
+ },
+ {
+  "id": "kheirzaman-a38eea9cc1",
+  "store": "خير زمان",
+  "field": "price/oldPrice",
+  "old": [
+   749.0,
+   849.0
+  ],
+  "new": [
+   749.0,
+   899.0
+  ],
+  "source": "magazines/kheir-zaman/year-end-savings-december/p16.jpg (flyer fl537)",
+  "note": "القراءة القديمة للأسعار كانت غلط؛ التصحيح من صورة الصفحة نفسها"
+ },
+ {
+  "id": "kheirzaman-c5e9fd29b8",
+  "store": "خير زمان",
+  "field": "name",
+  "old": "الحيمي كاترينج برجر 250 جم",
+  "new": "الحيمي كاتشب كاترينج 250 جم",
+  "source": "magazines/kheir-zaman/year-end-savings-december/p18.jpg (flyer fl539)",
+  "note": "المنتج كاتشب كاترينج مش برجر — الاسم القديم كان قراءة غلط"
+ },
+ {
+  "id": "kheirzaman-e63c863a26",
+  "store": "خير زمان",
+  "field": "merge",
+  "old": {
+   "id": "kheirzaman-e63c863a26",
+   "name": "تتبيكن ناجتس 750 جرام - 6 قطع ستربس عادي أو حار",
+   "price": 294.99
+  },
+  "new": {
+   "name": "كوكي ستبيك ناجتس ٦٠ قطعة مع بطاطس مجانا",
+   "price": 294.99,
+   "magPage": "p17",
+   "flyerId": "fl538"
+  },
+  "source": "magazines/kheir-zaman/year-end-savings-december/p17.jpg",
+  "note": "نفس الكارت اتسجل مرتين (سجل قديم + سجل جديد) — دمج في السجل القديم وحذف المكرر"
+ },
+ {
+  "id": "kheirzaman-7c4118b3ee",
+  "store": "خير زمان",
+  "field": "merge",
+  "old": {
+   "id": "kheirzaman-7c4118b3ee",
+   "name": "بيف لازانيا كوبي (أفران) 1/2 كيلو",
+   "price": 57.5
+  },
+  "new": {
+   "name": "كوكي بيف لانشون (أنواع) ١/٢ كيلو",
+   "price": 57.5,
+   "magPage": "p17",
+   "flyerId": "fl538"
+  },
+  "source": "magazines/kheir-zaman/year-end-savings-december/p17.jpg",
+  "note": "نفس الكارت اتسجل مرتين (سجل قديم + سجل جديد) — دمج في السجل القديم وحذف المكرر"
+ },
+ {
+  "id": "kheirzaman-a09064cf15",
+  "store": "خير زمان",
+  "field": "merge",
+  "old": {
+   "id": "kheirzaman-a09064cf15",
+   "name": "بانيه التواني الشرقية 700 جرام عادي أو حار",
+   "price": 149.99
+  },
+  "new": {
+   "name": "كوكي بانيه التوالى الشرقية",
+   "price": 149.99,
+   "magPage": "p17",
+   "flyerId": "fl538"
+  },
+  "source": "magazines/kheir-zaman/year-end-savings-december/p17.jpg",
+  "note": "نفس الكارت اتسجل مرتين (سجل قديم + سجل جديد) — دمج في السجل القديم وحذف المكرر"
+ },
+ {
+  "id": "kheirzaman-2d1d4eb140",
+  "store": "خير زمان",
+  "field": "merge",
+  "old": {
+   "id": "kheirzaman-2d1d4eb140",
+   "name": "برجر التواني سيرفية 70 قطعة",
+   "price": 139.99
+  },
+  "new": {
+   "name": "كوكي برجر التوالى السريعة",
+   "price": 139.99,
+   "magPage": "p17",
+   "flyerId": "fl538"
+  },
+  "source": "magazines/kheir-zaman/year-end-savings-december/p17.jpg",
+  "note": "نفس الكارت اتسجل مرتين (سجل قديم + سجل جديد) — دمج في السجل القديم وحذف المكرر"
+ }
+]

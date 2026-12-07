@@ -1,0 +1,23 @@
+{
+ "batch": "kheir-zaman/year-end-savings-december",
+ "pages_done": 20,
+ "pages_total": 21,
+ "cards": 227,
+ "offers_total": 4088,
+ "per_page": {
+  "p01-p15": 180,
+  "p16": 14,
+  "p17": 8,
+  "p18": 14,
+  "p19": 4,
+  "p21": 7
+ },
+ "p20": "no printed price on the page (Royal herbs) - 0 records; page + 8x 4x crops sent to parent 18:38",
+ "dates": "2026-12-01 -> 2026-12-10 (printed on every page; site's 1-15 not authoritative per Moataz)",
+ "resolution": "pages are 1080x1080 jpg; CDN 1800x1800 path serves 1080x1081 - no higher-res source",
+ "validation": "0 failures: no dup image, no oldPrice<=price, all dates + flyerId/pageNo/srcBox present",
+ "box_fixes_this_pass": "9 (p19 c1,c2 + p21 c1-c7 widened to include captions), re-placed in s241 cells 37-45",
+ "preview_pdf": "/downloads/tmp/prev/preview.pdf (21 pages) sent to parent 18:40",
+ "committed": false,
+ "next": "await Moataz approval on preview -> commit + push main -> web agent build+deploy"
+}
