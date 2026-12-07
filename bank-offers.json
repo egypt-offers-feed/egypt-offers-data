@@ -1,0 +1,49 @@
+{
+ "asOf": "2026-12-07",
+ "offers": [
+  {
+   "id": "cib-carrefour-ma15",
+   "bank": "CIB",
+   "bankAr": "البنك التجاري الدولي",
+   "store": "Carrefour",
+   "storeAr": "كارفور",
+   "type": "code",
+   "timed": false,
+   "title": "Up to 20% Discount Online",
+   "code": "MA15",
+   "discountPercent": 20,
+   "minSpend": 1000,
+   "maxDiscount": 150,
+   "appliesTo": "Online at carrefouregypt.com, one order per month, on the total basket of products sold and fulfilled by MAF Carrefour",
+   "conditions": "• Offer valid on carrefouregypt.com only, for one order per month.\n• Minimum spend of EGP 1000, with a discount cap of EGP 150 on Platinum cards and EGP 200 on World and World Elite cards.\n• Promo code must be entered at checkout: MA15 for Platinum, MA20 for World and World Elite.\n• Discount applies to the total basket of products sold and fulfilled by MAF Carrefour, for one order every month.\n• Discount cannot be combined with any other offer, voucher, coupon code, or loyalty points.\n• Purchase reversals, refunds, and cancelled transactions are excluded from the offer.\n• Transactions via Samsung Pay or Apple Pay are not eligible for the discount.",
+   "usage": "Enter the promo code at checkout on carrefouregypt.com. Not valid with Samsung Pay or Apple Pay.",
+   "cardRequired": "CIB Platinum credit card",
+   "validTo": "2026-12-31",
+   "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
+   "sourceNote": "CIB displays this offer in place on its own offers page, under Supermarkets & Hypermarkets, as \"20% Discount - Carrefour - Up to 20% Discount Online\". CIB publishes no separate URL for a single offer (the cards are not links with destinations), so the source is the bank's offers page itself. The page states the offer started on 01/09/2026 and carries a Trending badge; it does not mark it as a timed offer.",
+   "readAt": "2026-12-07"
+  },
+  {
+   "id": "cib-carrefour-ma20",
+   "bank": "CIB",
+   "bankAr": "البنك التجاري الدولي",
+   "store": "Carrefour",
+   "storeAr": "كارفور",
+   "type": "code",
+   "timed": false,
+   "title": "Up to 20% Discount Online",
+   "code": "MA20",
+   "discountPercent": 20,
+   "minSpend": 1000,
+   "maxDiscount": 200,
+   "appliesTo": "Online at carrefouregypt.com, one order per month, on the total basket of products sold and fulfilled by MAF Carrefour",
+   "conditions": "• Offer valid on carrefouregypt.com only, for one order per month.\n• Minimum spend of EGP 1000, with a discount cap of EGP 150 on Platinum cards and EGP 200 on World and World Elite cards.\n• Promo code must be entered at checkout: MA15 for Platinum, MA20 for World and World Elite.\n• Discount applies to the total basket of products sold and fulfilled by MAF Carrefour, for one order every month.\n• Discount cannot be combined with any other offer, voucher, coupon code, or loyalty points.\n• Purchase reversals, refunds, and cancelled transactions are excluded from the offer.\n• Transactions via Samsung Pay or Apple Pay are not eligible for the discount.",
+   "usage": "Enter the promo code at checkout on carrefouregypt.com. Not valid with Samsung Pay or Apple Pay.",
+   "cardRequired": "CIB World or World Elite credit card",
+   "validTo": "2026-12-31",
+   "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
+   "sourceNote": "CIB displays this offer in place on its own offers page, under Supermarkets & Hypermarkets, as \"20% Discount - Carrefour - Up to 20% Discount Online\". CIB publishes no separate URL for a single offer (the cards are not links with destinations), so the source is the bank's offers page itself. The page states the offer started on 01/09/2026 and carries a Trending badge; it does not mark it as a timed offer.",
+   "readAt": "2026-12-07"
+  }
+ ]
+}
