@@ -205024,7 +205024,10 @@
   "pricePer100g": 9.16,
   "pricePerPiece": 73.25,
   "unitPrice": 91.5625,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s110.webp",
+  "imgCol": 0,
+  "imgRow": 0
  },
  {
   "id": "spinneys-d99bf91d",
@@ -205054,7 +205057,10 @@
   "pricePer100g": 18.62,
   "pricePerPiece": 148.95,
   "unitPrice": 186.1875,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s110.webp",
+  "imgCol": 1,
+  "imgRow": 0
  },
  {
   "id": "spinneys-414b4c86",
@@ -205084,7 +205090,10 @@
   "pricePer100g": 28.66,
   "pricePerPiece": 128.95,
   "unitPrice": 286.5556,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s110.webp",
+  "imgCol": 2,
+  "imgRow": 0
  },
  {
   "id": "spinneys-d99f2d95",
@@ -205103,7 +205112,10 @@
   "srcPage": "fl290",
   "flyerFile": "flyers/fl290.jpg",
   "flyer": "spinneys-hello-winter",
-  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter"
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/hello-winter",
+  "imgSheet": "sheets/s110.webp",
+  "imgCol": 3,
+  "imgRow": 0
  },
  {
   "id": "spinneys-8154f218",
@@ -205133,7 +205145,10 @@
   "pricePer100g": 25.99,
   "pricePerPiece": 129.95,
   "unitPrice": 259.9,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s110.webp",
+  "imgCol": 4,
+  "imgRow": 0
  },
  {
   "id": "spinneys-557f3b04",
@@ -205163,7 +205178,10 @@
   "pricePer100g": 9.5,
   "pricePerPiece": 80.75,
   "unitPrice": 95.0,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s110.webp",
+  "imgCol": 5,
+  "imgRow": 0
  },
  {
   "id": "spinneys-19f7b12a",
@@ -205193,7 +205211,10 @@
   "pricePer100g": 165.47,
   "pricePerPiece": 330.95,
   "unitPrice": 1654.75,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s110.webp",
+  "imgCol": 6,
+  "imgRow": 0
  },
  {
   "id": "spinneys-28175f33",
@@ -205223,7 +205244,10 @@
   "pricePer100g": 10.35,
   "pricePerPiece": 87.95,
   "unitPrice": 103.4706,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "imgSheet": "sheets/s110.webp",
+  "imgCol": 7,
+  "imgRow": 0
  },
  {
   "id": "spinneys-bf454efe",
