@@ -64409,10 +64409,18 @@
   "pricePerPiece": 0.42,
   "unitPrice": 0.42,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 9,
+  "imgRow": 8,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   31.8,
+   4.6,
+   57.1,
+   27.9
+  ]
  },
  {
   "id": "metro-6cf278f5",
@@ -64494,10 +64502,18 @@
   "flyerFile": "flyers/fl266.jpg",
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 10,
+  "imgRow": 8,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   31.8,
+   27.9,
+   57.1,
+   51.2
+  ]
  },
  {
   "id": "metro-f7ae363f",
@@ -64517,10 +64533,18 @@
   "flyerFile": "flyers/fl266.jpg",
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 11,
+  "imgRow": 8,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   61.9,
+   27.9,
+   93.3,
+   51.2
+  ]
  },
  {
   "id": "metro-d828c502",
@@ -64608,10 +64632,18 @@
   "pricePerPiece": 14.99,
   "unitPrice": 14.99,
   "unitBasis": "قطعة",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 0,
+  "imgRow": 9,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   65.2,
+   52.3,
+   93.3,
+   74.3
+  ]
  },
  {
   "id": "metro-dc3c910a",
@@ -64631,10 +64663,18 @@
   "flyerFile": "flyers/fl266.jpg",
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 1,
+  "imgRow": 9,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   5.8,
+   74.3,
+   31.2,
+   98.8
+  ]
  },
  {
   "id": "metro-33834efc",
@@ -64654,10 +64694,18 @@
   "flyerFile": "flyers/fl266.jpg",
   "flyer": "metro-december-savings",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/december-savings-1-to-15-december",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 2,
+  "imgRow": 9,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   61.9,
+   74.6,
+   93.3,
+   98.8
+  ]
  },
  {
   "id": "spinneys-c45b1e9f",
