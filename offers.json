@@ -78297,10 +78297,10 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   22.73,
-   21.0,
-   46.14,
-   39.79
+   19.28,
+   21.73,
+   47.52,
+   38.57
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
@@ -78332,10 +78332,10 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   55.1,
-   21.0,
-   75.76,
-   39.06
+   48.21,
+   21.73,
+   77.82,
+   38.57
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
@@ -78367,10 +78367,10 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   7.92,
-   45.9,
-   26.86,
-   57.86
+   5.85,
+   40.92,
+   32.02,
+   57.32
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
@@ -78397,9 +78397,9 @@
   "imgStatus": "sheet",
   "srcBox": [
    33.06,
-   45.9,
-   52.34,
-   57.86
+   40.92,
+   67.15,
+   57.32
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
@@ -78425,10 +78425,10 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   68.18,
-   45.9,
-   85.4,
-   57.86
+   67.84,
+   40.92,
+   94.01,
+   57.32
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
@@ -78460,10 +78460,10 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   13.09,
+   5.85,
    58.59,
-   29.61,
-   76.17
+   33.4,
+   75.78
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
@@ -78495,10 +78495,10 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   37.19,
+   36.5,
    58.59,
-   55.79,
-   76.17
+   63.36,
+   75.78
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
@@ -78530,10 +78530,10 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   68.18,
+   65.77,
    58.59,
-   86.09,
-   76.17
+   94.35,
+   75.78
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
@@ -78565,10 +78565,10 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   10.67,
-   76.66,
-   25.14,
-   95.21
+   5.85,
+   77.64,
+   21.9,
+   95.12
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
@@ -78600,10 +78600,10 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   28.24,
-   76.66,
-   44.77,
-   95.21
+   22.38,
+   77.64,
+   44.01,
+   95.12
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
@@ -78635,10 +78635,10 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   56.13,
-   76.66,
-   70.94,
-   95.21
+   44.42,
+   77.64,
+   66.12,
+   95.12
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
@@ -78670,10 +78670,10 @@
   "srcBoxStatus": "matched",
   "imgStatus": "sheet",
   "srcBox": [
-   73.69,
-   76.66,
-   88.84,
-   95.21
+   66.46,
+   77.64,
+   89.53,
+   95.12
   ],
   "srcBoxScore": 1.0,
   "imgSheet": "sheets/s245.webp",
