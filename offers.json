@@ -6671,7 +6671,13 @@
   "pricePerPiece": 494.5,
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_confident_match",
-  "srcBoxScore": 0.7714
+  "srcBoxScore": 0.7714,
+  "srcBox": [
+   53.12,
+   1.77,
+   99.38,
+   27.04
+  ]
  },
  {
   "id": "hyper-b3ce20a27a",
@@ -6920,7 +6926,13 @@
   "imgRow": 3,
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_confident_match",
-  "srcBoxScore": 0.7434
+  "srcBoxScore": 0.7434,
+  "srcBox": [
+   36.25,
+   65.16,
+   66.88,
+   81.56
+  ]
  },
  {
   "id": "hyper-646c71ea80",
@@ -6945,7 +6957,13 @@
   "imgRow": 3,
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_confident_match",
-  "srcBoxScore": 0.6609
+  "srcBoxScore": 0.6609,
+  "srcBox": [
+   5.62,
+   65.6,
+   37.5,
+   81.12
+  ]
  },
  {
   "id": "hyper-cd5c21cdbb",
@@ -10469,7 +10487,13 @@
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
   "imgReason": "no_source_cell",
-  "oldPriceStatus": "not_printed"
+  "oldPriceStatus": "not_printed",
+  "srcBox": [
+   3.75,
+   58.95,
+   50.0,
+   70.48
+  ]
  },
  {
   "id": "hyper-848a7163c7",
@@ -10582,7 +10606,13 @@
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
   "imgReason": "no_source_cell",
-  "oldPriceStatus": "not_printed"
+  "oldPriceStatus": "not_printed",
+  "srcBox": [
+   50.0,
+   69.59,
+   99.38,
+   81.12
+  ]
  },
  {
   "id": "hyper-d295c1d08c",
@@ -10615,7 +10645,13 @@
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
   "imgReason": "no_source_cell",
-  "oldPriceStatus": "not_printed"
+  "oldPriceStatus": "not_printed",
+  "srcBox": [
+   30.0,
+   80.85,
+   80.0,
+   92.64
+  ]
  },
  {
   "id": "hyper-4111baa380",
@@ -10736,7 +10772,13 @@
   "imgRow": 0,
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_confident_match",
-  "srcBoxScore": 0.7661
+  "srcBoxScore": 0.7661,
+  "srcBox": [
+   55.0,
+   34.13,
+   88.12,
+   52.3
+  ]
  },
  {
   "id": "hyper-278266734e",
@@ -10835,7 +10877,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   41.5,
+   52.48,
+   59.75,
+   77.84
+  ]
  },
  {
   "id": "hyper-c49b1dc7bf",
@@ -11042,7 +11090,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   28.5,
+   74.91,
+   43.12,
+   96.63
+  ]
  },
  {
   "id": "hyper-135aa714fc",
