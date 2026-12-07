@@ -1,0 +1,516 @@
+{
+ "generated": "2026-12-07",
+ "total": 113,
+ "by_store": {
+  "لولو": 36,
+  "هايبر بنده": 20,
+  "كارفور": 20,
+  "سعودي ماركت": 14,
+  "العثيم": 13,
+  "كازيون": 3,
+  "مترو ماركت": 3,
+  "خير زمان": 2,
+  "هايبر وان": 1,
+  "سبينس": 1
+ },
+ "by_page": [
+  {
+   "flyerFile": "flyers/fl191.webp",
+   "store": "سعودي ماركت",
+   "offers": 11,
+   "ids": [
+    "saudi-7ffbf577a2",
+    "saudi-47d5e52bdc",
+    "saudi-8d6d54b448",
+    "saudi-005acfcede",
+    "saudi-d461c14caa",
+    "saudi-e63db38678",
+    "saudi-b1ec4b0ec3",
+    "saudi-f1a6ca02eb",
+    "saudi-10ce6378f7",
+    "saudi-b27058dca6",
+    "saudi-0a34acef7b"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl122.jpg",
+   "store": "لولو",
+   "offers": 9,
+   "ids": [
+    "lulu-a6b90165fc",
+    "lulu-d3edad468e",
+    "lulu-518da9708f",
+    "lulu-0f762014d4",
+    "lulu-aa5cbd23ef",
+    "lulu-fcf6b9fa66",
+    "lulu-2135a36f5b",
+    "lulu-e2409d050d",
+    "lulu-7eb1f636ea"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl626.jpg",
+   "store": "العثيم",
+   "offers": 8,
+   "ids": [
+    "othaim-e44b6d69",
+    "othaim-2e4dea34",
+    "othaim-8371981e",
+    "othaim-8de5daea",
+    "othaim-f0622544",
+    "othaim-69e0d75f",
+    "othaim-abe0fff4",
+    "othaim-6fb30580"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl121.jpg",
+   "store": "لولو",
+   "offers": 6,
+   "ids": [
+    "lulu-897477b455",
+    "lulu-526b8a0638",
+    "lulu-696bb4697f",
+    "lulu-123ddae8d9",
+    "lulu-c96a9452f9",
+    "lulu-c9979b3c5f"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl120.jpg",
+   "store": "لولو",
+   "offers": 5,
+   "ids": [
+    "lulu-1c97dbc346",
+    "lulu-e1c2b1c74e",
+    "lulu-f2b591e56a",
+    "lulu-2b3ac4608c",
+    "lulu-f594c76fca"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl123.jpg",
+   "store": "لولو",
+   "offers": 5,
+   "ids": [
+    "lulu-e289030d16",
+    "lulu-04a56c3325",
+    "lulu-440e415034",
+    "lulu-905a96c730",
+    "lulu-20f9ca1e85"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl55.webp",
+   "store": "هايبر بنده",
+   "offers": 3,
+   "ids": [
+    "hyper-e5e2ae135d",
+    "hyper-d7c56136cc",
+    "hyper-646c71ea80"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl130.jpg",
+   "store": "لولو",
+   "offers": 3,
+   "ids": [
+    "lulu2-e4e2c701c3",
+    "lulu2-33eb419236",
+    "lulu2-d92d5fde90"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl28.jpg",
+   "store": "كارفور",
+   "offers": 3,
+   "ids": [
+    "carrefour-bffaea9d18",
+    "carrefour-478aee673d",
+    "carrefour-e77678dff4"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl34.jpg",
+   "store": "كارفور",
+   "offers": 3,
+   "ids": [
+    "carrefour-fb38f51864",
+    "carrefour-32a8d6a67f",
+    "carrefour-654dc91a70"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl632.jpg",
+   "store": "العثيم",
+   "offers": 3,
+   "ids": [
+    "othaim-347b9eef",
+    "othaim-22cee137",
+    "othaim-d1782666"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl124.jpg",
+   "store": "لولو",
+   "offers": 2,
+   "ids": [
+    "lulu-b560616fae",
+    "lulu-e6ad57fb64"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl125.jpg",
+   "store": "لولو",
+   "offers": 2,
+   "ids": [
+    "lulu-f7d7c26582",
+    "lulu-f8aa16bcf5"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl186.webp",
+   "store": "سعودي ماركت",
+   "offers": 2,
+   "ids": [
+    "saudi-03507ff802",
+    "saudi-047e33eaaf"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl75.webp",
+   "store": "هايبر بنده",
+   "offers": 2,
+   "ids": [
+    "hyper-c4cef76d9a",
+    "hyper-c1887b57fe"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl78.webp",
+   "store": "هايبر بنده",
+   "offers": 2,
+   "ids": [
+    "hyper-d6bf2b6db0",
+    "hyper-f305c687f6"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl24.jpg",
+   "store": "كارفور",
+   "offers": 2,
+   "ids": [
+    "carrefour-be826efc75",
+    "carrefour-2cc9b9a800"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl32.jpg",
+   "store": "كارفور",
+   "offers": 2,
+   "ids": [
+    "carrefour-f2dbb981af",
+    "carrefour-50cdf1fa82"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl33.jpg",
+   "store": "كارفور",
+   "offers": 2,
+   "ids": [
+    "carrefour-374a9bebd4",
+    "carrefour-441ba2b272"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl255.jpg",
+   "store": "مترو ماركت",
+   "offers": 2,
+   "ids": [
+    "metro-1daf5213",
+    "metro-f97761f3"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl533.jpg",
+   "store": "خير زمان",
+   "offers": 2,
+   "ids": [
+    "kheirzaman-39db906559",
+    "kheirzaman-7a82c6feaa"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl185.webp",
+   "store": "سعودي ماركت",
+   "offers": 1,
+   "ids": [
+    "saudi-d910c7ba57"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl54.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-7520669dfa"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl59.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-a76fc76be3"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl60.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-97ece31f43"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl61.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-67802bb2c0"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl65.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-d259d1d88b"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl66.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-60181f783e"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl68.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-3970d3b3ab"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl70.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-a16e35f97e"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl72.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-86da69909e"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl76.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-48022d5b7f"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl77.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-e4d89f62ce"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl81.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-648ce96495"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl82.webp",
+   "store": "هايبر بنده",
+   "offers": 1,
+   "ids": [
+    "hyper-1ed9273744"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl127.jpg",
+   "store": "لولو",
+   "offers": 1,
+   "ids": [
+    "lulu2-b50be1a2a7"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl131.jpg",
+   "store": "لولو",
+   "offers": 1,
+   "ids": [
+    "lulu2-3760aae211"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl126.jpg",
+   "store": "لولو",
+   "offers": 1,
+   "ids": [
+    "lulu2-4cceba702f"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl137.jpg",
+   "store": "لولو",
+   "offers": 1,
+   "ids": [
+    "lulu2-1a71836b0b"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl22.jpg",
+   "store": "كارفور",
+   "offers": 1,
+   "ids": [
+    "carrefour-987b42feb2"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl23.jpg",
+   "store": "كارفور",
+   "offers": 1,
+   "ids": [
+    "carrefour-d730d72992"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl25.jpg",
+   "store": "كارفور",
+   "offers": 1,
+   "ids": [
+    "carrefour-acc7d47b04"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl27.jpg",
+   "store": "كارفور",
+   "offers": 1,
+   "ids": [
+    "carrefour-9302dd06f9"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl29.jpg",
+   "store": "كارفور",
+   "offers": 1,
+   "ids": [
+    "carrefour-2ac116e0fb"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl30.jpg",
+   "store": "كارفور",
+   "offers": 1,
+   "ids": [
+    "carrefour-9249773f78"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl36.jpg",
+   "store": "كارفور",
+   "offers": 1,
+   "ids": [
+    "carrefour-053020aa16"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl38.jpg",
+   "store": "كارفور",
+   "offers": 1,
+   "ids": [
+    "carrefour-66d53296ad"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl110.jpg",
+   "store": "كازيون",
+   "offers": 1,
+   "ids": [
+    "kzps-991e964561"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl112.jpg",
+   "store": "كازيون",
+   "offers": 1,
+   "ids": [
+    "kzps-979138d41a"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl113.jpg",
+   "store": "كازيون",
+   "offers": 1,
+   "ids": [
+    "kzps-3046c6f952"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl250.jpg",
+   "store": "مترو ماركت",
+   "offers": 1,
+   "ids": [
+    "metro-2ba9673d"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl559.jpg",
+   "store": "هايبر وان",
+   "offers": 1,
+   "ids": [
+    "hyperone-e2d8d37db0"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl619.jpg",
+   "store": "العثيم",
+   "offers": 1,
+   "ids": [
+    "othaim-d23fd4ca"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl623.jpg",
+   "store": "العثيم",
+   "offers": 1,
+   "ids": [
+    "othaim-047b423b"
+   ]
+  },
+  {
+   "flyerFile": "flyers/fl663.jpg",
+   "store": "سبينس",
+   "offers": 1,
+   "ids": [
+    "spinneys-20a8dba5"
+   ]
+  }
+ ]
+}
