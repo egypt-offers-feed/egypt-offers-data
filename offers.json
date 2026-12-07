@@ -103606,7 +103606,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   24.11,
+   9.77,
+   80.28,
+   37.11
+  ]
  },
  {
   "image": "",
@@ -103628,7 +103634,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   3.79,
+   45.41,
+   31.99,
+   80.57
+  ]
  },
  {
   "image": "",
@@ -103650,7 +103662,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   36.63,
+   50.54,
+   62.76,
+   80.08
+  ]
  },
  {
   "image": "",
@@ -103672,7 +103690,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   65.63,
+   40.77,
+   95.24,
+   80.57
+  ]
  },
  {
   "image": "",
@@ -103694,7 +103718,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   3.79,
+   74.71,
+   31.26,
+   94.97
+  ]
  },
  {
   "image": "",
@@ -103716,7 +103746,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   35.47,
+   73.73,
+   64.1,
+   94.97
+  ]
  },
  {
   "image": "",
@@ -103738,7 +103774,13 @@
   "srcBoxStatus": "unresolved",
   "srcBoxReason": "no_product_image",
   "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "imgReason": "no_source_cell",
+  "srcBox": [
+   64.1,
+   74.71,
+   88.52,
+   94.97
+  ]
  },
  {
   "image": "",
