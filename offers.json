@@ -54229,10 +54229,18 @@
   "pricePerPiece": 114.99,
   "unitPrice": 287.475,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 1,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   5.8,
+   4.6,
+   31.2,
+   23.2
+  ]
  },
  {
   "id": "metro-85f5765c",
@@ -54263,10 +54271,18 @@
   "pricePerPiece": 41.99,
   "unitPrice": 699.8333,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 2,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   31.8,
+   4.6,
+   57.1,
+   23.2
+  ]
  },
  {
   "id": "metro-73cc8c8b",
@@ -54297,10 +54313,18 @@
   "pricePerPiece": 24.99,
   "unitPrice": 55.5333,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 3,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   5.8,
+   23.8,
+   31.2,
+   41.8
+  ]
  },
  {
   "id": "metro-e02e8d49",
@@ -54331,10 +54355,18 @@
   "pricePerPiece": 64.99,
   "unitPrice": 144.4222,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 4,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   31.8,
+   23.8,
+   57.1,
+   41.8
+  ]
  },
  {
   "id": "metro-b0cbb105",
@@ -54365,10 +54397,18 @@
   "pricePerPiece": 98.99,
   "unitPrice": 197.98,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 5,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   5.8,
+   42.3,
+   31.2,
+   60.2
+  ]
  },
  {
   "id": "metro-b2938237",
@@ -54399,10 +54439,18 @@
   "pricePerPiece": 28.99,
   "unitPrice": 85.2647,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 6,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   31.8,
+   42.3,
+   57.1,
+   60.2
+  ]
  },
  {
   "id": "metro-8fcda2e7",
@@ -54472,10 +54520,18 @@
   "pricePerPiece": 37.99,
   "unitPrice": 151.96,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 7,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   31.8,
+   60.7,
+   57.1,
+   79.1
+  ]
  },
  {
   "id": "metro-2f314222",
@@ -54584,10 +54640,18 @@
   "pricePerPiece": 136.99,
   "unitPrice": 342.475,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 8,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   63.4,
+   16.8,
+   89.3,
+   52.4
+  ]
  },
  {
   "id": "metro-122fbc83",
@@ -54618,10 +54682,18 @@
   "pricePerPiece": 226.99,
   "unitPrice": 283.7375,
   "unitBasis": "كجم",
-  "srcBoxStatus": "unresolved",
-  "srcBoxReason": "no_product_image",
-  "imgStatus": "none",
-  "imgReason": "no_source_cell"
+  "srcBoxStatus": "matched",
+  "srcBoxReason": null,
+  "imgSheet": "sheets/s243.webp",
+  "imgCol": 9,
+  "imgRow": 6,
+  "srcBoxScore": 1.0,
+  "srcBox": [
+   63.4,
+   54.2,
+   89.3,
+   95.8
+  ]
  },
  {
   "id": "metro-4bbe27df",
