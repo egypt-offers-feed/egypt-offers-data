@@ -973,7 +973,9 @@
   "pricePerPiece": 34.95,
   "imgSheet": "sheets/s241.webp",
   "imgCol": 11,
-  "imgRow": 4
+  "imgRow": 4,
+  "imgStatus": "unresolved",
+  "imgReason": "mismatch"
  },
  {
   "id": "kazyon-9ad40c817f",
