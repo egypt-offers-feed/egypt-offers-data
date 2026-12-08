@@ -151089,11 +151089,11 @@
    94.3,
    54.2
   ],
-  "unitType": null,
-  "sizeValue": null,
-  "sizeUnit": null,
-  "unitPrice": null,
-  "productKey": "ديبس فريش كوكي|?"
+  "unitType": "وزن",
+  "sizeValue": 1000.0,
+  "sizeUnit": "g",
+  "unitPrice": 245.0,
+  "productKey": "ديبس فريش كوكي|1kg"
  },
  {
   "store": "بيت الجملة",
@@ -151121,11 +151121,11 @@
    87.5,
    89.2
   ],
-  "unitType": null,
-  "sizeValue": null,
-  "sizeUnit": null,
-  "unitPrice": null,
-  "productKey": "دجاج صدور فريش كوكي|?"
+  "unitType": "وزن",
+  "sizeValue": 1000.0,
+  "sizeUnit": "g",
+  "unitPrice": 245.0,
+  "productKey": "دجاج صدور فريش كوكي|1kg"
  },
  {
   "store": "بيت الجملة",
@@ -151825,11 +151825,11 @@
    47.9,
    88.8
   ],
-  "unitType": null,
-  "sizeValue": null,
-  "sizeUnit": null,
-  "unitPrice": null,
-  "productKey": "اناناس جولد|?"
+  "unitType": "وزن",
+  "sizeValue": 1000.0,
+  "sizeUnit": "g",
+  "unitPrice": 215.0,
+  "productKey": "اناناس جولد|1kg"
  },
  {
   "store": "بيت الجملة",
