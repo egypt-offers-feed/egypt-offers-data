@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-07",
-  "note": "Branch rows come from one of two allowed sources: the store's own official page (branchSource: official_site) or Moataz's branches file of 7 Dec 2026 (branchSource: moataz_file; its map links are address searches and its hotlines are store-level). Google Maps rows were removed on the user's instruction on 7 Dec 2026 because Maps-sourced branch data produced wrong addresses. null = not verified, do not guess; no coordinates are stored for file-sourced branches.",
+  "asOf": "2026-12-08",
+  "note": "Branch rows come from one of two allowed sources: the store own official page (branchSource: official_site) or Moataz branches file of 7 Dec 2026 (branchSource: moataz_file; its map links are address searches and its hotlines are store-level). Google Maps rows were removed on the user instruction on 7 Dec 2026 because Maps-sourced branch data produced wrong addresses. null = not verified, do not guess; no coordinates are stored for file-sourced branches. mapsUrl marked official_address_search is an address search built from the address the store prints, not a Maps-sourced place. Reviewed daily; per-store verdicts and dead ends are in reports/store-directory-verdicts.json.",
   "stores": [
     {
       "store": "أولاد رجب",
@@ -247,7 +247,9 @@
           "sourceKind": "none",
           "offers": 6
         }
-      ]
+      ],
+      "email": "Support@el-fergany.com",
+      "lastChecked": "2026-12-08"
     },
     {
       "store": "لولو",
@@ -481,7 +483,11 @@
           "sourceKind": "none",
           "offers": 65
         }
-      ]
+      ],
+      "headOfficeAddress": "Land Mark mall, Sheikh Zayed, Giza",
+      "headOfficeAddressSource": "https://seoudisupermarket.com/en/contact",
+      "email": "contactus@seoudisupermarket.com",
+      "lastChecked": "2026-12-08"
     },
     {
       "store": "بيم",
@@ -579,7 +585,10 @@
           "sourceKind": "aggregator:3orood.info",
           "offers": 125
         }
-      ]
+      ],
+      "complaintsPhone": "+2 015 33 23 41",
+      "complaintsPhoneSource": "https://english.bim.eg/content-me/3/contact-us.aspx",
+      "lastChecked": "2026-12-08"
     },
     {
       "store": "كازيون",
@@ -810,170 +819,515 @@
     {
       "store": "بيت الجملة",
       "nameEn": "Beit El Gomla",
-      "website": null,
-      "phone": null,
-      "phoneKind": null,
+      "website": "https://www.bgomla.com",
+      "phone": "+2033816112",
+      "phoneKind": "head office (contact page)",
       "delivery": null,
-      "branches": null,
-      "source": null,
-      "note": "Supermarket chain in Greater Cairo, Alexandria and Shebin El Kom. No official site found (beitelgomla.com does not respond). Offers come from dated catalogues: wowdeals.me (dates, pages, participating branches) and filloffer.com; 3orood.info carries the flyer pages and masralyoum.net transcribes prices. Hotline 15677 appears only in those catalogue and branch listings, not on an official site.",
+      "branches": "https://www.bgomla.com/branches",
+      "source": "https://www.bgomla.com/contactus",
+      "note": "Official site is bgomla.com (the earlier beitelgomla.com guess does not answer). Contact page gives hotline 15677, head office +2033816112 and the Alexandria head office address. Offers still come from dated catalogues published by aggregators; the official site publishes no offer pages.",
       "branchList": [
         {
-          "name": "بيت الجملة سوبر ماركت المعادي",
-          "address": "Hussein Sedky Square, opposite Maadi Hotel, Maadi",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maadi%20%E2%80%93%20Hussein%20Sedky%20Square%2C%20Hussein%20Sedky%20Square%2C%20opposite%20Maadi%20Hotel%2C%20Maadi%2C%20Egypt",
-          "deliveryPhone": null,
-          "city": "القاهرة",
-          "addressSource": "moataz_file",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
+          "name": "Madinaty",
+          "address": "Madinaty B12",
+          "city": null,
+          "pageGroup": "Cairo Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madinaty%20B12%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
         },
         {
-          "name": "بيت الجملة Beit Elgomla - الحضرة",
-          "address": "13 El Shaheed Galal El Desouki Street, Hadra Qebly",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hadra%20Qebly%20%E2%80%93%20Galal%20El%20Desouki%20Street%2C%2013%20El%20Shaheed%20Galal%20El%20Desouki%20Street%2C%20Hadra%20Qebly%2C%20Egypt",
-          "deliveryPhone": null,
-          "city": "الإسكندرية",
-          "addressSource": "moataz_file",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
+          "name": "Madinaty 2",
+          "address": "Madinaty, Craft Zone, Block 7",
+          "city": null,
+          "pageGroup": "Cairo Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madinaty%2C%20Craft%20Zone%2C%20Block%207%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
         },
         {
-          "name": "Wardian – Al Qaffal Street",
-          "address": "Al Qaffal Street, Wardian, Mina El Basal",
-          "city": "الإسكندرية",
-          "citySource": "moataz_file",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wardian%20%E2%80%93%20Al%20Qaffal%20Street%2C%20Al%20Qaffal%20Street%2C%20Wardian%2C%20Mina%20El%20Basal%2C%20Egypt",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
+          "name": "Fifth Settlement",
+          "address": "5th District – Inside Mercato Mall",
+          "city": null,
+          "pageGroup": "Cairo Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=5th%20District%20%E2%80%93%20Inside%20Mercato%20Mall%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Ard El Golf",
+          "address": "29 Sheikh Mohamed Abdallah Deraz Street, Ard El Golf, Heliopolis",
+          "city": null,
+          "pageGroup": "Cairo Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=29%20Sheikh%20Mohamed%20Abdallah%20Deraz%20Street%2C%20Ard%20El%20Golf%2C%20Heliopolis%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "October",
+          "address": "6th of October – 4th District – Central Axis – Silver Mall",
+          "city": null,
+          "pageGroup": "Cairo Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=6th%20of%20October%20%E2%80%93%204th%20District%20%E2%80%93%20Central%20Axis%20%E2%80%93%20Silver%20Mall%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Obour",
+          "address": "Inside Avenue Mall, 9th District",
+          "city": null,
+          "pageGroup": "Cairo Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inside%20Avenue%20Mall%2C%209th%20District%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Third Settlement",
+          "address": "Inside Future Mall, next to the German University",
+          "city": null,
+          "pageGroup": "Cairo Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inside%20Future%20Mall%2C%20next%20to%20the%20German%20University%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Maadi",
+          "address": "Hussein Sedky Square, in front of Maadi Hotel",
+          "city": null,
+          "pageGroup": "Cairo Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hussein%20Sedky%20Square%2C%20in%20front%20of%20Maadi%20Hotel%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Hosary",
+          "address": "(October): 6th of October – 1st District – Kafrawy Axis – Next to Safwa Hospital – Square Mall",
+          "city": null,
+          "pageGroup": "Cairo Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%28October%29%3A%206th%20of%20October%20%E2%80%93%201st%20District%20%E2%80%93%20Kafrawy%20Axis%20%E2%80%93%20Next%20to%20Safwa%20Hospital%20%E2%80%93%20Square%20Mall%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Mansheya",
+          "address": "Mansheya El Soghra, El-Kaed Gowhar Street, in front of Hano Garage",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mansheya%20El%20Soghra%2C%20El-Kaed%20Gowhar%20Street%2C%20in%20front%20of%20Hano%20Garage%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Iron & Steel",
+          "address": "In front of the main Iron & Steel Street",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=In%20front%20of%20the%20main%20Iron%20%26%20Steel%20Street%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Agamy",
+          "address": "Hanoville – In front of Banque Misr",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hanoville%20%E2%80%93%20In%20front%20of%20Banque%20Misr%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Smouha",
+          "address": "28 Tut Ankh Amon Street, Al-Thaghr Tower, in front of Mohamed Karim Schools",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=28%20Tut%20Ankh%20Amon%20Street%2C%20Al-Thaghr%20Tower%2C%20in%20front%20of%20Mohamed%20Karim%20Schools%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Bakos",
+          "address": "Mostafa Kamel Street – In front of First Raml Police Station – Next to Dandy Clothing Store",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mostafa%20Kamel%20Street%20%E2%80%93%20In%20front%20of%20First%20Raml%20Police%20Station%20%E2%80%93%20Next%20to%20Dandy%20Clothing%20Store%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Falaki",
+          "address": "16 King Street – Next to Al-Taj Al-Dimashqi",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=16%20King%20Street%20%E2%80%93%20Next%20to%20Al-Taj%20Al-Dimashqi%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Arama",
+          "address": "Asafra Qebly – Street 30 off 45 – At the end of the street (start of the street is Abu Kamal Restaurant) – After Arama School",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Asafra%20Qebly%20%E2%80%93%20Street%2030%20off%2045%20%E2%80%93%20At%20the%20end%20of%20the%20street%20%28start%20of%20the%20street%20is%20Abu%20Kamal%20Restaurant%29%20%E2%80%93%20After%20Arama%20School%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Miami",
+          "address": "Bir Masoud – In front of Automobile Club next to National Bank",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bir%20Masoud%20%E2%80%93%20In%20front%20of%20Automobile%20Club%20next%20to%20National%20Bank%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Wardian",
+          "address": "Al-Qaffal Street – Mina El Basal",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Al-Qaffal%20Street%20%E2%80%93%20Mina%20El%20Basal%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Draisa",
+          "address": "In front of Khairallah Area, Agamy – West District",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=In%20front%20of%20Khairallah%20Area%2C%20Agamy%20%E2%80%93%20West%20District%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Hadra",
+          "address": "13 El-Shaheed Galal El-Desouki St. – Hadra Qebly",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=13%20El-Shaheed%20Galal%20El-Desouki%20St.%20%E2%80%93%20Hadra%20Qebly%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Wengat",
+          "address": "Wengat – In front of Al-Raaya Hospital",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wengat%20%E2%80%93%20In%20front%20of%20Al-Raaya%20Hospital%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Abu Suleiman",
+          "address": "End of Al-Teraa Al-Mardouma Street, near the clock, after the church",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=End%20of%20Al-Teraa%20Al-Mardouma%20Street%2C%20near%20the%20clock%2C%20after%20the%20church%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Street 30",
+          "address": "Street 30 off Cairo Street – Ard Fadaly",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Street%2030%20off%20Cairo%20Street%20%E2%80%93%20Ard%20Fadaly%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Sidi Bishr",
+          "address": "El-Sadaqa Street next to El-Sadaqa Mosque – Sidi Bishr",
+          "city": null,
+          "pageGroup": "Alexandria Branches",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El-Sadaqa%20Street%20next%20to%20El-Sadaqa%20Mosque%20%E2%80%93%20Sidi%20Bishr%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "Shibin El Kom",
+          "address": "Space Mall, Sabry Abu Alam Street – end of Paris Street near Paris Plaza Hall, in front of the parking area next to Sonesta Hall, Shibin El Kom, Menoufia",
+          "city": null,
+          "pageGroup": "Delta/Menoufia Branch",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Space%20Mall%2C%20Sabry%20Abu%20Alam%20Street%20%E2%80%93%20end%20of%20Paris%20Street%20near%20Paris%20Plaza%20Hall%2C%20in%20front%20of%20the%20parking%20area%20next%20to%20Sonesta%20Hall%2C%20Shibin%20El%20Kom%2C%20Menoufia%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
         }
       ],
-      "branchListSource": "Moataz branches file (7 Dec 2026) — 3 row(s) for this store",
-      "sourceKind": "none",
+      "branchListSource": "https://www.bgomla.com/branches",
+      "sourceKind": "official",
       "sourceUrl": null,
       "sourceNote": null,
-      "officialSite": null,
+      "officialSite": "https://www.bgomla.com",
       "officialOffersPage": null,
       "catalogues": [],
       "hotline": "15677",
-      "hotlineSource": "moataz_file",
-      "branchListNote": "2026-12-07: Google Maps rows removed on user instruction (Maps-sourced branch data produced wrong addresses). Old note:"
+      "hotlineSource": "https://www.bgomla.com/contactus",
+      "branchListNote": "Rebuilt 2026-12-08 from the official branches page (bgomla.com/branches): 25 branches, names and addresses as printed there; pageGroup is the page heading each row sits under. City left null because the page does not print a city per branch. mapsUrl is an address search built from the printed address, not a Maps-sourced place. Replaces 3 rows from the 7 Dec file.",
+      "lastChecked": "2026-12-08"
     },
     {
       "store": "فتح الله ماركت",
       "website": "https://www.fathallamarket.com.eg",
       "phone": "15260",
-      "phoneKind": "hotline (site header)",
+      "phoneKind": "hotline (contact block, 24 hours)",
       "delivery": null,
-      "branches": null,
+      "branches": "https://www.fathallamarket.com.eg/",
       "source": "https://www.fathallamarket.com.eg/",
       "note": "no offers page on the official site; dated flyers are published by aggregators",
       "branchList": [
         {
-          "name": "اسواق فتح الله جملة - فرع المحلة الكبرى",
-          "address": "Building 4, Block 2, El Nasr Towers",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Mahalla%20El%20Kubra%2C%20Building%204%2C%20Block%202%2C%20El%20Nasr%20Towers%2C%20Egypt",
-          "deliveryPhone": null,
-          "city": "محافظة الغربية",
-          "addressSource": "moataz_file",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
-        },
-        {
-          "name": "أسواق فتح الله فرع طنطا",
-          "address": "Ground floor, Outlet City Mall, Al Ashraf Street, Tanta, Gharbia",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanta%202%20%E2%80%93%20Outlet%20City%20Mall%2C%20Ground%20floor%2C%20Outlet%20City%20Mall%2C%20Al%20Ashraf%20Street%2C%20Tanta%2C%20Gharbia%2C%20Egypt",
-          "deliveryPhone": null,
-          "city": "طنطا",
-          "addressSource": "moataz_file",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
-        },
-        {
-          "name": "اسواق فتح الله ماركت كفر الدوار 2",
-          "address": "El Mahkama Street",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kafr%20El%20Dawwar%202%2C%20El%20Mahkama%20Street%2C%20Egypt",
-          "deliveryPhone": null,
-          "city": "البحيرة",
-          "addressSource": "moataz_file",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
-        },
-        {
-          "name": "Smouha 1",
-          "address": "Behind Alexandria Security Directorate, Smouha",
+          "name": "سموحة 1",
+          "address": "خلف مديرية الأمن، سموحة",
           "city": "الإسكندرية",
-          "citySource": "moataz_file",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smouha%201%2C%20Behind%20Alexandria%20Security%20Directorate%2C%20Smouha%2C%20Egypt",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%AE%D9%84%D9%81%20%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D9%85%D9%86%D8%8C%20%D8%B3%D9%85%D9%88%D8%AD%D8%A9%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
         },
         {
-          "name": "Smouha 2",
-          "address": "Edmond Fremon Street, Ali Ibn Abi Talib Square, Smouha",
+          "name": "سموحة 2",
+          "address": "شارع أدمون فريمون، سموحة",
           "city": "الإسكندرية",
-          "citySource": "moataz_file",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smouha%202%2C%20Edmond%20Fremon%20Street%2C%20Ali%20Ibn%20Abi%20Talib%20Square%2C%20Smouha%2C%20Egypt",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A3%D8%AF%D9%85%D9%88%D9%86%20%D9%81%D8%B1%D9%8A%D9%85%D9%88%D9%86%D8%8C%20%D8%B3%D9%85%D9%88%D8%AD%D8%A9%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
         },
         {
-          "name": "Badr City – Downtown Mall",
-          "address": "Inside Downtown Mall, Downtown, Badr City, Cairo",
+          "name": "سموحة 3",
+          "address": "شارع النصر، سموحة",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%D8%8C%20%D8%B3%D9%85%D9%88%D8%AD%D8%A9%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "الإبراهيمية 1",
+          "address": "ش محمود حسن فهمى مع ش الكريم خطابى برج سينما ريفيرا، الإبراهيمية",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%20%D8%AD%D8%B3%D9%86%20%D9%81%D9%87%D9%85%D9%89%20%D9%85%D8%B9%20%D8%B4%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20%D8%AE%D8%B7%D8%A7%D8%A8%D9%89%20%D8%A8%D8%B1%D8%AC%20%D8%B3%D9%8A%D9%86%D9%85%D8%A7%20%D8%B1%D9%8A%D9%81%D9%8A%D8%B1%D8%A7%D8%8C%20%D8%A7%D9%84%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "الإبراهيمية 2",
+          "address": "شارع زكي رجب، الإبراهيمية",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B2%D9%83%D9%8A%20%D8%B1%D8%AC%D8%A8%D8%8C%20%D8%A7%D9%84%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "ستانلي",
+          "address": "شارع عبد الحميد العبادي، ستانلي",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%AF%D9%8A%D8%8C%20%D8%B3%D8%AA%D8%A7%D9%86%D9%84%D9%8A%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "فلمنج",
+          "address": "شارع مصطفى كامل، فلمنج",
+          "city": null,
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D9%83%D8%A7%D9%85%D9%84%D8%8C%20%D9%81%D9%84%D9%85%D9%86%D8%AC%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "سيدي بشر",
+          "address": "35 ش الصاغ عبد السلام، سيدي بشر",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35%20%D8%B4%20%D8%A7%D9%84%D8%B5%D8%A7%D8%BA%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B3%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%B4%D8%B1%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "طوسون",
+          "address": "أبراج المستشارين، طوسون",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A%D9%86%D8%8C%20%D8%B7%D9%88%D8%B3%D9%88%D9%86%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "الأنفوشي",
+          "address": "38 ش قصر التين، الجمرك، الأنفوشي",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=38%20%D8%B4%20%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AA%D9%8A%D9%86%D8%8C%20%D8%A7%D9%84%D8%AC%D9%85%D8%B1%D9%83%D8%8C%20%D8%A7%D9%84%D8%A3%D9%86%D9%81%D9%88%D8%B4%D9%8A%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "مطروح",
+          "address": "فندق سميراميس مطروح (نيو رويال سابقاً)، ش الكورنيش",
+          "city": null,
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%86%D8%AF%D9%82%20%D8%B3%D9%85%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%B3%20%D9%85%D8%B7%D8%B1%D9%88%D8%AD%20%28%D9%86%D9%8A%D9%88%20%D8%B1%D9%88%D9%8A%D8%A7%D9%84%20%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D9%8B%29%D8%8C%20%D8%B4%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "العجمي",
+          "address": "مول العجمي ستار، العجمي",
+          "city": null,
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%88%D9%84%20%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%20%D8%B3%D8%AA%D8%A7%D8%B1%D8%8C%20%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "الهانوفيل",
+          "address": "قطعة رقم 187، مشروع زهرة العجمى، الهانوفيل",
+          "city": null,
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B7%D8%B9%D8%A9%20%D8%B1%D9%82%D9%85%20187%D8%8C%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%B2%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%89%D8%8C%20%D8%A7%D9%84%D9%87%D8%A7%D9%86%D9%88%D9%81%D9%8A%D9%84%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "الدخيلة 1",
+          "address": "كورنيش الدخيلة، برج المنى",
+          "city": null,
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D8%AF%D8%AE%D9%8A%D9%84%D8%A9%D8%8C%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D9%85%D9%86%D9%89%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "روزانا",
+          "address": "قرية روزانا، الساحل الشمالى الكيلو 54",
+          "city": null,
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D8%A7%D8%8C%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%89%20%D8%A7%D9%84%D9%83%D9%8A%D9%84%D9%88%2054%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "كفر الدوار 1",
+          "address": "مدخل الكوبرى الجديد، بمدخل كفر الدوار الجديد",
+          "city": "محافظات الدلتا",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AF%D8%AE%D9%84%20%D8%A7%D9%84%D9%83%D9%88%D8%A8%D8%B1%D9%89%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%8C%20%D8%A8%D9%85%D8%AF%D8%AE%D9%84%20%D9%83%D9%81%D8%B1%20%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%2C%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "دمنهور 1",
+          "address": "عقار رقم 1، أبراج الأندلس، ش الجيش، ميدان النافورة",
+          "city": "محافظات الدلتا",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%82%D8%A7%D8%B1%20%D8%B1%D9%82%D9%85%201%D8%8C%20%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3%D8%8C%20%D8%B4%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B4%D8%8C%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D9%86%D8%A7%D9%81%D9%88%D8%B1%D8%A9%2C%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "دمنهور 2",
+          "address": "مول ساج بلازا أمام النادي الاجتماعي",
+          "city": "محافظات الدلتا",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%88%D9%84%20%D8%B3%D8%A7%D8%AC%20%D8%A8%D9%84%D8%A7%D8%B2%D8%A7%20%D8%A3%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%2C%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "طنطا 1",
+          "address": "شارع سعيد، طنطا",
+          "city": "محافظات الدلتا",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B3%D8%B9%D9%8A%D8%AF%D8%8C%20%D8%B7%D9%86%D8%B7%D8%A7%2C%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "طنطا 2",
+          "address": "مول أوت ليت، شارع الأشرف",
+          "city": "محافظات الدلتا",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%88%D9%84%20%D8%A3%D9%88%D8%AA%20%D9%84%D9%8A%D8%AA%D8%8C%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A3%D8%B4%D8%B1%D9%81%2C%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "المحلة",
+          "address": "أبراج النصر، عمارة رقم 4، بلوك 2",
+          "city": "محافظات الدلتا",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%D8%8C%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A9%20%D8%B1%D9%82%D9%85%204%D8%8C%20%D8%A8%D9%84%D9%88%D9%83%202%2C%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "كفر الدوار 2",
+          "address": "شارع المحكمة، كفر الدوار",
+          "city": "محافظات الدلتا",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9%D8%8C%20%D9%83%D9%81%D8%B1%20%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%B1%2C%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "بدر",
+          "address": "الفود كورت، مدينة بدر، محافظة القاهرة",
+          "city": null,
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%81%D9%88%D8%AF%20%D9%83%D9%88%D8%B1%D8%AA%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A8%D8%AF%D8%B1%D8%8C%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "الرحاب",
+          "address": "الرحاب، القاهرة الجديدة 2، محافظة القاهرة 4750130",
           "city": "القاهرة",
-          "citySource": "moataz_file",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Badr%20City%20%E2%80%93%20Downtown%20Mall%2C%20Inside%20Downtown%20Mall%2C%20Downtown%2C%20Badr%20City%2C%20Cairo%2C%20Egypt",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D8%A8%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%202%D8%8C%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%204750130%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
         },
         {
-          "name": "Al Rehab – The Yard Mall",
-          "address": "Inside The Yard Mall, Al Sadat Axis, Gate 6, Al Rehab, New Cairo",
-          "city": "القاهرة",
-          "citySource": "moataz_file",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Al%20Rehab%20%E2%80%93%20The%20Yard%20Mall%2C%20Inside%20The%20Yard%20Mall%2C%20Al%20Sadat%20Axis%2C%20Gate%206%2C%20Al%20Rehab%2C%20New%20Cairo%2C%20Egypt",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
-        },
-        {
-          "name": "Damanhur 1 – Al Nafoura Square",
-          "address": "Building 1, Al Andalus Towers, El Geish Street, Al Nafoura Square",
-          "city": "دمنهور",
-          "citySource": "moataz_file",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Damanhur%201%20%E2%80%93%20Al%20Nafoura%20Square%2C%20Building%201%2C%20Al%20Andalus%20Towers%2C%20El%20Geish%20Street%2C%20Al%20Nafoura%20Square%2C%20Egypt",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
-        },
-        {
-          "name": "Damanhur 2 – Sag Plaza Mall",
-          "address": "Ground floor, Unit GF013, Block B, Sag Plaza Mall, Abdel Salam El Shazly Street, opposite Damanhur Social Club",
-          "city": "دمنهور",
-          "citySource": "moataz_file",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Damanhur%202%20%E2%80%93%20Sag%20Plaza%20Mall%2C%20Ground%20floor%2C%20Unit%20GF013%2C%20Block%20B%2C%20Sag%20Plaza%20Mall%2C%20Abdel%20Salam%20El%20Shazly%20Street%2C%20opposite%20Damanhur%20Social%20Club%2C%20Egypt",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
-        },
-        {
-          "name": "Kafr El Dawwar 1",
-          "address": "New bridge entrance, New Kafr El Dawwar entrance",
-          "city": "كفر الدوار",
-          "citySource": "moataz_file",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kafr%20El%20Dawwar%201%2C%20New%20bridge%20entrance%2C%20New%20Kafr%20El%20Dawwar%20entrance%2C%20Egypt",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
-        },
-        {
-          "name": "Tanta 1 – Saeed Street",
-          "address": "Saeed Street",
-          "city": "طنطا",
-          "citySource": "moataz_file",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanta%201%20%E2%80%93%20Saeed%20Street%2C%20Saeed%20Street%2C%20Egypt",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
+          "name": "دمياط الجديدة",
+          "address": "بجوار مسجد الروضة ومركز القواس للتسوق، شارع المحجوب، مدينة دمياط الجديدة",
+          "city": "دمياط الجديدة",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%88%D8%B6%D8%A9%20%D9%88%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B3%20%D9%84%D9%84%D8%AA%D8%B3%D9%88%D9%82%D8%8C%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D8%AD%D8%AC%D9%88%D8%A8%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
         }
       ],
-      "branchListSource": "Moataz branches file (7 Dec 2026) — 11 row(s) for this store",
-      "sourceKind": "aggregator:wowdeals",
+      "branchListSource": "https://www.fathallamarket.com.eg/",
+      "sourceKind": "official",
       "sourceUrl": "https://www.wowdeals.me",
       "sourceNote": "the official site has no offers page",
       "officialSite": "https://www.fathallamarket.com.eg",
@@ -986,7 +1340,11 @@
           "offers": 49
         }
       ],
-      "branchListNote": "2026-12-07: Google Maps rows removed on user instruction (Maps-sourced branch data produced wrong addresses). Old note:"
+      "branchListNote": "Rebuilt 2026-12-08 from the official site branches section: 25 named branches with the address and city printed there. The section header says 35 branches but the page renders these 25; 6 further address lines appear with no branch name and were left out rather than named by guess.",
+      "email": "cs@fathallamarket.com.eg",
+      "hours": "Daily 8:00 am - 2:00 am (official contact block)",
+      "address": "السوق التجاري، سموحة، الإسكندرية، مصر",
+      "lastChecked": "2026-12-08"
     },
     {
       "store": "مترو ماركت",
@@ -1146,7 +1504,9 @@
           "offers": 308
         }
       ],
-      "branchListNote": "2026-12-07: Google Maps rows removed on user instruction (Maps-sourced branch data produced wrong addresses). Old note:"
+      "branchListNote": "2026-12-07: Google Maps rows removed on user instruction (Maps-sourced branch data produced wrong addresses). Old note:",
+      "facebook": "https://www.facebook.com/ZahranMarketEG/)",
+      "lastChecked": "2026-12-08"
     },
     {
       "store": "هايبر وان",
@@ -1194,7 +1554,9 @@
           "offers": 144
         }
       ],
-      "sourceReason": "the official site hosts its own offer images and is not being used"
+      "sourceReason": "the official site hosts its own offer images and is not being used",
+      "email": "info@hyperone.com",
+      "lastChecked": "2026-12-08"
     },
     {
       "store": "سبينس",
@@ -1210,55 +1572,73 @@
           "name": "مول العرب",
           "address": "مول العرب - ميدان جهينة - بوابة 21",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "الهرم",
           "address": "جالاكسي مول 46- شارع الهرم",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 09: 00 am - 01:00 am | Thursday to Friday . 09: 00 am - 02:00 am",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "المنيا",
           "address": "سيتي سكيب مول بجوار بنك مصر المنيا الجديدة",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "مدينة نصر-توكانو مول",
           "address": "شارع يوسف عباس بجوار جامعة الازهر خلف مستفي دار الفؤاد",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "مدينة نصر- سالي مول",
           "address": "1 شارع عبدالحميد لطفي خلف السراج مول",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "الغردقة- الدهار",
           "address": "سفن ستارز مول طريق النصر الدهار",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "الشيخ زايد- مزار مول",
           "address": "الحي ال 16 بجوار الكرمة ريزيدنس الشيخ زايد",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Friday . 09: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "6 اكتوبر - سيتي سكيب مول",
           "address": "سيتي سكيب مول ميدان الحرية",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Friday . 09: 00 am - 12:00 am",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "اسكندرية- سموحة",
           "address": "364 شارع النقل والهندسة بجوار نادي سموحة",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "التجمع الخامس- بيرل دي روا",
@@ -1276,7 +1656,9 @@
           "name": "طنطا",
           "address": "مول طنطا منشية الاوقاف",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "السادات",
@@ -1306,25 +1688,33 @@
           "name": "الشروق",
           "address": "سيتي بلازا مول مدينة الشروق",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "سنزو مول- الغردقة",
           "address": "سنزو مول طريق سفاجا",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 10: 00 am - 11:00 pm | Thursday to Friday . 10: 00 am - 12:00 am",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "مارينا ڤالي",
           "address": "مارينا ڤالي - امام مارينا 5- الساحل الشمالي",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "أمواچ ريڤيت مول",
           "address": "ريڤيت مول - قرية أمواچ - الكيلو 135 طريق الاسكندرية",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "المهندسين - جزيرة العرب",
@@ -1354,49 +1744,65 @@
           "name": "الدقي",
           "address": "٧ شارع السد العالي – ميدان ڤينى – الدقي",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "سويل لايك",
           "address": "سويل ليك مول - الممشى السياحي بجوار مركز منتخبات كرة القدم وصله دهشور",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "الإسكندرية - جليم",
           "address": "1 مصطفى فهمي - سان استيفانو - الإسكندرية",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "إسترادا",
           "address": "إسترادا مول ميدان البستان مدينه الشيخ زايد الجيزة",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "التجمع الخامس - مول ايناواكس",
           "address": "مول ايناواكس بجوار كومباوند الديار التسعين الجنوبى التجمع الخامس - القاهرة",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "العين السخنة",
           "address": "طريق الغردقة ،الكيلو 83",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "النزهة",
           "address": "مبنى 6 مشروع ريتش بوينت, شارع طه حسين, امام مستشفى السعودي الاماني, النزهة",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         },
         {
           "name": "مول ذا جراي",
           "address": "طريق النصر بالقاهرة الجديدة",
           "branchSource": "official_site",
-          "source": "https://spinneys-egypt.com/ar/stores"
+          "source": "https://spinneys-egypt.com/ar/stores",
+          "hours": "Saturday to Friday . 10: 00 am - 11:00 pm",
+          "hoursSource": "https://spinneys-egypt.com/ar/stores"
         }
       ],
       "branchListSource": "https://spinneys-egypt.com/ar/stores (official list, 32 branches, re-read 2026-12-07)",
@@ -1426,7 +1832,9 @@
         }
       ],
       "sourceReason": "official deals page exists; dated coverage there not confirmed",
-      "branchListNote": "rebuilt from the official branch page on 2026-12-07; Google Maps rows dropped on user instruction (2026-12-07). Coordinates: none — the official page only links out to a map."
+      "branchListNote": "rebuilt from the official branch page on 2026-12-07; Google Maps rows dropped on user instruction (2026-12-07). Coordinates: none — the official page only links out to a map. Hours added 2026-12-08 from the same official page, per branch as printed.",
+      "email": "customer.service@spinneys-egypt.com",
+      "lastChecked": "2026-12-08"
     },
     {
       "store": "سراي ماركت",
@@ -1475,7 +1883,7 @@
       "facebook": "https://www.facebook.com/Gomlamarket.Retailcompany",
       "instagram": "https://www.instagram.com/gomlamarketofficial/",
       "branchListSource": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
-      "branchListNote": "branch addresses are printed as area names only, so city is left null rather than guessed; the page also carries a head-office row at the Kilo 28 address | 2026-12-07: Google Maps rows were never in this list; rows marked branchSource=official_site.",
+      "branchListNote": "branch addresses are printed as area names only, so city is left null rather than guessed; the page also carries a head-office row at the Kilo 28 address | 2026-12-07: Google Maps rows were never in this list; rows marked branchSource=official_site. Branch phone lines added 2026-12-08 from the same official branches page.",
       "branchList": [
         {
           "name": "المنتزة",
@@ -1486,7 +1894,9 @@
           "lat": 31.2806467,
           "lng": 30.0146946,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/5801082 / 03/5801083 / 03/5801085 / 01022477781",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "الابراهيميه",
@@ -1497,7 +1907,9 @@
           "lat": 31.2133933,
           "lng": 29.9286347,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/5906870 / 03/5906880 / 01022477785",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "البيطاش (بيانكى)",
@@ -1508,7 +1920,9 @@
           "lat": 31.1242038,
           "lng": 29.777531,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/4141036 / 03/4140964 / 01001388330",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "جناكليس",
@@ -1519,7 +1933,9 @@
           "lat": 31.2435375,
           "lng": 29.9692695,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/5848813 / 03/5848814 / 03/5848815 / 03/5848816 / 01022477782",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "روز جاردن",
@@ -1530,7 +1946,9 @@
           "lat": 31.0514783,
           "lng": 29.7983165,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/4702801 / 03/4702802 / 01022477787",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "سان ستيفانو",
@@ -1541,7 +1959,9 @@
           "lat": 31.2465362,
           "lng": 29.9667263,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/5842001 / 03/5842002 / 5842003 / 01022477780",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "محرم بك",
@@ -1552,7 +1972,9 @@
           "lat": 31.1903887,
           "lng": 29.9199815,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/4975402 / 03/4975403 / 01022477784",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "وابور المياه",
@@ -1563,7 +1985,9 @@
           "lat": 31.1999415,
           "lng": 29.922972,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/4868723 / 01022477783",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "العصافرة",
@@ -1574,7 +1998,9 @@
           "lat": 31.2706226,
           "lng": 30.003544,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/5545941 / 03/5406410 / 03/5545410 / 01001388331",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "الفراعنة",
@@ -1585,7 +2011,9 @@
           "lat": 31.2008547,
           "lng": 29.9109697,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/4833851 / 03/4833852 / 01022477786",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "سبورتينج",
@@ -1596,7 +2024,9 @@
           "lat": 31.2179134,
           "lng": 29.9289764,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/5901706 / 01000099238",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "المنشا",
@@ -1607,7 +2037,9 @@
           "lat": 31.1812347,
           "lng": 29.9042442,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "01067399000 / 034967362",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "راغب",
@@ -1618,7 +2050,9 @@
           "lat": 31.1812347,
           "lng": 29.9042442,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/3630066 / 03/3630077 / 03/3630088 / 01094004002",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "برج العرب",
@@ -1629,7 +2063,9 @@
           "lat": 30.8903541,
           "lng": 29.5843734,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/4599036 / 03/4599026 / 03/4599024 / 01000177082",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "الجمرك",
@@ -1640,7 +2076,9 @@
           "lat": 31.1979239,
           "lng": 29.8834426,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/4868322 / 03/4868658 / 01099995070",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "المنصورة",
@@ -1651,7 +2089,9 @@
           "lat": 31.0472407,
           "lng": 31.3761977,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "050/2361624 / 01000018769",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "صلاح سالم",
@@ -1662,7 +2102,9 @@
           "lat": 30.0493743,
           "lng": 31.2746281,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "02/20823341 / 01001320707",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "حلميه الزيتون",
@@ -1673,7 +2115,9 @@
           "lat": 30.1097297,
           "lng": 31.3094872,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "02/26524015 / 02/26524016 / 01018181836",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "مارينا",
@@ -1684,7 +2128,9 @@
           "lat": 30.8287798,
           "lng": 28.9715847,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "01011163777",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "الكيلو 40 الساحل الشمالي",
@@ -1695,7 +2141,9 @@
           "lat": 30.978222,
           "lng": 29.5734606,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/4303522 / 03/4303524 / 03/4303525 / 01024443050",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "الغردقة (العروسة)",
@@ -1706,7 +2154,9 @@
           "lat": 27.2217382,
           "lng": 33.8386916,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "065/3450312 / 01096822226",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "كورنيش ميامي",
@@ -1717,7 +2167,9 @@
           "lat": 31.2709242,
           "lng": 29.9976127,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03/5576861 / 03/5576860 / 03/5576859 / 01022477797",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "جرين تاورز",
@@ -1728,7 +2180,9 @@
           "lat": 31.203263,
           "lng": 29.9637743,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "01020700093 / 03/4201014 / 03/4201015 / 03/4201016",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "الهرم (سهل حمزة)",
@@ -1739,7 +2193,9 @@
           "lat": 29.9921497,
           "lng": 31.1549987,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "02/237721318 / 02/237721407",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "خالد ابن الوليد",
@@ -1750,7 +2206,9 @@
           "lat": 31.2654173,
           "lng": 29.9887242,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "01020500093",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "بشاير الخير",
@@ -1761,7 +2219,9 @@
           "lat": 31.162642,
           "lng": 29.8885832,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "01011211215",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "الغردقة (الكوثر)",
@@ -1772,7 +2232,9 @@
           "lat": 27.2004057,
           "lng": 33.8229316,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "01011117560",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "التجمع",
@@ -1783,7 +2245,9 @@
           "lat": 29.9989126,
           "lng": 31.4712935,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "01070998883",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "جسر السويس",
@@ -1794,7 +2258,9 @@
           "lat": 30.0974369,
           "lng": 31.3127878,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "01022477798",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "محطه الرمل",
@@ -1805,7 +2271,9 @@
           "lat": 31.1986177,
           "lng": 29.9020983,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03 / 4801766 / +02 / 0103336487",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "الهرم (مشعل)",
@@ -1828,7 +2296,9 @@
           "lat": 29.9737754,
           "lng": 30.9565285,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "010 50919990",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "حدائق الاهرام",
@@ -1839,7 +2309,9 @@
           "lat": 29.9834205,
           "lng": 31.0999053,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "03 / 4702803",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "جملة ماركت الزقازيق",
@@ -1850,7 +2322,9 @@
           "lat": 30.568011,
           "lng": 31.5104403,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "01018880206",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "جملة ماركت السيدة زينب",
@@ -1861,7 +2335,9 @@
           "lat": 30.035445,
           "lng": 31.2470608,
           "branchSource": "official_site",
-          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
+          "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page",
+          "phone": "01022477787",
+          "phoneSource": "https://gomlamarket.com/branches"
         },
         {
           "name": "جملة ماركت - العلمين",
@@ -1875,7 +2351,8 @@
           "branchSource": "official_site",
           "source": "https://gomlamarket.com/branches (official list, 37 branches, checked 2026-12-07); lat/lng read from each branch own Google Maps link on that page"
         }
-      ]
+      ],
+      "lastChecked": "2026-12-08"
     },
     {
       "store": "رويال هاوس",
@@ -2432,7 +2909,13 @@
           "mapsUrlSource": "moataz_file_search",
           "branchSource": "moataz_file"
         }
-      ]
+      ],
+      "headOfficeAddress": "فيلا 11 النور - البنفسج 1 - التجمع الاول - القاهره الجديده - امام بوابه 13 الرحاب - الدور الثالث",
+      "headOfficePhone": "0223084500 / 0223079530 / 01019335155",
+      "headOfficePhoneSource": "https://bassemmarket.com/ar/Branch/",
+      "email": "info@bassemmarket.com",
+      "lastChecked": "2026-12-08"
     }
-  ]
+  ],
+  "reviewedAt": "2026-12-08"
 }
