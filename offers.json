@@ -86110,7 +86110,7 @@
   "store": "العثيم",
   "name": "سجق / برجر / كفتة كندوز فريش",
   "price": 409.95,
-  "oldPrice": 444.0,
+  "oldPrice": 445.0,
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
@@ -89903,6 +89903,39 @@
   "sizeUnit": "g",
   "productKey": "برجر بقري كاتشينج لحيمي|1kg",
   "unitPrice": 124.95,
+  "unitBasis": "كجم"
+ },
+ {
+  "id": "othaim-a9f5d5f5",
+  "store": "العثيم",
+  "name": "اللحيمي لحم مفروم 500 جم",
+  "price": 116.95,
+  "oldPrice": null,
+  "startDate": "2026-12-07",
+  "endDate": "2026-12-19",
+  "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
+  "endType": "until_stock",
+  "category": "لحوم ودواجن وأسماك",
+  "image": "",
+  "size": "500جرام",
+  "alsoAt": [],
+  "srcPage": "fl501",
+  "flyerFile": "flyers/fl501.webp",
+  "imgSheet": "sheets/s214.webp",
+  "imgCol": 2,
+  "imgRow": 10,
+  "srcBox": [
+   18.09,
+   66.16,
+   34.67,
+   93.16
+  ],
+  "oldPriceStatus": "not_printed",
+  "unitType": "وزن",
+  "sizeValue": 500.0,
+  "sizeUnit": "g",
+  "productKey": "لحم لحيمي مفروم|0.5kg",
+  "unitPrice": 233.9,
   "unitBasis": "كجم"
  },
  {
@@ -113362,7 +113395,7 @@
   "store": "العثيم",
   "name": "الضحي أرز مصري",
   "price": 174.95,
-  "oldPrice": 206.0,
+  "oldPrice": 208.0,
   "size": "5 كجم",
   "category": "مكرونة وأرز ودقيق",
   "srcPage": "fl600",
@@ -113394,7 +113427,7 @@
   "store": "العثيم",
   "name": "اكلة هنية ستربس دجاج",
   "price": 164.95,
-  "oldPrice": 200.0,
+  "oldPrice": 209.0,
   "size": "1 كجم",
   "category": "لحوم ودواجن وأسماك",
   "srcPage": "fl600",
@@ -113490,7 +113523,7 @@
   "store": "العثيم",
   "name": "تمارا مناديل 550 منديل",
   "price": 68.95,
-  "oldPrice": 85.0,
+  "oldPrice": 86.0,
   "size": "3 أكياس",
   "category": "مناديل وورقيات",
   "srcPage": "fl600",
@@ -113588,7 +113621,7 @@
   "store": "العثيم",
   "name": "مفروم كندوز اقتصادي",
   "price": 424.95,
-  "oldPrice": 454.0,
+  "oldPrice": 450.0,
   "size": "للكيلو",
   "category": "لحوم ودواجن وأسماك",
   "srcPage": "fl601",
@@ -113652,7 +113685,7 @@
   "store": "العثيم",
   "name": "كباب حلة كندوز",
   "price": 505.95,
-  "oldPrice": 540.0,
+  "oldPrice": 526.0,
   "size": "للكيلو",
   "category": "لحوم ودواجن وأسماك",
   "srcPage": "fl601",
@@ -123848,7 +123881,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "فريدا مبلله هيروم|?"
+  "productKey": "فريدا مبلله هيروم|?",
+  "reviewFlag": "الاسم في الصفحة «فريدا هوم معطر للحمامات 43 مل» وليس مناديل مبللة — يحتاج مراجعة"
  },
  {
   "image": "",
@@ -123980,7 +124014,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "جو سبراي فريدا معطر|?"
+  "productKey": "جو سبراي فريدا معطر|?",
+  "reviewFlag": "الاسم في الصفحة «فريدا وود منظف الأثاث 700 جم» وليس معطر جو — يحتاج مراجعة"
  },
  {
   "image": "",
@@ -124013,7 +124048,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "سايل فريدا معقم هاند|?"
+  "productKey": "سايل فريدا معقم هاند|?",
+  "reviewFlag": "الاسم في الصفحة «فريدا هاندز صابون سائل للأيدي 500 جم» — يحتاج مراجعة"
  },
  {
   "image": "",
@@ -124244,7 +124280,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "ارضيات ماكسيل متخصص ملمع|?"
+  "productKey": "ارضيات ماكسيل متخصص ملمع|?",
+  "reviewFlag": "الاسم في الصفحة «ماكسيل ملمع أخشاب 700 مل» وليس منظف أرضيات — يحتاج مراجعة"
  },
  {
   "image": "",
@@ -124376,7 +124413,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "اي جو ماكسيل معطر ويند|?"
+  "productKey": "اي جو ماكسيل معطر ويند|?",
+  "reviewFlag": "الاسم في الصفحة «ماكسيل ويفز معطر جو 475 مل» وليس ويند — يحتاج مراجعة"
  },
  {
   "image": "",
