@@ -91107,7 +91107,8 @@
   "sizeUnit": "g",
   "productKey": "حلواتي طحينه|0.4kg",
   "unitPrice": 249.88,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "reviewFlag": "name: print reads الطواني طحينة EVO, record says حلواتي"
  },
  {
   "id": "othaim-bf13ceaaa2",
@@ -91984,7 +91985,8 @@
   "sizeUnit": "g",
   "productKey": "شيكولاته كريمه نوتيلا|0.63kg",
   "unitPrice": 605.48,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "reviewFlag": "print shows struck 340.00 lower than new 381.45 and 11% badge does not reconcile"
  },
  {
   "id": "othaim-e3e3ede0f1",
@@ -92080,7 +92082,8 @@
   "sizeUnit": "g",
   "productKey": "ام فايف فستقه مكسرات مينتس|0.54kg",
   "unitPrice": 73.98,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "reviewFlag": "name: print فايف مينتس ام علي قشطة 540 جم / مكسرات 30 جم, record garbled"
  },
  {
   "id": "othaim-e267984f73",
@@ -92407,7 +92410,7 @@
   "store": "العثيم",
   "name": "كوكاكولا / سبرايت / فانتا 320 مل كانز 3 قطع",
   "price": 41.5,
-  "oldPrice": 45.0,
+  "oldPrice": 47.0,
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
@@ -92496,7 +92499,8 @@
   "sizeUnit": "ml",
   "productKey": "برتقال تفاح جوافه عصير مراعي|0.46l",
   "unitPrice": 60.76,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "reviewFlag": "size: print 235 ml, record 230 ml"
  },
  {
   "id": "othaim-62862c4c8b",
@@ -92528,14 +92532,15 @@
   "sizeUnit": "ml",
   "productKey": "عصير يوم|1.35l",
   "unitPrice": 22.19,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "reviewFlag": "size: print 125 ml, record 225 ml"
  },
  {
   "id": "othaim-11222a1579",
   "store": "العثيم",
   "name": "نسلة مياه حلوة 9 لتر",
   "price": 98.95,
-  "oldPrice": 105.0,
+  "oldPrice": 103.0,
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
@@ -92560,7 +92565,8 @@
   "sizeUnit": "ml",
   "productKey": "حلوه مياه نسله|9l",
   "unitPrice": 10.99,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "reviewFlag": "name/size: print سلسلة مياه جالون 9.8 لتر, record نسلة مياه حلوة 9 لتر"
  },
  {
   "id": "othaim-9119f445c5",
@@ -92631,7 +92637,7 @@
   "store": "العثيم",
   "name": "ريد بول مشروب الطاقة انواع 250 مل 4 قطعة",
   "price": 207.95,
-  "oldPrice": 230.0,
+  "oldPrice": 220.0,
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
@@ -92727,7 +92733,7 @@
   "store": "العثيم",
   "name": "بيبسي / سفن اب / ميرندا مشروب غازي 2.5 لتر",
   "price": 42.95,
-  "oldPrice": 45.0,
+  "oldPrice": 47.0,
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
@@ -92784,7 +92790,8 @@
   "sizeUnit": "ml",
   "productKey": "شعير شويس مشروب|0.9l",
   "unitPrice": 36.61,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "reviewFlag": "brand: print شويبس, record شويس"
  },
  {
   "id": "othaim-a5c3467b10",
@@ -92855,7 +92862,7 @@
   "store": "العثيم",
   "name": "بيتي عصير 1 لتر تفاح / كوكتيل / برتقال / جوافة",
   "price": 35.95,
-  "oldPrice": 39.0,
+  "oldPrice": 37.0,
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
@@ -92914,7 +92921,8 @@
   "sizeUnit": "g",
   "productKey": "جولد نسكافيه|0.09kg",
   "unitPrice": 2388.33,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "reviewFlag": "size: print 95 g refill, record 90 g"
  },
  {
   "id": "othaim-2e5458c487",
@@ -92948,14 +92956,15 @@
   "sizeUnit": "g",
   "productKey": "كلاسيك نسكافيه|0.095kg",
   "unitPrice": 1431.05,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "reviewFlag": "size: print 90 g, record 95 g"
  },
  {
   "id": "othaim-7d9ca006c9",
   "store": "العثيم",
   "name": "نسكافية جولد 24 ظرف 42 جم علبة 3 اظرف",
   "price": 149.95,
-  "oldPrice": 168.0,
+  "oldPrice": 165.0,
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
@@ -92982,7 +92991,8 @@
   "sizeUnit": "g",
   "productKey": "اظرف جولد نسكافيه|1.008kg",
   "unitPrice": 148.76,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "reviewFlag": "count: print 43 sachets, record 24"
  },
  {
   "id": "othaim-4b5637da21",
@@ -93016,7 +93026,8 @@
   "sizeUnit": "g",
   "productKey": "رشح نسكافيه|1.008kg",
   "unitPrice": 124.95,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "reviewFlag": "name garbled: print نسكافية ريتش 34 ظرف, record نسكافية رشح 24 ظرف 42 جم"
  },
  {
   "id": "othaim-b3b2a1a3ed",
@@ -93057,7 +93068,7 @@
   "store": "العثيم",
   "name": "شاهين توليفة شرفي ساده وسط / فاتح 100 جم",
   "price": 85.95,
-  "oldPrice": 95.0,
+  "oldPrice": 92.0,
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
@@ -93118,7 +93129,8 @@
   "sizeUnit": "g",
   "productKey": "شاي ليتون ناعم|0.5kg",
   "unitPrice": 209.9,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "reviewFlag": "size: print 50 g, record 500 g"
  },
  {
   "id": "othaim-f471c69a08",
@@ -93225,7 +93237,7 @@
   "store": "العثيم",
   "name": "ميرو لين بودرة 800 جم كيس",
   "price": 149.95,
-  "oldPrice": 175.0,
+  "oldPrice": 162.0,
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
@@ -93286,7 +93298,8 @@
   "sizeUnit": "g",
   "productKey": "اقوي ربيع شاي ناعم|0.25kg",
   "unitPrice": 215.8,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "reviewFlag": "size: print 50 g, record 250 g"
  },
  {
   "id": "othaim-53e282329a",
@@ -93320,14 +93333,15 @@
   "sizeUnit": "pcs",
   "productKey": "اخضر شاي ليتون نعناع|20pcs",
   "unitPrice": 3.1,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "reviewFlag": "count: print 25 tea bags, record 20"
  },
  {
   "id": "othaim-47c3fccf1e",
   "store": "العثيم",
   "name": "نسكافية 24 ظرف 42 جم علبة 24 ظرف",
   "price": 132.0,
-  "oldPrice": 154.0,
+  "oldPrice": 144.0,
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
@@ -93361,7 +93375,7 @@
   "store": "العثيم",
   "name": "العروبة بن سادة فاتح/وسط 200 جم",
   "price": 149.95,
-  "oldPrice": 188.0,
+  "oldPrice": 160.0,
   "startDate": "2026-12-07",
   "endDate": "2026-12-19",
   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
@@ -119747,7 +119761,7 @@
   "store": "العثيم",
   "name": "هاينز كاتشب + مايونيز",
   "price": 82.95,
-  "oldPrice": 92.0,
+  "oldPrice": 93.0,
   "size": "285 جم + 285 جم",
   "category": "بقالة",
   "srcPage": "fl616",
@@ -119811,7 +119825,7 @@
   "store": "العثيم",
   "name": "توليدو خل أبيض",
   "price": 11.95,
-  "oldPrice": 14.0,
+  "oldPrice": 16.0,
   "size": "1 لتر",
   "category": "بقالة",
   "srcPage": "fl616",
@@ -120247,7 +120261,7 @@
   "store": "العثيم",
   "name": "جاكوار بفز / برايم / ستيكس أنواع",
   "price": 9.45,
-  "oldPrice": 14.0,
+  "oldPrice": 10.0,
   "size": "10 جنيه",
   "category": "سكر وحلويات",
   "srcPage": "fl617",
@@ -120407,7 +120421,7 @@
   "store": "العثيم",
   "name": "شيبسي كير اللمة بطاطس أنواع",
   "price": 13.45,
-  "oldPrice": 16.0,
+  "oldPrice": 15.0,
   "size": "10 جنيه",
   "category": "سكر وحلويات",
   "srcPage": "fl617",
@@ -120809,7 +120823,7 @@
   "store": "العثيم",
   "name": "فيتراك مربى فراولة / تين",
   "price": 69.95,
-  "oldPrice": 85.0,
+  "oldPrice": 89.0,
   "size": "850 جم",
   "category": "بقالة",
   "srcPage": "fl618",
@@ -120841,7 +120855,7 @@
   "store": "العثيم",
   "name": "امتنان عسل اسكويز برسيم / ربيع",
   "price": 139.95,
-  "oldPrice": 157.0,
+  "oldPrice": 159.0,
   "size": "450 جم",
   "category": "بقالة",
   "srcPage": "fl618",
@@ -120937,7 +120951,7 @@
   "store": "العثيم",
   "name": "دريم جيلي فراولة / دريم كريم كراميل",
   "price": 35.95,
-  "oldPrice": 44.0,
+  "oldPrice": 40.0,
   "size": "420 جم / 340 جم",
   "category": "سكر وحلويات",
   "srcPage": "fl618",
@@ -120969,7 +120983,7 @@
   "store": "العثيم",
   "name": "كوكاكولا / سبرايت / فانتا",
   "price": 41.5,
-  "oldPrice": 45.0,
+  "oldPrice": 47.0,
   "size": "320 مل × 3",
   "category": "مشروبات",
   "srcPage": "fl619",
@@ -121109,7 +121123,7 @@
   "store": "العثيم",
   "name": "نسلة مياه حلوان",
   "price": 98.95,
-  "oldPrice": 109.0,
+  "oldPrice": 103.0,
   "size": "1.5 لتر × 6",
   "category": "مشروبات",
   "srcPage": "fl619",
@@ -121299,7 +121313,7 @@
   "store": "العثيم",
   "name": "بيبسي / سفن اب / ميرندا مشروب غازي",
   "price": 42.95,
-  "oldPrice": 44.0,
+  "oldPrice": 47.0,
   "size": "2.5 لتر",
   "category": "مشروبات",
   "srcPage": "fl619",
@@ -121331,7 +121345,7 @@
   "store": "العثيم",
   "name": "شويبس مشروب شعير أنواع",
   "price": 32.95,
-  "oldPrice": 34.0,
+  "oldPrice": 36.0,
   "size": "290 مل",
   "category": "مشروبات",
   "srcPage": "fl619",
@@ -121395,7 +121409,7 @@
   "store": "العثيم",
   "name": "ياس عصير أنواع",
   "price": 34.95,
-  "oldPrice": 39.0,
+  "oldPrice": 40.0,
   "size": "200 مل × 3",
   "category": "مشروبات",
   "srcPage": "fl619",
@@ -121427,7 +121441,7 @@
   "store": "العثيم",
   "name": "بيتي عصير تفاح / كوكتيل / برتقال / جوافة",
   "price": 35.95,
-  "oldPrice": 39.0,
+  "oldPrice": 37.0,
   "size": "1 لتر",
   "category": "مشروبات",
   "srcPage": "fl619",
@@ -121529,7 +121543,7 @@
   "store": "العثيم",
   "name": "نسكافيه جولد علبة أظرف",
   "price": 149.95,
-  "oldPrice": 160.0,
+  "oldPrice": 165.0,
   "size": "14 ظرف × 18 جم",
   "category": "مشروبات",
   "srcPage": "fl620",
@@ -121634,7 +121648,7 @@
   "store": "العثيم",
   "name": "شاهين توليفة شرقي سادة وسط / فاتح",
   "price": 85.95,
-  "oldPrice": 93.0,
+  "oldPrice": 92.0,
   "size": "100 جم",
   "category": "مشروبات",
   "srcPage": "fl620",
@@ -121800,7 +121814,7 @@
   "store": "العثيم",
   "name": "ميرو لبن بودرة كيس",
   "price": 149.95,
-  "oldPrice": 160.0,
+  "oldPrice": 162.0,
   "size": "900 جم",
   "category": "ألبان وأجبان",
   "srcPage": "fl620",
@@ -121864,7 +121878,7 @@
   "store": "العثيم",
   "name": "ليتون شاي أخضر نعناع / مافي",
   "price": 61.95,
-  "oldPrice": 74.0,
+  "oldPrice": 72.0,
   "size": "50 فلفل",
   "category": "مشروبات",
   "srcPage": "fl620",
@@ -121928,7 +121942,7 @@
   "store": "العثيم",
   "name": "العروبة بن سادة فاتح / وسط",
   "price": 149.95,
-  "oldPrice": 168.0,
+  "oldPrice": 160.0,
   "size": "200 جم",
   "category": "مشروبات",
   "srcPage": "fl620",
@@ -122124,7 +122138,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "بن عرب فاتح محوج|?"
+  "productKey": "بن عرب فاتح محوج|?",
+  "reviewFlag": "name: print بن العربي, record العرب بن"
  },
  {
   "image": "",
@@ -122152,7 +122167,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "بن عرب فاتح محوج|?"
+  "productKey": "بن عرب فاتح محوج|?",
+  "reviewFlag": "name: print بن العربي, record العرب بن"
  },
  {
   "image": "",
@@ -122185,7 +122201,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "بن عرب فاتح|?"
+  "productKey": "بن عرب فاتح|?",
+  "reviewFlag": "name: print بن العربي, record العرب بن"
  },
  {
   "image": "",
@@ -122218,7 +122235,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "بن عرب محوج|?"
+  "productKey": "بن عرب محوج|?",
+  "reviewFlag": "name: print بن العربي, record العرب بن"
  },
  {
   "image": "",
@@ -122251,7 +122269,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "بن عرب فاتح|?"
+  "productKey": "بن عرب فاتح|?",
+  "reviewFlag": "name: print بن العربي, record العرب بن"
  },
  {
   "image": "",
@@ -122284,7 +122303,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "بن عرب|?"
+  "productKey": "بن عرب|?",
+  "reviewFlag": "name: print بن العربي, record العرب بن"
  },
  {
   "image": "",
