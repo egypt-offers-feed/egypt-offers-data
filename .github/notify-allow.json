@@ -1,7 +1,6 @@
 {
+  "allowAll": true,
   "allow": [],
-  "suppress": [
-    "سعودي ماركت"
-  ],
-  "_note": "A store announces itself only when it is named in \"allow\". \"suppress\" never notifies, even if allowed. Keep allow empty until Moataz approves the wording for that store."
+  "suppress": [],
+  "_note": "Moataz, 9 Dec 20:17 Cairo: every store announces its new offers automatically (allowAll). Keep a store out by adding it to suppress; its offers still flow to the site. Repeat guard stays: one notification per store per hour, pending counts merged."
 }

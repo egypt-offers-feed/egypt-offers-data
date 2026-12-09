@@ -1,16 +1,17 @@
 // Which stores are allowed to send a push notification.
 //
-// Rule: a store announces itself only when it is named in notify-allow.json "allow".
-// Nothing is allowed by default, so a new store's first notification waits for an
-// explicit entry (Moataz approves the wording first).
-// "suppress" is the hard block list: a store there never notifies, even if allowed,
-// while its offers still flow into the site normally.
-export const EMPTY = { allow: [], suppress: [] };
+// Default is open: Moataz asked for every store's new offers to announce themselves automatically
+// (9 Dec, 20:17 Cairo). "allowAll": true therefore allows any store.
+// Two narrower switches remain for later use:
+//   "allow": []    names stores allowed when allowAll is false (nothing is allowed by default then)
+//   "suppress": [] names stores that never notify, even when allowed; their offers still reach the site
+export const EMPTY = { allowAll: false, allow: [], suppress: [] };
 
 export function mayNotify(policy, store) {
   const p = { ...EMPTY, ...(policy || {}) };
-  const allow = Array.isArray(p.allow) ? p.allow : [];
   const suppress = Array.isArray(p.suppress) ? p.suppress : [];
   if (suppress.includes(store)) return false;
+  if (p.allowAll === true) return true;
+  const allow = Array.isArray(p.allow) ? p.allow : [];
   return allow.includes(store);
 }
