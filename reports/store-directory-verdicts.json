@@ -304,24 +304,6 @@
       "nextTry": "Re-read the same page next run; nothing else outstanding."
     },
     {
-      "store": "سراي ماركت",
-      "verdict": "verified",
-      "checkedAt": "2026-12-09",
-      "sources": [
-        "https://saraimarket.com/#branches-section"
-      ],
-      "done": [
-        "Branch list read in the browser today: 11 branches (8 Alexandria, 2 Cairo, 1 North Coast) with the address and phone printed for each. The section needs JavaScript, which is why the fetched page showed none."
-      ],
-      "deadEnds": [
-        "Plain fetch of saraimarket.com never renders the branch section."
-      ],
-      "gaps": [
-        "No opening hours and no delivery terms beyond the app/WhatsApp note."
-      ],
-      "nextTry": "Re-read the same section next run; it is stable."
-    },
-    {
       "store": "جملة ماركت",
       "verdict": "verified",
       "checkedAt": "2026-12-08",
