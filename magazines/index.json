@@ -22,5 +22,29 @@
  "royal-house-supermarket/monthly-offers": {
   "pages": 43,
   "dir": "magazines/royal-house-supermarket/monthly-offers"
+ },
+ "bim/weekly-household-essentials-7-december": {
+  "pages": 8,
+  "dir": "magazines/bim/weekly-household-essentials-7-december"
+ },
+ "kazyon/one-day-offer-9-december": {
+  "pages": 3,
+  "dir": "magazines/kazyon/one-day-offer-9-december"
+ },
+ "spinneys/extra-weekly-offers-9-december": {
+  "pages": 4,
+  "dir": "magazines/spinneys/extra-weekly-offers-9-december"
+ },
+ "lulu/exclusive-offers-park-mall-9-december": {
+  "pages": 5,
+  "dir": "magazines/lulu/exclusive-offers-park-mall-9-december"
+ },
+ "kazyon/weekly-savings-8-december": {
+  "pages": 23,
+  "dir": "magazines/kazyon/weekly-savings-8-december"
+ },
+ "lulu/seasonal-delights-9-december": {
+  "pages": 37,
+  "dir": "magazines/lulu/seasonal-delights-9-december"
  }
 }
