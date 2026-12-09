@@ -1,0 +1,7 @@
+{
+  "allow": [],
+  "suppress": [
+    "سعودي ماركت"
+  ],
+  "_note": "A store announces itself only when it is named in \"allow\". \"suppress\" never notifies, even if allowed. Keep allow empty until Moataz approves the wording for that store."
+}

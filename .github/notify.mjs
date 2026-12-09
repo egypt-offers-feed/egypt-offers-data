@@ -2,6 +2,13 @@
 // Runs in GitHub Actions after offers.json changes (and every 30 min to flush merged offers).
 import { execSync } from 'node:child_process';
 import { readFileSync, existsSync } from 'node:fs';
+import { mayNotify, EMPTY } from './notify-policy.mjs';
+
+// Notification policy: nothing is announced unless the store is named in notify-allow.json.
+// Missing or unreadable file means nothing is allowed (fail closed).
+let policy = EMPTY;
+try { policy = { ...EMPTY, ...JSON.parse(readFileSync(new URL('./notify-allow.json', import.meta.url), 'utf8')) }; }
+catch { console.log('notify-allow.json missing or unreadable: no store is allowed to notify.'); }
 const webpush = process.env.DRY_RUN === '1' ? null : (await import('web-push')).default;
 
 const E = process.env;
@@ -73,11 +80,13 @@ if (DRY) {
 // 2. Merge into pending counts.
 const state = Object.fromEntries((await rest('push_state?select=store,last_sent_at,pending')).map((r) => [r.store, r]));
 for (const [s, n] of Object.entries(added)) state[s] = { store: s, last_sent_at: state[s]?.last_sent_at ?? null, pending: (state[s]?.pending || 0) + n };
+const held = Object.keys(added).filter((s) => !mayNotify(policy, s));
+if (held.length) console.log('held, not approved to notify:', held.join(', '));
 const touched = Object.values(state).filter((r) => added[r.store]);
 if (touched.length) await rest('push_state?on_conflict=store', { method: 'POST', body: JSON.stringify(touched) });
 
 // 3. Flush stores that have pending offers and were not notified in the last hour.
-const due = Object.values(state).filter((r) => r.pending > 0 && (!r.last_sent_at || now - new Date(r.last_sent_at) >= HOUR));
+const due = Object.values(state).filter((r) => r.pending > 0 && mayNotify(policy, r.store) && (!r.last_sent_at || now - new Date(r.last_sent_at) >= HOUR));
 if (!due.length) { console.log('nothing due'); process.exit(0); }
 
 webpush.setVapidDetails(E.VAPID_SUBJECT || 'mailto:Moatazmuse@gmail.com', E.VAPID_PUBLIC, E.VAPID_PRIVATE);
