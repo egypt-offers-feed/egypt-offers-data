@@ -304,24 +304,6 @@
       "nextTry": "Re-read the same page next run; nothing else outstanding."
     },
     {
-      "store": "جملة ماركت",
-      "verdict": "verified",
-      "checkedAt": "2026-12-08",
-      "sources": [
-        "https://gomlamarket.com/branches"
-      ],
-      "done": [
-        "Branch phone lines added for 34 of 36 branches from the official branches page; the page lists 37 headings including the general administration row, which is not a branch."
-      ],
-      "deadEnds": [],
-      "gaps": [
-        "Addresses are printed as area names only, so city stays null where the page does not print one.",
-        "No hours.",
-        "No offers in offers.json since 9 Dec; the owner removed this store from the site and the directory entry is pending the same decision."
-      ],
-      "nextTry": "Nothing outstanding beyond hours if the store ever publishes them."
-    },
-    {
       "store": "رويال هاوس",
       "verdict": "dead_end",
       "checkedAt": "2026-12-08",
