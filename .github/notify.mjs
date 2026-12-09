@@ -79,7 +79,12 @@ if (DRY) {
 
 // 2. Merge into pending counts.
 const state = Object.fromEntries((await rest('push_state?select=store,last_sent_at,pending')).map((r) => [r.store, r]));
-for (const [s, n] of Object.entries(added)) state[s] = { store: s, last_sent_at: state[s]?.last_sent_at ?? null, pending: (state[s]?.pending || 0) + n };
+// Only stores that may notify keep a pending count: a blocked store must never build up a
+// backlog that fires as a "new offers" batch the moment it is allowed.
+for (const [s, n] of Object.entries(added)) {
+  if (!mayNotify(policy, s)) continue;
+  state[s] = { store: s, last_sent_at: state[s]?.last_sent_at ?? null, pending: (state[s]?.pending || 0) + n };
+}
 const held = Object.keys(added).filter((s) => !mayNotify(policy, s));
 if (held.length) console.log('held, not approved to notify:', held.join(', '));
 const touched = Object.values(state).filter((r) => added[r.store]);
