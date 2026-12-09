@@ -348,7 +348,7 @@
     {
       "store": "جملة ماركت",
       "removedAt": "2026-12-09",
-      "reason": "The owner corrected the deletion target to this store (commit 83aca78); offers.json now carries no offers for it. Its directory entry (36 branches, gomlamarket.com) is still in stores.json pending a decision on whether the store should disappear from the site entirely."
+      "reason": "Removed at the owner's request (commit 8d70705): its directory entry left stores.json and sources.json in the same pass, and offers.json never carried offers for it. The owner first named بيت الجملة by mistake and corrected it on 9 Dec; بيت الجملة is restored and stays. Do not re-add جملة ماركت, even though its branch list was verified from the official site on 2026-12-07."
     }
   ]
 }
