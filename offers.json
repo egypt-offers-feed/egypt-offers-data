@@ -140272,7 +140272,7 @@
    2.0,
    77.0,
    33.0,
-   96.2
+   99.5
   ],
   "flyerFile": "flyers/fl773.jpg",
   "qtyText": 400.0,
@@ -140313,7 +140313,7 @@
    30.5,
    77.0,
    63.5,
-   96.2
+   99.5
   ],
   "flyerFile": "flyers/fl773.jpg",
   "qtyText": 400.0,
@@ -140354,7 +140354,7 @@
    62.0,
    77.0,
    88.0,
-   96.2
+   99.5
   ],
   "flyerFile": "flyers/fl773.jpg",
   "qtyText": 400.0,
@@ -140551,7 +140551,7 @@
   "endType": "date",
   "category": "ألبان وأجبان",
   "image": "",
-  "size": "",
+  "size": "32 قطعة",
   "alsoAt": [],
   "unitPrice": null,
   "unitBasis": null,
@@ -140560,7 +140560,7 @@
    3.0,
    66.0,
    33.0,
-   96.2
+   99.5
   ],
   "flyerFile": "flyers/fl774.jpg",
   "qtyText": "",
@@ -140592,7 +140592,7 @@
   "endType": "date",
   "category": "ألبان وأجبان",
   "image": "",
-  "size": "",
+  "size": "8.4 كجم",
   "alsoAt": [],
   "unitPrice": 10.71,
   "unitBasis": "كجم",
@@ -140601,7 +140601,7 @@
    58.0,
    67.0,
    84.0,
-   96.2
+   99.5
   ],
   "flyerFile": "flyers/fl774.jpg",
   "qtyText": 8400.0,
@@ -140717,7 +140717,7 @@
   "endType": "date",
   "category": "عروض متنوعة",
   "image": "",
-  "size": "",
+  "size": "70-80 جم",
   "alsoAt": [],
   "unitPrice": null,
   "unitBasis": null,
@@ -140758,7 +140758,7 @@
   "endType": "date",
   "category": "مشروبات",
   "image": "",
-  "size": "",
+  "size": "270 مل",
   "alsoAt": [],
   "unitPrice": null,
   "unitBasis": null,
@@ -140808,7 +140808,7 @@
    2.0,
    63.0,
    26.0,
-   95.2
+   98.7
   ],
   "flyerFile": "flyers/fl775.jpg",
   "qtyText": "",
@@ -140840,7 +140840,7 @@
   "endType": "date",
   "category": "عروض متنوعة",
   "image": "",
-  "size": "",
+  "size": "80 جم",
   "alsoAt": [],
   "unitPrice": null,
   "unitBasis": null,
@@ -140849,7 +140849,7 @@
    24.0,
    64.0,
    44.0,
-   95.2
+   98.7
   ],
   "flyerFile": "flyers/fl775.jpg",
   "qtyText": "",
@@ -140881,7 +140881,7 @@
   "endType": "date",
   "category": "سكر وحلويات",
   "image": "",
-  "size": "",
+  "size": "7 قطع",
   "alsoAt": [],
   "unitPrice": null,
   "unitBasis": null,
@@ -140890,7 +140890,7 @@
    45.0,
    64.0,
    66.0,
-   95.2
+   98.7
   ],
   "flyerFile": "flyers/fl775.jpg",
   "qtyText": "",
@@ -140931,7 +140931,7 @@
    66.0,
    62.0,
    88.0,
-   95.2
+   98.7
   ],
   "flyerFile": "flyers/fl775.jpg",
   "qtyText": "",
@@ -141045,7 +141045,7 @@
   "endType": "date",
   "category": "العناية الشخصية",
   "image": "",
-  "size": "",
+  "size": "58 حفاضة",
   "alsoAt": [],
   "unitPrice": 7.22,
   "unitBasis": "قطعة",
@@ -141086,7 +141086,7 @@
   "endType": "date",
   "category": "العناية الشخصية",
   "image": "",
-  "size": "",
+  "size": "14 فوطة",
   "alsoAt": [],
   "unitPrice": null,
   "unitBasis": null,
@@ -141095,7 +141095,7 @@
    5.0,
    69.0,
    46.0,
-   94.0
+   97.5
   ],
   "flyerFile": "flyers/fl776.jpg",
   "qtyText": "",
@@ -141127,7 +141127,7 @@
   "endType": "date",
   "category": "العناية الشخصية",
   "image": "",
-  "size": "",
+  "size": "16 فوطة",
   "alsoAt": [],
   "unitPrice": null,
   "unitBasis": null,
@@ -141136,7 +141136,7 @@
    48.0,
    69.0,
    84.0,
-   94.0
+   97.5
   ],
   "flyerFile": "flyers/fl776.jpg",
   "qtyText": "",
@@ -141252,7 +141252,7 @@
   "endType": "date",
   "category": "العناية الشخصية",
   "image": "",
-  "size": "",
+  "size": "14×85 جم",
   "alsoAt": [],
   "unitPrice": 23.49,
   "unitBasis": "قطعة",
@@ -141261,7 +141261,7 @@
    7.0,
    56.0,
    46.0,
-   93.0
+   96.5
   ],
   "flyerFile": "flyers/fl777.jpg",
   "qtyText": 4.0,
@@ -141293,7 +141293,7 @@
   "endType": "date",
   "category": "منظفات المنزل",
   "image": "",
-  "size": "",
+  "size": "20 قرص",
   "alsoAt": [],
   "unitPrice": 13.2,
   "unitBasis": "قطعة",
@@ -141302,7 +141302,7 @@
    58.0,
    54.0,
    97.0,
-   94.0
+   97.5
   ],
   "flyerFile": "flyers/fl777.jpg",
   "qtyText": 20.0,
@@ -141334,7 +141334,7 @@
   "endType": "date",
   "category": "مناديل وورقيات",
   "image": "",
-  "size": "",
+  "size": "400 منديل",
   "alsoAt": [],
   "unitPrice": 0.24,
   "unitBasis": "قطعة",
@@ -141375,7 +141375,7 @@
   "endType": "date",
   "category": "مناديل وورقيات",
   "image": "",
-  "size": "",
+  "size": "500 منديل",
   "alsoAt": [],
   "unitPrice": 0.2,
   "unitBasis": "قطعة",
@@ -141416,7 +141416,7 @@
   "endType": "date",
   "category": "مناديل وورقيات",
   "image": "",
-  "size": "",
+  "size": "6 لفات",
   "alsoAt": [],
   "unitPrice": 21.41,
   "unitBasis": "قطعة",
@@ -141457,7 +141457,7 @@
   "endType": "date",
   "category": "مناديل وورقيات",
   "image": "",
-  "size": "",
+  "size": "40 منديل",
   "alsoAt": [],
   "unitPrice": null,
   "unitBasis": null,
@@ -141498,7 +141498,7 @@
   "endType": "date",
   "category": "مناديل وورقيات",
   "image": "",
-  "size": "",
+  "size": "40 منديل",
   "alsoAt": [],
   "unitPrice": null,
   "unitBasis": null,
@@ -141539,7 +141539,7 @@
   "endType": "date",
   "category": "مناديل وورقيات",
   "image": "",
-  "size": "",
+  "size": "72 منديل",
   "alsoAt": [],
   "unitPrice": null,
   "unitBasis": null,
@@ -141580,7 +141580,7 @@
   "endType": "date",
   "category": "مناديل وورقيات",
   "image": "",
-  "size": "",
+  "size": "5+1 رول",
   "alsoAt": [],
   "unitPrice": 13.24,
   "unitBasis": "قطعة",
@@ -141589,7 +141589,7 @@
    29.0,
    82.5,
    82.0,
-   94.5
+   98.0
   ],
   "flyerFile": "flyers/fl778.jpg",
   "qtyText": 6.0,
@@ -141621,7 +141621,7 @@
   "endType": "date",
   "category": "العناية الشخصية",
   "image": "",
-  "size": "",
+  "size": "500 مل",
   "alsoAt": [],
   "unitPrice": 219.9,
   "unitBasis": "لتر",
@@ -141654,7 +141654,7 @@
  {
   "id": "bim-600fafc912",
   "store": "بيم",
-  "name": "بيو سوفت زيت مسيلر ١٢٠ مل",
+  "name": "بيو سوفت زيت مسيلر ٢٨٠ مل",
   "price": 79.95,
   "oldPrice": 85.95,
   "startDate": "2026-12-07",
@@ -141663,7 +141663,7 @@
   "endType": "date",
   "category": "العناية الشخصية",
   "image": "",
-  "size": "",
+  "size": "280 مل",
   "alsoAt": [],
   "unitPrice": 666.25,
   "unitBasis": "لتر",
@@ -141714,7 +141714,7 @@
    4.0,
    68.0,
    43.0,
-   96.8
+   99.5
   ],
   "flyerFile": "flyers/fl779.jpg",
   "qtyText": "",
@@ -141755,7 +141755,7 @@
    32.0,
    68.0,
    59.0,
-   96.8
+   99.5
   ],
   "flyerFile": "flyers/fl779.jpg",
   "qtyText": "",
@@ -141796,7 +141796,7 @@
    59.0,
    68.0,
    91.0,
-   96.8
+   99.5
   ],
   "flyerFile": "flyers/fl779.jpg",
   "qtyText": "",
@@ -142005,7 +142005,7 @@
    9.0,
    69.0,
    47.0,
-   95.5
+   99.0
   ],
   "flyerFile": "flyers/fl780.jpg",
   "qtyText": 150.0,
@@ -142047,7 +142047,7 @@
    57.0,
    69.0,
    90.0,
-   95.5
+   99.0
   ],
   "flyerFile": "flyers/fl780.jpg",
   "qtyText": 250.0,
