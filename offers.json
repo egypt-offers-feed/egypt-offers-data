@@ -142248,10 +142248,10 @@
   "unitBasis": "كجم",
   "srcPage": "fl826",
   "srcBox": [
-   0.0,
-   68.0,
-   46.0,
-   97.0
+   4,
+   68,
+   46,
+   79.5
   ],
   "flyerFile": "flyers/fl826.jpg",
   "qtyText": 1000.0,
@@ -142289,10 +142289,10 @@
   "unitBasis": "كجم",
   "srcPage": "fl826",
   "srcBox": [
-   0.0,
-   68.0,
-   46.0,
-   97.0
+   4,
+   68,
+   46,
+   79.5
   ],
   "flyerFile": "flyers/fl826.jpg",
   "qtyText": 1000.0,
