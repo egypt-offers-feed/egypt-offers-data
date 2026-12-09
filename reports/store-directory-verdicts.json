@@ -1,41 +1,43 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "rule": "One verdict per store, written by the daily 04:00 review. Only a value the store publishes on its own site or flyer is recorded; a field nobody publishes stays empty. deadEnds lists routes already tried so the next run does not repeat them.",
   "codesAndInstallments": {
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
     "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
-    "result": "Read all 74 offers on the bank offers page, pages 1 to 7. The supermarket and hypermarket section carries three offers, all unchanged from the 7 Dec data: Carrefour up to 20% online (codes MA15 and MA20) to 31/12/2026, HyperOne 12 months 0% to 31/12/2026, Fathallah Markets 6 months 0% to 31/12/2026. No new supermarket offer, none expired. codes.json and bank-offers.json were left untouched. Only CIB offers are collected; no ADCB page was read in this run."
+    "result": "Re-read the bank offers page. All three supermarket and hypermarket offers are still listed and unchanged: Carrefour up to 20% online (codes MA15 and MA20) to 31/12/2026, HyperOne 12 months 0% to 31/12/2026, Fathallah Markets 6 months 0% to 31/12/2026. Nothing expired, nothing new, so codes.json and bank-offers.json were left untouched. Only CIB is collected."
   },
   "stores": [
     {
       "store": "أولاد رجب",
-      "verdict": "partial",
-      "checkedAt": "2026-12-08",
+      "verdict": "verified",
+      "checkedAt": "2026-12-09",
       "sources": [
-        "https://www.awladragab.com/ar/Contactus.aspx",
-        "https://www.awladragab.com/ar/Branches.aspx"
+        "https://www.awladragab.com/ar/Branches.aspx",
+        "https://www.awladragab.com/ar/Contactus.aspx"
       ],
       "done": [
-        "Contact page re-read: complaints line, the 9 delivery phones and the 8:30am-11pm / 24h split are unchanged."
+        "Branch locator driven in the browser province by province: 11 branches with addresses, 7 of them with a phone line. The 4 rows from the 7 Dec file are replaced by the official list.",
+        "Contact page re-read: complaints line, delivery phones and the 8:30am-11pm / 24h split unchanged."
       ],
       "deadEnds": [
-        "Branches.aspx still renders only a province then city dropdown with no server-rendered list, so it cannot be read by fetch."
+        "Fetch cannot drive the province then city postback cascade; only the browser works."
       ],
       "gaps": [
-        "No branch addresses on the official site; the 4 rows stay from the 7 Dec file. No opening hours published."
+        "No opening hours published.",
+        "مرسى مطروح locator returns no rows even though the contact page lists a Porto Matrouh delivery line."
       ],
-      "nextTry": "Drive the Branches.aspx cascade in the browser (pick province, then city, read the branch rows)."
+      "nextTry": "Nothing outstanding; re-run the cascade next time the store changes its list."
     },
     {
       "store": "الفرجاني",
       "verdict": "dead_end",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "sources": [
         "https://elfergany.com/contact-us",
         "https://elfergany.com/branches"
       ],
       "done": [
-        "Contact page: 19631 support line and Support@el-fergany.com, both now recorded."
+        "Branches page re-read: still prints no branch rows."
       ],
       "deadEnds": [
         "The branches page prints the heading only, no branch rows. Same as 7 Dec."
@@ -49,21 +51,21 @@
     {
       "store": "لولو",
       "verdict": "blocked",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "sources": [
         "https://www.luluhypermarket.com/en-eg",
         "https://www.luluhypermarket.com/en-eg/storelocator"
       ],
       "done": [
-        "Customer service +20225983555 confirmed on the site header."
+        "Retried the store locator today as planned."
       ],
       "deadEnds": [
-        "Store locator returns Cloudflare error 522 (origin not answering) in the browser today; the crawler times out."
+        "Store locator still returns Cloudflare error 522, second day in a row: the store origin is down, not the page."
       ],
       "gaps": [
         "Only 1 branch row, no addresses, no hours, delivery terms not read."
       ],
-      "nextTry": "Retry the store locator on a later run; the origin was down, not the page."
+      "nextTry": "Check again in a few days rather than daily; the origin has been down two runs."
     },
     {
       "store": "كارفور",
@@ -124,12 +126,12 @@
     {
       "store": "كازيون",
       "verdict": "dead_end",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "sources": [
         "https://www.kazyon.com"
       ],
       "done": [
-        "No change: no official site, no published phone."
+        "kazyon.com still does not answer the crawler."
       ],
       "deadEnds": [
         "kazyon.com is unreachable: the browser tunnel fails twice and the crawler times out. Search results carry only app-store listings and company databases."
@@ -177,15 +179,13 @@
     {
       "store": "بيت الجملة",
       "verdict": "verified",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "sources": [
         "https://www.bgomla.com/contactus",
         "https://www.bgomla.com/branches"
       ],
       "done": [
-        "Official site found: bgomla.com (the beitelgomla.com guess does not answer).",
-        "Hotline 15677 and head office +2033816112 confirmed on the official contact page.",
-        "Branch list rebuilt from the official page: 25 branches with the address printed for each."
+        "Contact page re-read: hotline 15677, head office number and address unchanged; no hours or delivery block added."
       ],
       "deadEnds": [],
       "gaps": [
@@ -196,14 +196,12 @@
     {
       "store": "فتح الله ماركت",
       "verdict": "verified",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "sources": [
         "https://www.fathallamarket.com.eg/"
       ],
       "done": [
-        "Branch list rebuilt from the official site: 25 named branches with address and city.",
-        "Opening hours from the contact block: daily 8:00 am to 2:00 am.",
-        "Email cs@fathallamarket.com.eg and the Smouha head address recorded; 15260 is a 24-hour hotline."
+        "Official site re-read: same 25 named branch rows, hours, email and phone; the unnamed address lines still have no name."
       ],
       "deadEnds": [],
       "gaps": [
@@ -214,21 +212,21 @@
     {
       "store": "مترو ماركت",
       "verdict": "partial",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "sources": [
         "https://www.metro-markets.com/"
       ],
       "done": [
-        "Home page and hotline 19619 unchanged."
+        "Hotline 19619 confirmed again in the footer."
       ],
       "deadEnds": [
-        "Store locator needs a location search or geolocation and returns no stores without one."
+        "The branch picker at /select-my-branch only answers a Google Maps location search or device geolocation; with no location it shows \"Select your location to view branches\" and no rows."
       ],
       "gaps": [
         "2 branch rows without a store-side source.",
         "No branch addresses, no hours."
       ],
-      "nextTry": "Use the browser geolocation or a Cairo area search on the locator next run."
+      "nextTry": "Type a Cairo place into its Google Maps search box with keystrokes and pick a suggestion, then View Branches."
     },
     {
       "store": "خير زمان",
@@ -253,12 +251,12 @@
     {
       "store": "زهران ماركت",
       "verdict": "dead_end",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "sources": [
         "https://www.zahranmarket.com"
       ],
       "done": [
-        "Official Facebook page link recorded from the site (facebook.com/ZahranMarketEG)."
+        "Site re-read: still the Coming Soon page, unchanged."
       ],
       "deadEnds": [
         "The site is still a Coming Soon placeholder with no contact details."
@@ -307,22 +305,21 @@
     },
     {
       "store": "سراي ماركت",
-      "verdict": "partial",
-      "checkedAt": "2026-12-08",
+      "verdict": "verified",
+      "checkedAt": "2026-12-09",
       "sources": [
-        "https://saraimarket.com/"
+        "https://saraimarket.com/#branches-section"
       ],
       "done": [
-        "Home page reachable; hotline 16471 and the app/WhatsApp delivery note unchanged."
+        "Branch list read in the browser today: 11 branches (8 Alexandria, 2 Cairo, 1 North Coast) with the address and phone printed for each. The section needs JavaScript, which is why the fetched page showed none."
       ],
       "deadEnds": [
-        "The branch section did not render in the fetched page today, so no branch rows could be read."
+        "Plain fetch of saraimarket.com never renders the branch section."
       ],
       "gaps": [
-        "0 branch rows, though the site says 12+ branches.",
-        "No hours."
+        "No opening hours and no delivery terms beyond the app/WhatsApp note."
       ],
-      "nextTry": "Read the branch section in the browser (it needs JavaScript) and copy the rows."
+      "nextTry": "Re-read the same section next run; it is stable."
     },
     {
       "store": "جملة ماركت",

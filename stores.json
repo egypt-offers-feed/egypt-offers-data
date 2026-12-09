@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "note": "Branch rows come from one of two allowed sources: the store own official page (branchSource: official_site) or Moataz branches file of 7 Dec 2026 (branchSource: moataz_file; its map links are address searches and its hotlines are store-level). Google Maps rows were removed on the user instruction on 7 Dec 2026 because Maps-sourced branch data produced wrong addresses. null = not verified, do not guess; no coordinates are stored for file-sourced branches. mapsUrl marked official_address_search is an address search built from the address the store prints, not a Maps-sourced place. Reviewed daily; per-store verdicts and dead ends are in reports/store-directory-verdicts.json.",
   "stores": [
     {
@@ -12,52 +12,121 @@
       "source": "https://www.awladragab.com/ar/Contactus.aspx",
       "branchList": [
         {
-          "name": "Nasr City – Ahmed Fakhry Street",
-          "address": "10 Ahmed Fakhry Street, next to Hassabo Hospital, Nasr City",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nasr%20City%20%E2%80%93%20Ahmed%20Fakhry%20Street%2C%2010%20Ahmed%20Fakhry%20Street%2C%20next%20to%20Hassabo%20Hospital%2C%20Nasr%20City%2C%20Egypt",
-          "deliveryPhone": null,
+          "name": "احمد فخرى",
+          "address": "10 شارع احمد فخرى بجوار مستشفى حسبو",
           "city": "القاهرة",
-          "addressSource": "moataz_file",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=10%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D8%AD%D9%85%D8%AF%20%D9%81%D8%AE%D8%B1%D9%89%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%AD%D8%B3%D8%A8%D9%88%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "01152242114",
+          "phoneSource": "https://www.awladragab.com/ar/Branches.aspx"
         },
         {
-          "name": "Maadi – Algeria Square",
-          "address": "Algeria Square, Maadi",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maadi%20%E2%80%93%20Algeria%20Square%2C%20Algeria%20Square%2C%20Maadi%2C%20Egypt",
-          "deliveryPhone": null,
+          "name": "ميدان الجزائر",
+          "address": "149 شارع النصر - ميدان الجزائر - المعادي",
           "city": "القاهرة",
-          "addressSource": "moataz_file",
-          "mapsUrlSource": "moataz_file_search",
-          "branchSource": "moataz_file"
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=149%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20-%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%20-%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "01025555297",
+          "phoneSource": "https://www.awladragab.com/ar/Branches.aspx"
         },
         {
-          "name": "Hadayek Helwan",
-          "address": "32 Hassan Hosny Street, near Hadayek Helwan Metro Station",
+          "name": "حدائق حلوان",
+          "address": "32 شارع حسن حسنى بجوار مترو حدائق حلوان",
           "city": "القاهرة",
-          "citySource": "moataz_file",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hadayek%20Helwan%2C%2032%20Hassan%20Hosny%20Street%2C%20near%20Hadayek%20Helwan%20Metro%20Station%2C%20Egypt",
-          "mapsUrlSource": "moataz_file_search",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=32%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%AD%D8%B3%D9%86%20%D8%AD%D8%B3%D9%86%D9%89%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%AA%D8%B1%D9%88%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
           "phone": "01025555312",
-          "phoneSource": "moataz_file",
-          "phoneKind": "branch line (WowDeals store page)",
-          "branchSource": "moataz_file"
+          "phoneSource": "https://www.awladragab.com/ar/Branches.aspx"
         },
         {
-          "name": "El Zaher",
-          "address": "14 El Barade Street, El Zaher",
+          "name": "الظاهر",
+          "address": "14 شارع البراد - الظاهر",
           "city": "القاهرة",
-          "citySource": "moataz_file",
-          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Zaher%2C%2014%20El%20Barade%20Street%2C%20El%20Zaher%2C%20Egypt",
-          "mapsUrlSource": "moataz_file_search",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=14%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%AF%20-%20%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
           "phone": "01013566652",
-          "phoneSource": "moataz_file",
-          "phoneKind": "branch line (WowDeals store page)",
-          "branchSource": "moataz_file"
+          "phoneSource": "https://www.awladragab.com/ar/Branches.aspx"
+        },
+        {
+          "name": "التجنيد",
+          "address": "شارع ابو بكر الصديق",
+          "city": "القاهرة",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D8%A8%D9%88%20%D8%A8%D9%83%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "01011186954",
+          "phoneSource": "https://www.awladragab.com/ar/Branches.aspx"
+        },
+        {
+          "name": "القناطر الخيرية",
+          "address": "شارع الحرية بجوار الجامع الجديد - القناطر",
+          "city": "القليوبية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%20-%20%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%B7%D8%B1%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "بنها 1",
+          "address": "طريق شبرا بنها الحر",
+          "city": "القليوبية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B7%D8%B1%D9%8A%D9%82%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A8%D9%86%D9%87%D8%A7%20%D8%A7%D9%84%D8%AD%D8%B1%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "بنها 2",
+          "address": "طريق شبرا بنها الحر",
+          "city": "القليوبية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B7%D8%B1%D9%8A%D9%82%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A8%D9%86%D9%87%D8%A7%20%D8%A7%D9%84%D8%AD%D8%B1%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "بنى سويف",
+          "address": "بنى سويف ارض الحرية بجوار كنتاكى",
+          "city": "بنى سويف",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%86%D9%89%20%D8%B3%D9%88%D9%8A%D9%81%20%D8%A7%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%83%D9%86%D8%AA%D8%A7%D9%83%D9%89%2C%20%D8%A8%D9%86%D9%89%20%D8%B3%D9%88%D9%8A%D9%81%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site"
+        },
+        {
+          "name": "العلمين الجديده - فيستا مارينا",
+          "address": "طريق مدينه العلمين الجديده - فيستا مارينا",
+          "city": "مرسى مطروح",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B7%D8%B1%D9%8A%D9%82%20%D9%85%D8%AF%D9%8A%D9%86%D9%87%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D9%87%20-%20%D9%81%D9%8A%D8%B3%D8%AA%D8%A7%20%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7%2C%20%D9%85%D8%B1%D8%B3%D9%89%20%D9%85%D8%B7%D8%B1%D9%88%D8%AD%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "01099775934",
+          "phoneSource": "https://www.awladragab.com/ar/Branches.aspx"
+        },
+        {
+          "name": "جولف بورتو مارينا",
+          "address": "جولف بورتو مارينا - منطقة جولف باى",
+          "city": "مرسى مطروح",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D9%88%D9%84%D9%81%20%D8%A8%D9%88%D8%B1%D8%AA%D9%88%20%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7%20-%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%AC%D9%88%D9%84%D9%81%20%D8%A8%D8%A7%D9%89%2C%20%D9%85%D8%B1%D8%B3%D9%89%20%D9%85%D8%B7%D8%B1%D9%88%D8%AD%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "01050494200",
+          "phoneSource": "https://www.awladragab.com/ar/Branches.aspx"
         }
       ],
-      "branchListSource": "Moataz branches file (7 Dec 2026) — 4 row(s) for this store",
-      "branchListNote": "2026-12-07: Google Maps rows removed on user instruction (Maps-sourced branch data produced wrong addresses). Old note: Branches.aspx is a province>city cascade; not driven yet (2026-12-07)",
+      "branchListSource": "https://www.awladragab.com/ar/Branches.aspx",
+      "branchListNote": "11 branches read from the site branch locator on 2026-12-09 by selecting each province (القاهرة، الأسكندرية - الساحل الشمالى، القليوبية، بنى سويف، مرسى مطروح). Phone numbers only where the page prints them. The مرسى مطروح locator returns no rows; the Porto Matrouh delivery line on the contact page is not a branch row.",
       "sourceKind": "official",
       "sourceUrl": "https://www.awladragab.com",
       "sourceNote": null,
@@ -70,7 +139,8 @@
           "sourceKind": "official",
           "offers": 109
         }
-      ]
+      ],
+      "lastChecked": "2026-12-09"
     },
     {
       "store": "الفرجاني",
@@ -1846,15 +1916,149 @@
       "branches": "https://saraimarket.com/#branches-section",
       "source": "https://saraimarket.com/",
       "note": "Chain since 1947, Alexandria and Cairo; site says 12+ branches, the branch list on the page has 11 (Alexandria 6, Cairo 3, North Coast 2). One family of formats: Sarai Market, Sarai Fresh, Sarai Home, private label. No flyer images on the official site: its magazine page /magla draws product cards from checker.saraimarket.com/GetMagla?branchId=N (ItemName, OldPrice, NewPrice, Barcode, product image), and returned no items on 2026-12-06. Official offers channel on Telegram t.me/SaraiMarketOffers; Facebook and Instagram linked from the site.",
-      "branchList": [],
-      "branchListSource": "Moataz branches file (7 Dec 2026) — 0 row(s) for this store",
+      "branchList": [
+        {
+          "name": "لوران",
+          "nameEn": "Louran",
+          "address": "37 شارع الاقبال",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=37%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A7%D9%82%D8%A8%D8%A7%D9%84%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "03-3593937",
+          "phoneSource": "https://saraimarket.com/#branches-section"
+        },
+        {
+          "name": "كفر عبده",
+          "nameEn": "Kafr Abdo",
+          "address": "23 شارع سانت جينى",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=23%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B3%D8%A7%D9%86%D8%AA%20%D8%AC%D9%8A%D9%86%D9%89%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "03-5447447",
+          "phoneSource": "https://saraimarket.com/#branches-section"
+        },
+        {
+          "name": "ميامى",
+          "nameEn": "Miami",
+          "address": "تقاطع شارع 16 مع العيسوى بعد شركة الكهرباء",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D9%82%D8%A7%D8%B7%D8%B9%20%D8%B4%D8%A7%D8%B1%D8%B9%2016%20%D9%85%D8%B9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%B3%D9%88%D9%89%20%D8%A8%D8%B9%D8%AF%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "03-5400800",
+          "phoneSource": "https://saraimarket.com/#branches-section"
+        },
+        {
+          "name": "سموحة",
+          "nameEn": "Smouha",
+          "address": "شارع البرت الأول عمارة الدلتا",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "03-4238938",
+          "phoneSource": "https://saraimarket.com/#branches-section"
+        },
+        {
+          "name": "سابا باشا",
+          "nameEn": "Saba Pasha",
+          "address": "22 شارع عبدالسلام عارف بجوار مستشفى الهدايا على الترام",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=22%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D8%A7%D8%B1%D9%81%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A7%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%85%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "03-55865293",
+          "phoneSource": "https://saraimarket.com/#branches-section"
+        },
+        {
+          "name": "زيزنيا",
+          "nameEn": "Zizinia",
+          "address": "شارع عبدالسلام عارف على الترام برج الغنيمى",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D8%A7%D8%B1%D9%81%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%85%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%BA%D9%86%D9%8A%D9%85%D9%89%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "03-5867649",
+          "phoneSource": "https://saraimarket.com/#branches-section"
+        },
+        {
+          "name": "سراى فريش",
+          "nameEn": "Sarai Fresh",
+          "address": "24 شارع عبدالسلام عارف على الترام برج الفرات",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=24%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D8%A7%D8%B1%D9%81%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%85%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "01103811466",
+          "phoneSource": "https://saraimarket.com/#branches-section"
+        },
+        {
+          "name": "اليكس ويست",
+          "nameEn": "Alex West",
+          "address": "اليكس ويست بمول ARC عمارات الجزء الشرقي",
+          "city": "الإسكندرية",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%8A%D9%83%D8%B3%20%D9%88%D9%8A%D8%B3%D8%AA%20%D8%A8%D9%85%D9%88%D9%84%20ARC%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "01225666684",
+          "phoneSource": "https://saraimarket.com/#branches-section"
+        },
+        {
+          "name": "التجمع الخامس",
+          "nameEn": "5th Settlement",
+          "address": "شارع عبدالله بن سلمة مول ذا فونت",
+          "city": "القاهرة",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%A8%D9%86%20%D8%B3%D9%84%D9%85%D8%A9%20%D9%85%D9%88%D9%84%20%D8%B0%D8%A7%20%D9%81%D9%88%D9%86%D8%AA%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "02-25386325",
+          "phoneSource": "https://saraimarket.com/#branches-section"
+        },
+        {
+          "name": "مصر الجديدة",
+          "nameEn": "Heliopolis",
+          "address": "4 شارع الحجاز",
+          "city": "القاهرة",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=4%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "02-62333323",
+          "phoneSource": "https://saraimarket.com/#branches-section"
+        },
+        {
+          "name": "قرية قرطاج",
+          "nameEn": "Carthage Village",
+          "address": "الكيلو 81 قرية قرطاج",
+          "city": "الساحل الشمالى",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%83%D9%8A%D9%84%D9%88%2081%20%D9%82%D8%B1%D9%8A%D8%A9%20%D9%82%D8%B1%D8%B7%D8%A7%D8%AC%2C%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%89%2C%20Egypt",
+          "mapsUrlSource": "official_address_search",
+          "addressSource": "official_site",
+          "branchSource": "official_site",
+          "phone": "01100335424",
+          "phoneSource": "https://saraimarket.com/#branches-section"
+        }
+      ],
+      "branchListSource": "https://saraimarket.com/#branches-section",
       "sourceKind": "official-magazine",
       "sourceUrl": "https://saraimarket.com/magla",
       "sourceNote": "ilofo store page is stale, newest catalog 29 Sep - 5 Oct 2026; tsawq has no Sarai page; 3orood's newest Sarai post is 23 Jan 2024; the official site has no flyer images, only the product-card magazine",
       "officialSite": "https://saraimarket.com",
       "officialOffersPage": "https://saraimarket.com/magla",
       "catalogues": [],
-      "branchListNote": "2026-12-07: Google Maps rows removed on user instruction (Maps-sourced branch data produced wrong addresses). Old note:"
+      "branchListNote": "11 branches listed on the official site on 2026-12-09 (8 Alexandria, 2 Cairo, 1 North Coast). Phones are as printed; the Saba Pasha line prints eight digits (03-55865293) and was recorded unchanged rather than corrected. Branch names and addresses are the store own Arabic wording; the English name the page prints is kept in nameEn.",
+      "lastChecked": "2026-12-09"
     },
     {
       "store": "جملة ماركت",
@@ -2917,5 +3121,5 @@
       "lastChecked": "2026-12-08"
     }
   ],
-  "reviewedAt": "2026-12-08"
+  "reviewedAt": "2026-12-09"
 }
