@@ -1,0 +1,72 @@
+{
+ "note": "Offers held out of the live feed on the owner's order (2026-12-09). They are a second copy of the same flyer page (fl508 duplicates of fl618), so the site showed the same product twice. Kept here, nothing deleted.",
+ "heldAt": "2026-12-09",
+ "rows": [
+  {
+   "id": "othaim-9663b86b83",
+   "store": "العثيم",
+   "name": "نوتيلا كريمه شيكولاتة 630 جم",
+   "price": 381.45,
+   "oldPrice": null,
+   "startDate": "2026-12-07",
+   "endDate": "2026-12-19",
+   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
+   "endType": "until_stock",
+   "category": "سكر وحلويات",
+   "image": "",
+   "size": "630جرام",
+   "alsoAt": [],
+   "srcPage": "fl508",
+   "flyerFile": "flyers/fl508.webp",
+   "imgSheet": "sheets/s214.webp",
+   "imgCol": 8,
+   "imgRow": 3,
+   "srcBox": [
+    20,
+    795,
+    505,
+    1080
+   ],
+   "oldPriceStatus": "not_printed",
+   "unitType": "وزن",
+   "sizeValue": 630.0,
+   "sizeUnit": "g",
+   "productKey": "شيكولاته كريمه نوتيلا|0.63kg",
+   "unitPrice": 605.48,
+   "unitBasis": "كجم",
+   "reviewFlag": "print shows struck 340.00 lower than new 381.45 and 11% badge does not reconcile"
+  },
+  {
+   "id": "othaim-e3e3ede0f1",
+   "store": "العثيم",
+   "name": "نوتيلا كريمه شوكولاتة 350 جم",
+   "price": 240.95,
+   "oldPrice": 270.0,
+   "startDate": "2026-12-07",
+   "endDate": "2026-12-19",
+   "dateText": "من 7 إلى 19 ديسمبر 2026 أو حتى نفاد الكمية",
+   "endType": "until_stock",
+   "category": "سكر وحلويات",
+   "image": "",
+   "size": "350جرام",
+   "alsoAt": [],
+   "srcPage": "fl508",
+   "flyerFile": "flyers/fl508.webp",
+   "imgSheet": "sheets/s214.webp",
+   "imgCol": 9,
+   "imgRow": 3,
+   "srcBox": [
+    20,
+    1000,
+    505,
+    1335
+   ],
+   "unitType": "وزن",
+   "sizeValue": 350.0,
+   "sizeUnit": "g",
+   "productKey": "شوكولاته كريمه نوتيلا|0.35kg",
+   "unitPrice": 688.43,
+   "unitBasis": "كجم"
+  }
+ ]
+}
