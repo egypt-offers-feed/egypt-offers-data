@@ -316,7 +316,8 @@
       "deadEnds": [],
       "gaps": [
         "Addresses are printed as area names only, so city stays null where the page does not print one.",
-        "No hours."
+        "No hours.",
+        "No offers in offers.json since 9 Dec; the owner removed this store from the site and the directory entry is pending the same decision."
       ],
       "nextTry": "Nothing outstanding beyond hours if the store ever publishes them."
     },
@@ -354,6 +355,18 @@
         "No hours, no delivery terms published."
       ],
       "nextTry": "Nothing outstanding."
+    }
+  ],
+  "removedStores": [
+    {
+      "store": "سراي ماركت",
+      "removedAt": "2026-12-09",
+      "reason": "Removed from the site at the owner's request (commit fc1705f), and its directory entry was deleted in the same pass. Do not re-add it, even though its branch list was verified from the official site earlier the same day."
+    },
+    {
+      "store": "جملة ماركت",
+      "removedAt": "2026-12-09",
+      "reason": "The owner corrected the deletion target to this store (commit 83aca78); offers.json now carries no offers for it. Its directory entry (36 branches, gomlamarket.com) is still in stores.json pending a decision on whether the store should disappear from the site entirely."
     }
   ]
 }
