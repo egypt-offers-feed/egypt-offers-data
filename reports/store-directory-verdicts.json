@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "rule": "One verdict per store, written by the daily 04:00 review. Only a value the store publishes on its own site or flyer is recorded; a field nobody publishes stays empty. deadEnds lists routes already tried so the next run does not repeat them.",
   "codesAndInstallments": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
-    "result": "Re-read the bank offers page. All three supermarket and hypermarket offers are still listed and unchanged: Carrefour up to 20% online (codes MA15 and MA20) to 31/12/2026, HyperOne 12 months 0% to 31/12/2026, Fathallah Markets 6 months 0% to 31/12/2026. Nothing expired, nothing new, so codes.json and bank-offers.json were left untouched. Only CIB is collected."
+    "result": "Searched the bank offers page for each supermarket offer. All three are still listed and unchanged: Carrefour up to 20% online (codes MA15 and MA20) to 31/12/2026, HyperOne 12 months 0% to 31/12/2026, Fathallah Markets 6 months 0% to 31/12/2026. Nothing expired and nothing new, so codes.json and bank-offers.json were left untouched."
   },
   "stores": [
     {
@@ -51,13 +51,13 @@
     {
       "store": "لولو",
       "verdict": "blocked",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "sources": [
         "https://www.luluhypermarket.com/en-eg",
         "https://www.luluhypermarket.com/en-eg/storelocator"
       ],
       "done": [
-        "Retried the store locator today as planned."
+        "Store locator retried: still a Cloudflare 522 origin timeout, third day running."
       ],
       "deadEnds": [
         "Store locator still returns Cloudflare error 522, second day in a row: the store origin is down, not the page."
@@ -65,17 +65,17 @@
       "gaps": [
         "Only 1 branch row, no addresses, no hours, delivery terms not read."
       ],
-      "nextTry": "Check again in a few days rather than daily; the origin has been down two runs."
+      "nextTry": "Leave it for a few days; the store origin is down, not the page."
     },
     {
       "store": "كارفور",
       "verdict": "blocked",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-10",
       "sources": [
         "https://www.carrefouregypt.com/mafegy/en/store-locator"
       ],
       "done": [
-        "Customer service 16061 unchanged."
+        "Store locator still not reachable (same Akamai error page as the last two runs)."
       ],
       "deadEnds": [
         "Store locator serves an Akamai \"Service Unavailable - DNS failure\" page from the browser, the same failure as 7 Dec."
@@ -88,21 +88,23 @@
     {
       "store": "سعودي ماركت",
       "verdict": "partial",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-10",
       "sources": [
-        "https://seoudisupermarket.com/en/contact",
-        "https://seoudisupermarket.com/en/stores"
+        "https://seoudisupermarket.com/en/stores",
+        "https://seoudisupermarket.com/en/contact"
       ],
       "done": [
-        "Contact page: head office Land Mark mall, Sheikh Zayed, Giza; 16176; contactus@seoudisupermarket.com."
+        "Store locator read on a second browser setup (the default one is blocked there): 53 stores with name, city and district, all on the central 16176 line. Added as branch rows; the 4 rows with street addresses from the 7 Dec file are kept."
       ],
       "deadEnds": [
-        "The stores page is blocked by Cloudflare on the browser config used today, and its locator needs a city then area pick even when it loads."
+        "The default browser setup is refused by the site protection every time; the second setup gets in.",
+        "The locator publishes no street addresses: its address field repeats the store name or one shared plus code, so it cannot be turned into addresses without guessing."
       ],
       "gaps": [
-        "4 branch rows, no addresses from the store, no hours."
+        "Street addresses for 49 branches.",
+        "No opening hours."
       ],
-      "nextTry": "Retry the stores page on another browser config, pick a city and area, and read the branch rows."
+      "nextTry": "Only a store-published address list would fill the addresses; the locator will not give them."
     },
     {
       "store": "بيم",
@@ -212,12 +214,12 @@
     {
       "store": "مترو ماركت",
       "verdict": "partial",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "sources": [
         "https://www.metro-markets.com/"
       ],
       "done": [
-        "Hotline 19619 confirmed again in the footer."
+        "Branch picker tried again today: its Google Maps place search never produced a suggestion list, and the Choose Branch button opens nothing."
       ],
       "deadEnds": [
         "The branch picker at /select-my-branch only answers a Google Maps location search or device geolocation; with no location it shows \"Select your location to view branches\" and no rows."
@@ -226,7 +228,7 @@
         "2 branch rows without a store-side source.",
         "No branch addresses, no hours."
       ],
-      "nextTry": "Type a Cairo place into its Google Maps search box with keystrokes and pick a suggestion, then View Branches."
+      "nextTry": "Needs a Google place pick; if the autocomplete stays empty, only the app can name the branches."
     },
     {
       "store": "خير زمان",
@@ -270,12 +272,12 @@
     {
       "store": "هايبر وان",
       "verdict": "verified",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-10",
       "sources": [
         "https://www.hyperone.com.eg/en/contact-us"
       ],
       "done": [
-        "Hotline 16404 and info@hyperone.com confirmed on the contact page."
+        "Store locator URL re-opened: it renders the shop home page with no branch list."
       ],
       "deadEnds": [
         "The store locator still renders an empty page shell."
