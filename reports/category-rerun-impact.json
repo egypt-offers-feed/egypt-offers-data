@@ -1,6 +1,7 @@
 {
   "note": "Impact if the flyer extractor is re-run on the current data with per-product categories (tools/categorize.py + reports/page-categories.json). Only split pages change; single-section pages keep their header section, and a record already classified by hand keeps its category.",
   "generatedFrom": "offers.json",
+  "recordsInData": 5139,
   "totals": {
     "pages": 67,
     "records": 445
