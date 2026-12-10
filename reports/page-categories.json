@@ -7,7 +7,8 @@
       "split": true,
       "records": 576,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram": {
       "headerCategory": "مشروبات",
@@ -217,7 +218,8 @@
       "split": true,
       "records": 2,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.5
+      "dominantShare": 0.5,
+      "note": "kept split from the earlier registry"
     },
     "fl105": {
       "headerCategory": "مناديل وورقيات",
@@ -231,7 +233,8 @@
       "split": true,
       "records": 3,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.667
+      "dominantShare": 0.667,
+      "note": "kept split from the earlier registry"
     },
     "fl114": {
       "headerCategory": "سكر وحلويات",
@@ -245,14 +248,16 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.667
+      "dominantShare": 0.667,
+      "note": "kept split from the earlier registry"
     },
     "fl116": {
       "headerCategory": null,
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.667
+      "dominantShare": 0.667,
+      "note": "kept split from the earlier registry"
     },
     "fl117": {
       "headerCategory": "ألبان وأجبان",
@@ -266,14 +271,16 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.444
+      "dominantShare": 0.444,
+      "note": "kept split from the earlier registry"
     },
     "fl119": {
       "headerCategory": null,
       "split": true,
       "records": 8,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.75
+      "dominantShare": 0.75,
+      "note": "kept split from the earlier registry"
     },
     "fl121": {
       "headerCategory": "مكرونة وأرز ودقيق",
@@ -287,14 +294,16 @@
       "split": true,
       "records": 6,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.667
+      "dominantShare": 0.667,
+      "note": "kept split from the earlier registry"
     },
     "fl123": {
       "headerCategory": null,
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.667
+      "dominantShare": 0.667,
+      "note": "kept split from the earlier registry"
     },
     "fl124": {
       "headerCategory": "ألبان وأجبان",
@@ -308,7 +317,8 @@
       "split": true,
       "records": 4,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.5
+      "dominantShare": 0.5,
+      "note": "kept split from the earlier registry"
     },
     "fl191": {
       "headerCategory": "معلبات وعطارة",
@@ -543,7 +553,8 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "fl23": {
       "headerCategory": "مكرونة وأرز ودقيق",
@@ -557,7 +568,8 @@
       "split": true,
       "records": 6,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.667
+      "dominantShare": 0.667,
+      "note": "kept split from the earlier registry"
     },
     "fl231": {
       "headerCategory": "معلبات وعطارة",
@@ -590,7 +602,8 @@
       "split": true,
       "records": 13,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.385
+      "dominantShare": 0.385,
+      "note": "kept split from the earlier registry"
     },
     "fl236": {
       "headerCategory": "مشروبات",
@@ -604,7 +617,8 @@
       "split": true,
       "records": 11,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.455
+      "dominantShare": 0.455,
+      "note": "kept split from the earlier registry"
     },
     "fl238": {
       "headerCategory": "مشروبات",
@@ -623,7 +637,8 @@
       "split": true,
       "records": 12,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.417
+      "dominantShare": 0.417,
+      "note": "kept split from the earlier registry"
     },
     "fl240": {
       "headerCategory": "لحوم ودواجن وأسماك",
@@ -771,7 +786,8 @@
       "split": true,
       "records": 13,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.462
+      "dominantShare": 0.462,
+      "note": "kept split from the earlier registry"
     },
     "fl260": {
       "headerCategory": "العناية الشخصية",
@@ -809,7 +825,8 @@
       "split": true,
       "records": 10,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.4
+      "dominantShare": 0.4,
+      "note": "kept split from the earlier registry"
     },
     "fl266": {
       "headerCategory": "مناديل وورقيات",
@@ -823,14 +840,16 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.444
+      "dominantShare": 0.444,
+      "note": "kept split from the earlier registry"
     },
     "fl268": {
       "headerCategory": null,
       "split": true,
       "records": 4,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "fl269": {
       "headerCategory": "مناديل وورقيات",
@@ -857,7 +876,8 @@
       "split": true,
       "records": 7,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.429
+      "dominantShare": 0.429,
+      "note": "kept split from the earlier registry"
     },
     "fl273": {
       "headerCategory": "العناية الشخصية",
@@ -930,7 +950,8 @@
       "split": true,
       "records": 7,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.571
+      "dominantShare": 0.571,
+      "note": "kept split from the earlier registry"
     },
     "fl283": {
       "headerCategory": "سكر وحلويات",
@@ -1031,7 +1052,8 @@
       "split": true,
       "records": 7,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.571
+      "dominantShare": 0.571,
+      "note": "kept split from the earlier registry"
     },
     "fl297": {
       "headerCategory": "ألبان وأجبان",
@@ -1045,14 +1067,16 @@
       "split": true,
       "records": 5,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.8
+      "dominantShare": 0.8,
+      "note": "kept split from the earlier registry"
     },
     "fl299": {
       "headerCategory": null,
       "split": true,
       "records": 4,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.75
+      "dominantShare": 0.75,
+      "note": "kept split from the earlier registry"
     },
     "fl30": {
       "headerCategory": "ألبان وأجبان",
@@ -1083,14 +1107,16 @@
       "split": true,
       "records": 8,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.75
+      "dominantShare": 0.75,
+      "note": "kept split from the earlier registry"
     },
     "fl304": {
       "headerCategory": null,
       "split": true,
       "records": 4,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.75
+      "dominantShare": 0.75,
+      "note": "kept split from the earlier registry"
     },
     "fl305": {
       "headerCategory": "لحوم ودواجن وأسماك",
@@ -1145,14 +1171,16 @@
       "split": true,
       "records": 8,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.75
+      "dominantShare": 0.75,
+      "note": "kept split from the earlier registry"
     },
     "fl37": {
       "headerCategory": null,
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.444
+      "dominantShare": 0.444,
+      "note": "kept split from the earlier registry"
     },
     "fl38": {
       "headerCategory": "العناية الشخصية",
@@ -1166,7 +1194,8 @@
       "split": true,
       "records": 6,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.5
+      "dominantShare": 0.5,
+      "note": "kept split from the earlier registry"
     },
     "fl468": {
       "headerCategory": "منظفات المنزل",
@@ -1377,7 +1406,8 @@
       "split": true,
       "records": 2,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "fl517": {
       "headerCategory": "منظفات المنزل",
@@ -1417,7 +1447,8 @@
       "split": true,
       "records": 8,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.375
+      "dominantShare": 0.375,
+      "note": "kept split from the earlier registry"
     },
     "fl544": {
       "headerCategory": "ملابس",
@@ -1439,7 +1470,8 @@
       "split": true,
       "records": 5,
       "dominant": "أخرى (غير محددة)",
-      "dominantShare": 0.6
+      "dominantShare": 0.6,
+      "note": "kept split from the earlier registry"
     },
     "fl548": {
       "headerCategory": "منزل وأجهزة",
@@ -1547,7 +1579,8 @@
       "split": true,
       "records": 6,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "fl564": {
       "headerCategory": "منزل وأجهزة",
@@ -1668,7 +1701,8 @@
       "split": true,
       "records": 13,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.615
+      "dominantShare": 0.615,
+      "note": "kept split from the earlier registry"
     },
     "fl600": {
       "headerCategory": "مكرونة وأرز ودقيق",
@@ -1878,7 +1912,8 @@
       "split": true,
       "records": 11,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.727
+      "dominantShare": 0.727,
+      "note": "kept split from the earlier registry"
     },
     "fl65": {
       "headerCategory": "مشروبات",
@@ -1958,7 +1993,8 @@
       "split": true,
       "records": 6,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "fl672": {
       "headerCategory": "ألبان وأجبان",
@@ -2127,7 +2163,8 @@
       "split": true,
       "records": 13,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.846
+      "dominantShare": 0.846,
+      "note": "kept split from the earlier registry"
     },
     "fl740": {
       "headerCategory": "مكرونة وأرز ودقيق",
@@ -2285,7 +2322,8 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.889
+      "dominantShare": 0.889,
+      "note": "kept split from the earlier registry"
     },
     "fl780": {
       "headerCategory": "العناية الشخصية",
@@ -2297,7 +2335,8 @@
       "split": true,
       "records": 4,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.5
+      "dominantShare": 0.5,
+      "note": "kept split from the earlier registry"
     },
     "fl785": {
       "headerCategory": "منزل وأجهزة",
@@ -2309,14 +2348,16 @@
       "split": true,
       "records": 7,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.429
+      "dominantShare": 0.429,
+      "note": "kept split from the earlier registry"
     },
     "fl787": {
       "headerCategory": null,
       "split": true,
       "records": 8,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.5
+      "dominantShare": 0.5,
+      "note": "kept split from the earlier registry"
     },
     "fl789": {
       "headerCategory": "منزل وأجهزة",
@@ -2337,7 +2378,8 @@
       "split": true,
       "records": 6,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.333
+      "dominantShare": 0.333,
+      "note": "kept split from the earlier registry"
     },
     "fl791": {
       "headerCategory": "ألبان وأجبان",
@@ -2370,7 +2412,8 @@
       "split": true,
       "records": 1,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "fl797": {
       "headerCategory": "ألبان وأجبان",
@@ -2406,7 +2449,8 @@
       "split": true,
       "records": 3,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.667
+      "dominantShare": 0.667,
+      "note": "kept split from the earlier registry"
     },
     "fl802": {
       "headerCategory": "مشروبات",
@@ -2427,7 +2471,8 @@
       "split": true,
       "records": 3,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "fl806": {
       "headerCategory": "منظفات المنزل",
@@ -2460,7 +2505,8 @@
       "split": true,
       "records": 8,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.5
+      "dominantShare": 0.5,
+      "note": "kept split from the earlier registry"
     },
     "fl812": {
       "headerCategory": "مناديل وورقيات",
@@ -2491,7 +2537,8 @@
       "split": true,
       "records": 11,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.727
+      "dominantShare": 0.727,
+      "note": "kept split from the earlier registry"
     },
     "fl818": {
       "headerCategory": "مناديل وورقيات",
@@ -2505,7 +2552,8 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.333
+      "dominantShare": 0.333,
+      "note": "kept split from the earlier registry"
     },
     "fl82": {
       "headerCategory": "العناية الشخصية",
@@ -2526,56 +2574,64 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.667
+      "dominantShare": 0.667,
+      "note": "kept split from the earlier registry"
     },
     "fl822": {
       "headerCategory": null,
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.667
+      "dominantShare": 0.667,
+      "note": "kept split from the earlier registry"
     },
     "fl823": {
       "headerCategory": null,
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.556
+      "dominantShare": 0.556,
+      "note": "kept split from the earlier registry"
     },
     "fl824": {
       "headerCategory": null,
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.889
+      "dominantShare": 0.889,
+      "note": "kept split from the earlier registry"
     },
     "fl825": {
       "headerCategory": null,
       "split": true,
       "records": 10,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.6
+      "dominantShare": 0.6,
+      "note": "kept split from the earlier registry"
     },
     "fl826": {
       "headerCategory": null,
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.444
+      "dominantShare": 0.444,
+      "note": "kept split from the earlier registry"
     },
     "fl827": {
       "headerCategory": null,
       "split": true,
       "records": 6,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "fl828": {
       "headerCategory": null,
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.667
+      "dominantShare": 0.667,
+      "note": "kept split from the earlier registry"
     },
     "fl829": {
       "headerCategory": "مجمدات",
@@ -2596,14 +2652,16 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.556
+      "dominantShare": 0.556,
+      "note": "kept split from the earlier registry"
     },
     "fl832": {
       "headerCategory": null,
       "split": true,
       "records": 8,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.625
+      "dominantShare": 0.625,
+      "note": "kept split from the earlier registry"
     },
     "fl833": {
       "headerCategory": "ألبان وأجبان",
@@ -2624,7 +2682,8 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.556
+      "dominantShare": 0.556,
+      "note": "kept split from the earlier registry"
     },
     "fl836": {
       "headerCategory": "مجمدات",
@@ -2643,7 +2702,8 @@
       "split": true,
       "records": 7,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "fl843": {
       "headerCategory": "مشروبات",
@@ -2664,21 +2724,24 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.667
+      "dominantShare": 0.667,
+      "note": "kept split from the earlier registry"
     },
     "fl846": {
       "headerCategory": null,
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.556
+      "dominantShare": 0.556,
+      "note": "kept split from the earlier registry"
     },
     "fl847": {
       "headerCategory": null,
       "split": true,
       "records": 10,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.5
+      "dominantShare": 0.5,
+      "note": "kept split from the earlier registry"
     },
     "fl848": {
       "headerCategory": "زيوت وسمن",
@@ -2692,7 +2755,8 @@
       "split": true,
       "records": 8,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.625
+      "dominantShare": 0.625,
+      "note": "kept split from the earlier registry"
     },
     "fl850": {
       "headerCategory": "ألبان وأجبان",
@@ -2706,7 +2770,8 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 0.444
+      "dominantShare": 0.444,
+      "note": "kept split from the earlier registry"
     },
     "kazyon/fresh-offers-10-december": {
       "headerCategory": "خضار وفاكهة",
@@ -2720,7 +2785,8 @@
       "split": true,
       "records": 227,
       "dominant": null,
-      "dominantShare": 0
+      "dominantShare": 0,
+      "note": "kept split from the earlier registry"
     },
     "royal-house-supermarket/monthly-offers/p02": {
       "headerCategory": "ألبان وأجبان",
@@ -2823,7 +2889,8 @@
       "split": true,
       "records": 11,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "royal-house-supermarket/monthly-offers/p22": {
       "headerCategory": "بقالة",
@@ -2872,42 +2939,47 @@
       "split": true,
       "records": 12,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "royal-house-supermarket/monthly-offers/p34": {
       "headerCategory": null,
       "split": true,
       "records": 6,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "royal-house-supermarket/monthly-offers/p35": {
       "headerCategory": null,
       "split": true,
       "records": 11,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "royal-house-supermarket/monthly-offers/p36": {
       "headerCategory": null,
       "split": true,
       "records": 6,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "royal-house-supermarket/monthly-offers/p37": {
       "headerCategory": null,
       "split": true,
       "records": 6,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "royal-house-supermarket/monthly-offers/p38": {
       "headerCategory": null,
       "split": true,
       "records": 28,
       "dominantShare": 0.429,
-      "note": "header named one section; a few records were classified by hand",
+      "note": "kept split from the earlier registry",
       "header": "ورقيات ومنظفات"
     },
     "royal-house-supermarket/monthly-offers/p39": {
@@ -2915,35 +2987,40 @@
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "royal-house-supermarket/monthly-offers/p40": {
       "headerCategory": null,
       "split": true,
       "records": 12,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "royal-house-supermarket/monthly-offers/p41": {
       "headerCategory": null,
       "split": true,
       "records": 9,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "royal-house-supermarket/monthly-offers/p42": {
       "headerCategory": null,
       "split": true,
       "records": 12,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     },
     "royal-house-supermarket/monthly-offers/p43": {
       "headerCategory": null,
       "split": true,
       "records": 11,
       "dominant": "عروض متنوعة",
-      "dominantShare": 1.0
+      "dominantShare": 1.0,
+      "note": "kept split from the earlier registry"
     }
   }
 }

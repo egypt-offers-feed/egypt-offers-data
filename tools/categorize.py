@@ -279,6 +279,17 @@ def build_registry(offers, min_share=0.9):
         else:
             reg[p] = {'headerCategory': None, 'split': True, 'records': len(rows),
                       'dominant': dom, 'dominantShare': round(share or 0, 3)}
+    # A page already registered as split stays split. Once the data has been classified,
+    # the records no longer show that the header was mixed, so a blind rebuild would put
+    # the page back on one section and undo the split.
+    try:
+        previous = load_registry()
+    except (OSError, KeyError, ValueError):
+        previous = {}
+    for p, entry in previous.items():
+        if entry.get('split') and p in reg:
+            reg[p] = {**reg[p], 'split': True, 'headerCategory': None,
+                      'note': 'kept split from the earlier registry'}
     for p, entry in MANUAL.items():
         if p in reg:
             reg[p] = {**reg[p], **entry}
