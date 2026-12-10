@@ -50,5 +50,17 @@
  "saudi/daily-home-care-30-november": {
   "pages": 87,
   "dir": "magazines/saudi/daily-home-care-30-november"
+ },
+ "bim/weekend-offers-10-december": {
+  "pages": 3,
+  "dir": "magazines/bim/weekend-offers-10-december"
+ },
+ "kazyon/fresh-offers-10-december": {
+  "pages": 2,
+  "dir": "magazines/kazyon/fresh-offers-10-december"
+ },
+ "carrefour/weekend-home-furniture-offers-10-december": {
+  "pages": 37,
+  "dir": "magazines/carrefour/weekend-home-furniture-offers-10-december"
  }
 }
