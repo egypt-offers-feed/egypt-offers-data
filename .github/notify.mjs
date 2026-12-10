@@ -23,8 +23,16 @@ function previousOffers() {
   if (E.OLD_FILE && existsSync(E.OLD_FILE)) return load(readFileSync(E.OLD_FILE, 'utf8'));
   const before = E.BEFORE_SHA;
   if (!before || /^0+$/.test(before)) return null;          // first run: baseline only
-  try { return load(execSync(`git show ${before}:offers.json`, { maxBuffer: 1 << 28 }).toString()); }
-  catch { return null; }
+  const show = (sha) => load(execSync(`git show ${sha}:offers.json`, { maxBuffer: 1 << 28 }).toString());
+  try { return show(before); }
+  catch {
+    // The checkout is shallow (fetch-depth 2), so a push that carries more than one commit leaves
+    // the commit the push started from out of the clone. Fetch just that one commit and read its
+    // offers.json: fetching the whole history instead would be ~600 MB on every run.
+    console.log(`offers.json at ${before} is not in the shallow clone: fetching that commit`);
+    execSync(`git fetch --no-tags --depth=1 origin ${before}`, { stdio: 'inherit' });
+    return show(before);
+  }
 }
 
 const rest = async (path, init = {}) => {
