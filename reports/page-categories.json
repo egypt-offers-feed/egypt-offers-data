@@ -1,0 +1,2949 @@
+{
+  "note": "Page-level category registry for the flyer extractor. split=false: the store header named one section, so every record on the page takes headerCategory. split=true: the header named several sections or none (ورقيات ومنظفات, منوعات, or no header), so each record is classified on its own product by tools/categorize.py. Rebuild with tools/categorize.py --build-pages.",
+  "generatedFrom": "offers.json",
+  "pages": {
+    "(none)": {
+      "headerCategory": null,
+      "split": true,
+      "records": 561,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 9
+    },
+    "abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 86,
+      "dominantShare": 0.198,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "beg02": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 6
+    },
+    "beg03": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 6
+    },
+    "beg04": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 5
+    },
+    "beg05": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 6
+    },
+    "beg06": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 6
+    },
+    "beg07": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 5
+    },
+    "beg08": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 4
+    },
+    "beg09": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 6
+    },
+    "beg10": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 6
+    },
+    "beg11": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 5
+    },
+    "beg12": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 5
+    },
+    "beg13": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 5
+    },
+    "beg14": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 6
+    },
+    "beg15": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 6
+    },
+    "beg16": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 5
+    },
+    "beg17": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 6
+    },
+    "beg18": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 6
+    },
+    "beg19": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 6
+    },
+    "beg20": {
+      "headerCategory": "مجمدات",
+      "split": false,
+      "records": 4
+    },
+    "beg21": {
+      "headerCategory": "مجمدات",
+      "split": false,
+      "records": 5
+    },
+    "beg22": {
+      "headerCategory": "مجمدات",
+      "split": false,
+      "records": 5
+    },
+    "beg23": {
+      "headerCategory": "مجمدات",
+      "split": false,
+      "records": 6
+    },
+    "beg24": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 6
+    },
+    "beg25": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 6
+    },
+    "beg26": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 5
+    },
+    "beg27": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 6
+    },
+    "beg28": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 5
+    },
+    "beg29": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 5
+    },
+    "beg30": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 4
+    },
+    "beg31": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 4
+    },
+    "beg32": {
+      "headerCategory": "لحوم باردة",
+      "split": false,
+      "records": 5
+    },
+    "beg33": {
+      "headerCategory": "لحوم باردة",
+      "split": false,
+      "records": 5
+    },
+    "beg34": {
+      "headerCategory": "لحوم باردة",
+      "split": false,
+      "records": 4
+    },
+    "bim/weekend-offers-10-december": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.333,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "carrefour/weekend-home-furniture-offers-10-december": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 36
+    },
+    "fl102": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 4,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl103": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 4,
+      "dominantShare": 0.75,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl104": {
+      "headerCategory": null,
+      "split": true,
+      "records": 2,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.5
+    },
+    "fl105": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 3,
+      "dominantShare": 0.333,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl106": {
+      "headerCategory": null,
+      "split": true,
+      "records": 3,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.667
+    },
+    "fl114": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.333,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl115": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.667
+    },
+    "fl116": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.667
+    },
+    "fl117": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.556,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl118": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.444
+    },
+    "fl119": {
+      "headerCategory": null,
+      "split": true,
+      "records": 8,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.75
+    },
+    "fl121": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 5,
+      "dominantShare": 0.4,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl122": {
+      "headerCategory": null,
+      "split": true,
+      "records": 6,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.667
+    },
+    "fl123": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.667
+    },
+    "fl124": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 5,
+      "dominantShare": 0.6,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl125": {
+      "headerCategory": null,
+      "split": true,
+      "records": 4,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.5
+    },
+    "fl191": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.889,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl192": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 10
+    },
+    "fl193": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 10,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl194": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.75,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl195": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.429,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl196": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 10,
+      "dominantShare": 0.6,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl197": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 9
+    },
+    "fl198": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 11
+    },
+    "fl199": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.333,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl200": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.444,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl201": {
+      "headerCategory": "زيوت وسمن",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.778,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl202": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.778,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl203": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.889,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl204": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 9
+    },
+    "fl205": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 11,
+      "dominantShare": 0.545,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl206": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl207": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 11,
+      "dominantShare": 0.727,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl209": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 9
+    },
+    "fl210": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 11
+    },
+    "fl211": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl212": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 10
+    },
+    "fl213": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 10
+    },
+    "fl214": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 6
+    },
+    "fl215": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 12
+    },
+    "fl216": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 11
+    },
+    "fl217": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.556,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl218": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.833,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl219": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 9
+    },
+    "fl22": {
+      "headerCategory": "زيوت وسمن",
+      "split": false,
+      "records": 4,
+      "dominantShare": 0.25,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl220": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 10
+    },
+    "fl221": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 6
+    },
+    "fl222": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 7
+    },
+    "fl223": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 8
+    },
+    "fl224": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 8
+    },
+    "fl225": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 10
+    },
+    "fl226": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.556,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl227": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 11
+    },
+    "fl228": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl229": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "fl23": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl230": {
+      "headerCategory": null,
+      "split": true,
+      "records": 6,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.667
+    },
+    "fl231": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 6
+    },
+    "fl232": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl233": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.583,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl234": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl235": {
+      "headerCategory": null,
+      "split": true,
+      "records": 13,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.385
+    },
+    "fl236": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.357,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl237": {
+      "headerCategory": null,
+      "split": true,
+      "records": 11,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.455
+    },
+    "fl238": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 8
+    },
+    "fl239": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 11,
+      "dominantShare": 0.727,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl24": {
+      "headerCategory": null,
+      "split": true,
+      "records": 12,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.417
+    },
+    "fl240": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.625,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl241": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl242": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.357,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl243": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.429,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl244": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 10,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl245": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.25,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl246": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.333,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl247": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 12
+    },
+    "fl248": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 15,
+      "dominantShare": 0.533,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl249": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 15,
+      "dominantShare": 0.867,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl25": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl250": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 13,
+      "dominantShare": 0.538,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl251": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.429,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl252": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 10,
+      "dominantShare": 0.3,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl253": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 13,
+      "dominantShare": 0.538,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl254": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 11,
+      "dominantShare": 0.545,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl255": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 10,
+      "dominantShare": 0.7,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl256": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 10
+    },
+    "fl257": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 14
+    },
+    "fl258": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl259": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.357,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl26": {
+      "headerCategory": null,
+      "split": true,
+      "records": 13,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.462
+    },
+    "fl260": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.786,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl261": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 14
+    },
+    "fl262": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.714,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl263": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 10
+    },
+    "fl264": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.357,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl265": {
+      "headerCategory": null,
+      "split": true,
+      "records": 10,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.4
+    },
+    "fl266": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 11,
+      "dominantShare": 0.455,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl267": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.444
+    },
+    "fl268": {
+      "headerCategory": null,
+      "split": true,
+      "records": 4,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "fl269": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 15
+    },
+    "fl27": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 9
+    },
+    "fl270": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 9
+    },
+    "fl271": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 8
+    },
+    "fl272": {
+      "headerCategory": null,
+      "split": true,
+      "records": 7,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.429
+    },
+    "fl273": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.625,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl274": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.875,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl275": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.75,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl276": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.875,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl277": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.625,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl278": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 8
+    },
+    "fl279": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.429,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl28": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 11,
+      "dominantShare": 0.727,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl280": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 2
+    },
+    "fl281": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 4,
+      "dominantShare": 0.25,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl282": {
+      "headerCategory": null,
+      "split": true,
+      "records": 7,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.571
+    },
+    "fl283": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl284": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.875,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl285": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.625,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl286": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.875,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl287": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 20,
+      "dominantShare": 0.25,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl288": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.857,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl289": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.286,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl29": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 6
+    },
+    "fl290": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl291": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.375,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl292": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.714,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl293": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 5,
+      "dominantShare": 0.6,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl294": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 10
+    },
+    "fl295": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.333,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl296": {
+      "headerCategory": null,
+      "split": true,
+      "records": 7,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.571
+    },
+    "fl297": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl298": {
+      "headerCategory": null,
+      "split": true,
+      "records": 5,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.8
+    },
+    "fl299": {
+      "headerCategory": null,
+      "split": true,
+      "records": 4,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.75
+    },
+    "fl30": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 9
+    },
+    "fl300": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.333,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl301": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl302": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 6
+    },
+    "fl303": {
+      "headerCategory": null,
+      "split": true,
+      "records": 8,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.75
+    },
+    "fl304": {
+      "headerCategory": null,
+      "split": true,
+      "records": 4,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.75
+    },
+    "fl305": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8
+    },
+    "fl309": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 3
+    },
+    "fl31": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 10
+    },
+    "fl310": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 3,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl32": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 11,
+      "dominantShare": 0.545,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl33": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl34": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 10
+    },
+    "fl35": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.857,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl36": {
+      "headerCategory": null,
+      "split": true,
+      "records": 8,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.75
+    },
+    "fl37": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.444
+    },
+    "fl38": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl39": {
+      "headerCategory": null,
+      "split": true,
+      "records": 6,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.5
+    },
+    "fl468": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 11
+    },
+    "fl469": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 8
+    },
+    "fl470": {
+      "headerCategory": "حاجات الأطفال",
+      "split": false,
+      "records": 8
+    },
+    "fl471": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 14
+    },
+    "fl472": {
+      "headerCategory": "حاجات الأطفال",
+      "split": false,
+      "records": 13,
+      "dominantShare": 0.846,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl473": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 7
+    },
+    "fl474": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 10
+    },
+    "fl475": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl476": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 10
+    },
+    "fl477": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 3
+    },
+    "fl478": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 8
+    },
+    "fl481": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 2
+    },
+    "fl490": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.167,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl491": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 1
+    },
+    "fl492": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 9
+    },
+    "fl493": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.417,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl494": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 13,
+      "dominantShare": 0.769,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl495": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 11
+    },
+    "fl496": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 13
+    },
+    "fl497": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 13
+    },
+    "fl498": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 16
+    },
+    "fl499": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.643,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl500": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 12
+    },
+    "fl501": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 11
+    },
+    "fl502": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 2
+    },
+    "fl503": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 3
+    },
+    "fl504": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 6
+    },
+    "fl505": {
+      "headerCategory": "زيوت وسمن",
+      "split": false,
+      "records": 16,
+      "dominantShare": 0.438,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl506": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 15
+    },
+    "fl507": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 15
+    },
+    "fl508": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 14
+    },
+    "fl509": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 15
+    },
+    "fl510": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 16
+    },
+    "fl511": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 3
+    },
+    "fl512": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 6
+    },
+    "fl513": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 2
+    },
+    "fl514": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 12
+    },
+    "fl515": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 13
+    },
+    "fl516": {
+      "headerCategory": null,
+      "split": true,
+      "records": 2,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "fl517": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.571,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl518": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl519": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.857,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl520": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 12
+    },
+    "fl521": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 26,
+      "dominantShare": 0.577,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl54": {
+      "headerCategory": null,
+      "split": true,
+      "records": 8,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.375
+    },
+    "fl544": {
+      "headerCategory": "ملابس",
+      "split": false,
+      "records": 6
+    },
+    "fl545": {
+      "headerCategory": "ملابس",
+      "split": false,
+      "records": 6
+    },
+    "fl546": {
+      "headerCategory": "ملابس",
+      "split": false,
+      "records": 4
+    },
+    "fl547": {
+      "headerCategory": null,
+      "split": true,
+      "records": 5,
+      "dominant": "أخرى (غير محددة)",
+      "dominantShare": 0.6
+    },
+    "fl548": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 6
+    },
+    "fl549": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 5,
+      "dominantShare": 0.6,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl55": {
+      "headerCategory": "زيوت وسمن",
+      "split": false,
+      "records": 13,
+      "dominantShare": 0.692,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl550": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 6
+    },
+    "fl551": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 6
+    },
+    "fl552": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 6
+    },
+    "fl553": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 4
+    },
+    "fl554": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 6
+    },
+    "fl555": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 4,
+      "dominantShare": 0.75,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl556": {
+      "headerCategory": "مجمدات",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.833,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl557": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 6
+    },
+    "fl558": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 6
+    },
+    "fl559": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 5,
+      "dominantShare": 0.6,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl56": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.583,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl560": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.833,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl561": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl562": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 6
+    },
+    "fl563": {
+      "headerCategory": null,
+      "split": true,
+      "records": 6,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "fl564": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 4
+    },
+    "fl565": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 5
+    },
+    "fl566": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 5
+    },
+    "fl567": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 5
+    },
+    "fl568": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 5
+    },
+    "fl569": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 4
+    },
+    "fl57": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.429,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl570": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 5
+    },
+    "fl58": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl59": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 13,
+      "dominantShare": 0.615,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl590": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.714,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl591": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 7
+    },
+    "fl592": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.625,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl593": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 5
+    },
+    "fl594": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 3
+    },
+    "fl595": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl596": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 4,
+      "dominantShare": 0.75,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl597": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 7
+    },
+    "fl598": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 5
+    },
+    "fl599": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 6
+    },
+    "fl60": {
+      "headerCategory": null,
+      "split": true,
+      "records": 13,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.615
+    },
+    "fl600": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.167,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl601": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8
+    },
+    "fl602": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 13,
+      "dominantShare": 0.385,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl603": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 13,
+      "dominantShare": 0.385,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl604": {
+      "headerCategory": "لحوم باردة",
+      "split": false,
+      "records": 13,
+      "dominantShare": 0.692,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl605": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 14
+    },
+    "fl606": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 13
+    },
+    "fl607": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 13
+    },
+    "fl608": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 16
+    },
+    "fl609": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.643,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl61": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.857,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl610": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 12
+    },
+    "fl611": {
+      "headerCategory": "لحوم باردة",
+      "split": false,
+      "records": 12
+    },
+    "fl612": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 4
+    },
+    "fl613": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 6
+    },
+    "fl614": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8
+    },
+    "fl615": {
+      "headerCategory": "زيوت وسمن",
+      "split": false,
+      "records": 16,
+      "dominantShare": 0.438,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl616": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 15,
+      "dominantShare": 0.8,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl617": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 16
+    },
+    "fl618": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 16,
+      "dominantShare": 0.562,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl619": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 15
+    },
+    "fl62": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl620": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 16
+    },
+    "fl621": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 3
+    },
+    "fl623": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 6
+    },
+    "fl624": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 6
+    },
+    "fl625": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 13
+    },
+    "fl626": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 13
+    },
+    "fl627": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 1
+    },
+    "fl628": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 7
+    },
+    "fl629": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl63": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.714,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl630": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.714,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl631": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 12
+    },
+    "fl632": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 26,
+      "dominantShare": 0.577,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl64": {
+      "headerCategory": null,
+      "split": true,
+      "records": 11,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.727
+    },
+    "fl65": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 18,
+      "dominantShare": 0.722,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl655": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.417,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl656": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 15,
+      "dominantShare": 0.333,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl66": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 12
+    },
+    "fl662": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 5
+    },
+    "fl663": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 10
+    },
+    "fl664": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 6
+    },
+    "fl665": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 7
+    },
+    "fl666": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 6
+    },
+    "fl668": {
+      "headerCategory": "مخبوزات",
+      "split": false,
+      "records": 3
+    },
+    "fl669": {
+      "headerCategory": "مخبوزات",
+      "split": false,
+      "records": 4
+    },
+    "fl67": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.786,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl670": {
+      "headerCategory": "لحوم باردة",
+      "split": false,
+      "records": 6
+    },
+    "fl671": {
+      "headerCategory": null,
+      "split": true,
+      "records": 6,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "fl672": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 6
+    },
+    "fl673": {
+      "headerCategory": "خضار وفاكهة",
+      "split": false,
+      "records": 3
+    },
+    "fl674": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 4
+    },
+    "fl675": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 2
+    },
+    "fl676": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 10
+    },
+    "fl677": {
+      "headerCategory": "خضار وفاكهة",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.833,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl678": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 12
+    },
+    "fl679": {
+      "headerCategory": "خضار وفاكهة",
+      "split": false,
+      "records": 2
+    },
+    "fl68": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl69": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.75,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl70": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.857,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl71": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8
+    },
+    "fl714": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 9
+    },
+    "fl716": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 6
+    },
+    "fl717": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 7
+    },
+    "fl718": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 9
+    },
+    "fl719": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 3
+    },
+    "fl72": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8
+    },
+    "fl722": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.778,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl723": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 8
+    },
+    "fl726": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 7
+    },
+    "fl729": {
+      "headerCategory": "لحوم باردة",
+      "split": false,
+      "records": 5
+    },
+    "fl73": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.875,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl730": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 8
+    },
+    "fl732": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 5
+    },
+    "fl734": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 9
+    },
+    "fl735": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 9
+    },
+    "fl736": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 8
+    },
+    "fl737": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 9
+    },
+    "fl738": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 3
+    },
+    "fl74": {
+      "headerCategory": null,
+      "split": true,
+      "records": 13,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.846
+    },
+    "fl740": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 7
+    },
+    "fl741": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 9
+    },
+    "fl742": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl743": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 9
+    },
+    "fl744": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 4
+    },
+    "fl745": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 4
+    },
+    "fl746": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 9
+    },
+    "fl747": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 6
+    },
+    "fl748": {
+      "headerCategory": "زيوت وسمن",
+      "split": false,
+      "records": 9
+    },
+    "fl749": {
+      "headerCategory": "زيوت وسمن",
+      "split": false,
+      "records": 6
+    },
+    "fl75": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.714,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl750": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 4
+    },
+    "fl751": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 8
+    },
+    "fl752": {
+      "headerCategory": "لحوم باردة",
+      "split": false,
+      "records": 5
+    },
+    "fl753": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8
+    },
+    "fl754": {
+      "headerCategory": "لحوم باردة",
+      "split": false,
+      "records": 7
+    },
+    "fl755": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 9
+    },
+    "fl756": {
+      "headerCategory": "خضار وفاكهة",
+      "split": false,
+      "records": 9
+    },
+    "fl76": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 13,
+      "dominantShare": 0.615,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl77": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 11,
+      "dominantShare": 0.455,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl773": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 5,
+      "dominantShare": 0.6,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl774": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 6
+    },
+    "fl775": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl776": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 5,
+      "dominantShare": 0.6,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl777": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 4,
+      "dominantShare": 0.75,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl778": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 7
+    },
+    "fl779": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 5
+    },
+    "fl78": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.889
+    },
+    "fl780": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 6
+    },
+    "fl784": {
+      "headerCategory": null,
+      "split": true,
+      "records": 4,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.5
+    },
+    "fl785": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 11
+    },
+    "fl786": {
+      "headerCategory": null,
+      "split": true,
+      "records": 7,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.429
+    },
+    "fl787": {
+      "headerCategory": null,
+      "split": true,
+      "records": 8,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.5
+    },
+    "fl789": {
+      "headerCategory": "منزل وأجهزة",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl79": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 11,
+      "dominantShare": 0.727,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl790": {
+      "headerCategory": null,
+      "split": true,
+      "records": 6,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.333
+    },
+    "fl791": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl792": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.333,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl794": {
+      "headerCategory": "مكرونة وأرز ودقيق",
+      "split": false,
+      "records": 3,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl795": {
+      "headerCategory": "زيوت وسمن",
+      "split": false,
+      "records": 2
+    },
+    "fl796": {
+      "headerCategory": null,
+      "split": true,
+      "records": 1,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "fl797": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 2,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl798": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 4
+    },
+    "fl799": {
+      "headerCategory": "مجمدات",
+      "split": false,
+      "records": 4,
+      "dominantShare": 0.75,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl80": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 9
+    },
+    "fl800": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 2
+    },
+    "fl801": {
+      "headerCategory": null,
+      "split": true,
+      "records": 3,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.667
+    },
+    "fl802": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 3,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl803": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 4,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl805": {
+      "headerCategory": null,
+      "split": true,
+      "records": 3,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "fl806": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 2,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl807": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 3,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl808": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 4,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl81": {
+      "headerCategory": "حاجات الأطفال",
+      "split": false,
+      "records": 8
+    },
+    "fl811": {
+      "headerCategory": null,
+      "split": true,
+      "records": 8,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.5
+    },
+    "fl812": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 6,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl813": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 7,
+      "dominantShare": 0.429,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl814": {
+      "headerCategory": "زيوت وسمن",
+      "split": false,
+      "records": 1
+    },
+    "fl815": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 1
+    },
+    "fl817": {
+      "headerCategory": null,
+      "split": true,
+      "records": 11,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.727
+    },
+    "fl818": {
+      "headerCategory": "مناديل وورقيات",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl819": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.333
+    },
+    "fl82": {
+      "headerCategory": "العناية الشخصية",
+      "split": false,
+      "records": 14,
+      "dominantShare": 0.571,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl820": {
+      "headerCategory": "منظفات المنزل",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.444,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl821": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.667
+    },
+    "fl822": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.667
+    },
+    "fl823": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.556
+    },
+    "fl824": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.889
+    },
+    "fl825": {
+      "headerCategory": null,
+      "split": true,
+      "records": 10,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.6
+    },
+    "fl826": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.444
+    },
+    "fl827": {
+      "headerCategory": null,
+      "split": true,
+      "records": 6,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "fl828": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.667
+    },
+    "fl829": {
+      "headerCategory": "مجمدات",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.625,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl830": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl831": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.556
+    },
+    "fl832": {
+      "headerCategory": null,
+      "split": true,
+      "records": 8,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.625
+    },
+    "fl833": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl834": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl835": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.556
+    },
+    "fl836": {
+      "headerCategory": "مجمدات",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl837": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 8
+    },
+    "fl839": {
+      "headerCategory": null,
+      "split": true,
+      "records": 7,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "fl843": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.667,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl844": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.444,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl845": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.667
+    },
+    "fl846": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.556
+    },
+    "fl847": {
+      "headerCategory": null,
+      "split": true,
+      "records": 10,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.5
+    },
+    "fl848": {
+      "headerCategory": "زيوت وسمن",
+      "split": false,
+      "records": 9,
+      "dominantShare": 0.333,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl849": {
+      "headerCategory": null,
+      "split": true,
+      "records": 8,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.625
+    },
+    "fl850": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "fl851": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 0.444
+    },
+    "kazyon/fresh-offers-10-december": {
+      "headerCategory": "خضار وفاكهة",
+      "split": false,
+      "records": 15,
+      "dominantShare": 0.8,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "kheir-zaman/year-end-savings-december": {
+      "headerCategory": null,
+      "split": true,
+      "records": 227,
+      "dominant": null,
+      "dominantShare": 0
+    },
+    "royal-house-supermarket/monthly-offers/p02": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 25,
+      "dominantShare": 0.68,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "royal-house-supermarket/monthly-offers/p03": {
+      "headerCategory": "لحوم باردة",
+      "split": false,
+      "records": 12
+    },
+    "royal-house-supermarket/monthly-offers/p04": {
+      "headerCategory": "لحوم باردة",
+      "split": false,
+      "records": 11
+    },
+    "royal-house-supermarket/monthly-offers/p05": {
+      "headerCategory": "مجمدات",
+      "split": false,
+      "records": 12
+    },
+    "royal-house-supermarket/monthly-offers/p06": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8
+    },
+    "royal-house-supermarket/monthly-offers/p07": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8,
+      "dominantShare": 0.875,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "royal-house-supermarket/monthly-offers/p09": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 9
+    },
+    "royal-house-supermarket/monthly-offers/p10": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 28,
+      "dominantShare": 0.893,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "royal-house-supermarket/monthly-offers/p11": {
+      "headerCategory": "ألبان وأجبان",
+      "split": false,
+      "records": 14
+    },
+    "royal-house-supermarket/monthly-offers/p12": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 7
+    },
+    "royal-house-supermarket/monthly-offers/p13": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8
+    },
+    "royal-house-supermarket/monthly-offers/p14": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8
+    },
+    "royal-house-supermarket/monthly-offers/p15": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8
+    },
+    "royal-house-supermarket/monthly-offers/p16": {
+      "headerCategory": "مجمدات",
+      "split": false,
+      "records": 25
+    },
+    "royal-house-supermarket/monthly-offers/p17": {
+      "headerCategory": "مجمدات",
+      "split": false,
+      "records": 6
+    },
+    "royal-house-supermarket/monthly-offers/p18": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 8
+    },
+    "royal-house-supermarket/monthly-offers/p19": {
+      "headerCategory": "لحوم ودواجن وأسماك",
+      "split": false,
+      "records": 12
+    },
+    "royal-house-supermarket/monthly-offers/p20": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 27
+    },
+    "royal-house-supermarket/monthly-offers/p21": {
+      "headerCategory": null,
+      "split": true,
+      "records": 11,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "royal-house-supermarket/monthly-offers/p22": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 26
+    },
+    "royal-house-supermarket/monthly-offers/p24": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 25
+    },
+    "royal-house-supermarket/monthly-offers/p25": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 3
+    },
+    "royal-house-supermarket/monthly-offers/p26": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 26
+    },
+    "royal-house-supermarket/monthly-offers/p27": {
+      "headerCategory": "مشروبات",
+      "split": false,
+      "records": 27
+    },
+    "royal-house-supermarket/monthly-offers/p28": {
+      "headerCategory": "معلبات وعطارة",
+      "split": false,
+      "records": 27
+    },
+    "royal-house-supermarket/monthly-offers/p30": {
+      "headerCategory": "سكر وحلويات",
+      "split": false,
+      "records": 21
+    },
+    "royal-house-supermarket/monthly-offers/p32": {
+      "headerCategory": "بقالة",
+      "split": false,
+      "records": 12,
+      "dominantShare": 0.5,
+      "note": "header named one section; a few records were classified by hand"
+    },
+    "royal-house-supermarket/monthly-offers/p33": {
+      "headerCategory": null,
+      "split": true,
+      "records": 12,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "royal-house-supermarket/monthly-offers/p34": {
+      "headerCategory": null,
+      "split": true,
+      "records": 6,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "royal-house-supermarket/monthly-offers/p35": {
+      "headerCategory": null,
+      "split": true,
+      "records": 11,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "royal-house-supermarket/monthly-offers/p36": {
+      "headerCategory": null,
+      "split": true,
+      "records": 6,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "royal-house-supermarket/monthly-offers/p37": {
+      "headerCategory": null,
+      "split": true,
+      "records": 6,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "royal-house-supermarket/monthly-offers/p38": {
+      "headerCategory": null,
+      "split": true,
+      "records": 28,
+      "dominantShare": 0.429,
+      "note": "header named one section; a few records were classified by hand",
+      "header": "ورقيات ومنظفات"
+    },
+    "royal-house-supermarket/monthly-offers/p39": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "royal-house-supermarket/monthly-offers/p40": {
+      "headerCategory": null,
+      "split": true,
+      "records": 12,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "royal-house-supermarket/monthly-offers/p41": {
+      "headerCategory": null,
+      "split": true,
+      "records": 9,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "royal-house-supermarket/monthly-offers/p42": {
+      "headerCategory": null,
+      "split": true,
+      "records": 12,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    },
+    "royal-house-supermarket/monthly-offers/p43": {
+      "headerCategory": null,
+      "split": true,
+      "records": 11,
+      "dominant": "عروض متنوعة",
+      "dominantShare": 1.0
+    }
+  }
+}
