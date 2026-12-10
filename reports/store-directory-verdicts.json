@@ -65,7 +65,9 @@
       "gaps": [
         "Only 1 branch row, no addresses, no hours, delivery terms not read."
       ],
-      "nextTry": "Leave it for a few days; the store origin is down, not the page."
+      "nextTry": "Weekly now, not daily: the store origin has returned Cloudflare 522 on three runs (8, 9, 10 Dec). Check again on or after 17 Dec; if the locator answers 200, go back to daily and read the branch list.",
+      "cadence": "weekly",
+      "nextCheckAfter": "2026-12-17"
     },
     {
       "store": "كارفور",
