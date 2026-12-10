@@ -1,8 +1,6 @@
 {
   "allowAll": true,
   "allow": [],
-  "suppress": [
-    "سعودي ماركت"
-  ],
-  "_note": "Moataz, 9 Dec 20:17 Cairo: every store announces its new offers automatically (allowAll). Keep a store out by adding it to suppress; its offers still flow to the site. Repeat guard stays: one notification per store per hour, pending counts merged. سعودي ماركت suppressed on 10 Dec before its big Seoudi drop, on Main's instruction, until Moataz says what he wants its notification to say."
+  "suppress": [],
+  "_note": "Moataz, 9 Dec 20:17 Cairo: every store announces its new offers automatically (allowAll). Keep a store out by adding it to suppress; its offers still flow to the site. Repeat guard stays: one notification per store per hour, pending counts merged. سعودي ماركت was suppressed for a few minutes on 10 Dec, then Moataz said «عادي يبعت» and it was removed again."
 }
