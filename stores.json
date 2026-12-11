@@ -3245,6 +3245,12 @@
    "hotlineSource": "https://www.bgomla.com/contactus",
    "branchListNote": "Rebuilt 2026-12-08 from the official branches page (bgomla.com/branches): 25 branches, names and addresses as printed there; pageGroup is the page heading each row sits under. City left null because the page does not print a city per branch. mapsUrl is an address search built from the printed address, not a Maps-sourced place. Replaces 3 rows from the 7 Dec file.",
    "lastChecked": "2026-12-08"
+  },
+  {
+   "store": "سامي سلامة",
+   "slug": "samy-salama",
+   "nameEn": "Samy Salama",
+   "sourceNote": "added from the offers feed: the chain runs live flyer editions (anniversary 64 years, 1-15 December 2026); no website, phone or branch list confirmed yet"
   }
  ],
  "reviewedAt": "2026-12-10"
