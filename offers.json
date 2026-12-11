@@ -161714,10 +161714,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   2.0,
    3.0,
-   34.0,
-   26.5
+   22.2,
+   32.6,
+   40.2
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -161728,7 +161728,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-949-01",
@@ -161746,10 +161747,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   34.0,
-   3.0,
-   66.0,
-   26.5
+   33.2,
+   22.2,
+   64.8,
+   40.2
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -161760,7 +161761,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-949-02",
@@ -161778,10 +161780,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   66.0,
-   3.0,
-   98.0,
-   26.5
+   65.4,
+   22.2,
+   96.5,
+   40.2
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -161792,7 +161794,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-949-03",
@@ -161810,10 +161813,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   2.0,
-   26.5,
-   34.0,
-   50.0
+   3.0,
+   40.8,
+   32.6,
+   59.3
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -161824,12 +161827,13 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-949-04",
   "store": "سامي سلامة",
-  "name": "وايت كيتشين شيف ٢ بكره",
+  "name": "وايت كيتشين شيف برو ٢ بكره",
   "price": 49.75,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -161842,10 +161846,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   34.0,
-   26.5,
-   66.0,
-   50.0
+   33.2,
+   40.8,
+   64.8,
+   59.3
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -161856,7 +161860,9 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null,
+  "nameNote": "المطبوع: وايت كيتشين شيف برو ٢ بكره (كان: وايت كيتشين شيف ٢ بكره)"
  },
  {
   "id": "samy-949-05",
@@ -161874,10 +161880,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   66.0,
-   26.5,
-   98.0,
-   50.0
+   65.4,
+   40.8,
+   96.5,
+   59.3
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -161890,7 +161896,8 @@
   "sizeUnit": "pcs",
   "productKey": "|4pcs",
   "unitPrice": 8.56,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "srcBoxReason": null
  },
  {
   "id": "samy-949-06",
@@ -161908,10 +161915,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   2.0,
-   50.0,
-   34.0,
-   73.5
+   3.0,
+   60.0,
+   32.6,
+   78.3
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -161922,7 +161929,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-949-07",
@@ -161940,10 +161948,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   34.0,
-   50.0,
-   66.0,
-   73.5
+   33.2,
+   60.0,
+   64.8,
+   78.3
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -161954,7 +161962,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-949-08",
@@ -161972,10 +161981,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   66.0,
-   50.0,
-   98.0,
-   73.5
+   65.4,
+   60.0,
+   96.5,
+   78.3
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -161986,7 +161995,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-949-09",
@@ -162004,10 +162014,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   2.0,
-   73.5,
-   34.0,
-   97.0
+   3.0,
+   78.7,
+   32.6,
+   96.9
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -162018,7 +162028,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-949-10",
@@ -162036,10 +162047,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   34.0,
-   73.5,
-   66.0,
-   97.0
+   33.2,
+   78.7,
+   64.8,
+   96.9
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -162050,7 +162061,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-949-11",
@@ -162068,10 +162080,10 @@
   "alsoAt": [],
   "srcPage": "fl949",
   "srcBox": [
-   66.0,
-   73.5,
-   98.0,
-   97.0
+   65.4,
+   78.7,
+   96.5,
+   96.9
   ],
   "flyerFile": "flyers/fl949.jpg",
   "imgSheet": "",
@@ -162082,7 +162094,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-950-00",
