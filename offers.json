@@ -162212,10 +162212,10 @@
   "alsoAt": [],
   "srcPage": "fl950",
   "srcBox": [
-   2.0,
-   3.0,
-   34.0,
-   50.0
+   1.5,
+   27.6,
+   98.5,
+   44.2
   ],
   "flyerFile": "flyers/fl950.jpg",
   "imgSheet": "",
@@ -162228,7 +162228,8 @@
   "sizeUnit": "ml",
   "productKey": "|500ml",
   "unitPrice": 129.5,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-950-01",
@@ -162246,10 +162247,10 @@
   "alsoAt": [],
   "srcPage": "fl950",
   "srcBox": [
-   34.0,
-   3.0,
-   66.0,
-   50.0
+   1.5,
+   45.8,
+   98.5,
+   62.4
   ],
   "flyerFile": "flyers/fl950.jpg",
   "imgSheet": "",
@@ -162262,7 +162263,8 @@
   "sizeUnit": "ml",
   "productKey": "|4000ml",
   "unitPrice": 54.5,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-950-02",
@@ -162280,10 +162282,10 @@
   "alsoAt": [],
   "srcPage": "fl950",
   "srcBox": [
-   66.0,
-   3.0,
-   98.0,
-   50.0
+   1.5,
+   64.2,
+   98.5,
+   78.3
   ],
   "flyerFile": "flyers/fl950.jpg",
   "imgSheet": "",
@@ -162296,7 +162298,8 @@
   "sizeUnit": "ml",
   "productKey": "|5000ml",
   "unitPrice": 18.5,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-950-03",
@@ -162314,10 +162317,10 @@
   "alsoAt": [],
   "srcPage": "fl950",
   "srcBox": [
-   2.0,
-   50.0,
-   50.0,
-   97.0
+   1.5,
+   78.6,
+   54.0,
+   97.2
   ],
   "flyerFile": "flyers/fl950.jpg",
   "imgSheet": "",
@@ -162330,7 +162333,8 @@
   "sizeUnit": "ml",
   "productKey": "|1000ml",
   "unitPrice": 103.0,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-950-04",
@@ -162348,10 +162352,10 @@
   "alsoAt": [],
   "srcPage": "fl950",
   "srcBox": [
-   50.0,
-   50.0,
-   98.0,
-   97.0
+   54.0,
+   78.6,
+   98.5,
+   97.2
   ],
   "flyerFile": "flyers/fl950.jpg",
   "imgSheet": "",
@@ -162364,7 +162368,8 @@
   "sizeUnit": "ml",
   "productKey": "|500ml",
   "unitPrice": 129.5,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-951-00",
