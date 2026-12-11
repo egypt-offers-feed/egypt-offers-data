@@ -152633,10 +152633,10 @@
   "alsoAt": [],
   "srcPage": "fl919",
   "srcBox": [
-   2.0,
    3.0,
-   26.0,
-   34.3
+   23.0,
+   25.0,
+   48.2
   ],
   "flyerFile": "flyers/fl919.jpg",
   "imgSheet": "",
@@ -152649,7 +152649,8 @@
   "sizeUnit": "pcs",
   "productKey": "|12pcs",
   "unitPrice": 17.96,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "srcBoxReason": null
  },
  {
   "id": "samy-919-01",
@@ -152667,10 +152668,10 @@
   "alsoAt": [],
   "srcPage": "fl919",
   "srcBox": [
-   26.0,
-   3.0,
-   50.0,
-   34.3
+   27.5,
+   23.0,
+   48.5,
+   48.2
   ],
   "flyerFile": "flyers/fl919.jpg",
   "imgSheet": "",
@@ -152683,7 +152684,8 @@
   "sizeUnit": "pcs",
   "productKey": "|60pcs",
   "unitPrice": 4.29,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "srcBoxReason": null
  },
  {
   "id": "samy-919-02",
@@ -152702,9 +152704,9 @@
   "srcPage": "fl919",
   "srcBox": [
    50.0,
-   3.0,
-   74.0,
-   34.3
+   23.0,
+   72.0,
+   48.2
   ],
   "flyerFile": "flyers/fl919.jpg",
   "imgSheet": "",
@@ -152717,7 +152719,8 @@
   "sizeUnit": "pcs",
   "productKey": "|20pcs",
   "unitPrice": 9.09,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "srcBoxReason": null
  },
  {
   "id": "samy-919-03",
@@ -152735,10 +152738,10 @@
   "alsoAt": [],
   "srcPage": "fl919",
   "srcBox": [
-   74.0,
-   3.0,
-   98.0,
-   34.3
+   74.5,
+   23.0,
+   97.5,
+   48.2
   ],
   "flyerFile": "flyers/fl919.jpg",
   "imgSheet": "",
@@ -152751,7 +152754,8 @@
   "sizeUnit": "g",
   "productKey": "|1000g",
   "unitPrice": 263.5,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-919-04",
@@ -152770,9 +152774,9 @@
   "srcPage": "fl919",
   "srcBox": [
    2.0,
-   34.3,
+   48.7,
    26.0,
-   65.7
+   74.4
   ],
   "flyerFile": "flyers/fl919.jpg",
   "imgSheet": "",
@@ -152783,7 +152787,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-919-05",
@@ -152801,10 +152806,10 @@
   "alsoAt": [],
   "srcPage": "fl919",
   "srcBox": [
-   26.0,
-   34.3,
-   50.0,
-   65.7
+   27.5,
+   48.7,
+   49.5,
+   74.4
   ],
   "flyerFile": "flyers/fl919.jpg",
   "imgSheet": "",
@@ -152817,7 +152822,8 @@
   "sizeUnit": "pcs",
   "productKey": "|30pcs",
   "unitPrice": 6.55,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "srcBoxReason": null
  },
  {
   "id": "samy-919-06",
@@ -152835,10 +152841,10 @@
   "alsoAt": [],
   "srcPage": "fl919",
   "srcBox": [
-   50.0,
-   34.3,
+   54.5,
+   48.7,
    74.0,
-   65.7
+   74.4
   ],
   "flyerFile": "flyers/fl919.jpg",
   "imgSheet": "",
@@ -152851,7 +152857,8 @@
   "sizeUnit": "pcs",
   "productKey": "|20pcs",
   "unitPrice": 11.74,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "srcBoxReason": null
  },
  {
   "id": "samy-919-07",
@@ -152869,10 +152876,10 @@
   "alsoAt": [],
   "srcPage": "fl919",
   "srcBox": [
-   74.0,
-   34.3,
-   98.0,
-   65.7
+   75.5,
+   48.7,
+   97.5,
+   74.4
   ],
   "flyerFile": "flyers/fl919.jpg",
   "imgSheet": "",
@@ -152885,7 +152892,8 @@
   "sizeUnit": "pcs",
   "productKey": "|15pcs",
   "unitPrice": 24.57,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "srcBoxReason": null
  },
  {
   "id": "samy-919-08",
@@ -152903,10 +152911,10 @@
   "alsoAt": [],
   "srcPage": "fl919",
   "srcBox": [
-   2.0,
-   65.7,
-   50.0,
-   97.0
+   17.0,
+   75.0,
+   47.5,
+   96.5
   ],
   "flyerFile": "flyers/fl919.jpg",
   "imgSheet": "",
@@ -152919,7 +152927,8 @@
   "sizeUnit": "pcs",
   "productKey": "|20pcs",
   "unitPrice": 6.47,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "srcBoxReason": null
  },
  {
   "id": "samy-919-09",
@@ -152938,9 +152947,9 @@
   "srcPage": "fl919",
   "srcBox": [
    50.0,
-   65.7,
-   98.0,
-   97.0
+   75.0,
+   74.0,
+   96.5
   ],
   "flyerFile": "flyers/fl919.jpg",
   "imgSheet": "",
@@ -152953,7 +152962,8 @@
   "sizeUnit": "pcs",
   "productKey": "|20pcs",
   "unitPrice": 5.28,
-  "unitBasis": "قطعة"
+  "unitBasis": "قطعة",
+  "srcBoxReason": null
  },
  {
   "id": "samy-920-00",
