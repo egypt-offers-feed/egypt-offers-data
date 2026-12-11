@@ -156074,10 +156074,10 @@
   "alsoAt": [],
   "srcPage": "fl931",
   "srcBox": [
-   2.0,
-   3.0,
-   50.0,
-   21.8
+   2.5,
+   16.1,
+   49.2,
+   31.9
   ],
   "flyerFile": "flyers/fl931.jpg",
   "imgSheet": "",
@@ -156088,12 +156088,13 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "86|?"
+  "productKey": "86|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-931-01",
   "store": "سامي سلامة",
-  "name": "مين عجوه حبه كامله (كود 844)",
+  "name": "مينين عجوه حبه كامله (كود 844)",
   "price": 190.0,
   "oldPrice": 220.0,
   "startDate": "2026-12-01",
@@ -156106,10 +156107,10 @@
   "alsoAt": [],
   "srcPage": "fl931",
   "srcBox": [
-   50.0,
-   3.0,
-   98.0,
-   21.8
+   50.8,
+   16.1,
+   97.5,
+   31.9
   ],
   "flyerFile": "flyers/fl931.jpg",
   "imgSheet": "",
@@ -156120,7 +156121,9 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "844|?"
+  "productKey": "844|?",
+  "srcBoxReason": null,
+  "nameNote": "المطبوع: مينين عجوه حبه كامله (كود 844) (كان: مين عجوه حبه كامله (كود 844))"
  },
  {
   "id": "samy-931-02",
@@ -156138,10 +156141,10 @@
   "alsoAt": [],
   "srcPage": "fl931",
   "srcBox": [
-   2.0,
-   21.8,
-   50.0,
-   40.6
+   2.5,
+   31.9,
+   49.2,
+   45.6
   ],
   "flyerFile": "flyers/fl931.jpg",
   "imgSheet": "",
@@ -156152,7 +156155,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "842|?"
+  "productKey": "842|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-931-03",
@@ -156170,10 +156174,10 @@
   "alsoAt": [],
   "srcPage": "fl931",
   "srcBox": [
-   50.0,
-   21.8,
-   98.0,
-   40.6
+   50.8,
+   31.9,
+   97.5,
+   45.8
   ],
   "flyerFile": "flyers/fl931.jpg",
   "imgSheet": "",
@@ -156184,12 +156188,13 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "871|?"
+  "productKey": "871|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-931-04",
   "store": "سامي سلامة",
-  "name": "مين حبه كامله بذره الكتان (كود 844)",
+  "name": "مينين حبه كامله بذره الكتان (كود 844)",
   "price": 190.0,
   "oldPrice": 220.0,
   "startDate": "2026-12-01",
@@ -156202,10 +156207,10 @@
   "alsoAt": [],
   "srcPage": "fl931",
   "srcBox": [
-   2.0,
-   40.6,
-   50.0,
-   59.4
+   2.5,
+   45.6,
+   49.2,
+   60.5
   ],
   "flyerFile": "flyers/fl931.jpg",
   "imgSheet": "",
@@ -156216,7 +156221,9 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "844|?"
+  "productKey": "844|?",
+  "srcBoxReason": null,
+  "nameNote": "المطبوع: مينين حبه كامله بذره الكتان (كود 844) (كان: مين حبه كامله بذره الكتان (كود 844))"
  },
  {
   "id": "samy-931-05",
@@ -156234,10 +156241,10 @@
   "alsoAt": [],
   "srcPage": "fl931",
   "srcBox": [
-   50.0,
-   40.6,
-   98.0,
-   59.4
+   50.8,
+   45.8,
+   97.5,
+   60.5
   ],
   "flyerFile": "flyers/fl931.jpg",
   "imgSheet": "",
@@ -156248,7 +156255,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "871|?"
+  "productKey": "871|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-931-06",
@@ -156266,10 +156274,10 @@
   "alsoAt": [],
   "srcPage": "fl931",
   "srcBox": [
-   2.0,
-   59.4,
-   50.0,
-   78.2
+   2.5,
+   60.5,
+   49.2,
+   75.2
   ],
   "flyerFile": "flyers/fl931.jpg",
   "imgSheet": "",
@@ -156280,12 +156288,13 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "53|?"
+  "productKey": "53|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-931-07",
   "store": "سامي سلامة",
-  "name": "فطير بالزبدة المشمر (كود 887)",
+  "name": "فطير بالزبدة الصفراء (كود 887)",
   "price": 55.0,
   "oldPrice": 75.0,
   "startDate": "2026-12-01",
@@ -156298,10 +156307,10 @@
   "alsoAt": [],
   "srcPage": "fl931",
   "srcBox": [
-   50.0,
-   59.4,
-   98.0,
-   78.2
+   50.8,
+   60.5,
+   97.5,
+   75.2
   ],
   "flyerFile": "flyers/fl931.jpg",
   "imgSheet": "",
@@ -156312,12 +156321,14 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "887|?"
+  "productKey": "887|?",
+  "srcBoxReason": null,
+  "nameNote": "المطبوع: فطير بالزبدة الصفراء (كود 887) (كان: فطير بالزبدة المشمر (كود 887))"
  },
  {
   "id": "samy-931-08",
   "store": "سامي سلامة",
-  "name": "مين بيتزا (كود 236)",
+  "name": "مينين بيتزا (كود 236)",
   "price": 190.0,
   "oldPrice": 220.0,
   "startDate": "2026-12-01",
@@ -156330,10 +156341,10 @@
   "alsoAt": [],
   "srcPage": "fl931",
   "srcBox": [
-   2.0,
-   78.2,
-   98.0,
-   97.0
+   2.5,
+   75.2,
+   49.2,
+   90.2
   ],
   "flyerFile": "flyers/fl931.jpg",
   "imgSheet": "",
@@ -156344,7 +156355,9 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "236|?"
+  "productKey": "236|?",
+  "srcBoxReason": null,
+  "nameNote": "المطبوع: مينين بيتزا (كود 236) (كان: مين بيتزا (كود 236))"
  },
  {
   "id": "samy-932-00",
