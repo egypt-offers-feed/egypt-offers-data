@@ -153109,10 +153109,10 @@
   "alsoAt": [],
   "srcPage": "fl921",
   "srcBox": [
-   2.0,
-   3.0,
-   34.0,
-   34.3
+   2.3,
+   9.1,
+   31.5,
+   34.8
   ],
   "flyerFile": "flyers/fl921.jpg",
   "imgSheet": "",
@@ -153125,7 +153125,8 @@
   "sizeUnit": "g",
   "productKey": "|400g",
   "unitPrice": 41.88,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-921-01",
@@ -153143,10 +153144,10 @@
   "alsoAt": [],
   "srcPage": "fl921",
   "srcBox": [
-   34.0,
-   3.0,
-   66.0,
-   34.3
+   35.8,
+   9.1,
+   64.6,
+   34.8
   ],
   "flyerFile": "flyers/fl921.jpg",
   "imgSheet": "",
@@ -153159,7 +153160,8 @@
   "sizeUnit": "g",
   "productKey": "|1000g",
   "unitPrice": 34.75,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-921-02",
@@ -153177,10 +153179,10 @@
   "alsoAt": [],
   "srcPage": "fl921",
   "srcBox": [
-   66.0,
-   3.0,
-   98.0,
-   34.3
+   68.6,
+   9.1,
+   97.4,
+   34.8
   ],
   "flyerFile": "flyers/fl921.jpg",
   "imgSheet": "",
@@ -153193,7 +153195,8 @@
   "sizeUnit": "g",
   "productKey": "|400g",
   "unitPrice": 37.5,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-921-03",
@@ -153211,10 +153214,10 @@
   "alsoAt": [],
   "srcPage": "fl921",
   "srcBox": [
-   2.0,
-   34.3,
-   34.0,
-   65.7
+   2.3,
+   36.1,
+   31.5,
+   61.7
   ],
   "flyerFile": "flyers/fl921.jpg",
   "imgSheet": "",
@@ -153227,7 +153230,8 @@
   "sizeUnit": "g",
   "productKey": "|400g",
   "unitPrice": 35.0,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-921-04",
@@ -153245,10 +153249,10 @@
   "alsoAt": [],
   "srcPage": "fl921",
   "srcBox": [
-   34.0,
-   34.3,
-   66.0,
-   65.7
+   35.8,
+   36.1,
+   64.6,
+   61.7
   ],
   "flyerFile": "flyers/fl921.jpg",
   "imgSheet": "",
@@ -153259,7 +153263,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-921-05",
@@ -153277,10 +153282,10 @@
   "alsoAt": [],
   "srcPage": "fl921",
   "srcBox": [
-   66.0,
-   34.3,
-   98.0,
-   65.7
+   68.6,
+   36.1,
+   97.4,
+   61.7
   ],
   "flyerFile": "flyers/fl921.jpg",
   "imgSheet": "",
@@ -153291,7 +153296,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-921-06",
@@ -153309,10 +153315,10 @@
   "alsoAt": [],
   "srcPage": "fl921",
   "srcBox": [
-   2.0,
-   65.7,
-   34.0,
-   97.0
+   2.3,
+   63.1,
+   31.5,
+   88.6
   ],
   "flyerFile": "flyers/fl921.jpg",
   "imgSheet": "",
@@ -153325,7 +153331,8 @@
   "sizeUnit": "g",
   "productKey": "|400g",
   "unitPrice": 61.25,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-921-07",
@@ -153343,10 +153350,10 @@
   "alsoAt": [],
   "srcPage": "fl921",
   "srcBox": [
-   34.0,
-   65.7,
-   66.0,
-   97.0
+   35.8,
+   63.1,
+   64.6,
+   88.6
   ],
   "flyerFile": "flyers/fl921.jpg",
   "imgSheet": "",
@@ -153357,7 +153364,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-921-08",
@@ -153375,10 +153383,10 @@
   "alsoAt": [],
   "srcPage": "fl921",
   "srcBox": [
-   66.0,
-   65.7,
-   98.0,
-   97.0
+   68.6,
+   63.1,
+   97.4,
+   88.6
   ],
   "flyerFile": "flyers/fl921.jpg",
   "imgSheet": "",
@@ -153391,7 +153399,8 @@
   "sizeUnit": "g",
   "productKey": "|400g",
   "unitPrice": 62.5,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-922-00",
