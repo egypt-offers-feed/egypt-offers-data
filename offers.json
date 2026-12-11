@@ -164265,16 +164265,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 0,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-01",
@@ -164298,16 +164298,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 1,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-02",
@@ -164331,16 +164331,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 2,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-03",
@@ -164364,16 +164364,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 3,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-04",
@@ -164397,16 +164397,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 4,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-05",
@@ -164430,16 +164430,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 5,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-06",
@@ -164463,16 +164463,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 6,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-07",
@@ -164496,16 +164496,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 7,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-08",
@@ -164529,16 +164529,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 8,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-09",
@@ -164562,16 +164562,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 9,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-10",
@@ -164595,16 +164595,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 10,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-11",
@@ -164628,16 +164628,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 11,
+  "imgRow": 0,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-12",
@@ -164661,16 +164661,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 0,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-13",
@@ -164694,16 +164694,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 1,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-14",
@@ -164727,16 +164727,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 2,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-15",
@@ -164760,16 +164760,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 3,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-16",
@@ -164793,16 +164793,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 4,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-17",
@@ -164826,16 +164826,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 5,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-18",
@@ -164859,16 +164859,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 6,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-19",
@@ -164892,16 +164892,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 7,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-20",
@@ -164925,16 +164925,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 8,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-21",
@@ -164958,16 +164958,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 9,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-22",
@@ -164991,16 +164991,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 10,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-23",
@@ -165024,16 +165024,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 11,
+  "imgRow": 1,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-957-24",
@@ -165057,16 +165057,16 @@
    100.0
   ],
   "flyerFile": "flyers/fl957.jpg",
-  "imgSheet": "",
-  "imgCol": null,
-  "imgRow": null,
+  "imgSheet": "sheets/s900.webp",
+  "imgCol": 0,
+  "imgRow": 2,
   "oldPriceStatus": "not_printed",
-  "srcBoxStatus": "page_full",
+  "srcBoxStatus": "composite_sheet",
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
   "productKey": "|?",
-  "srcBoxReason": "irregular_grid_use_full_page"
+  "srcBoxReason": "irregular_grid_composite_card"
  },
  {
   "id": "samy-958-00",
