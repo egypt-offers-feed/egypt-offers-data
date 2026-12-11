@@ -50,5 +50,9 @@
  "beit-elgomla/weekend-offers-10-december": {
   "pages": 25,
   "dir": "magazines/beit-elgomla/weekend-offers-10-december"
+ },
+ "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
+  "pages": 31,
+  "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december"
  }
 }
