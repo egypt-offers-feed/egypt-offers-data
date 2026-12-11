@@ -54,5 +54,10 @@
  "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
   "pages": 31,
   "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december"
+ },
+ "basem/winter-offers-sharm-el-sheikh-10-december": {
+  "pages": 31,
+  "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
+  "note": "فروع شرم الشيخ فقط"
  }
 }
