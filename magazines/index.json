@@ -74,5 +74,9 @@
  "zahran-market/big-saving-3-december": {
   "pages": 38,
   "dir": "magazines/zahran-market/big-saving-3-december"
+ },
+ "el-fergany-market/winter-offers-10-december": {
+  "pages": 47,
+  "dir": "magazines/el-fergany-market/winter-offers-10-december"
  }
 }
