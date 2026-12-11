@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "rule": "One verdict per store, written by the daily 04:00 review. Only a value the store publishes on its own site or flyer is recorded; a field nobody publishes stays empty. deadEnds lists routes already tried so the next run does not repeat them.",
   "codesAndInstallments": {
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
-    "result": "Searched the bank offers page for each supermarket offer. All three are still listed and unchanged: Carrefour up to 20% online (codes MA15 and MA20) to 31/12/2026, HyperOne 12 months 0% to 31/12/2026, Fathallah Markets 6 months 0% to 31/12/2026. Nothing expired and nothing new, so codes.json and bank-offers.json were left untouched."
+    "result": "Re-read the CIB offers page: Carrefour up to 20% online (codes MA15 and MA20) to 31/12/2026, HyperOne 12 months 0% 01/11/2026-31/12/2026, Fathallah Markets 6 months 0% 01/11/2026-31/12/2026. All three still listed and unchanged, so codes.json and bank-offers.json were left untouched."
   },
   "stores": [
     {
@@ -71,21 +71,21 @@
     },
     {
       "store": "كارفور",
-      "verdict": "blocked",
-      "checkedAt": "2026-12-10",
+      "verdict": "dead_end",
+      "checkedAt": "2026-12-11",
       "sources": [
         "https://www.carrefouregypt.com/mafegy/en/store-locator"
       ],
       "done": [
-        "Store locator still not reachable (same Akamai error page as the last two runs)."
+        "Store locator tried the third and last time, same Akamai \"Service Unavailable - DNS failure\" page (reference #11.4f6b7b5c.1796955388.fd04e3e), both through web_fetch and the browser."
       ],
       "deadEnds": [
-        "Store locator serves an Akamai \"Service Unavailable - DNS failure\" page from the browser, the same failure as 7 Dec."
+        "Store locator unreachable on three consecutive runs (7, 10, 11 Dec) with the same Akamai DNS failure; leaving it alone."
       ],
       "gaps": [
         "9 branch rows without a store-side source; no hours."
       ],
-      "nextTry": "Try the store locator once more next run, then leave it if the same Akamai error returns."
+      "nextTry": "Left alone. Only a store-published branch list or the Carrefour app would fill the 9 rows."
     },
     {
       "store": "سعودي ماركت",
@@ -111,21 +111,28 @@
     {
       "store": "بيم",
       "verdict": "partial",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-11",
       "sources": [
+        "https://english.bim.eg/Content-me/2/stores.aspx",
+        "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000",
+        "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=12&CountyKey=4074",
         "https://english.bim.eg/content-me/3/contact-us.aspx"
       ],
       "done": [
-        "Contact page confirmed: Kilo 58 Cairo-Ismailia road head office, +2 015 33 23 40, complaints +2 015 33 23 41 (added today)."
+        "Store locator driven for the first time: open stores.aspx with ?CityKey=<province key>, the county dropdown is then filled by the postback, pick a county and press Search. Alexandria (CityKey=2, CountyKey=4000) returns 16 rows and Dokki in Giza (CityKey=12, CountyKey=4074) returns 6.",
+        "22 official branch rows written to stores.json, each carrying the locator URL and its printed name; the 6 Moataz rows that match are folded into them.",
+        "Site itself says it has 300 stores; the locator lists 14 provinces in total."
       ],
       "deadEnds": [
-        "The bim.eg branch locator is a governorate then district server postback cascade that resets the page; still not driven."
+        "Al Sharqia county list has only Blbis, Minia Elkameh and Zagazig, so the 10th of Ramadan branch cannot be confirmed from the locator.",
+        "The Dokki county rows do not include Lotfy Hassouna Street, so that Moataz row stays unsourced to the store."
       ],
       "gaps": [
-        "8 branch rows without a store-side source.",
-        "No hours, no delivery terms published."
+        "No opening hours and no delivery terms published anywhere on bim.eg.",
+        "Only Alexandria and Dokki county are enumerated; the other 12 provinces and the rest of Giza county are still unread.",
+        "2 branch rows (10th of Ramadan, Dokki Lotfy Hassouna) have no store-side source."
       ],
-      "nextTry": "Drive the bim.eg cascade in the browser one governorate at a time."
+      "nextTry": "Enumerate the remaining counties with the same CityKey + county route if wider branch coverage is wanted; nothing else outstanding."
     },
     {
       "store": "كازيون",
@@ -200,12 +207,12 @@
     {
       "store": "فتح الله ماركت",
       "verdict": "verified",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-11",
       "sources": [
         "https://www.fathallamarket.com.eg/"
       ],
       "done": [
-        "Official site re-read: same 25 named branch rows, hours, email and phone; the unnamed address lines still have no name."
+        "Re-read the official home page 11 Dec: same 25 named branch rows, same hours (daily 8:00am-2:00am), same contact block (15260, cs@fathallamarket.com.eg); unchanged."
       ],
       "deadEnds": [],
       "gaps": [
@@ -292,14 +299,13 @@
     {
       "store": "سبينس",
       "verdict": "verified",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-11",
       "sources": [
         "https://spinneys-egypt.com/ar/stores",
         "https://spinneys-egypt.com/ar/contact"
       ],
       "done": [
-        "Opening hours added for 22 of the 32 branches, exactly the branches the official page prints hours for.",
-        "Email customer.service@spinneys-egypt.com and 16005 confirmed."
+        "Re-read /ar/stores 11 Dec: same 32 branches and the same 22 with printed hours, unchanged."
       ],
       "deadEnds": [],
       "gaps": [

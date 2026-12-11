@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "note": "Branch rows come from one of two allowed sources: the store own official page (branchSource: official_site) or Moataz branches file of 7 Dec 2026 (branchSource: moataz_file; its map links are address searches and its hotlines are store-level). Google Maps rows were removed on the user instruction on 7 Dec 2026 because Maps-sourced branch data produced wrong addresses. null = not verified, do not guess; no coordinates are stored for file-sourced branches. mapsUrl marked official_address_search is an address search built from the address the store prints, not a Maps-sourced place. Reviewed daily; per-store verdicts and dead ends are in reports/store-directory-verdicts.json.",
  "stores": [
   {
@@ -1157,67 +1157,256 @@
    "source": "https://english.bim.eg/content-me/3/contact-us.aspx",
    "branchList": [
     {
+     "name": "Sidi Bishr – 17th Street",
+     "officialName": "17 STREET/SEEDYBISHR/ALEX",
+     "address": "66 Tanzeem / 17 St. Seedy Beshr",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sidi%20Bishr%20%E2%80%93%2017th%20Street%2C%2066%20Tanzeem%20%2F%2017%20St.%20Seedy%20Beshr%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Agamy – Abu Yousef Beach",
+     "officialName": "ABU YOUSEF BEACH / AGAMY / ALE",
+     "address": "Abu Yousef St., in front of Onsi Café, behind Al-Rahma Mosque",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Agamy%20%E2%80%93%20Abu%20Yousef%20Beach%2C%20Abu%20Yousef%20St.%2C%20in%20front%20of%20Onsi%20Caf%C3%A9%2C%20behind%20Al-Rahma%20Mosque%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Smouha – Ahmed Farouk Street",
+     "officialName": "AHMED FAROUK/SEMOHA/ALEX",
+     "address": "24 Ahmed Faruk Ali Ezzat Street, Smouha",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smouha%20%E2%80%93%20Ahmed%20Farouk%20Street%2C%2024%20Ahmed%20Faruk%20Ali%20Ezzat%20Street%2C%20Smouha%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Sidi Bishr – Amr Ibn Al Aas Street",
+     "officialName": "AMR EBN EL AAS",
+     "address": "28 Amr Ibn El Aas St., off Gamal Abdel Nasser St., Sidi Bishr",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sidi%20Bishr%20%E2%80%93%20Amr%20Ibn%20Al%20Aas%20Street%2C%2028%20Amr%20Ibn%20El%20Aas%20St.%2C%20off%20Gamal%20Abdel%20Nasser%20St.%2C%20Sidi%20Bishr%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Montazah – Bir Masoud",
+     "officialName": "BIR MASOUD/MONTAZAH/ALEX",
+     "address": "Al-Sagh Salah El-Din Shaaban Street 47",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Montazah%20%E2%80%93%20Bir%20Masoud%2C%20Al-Sagh%20Salah%20El-Din%20Shaaban%20Street%2047%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Agamy – Alexandria–Matrouh Road",
+     "officialName": "EL AGMY/AGMY/ALEX",
+     "address": "Ebly, Alexandria–Matrouh Road, after Shahrazad, Agamy",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Agamy%20%E2%80%93%20Alexandria%E2%80%93Matrouh%20Road%2C%20Ebly%2C%20Alexandria%E2%80%93Matrouh%20Road%2C%20after%20Shahrazad%2C%20Agamy%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Bitash – El Dekhela",
+     "officialName": "ELBETASH\\ELDEKHELA\\ALEX",
+     "address": "Hod El Mandara (3), second part, Agamy side, Bitash, El Dekhela district",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bitash%20%E2%80%93%20El%20Dekhela%2C%20Hod%20El%20Mandara%20%283%29%2C%20second%20part%2C%20Agamy%20side%2C%20Bitash%2C%20El%20Dekhela%20district%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Bakous – El Fath Street",
+     "officialName": "ELFATEH / ELAMING/ ALEX",
+     "address": "79 El Fath Street, Bakous",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bakous%20%E2%80%93%20El%20Fath%20Street%2C%2079%20El%20Fath%20Street%2C%20Bakous%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Hadayek Al Ahram – Area 433",
+     "officialName": "ELGESH|HDAYKAHRAM\\GIZA",
+     "address": "Area 433, the desert of Al-Ahram",
+     "city": "الجيزة",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hadayek%20Al%20Ahram%20%E2%80%93%20Area%20433%2C%20Area%20433%2C%20the%20desert%20of%20Al-Ahram%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "El Mandara El Keblia – 2015 Street",
+     "officialName": "EL MANDARA EL KEBLIA",
+     "address": "2015 St., El Mandara El Keblia",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Mandara%20El%20Keblia%20%E2%80%93%202015%20Street%2C%202015%20St.%2C%20El%20Mandara%20El%20Keblia%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "El Mandara El Bahri – Malak Hefni Street",
+     "officialName": "EL MANDRA EL BAHRI",
+     "address": "7B, 670 Street, Malak Hefni, El Mandara El Bahri",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Mandara%20El%20Bahri%20%E2%80%93%20Malak%20Hefni%20Street%2C%207B%2C%20670%20Street%2C%20Malak%20Hefni%2C%20El%20Mandara%20El%20Bahri%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Moharram Bek – El Mansha Street",
+     "officialName": "ELMANSHAA\\MUHARAMBK\\ALEX",
+     "address": "26 El Mansha Street, Moharam Bek",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moharram%20Bek%20%E2%80%93%20El%20Mansha%20Street%2C%2026%20El%20Mansha%20Street%2C%20Moharam%20Bek%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "El Mohamdia – Rostom Basha Street",
+     "officialName": "EL MOHAMDIA",
+     "address": "33 Rostom Basha St., El Mohamdia St., El Maleka Tower",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Mohamdia%20%E2%80%93%20Rostom%20Basha%20Street%2C%2033%20Rostom%20Basha%20St.%2C%20El%20Mohamdia%20St.%2C%20El%20Maleka%20Tower%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "El Query Palace",
+     "officialName": "EL QUERY PALACE",
+     "address": "Cross of El-Qewere St. with Tarablous St., El-Hanoveel",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Query%20Palace%2C%20Cross%20of%20El-Qewere%20St.%20with%20Tarablous%20St.%2C%20El-Hanoveel%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Sidi Bishr – Khaled Ibn Al Walid Street",
+     "officialName": "KHALED EBN EL WALEED",
+     "address": "75 Khaled Ibn El Waleed St., beside Al Ahrar School, El Montaza",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sidi%20Bishr%20%E2%80%93%20Khaled%20Ibn%20Al%20Walid%20Street%2C%2075%20Khaled%20Ibn%20El%20Waleed%20St.%2C%20beside%20Al%20Ahrar%20School%2C%20El%20Montaza%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Agamy – K21 Alexandria–Matrouh Road (Total)",
+     "officialName": "TOTAL K21/AGMY/ALEX",
+     "address": "K21 Alexandria, Matrouh Street, El Hadid & El Solb Street (Total station)",
+     "city": "الإسكندرية",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Agamy%20%E2%80%93%20K21%20Alexandria%E2%80%93Matrouh%20Road%20%28Total%29%2C%20K21%20Alexandria%2C%20Matrouh%20Street%2C%20El%20Hadid%20%26%20El%20Solb%20Street%20%28Total%20station%29%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=2&CountyKey=4000"
+    },
+    {
+     "name": "Dokki – Ahmed Sami Square",
+     "officialName": "AHMEDSAMYSQUARE/DOKKI/GIZA",
+     "address": "Ahmed Sami Al-Saieed Square 3",
+     "city": "الجيزة",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dokki%20%E2%80%93%20Ahmed%20Sami%20Square%2C%20Ahmed%20Sami%20Al-Saieed%20Square%203%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=12&CountyKey=4074"
+    },
+    {
+     "name": "Dokki – Gaber Ibn Hayan Street",
+     "officialName": "DOKKI STREET",
+     "address": "Gaber Ebn Hayan, Dokki",
+     "city": "الجيزة",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dokki%20%E2%80%93%20Gaber%20Ibn%20Hayan%20Street%2C%20Gaber%20Ebn%20Hayan%2C%20Dokki%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=12&CountyKey=4074"
+    },
+    {
+     "name": "Dokki – Gamal Salem Street (2)",
+     "officialName": "GAMAL SALEM 2 / DOKKI",
+     "address": "Gamal Salim St., Dokki",
+     "city": "الجيزة",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dokki%20%E2%80%93%20Gamal%20Salem%20Street%20%282%29%2C%20Gamal%20Salim%20St.%2C%20Dokki%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=12&CountyKey=4074"
+    },
+    {
+     "name": "Dokki – Gamal Salem Street",
+     "officialName": "GAMAL SALIM",
+     "address": "4 Gamal Salim St., Dokki",
+     "city": "الجيزة",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dokki%20%E2%80%93%20Gamal%20Salem%20Street%2C%204%20Gamal%20Salim%20St.%2C%20Dokki%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=12&CountyKey=4074"
+    },
+    {
+     "name": "Faisal – Masraf Galal Street",
+     "officialName": "MASRAF GALAL/FEISAL/GIZA",
+     "address": "31 Masraf Galal St., Kafr Nassar, Faisal",
+     "city": "الجيزة",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Faisal%20%E2%80%93%20Masraf%20Galal%20Street%2C%2031%20Masraf%20Galal%20St.%2C%20Kafr%20Nassar%2C%20Faisal%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=12&CountyKey=4074"
+    },
+    {
+     "name": "Dokki – Okasha Street (El Mesaha)",
+     "officialName": "OKASHA ST.",
+     "address": "4 Okasha St., El Mesaha, Dokki",
+     "city": "الجيزة",
+     "citySource": "official_site",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dokki%20%E2%80%93%20Okasha%20Street%20%28El%20Mesaha%29%2C%204%20Okasha%20St.%2C%20El%20Mesaha%2C%20Dokki%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "branchSource": "official_site",
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=12&CountyKey=4074"
+    },
+    {
      "name": "10th of Ramadan – District 4",
      "address": "No. 133/134, District 4",
      "city": "العاشر من رمضان",
      "citySource": "moataz_file",
      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=10th%20of%20Ramadan%20%E2%80%93%20District%204%2C%20No.%20133/134%2C%20District%204%2C%20Egypt",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
-    },
-    {
-     "name": "Smouha – Ahmed Farouk Street",
-     "address": "24 Ahmed Farouk Ali Ezzat Street, Smouha",
-     "city": "الإسكندرية",
-     "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smouha%20%E2%80%93%20Ahmed%20Farouk%20Street%2C%2024%20Ahmed%20Farouk%20Ali%20Ezzat%20Street%2C%20Smouha%2C%20Egypt",
-     "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
-    },
-    {
-     "name": "Sidi Bishr – Khaled Ibn Al Walid Street",
-     "address": "75 Khaled Ibn Al Walid Street, next to Al Ahrar School, Montaza",
-     "city": "الإسكندرية",
-     "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sidi%20Bishr%20%E2%80%93%20Khaled%20Ibn%20Al%20Walid%20Street%2C%2075%20Khaled%20Ibn%20Al%20Walid%20Street%2C%20next%20to%20Al%20Ahrar%20School%2C%20Montaza%2C%20Egypt",
-     "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
-    },
-    {
-     "name": "Sidi Bishr – Amr Ibn Al Aas Street",
-     "address": "28 Amr Ibn Al Aas Street, off Gamal Abdel Nasser Street, Sidi Bishr",
-     "city": "الإسكندرية",
-     "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sidi%20Bishr%20%E2%80%93%20Amr%20Ibn%20Al%20Aas%20Street%2C%2028%20Amr%20Ibn%20Al%20Aas%20Street%2C%20off%20Gamal%20Abdel%20Nasser%20Street%2C%20Sidi%20Bishr%2C%20Egypt",
-     "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
-    },
-    {
-     "name": "Sidi Bishr – 17th Street",
-     "address": "66 Tanzim, 17th Street, Sidi Bishr",
-     "city": "الإسكندرية",
-     "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sidi%20Bishr%20%E2%80%93%2017th%20Street%2C%2066%20Tanzim%2C%2017th%20Street%2C%20Sidi%20Bishr%2C%20Egypt",
-     "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
-    },
-    {
-     "name": "Bakous – El Fath Street",
-     "address": "79 El Fath Street, Bakous",
-     "city": "الإسكندرية",
-     "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bakous%20%E2%80%93%20El%20Fath%20Street%2C%2079%20El%20Fath%20Street%2C%20Bakous%2C%20Egypt",
-     "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
-    },
-    {
-     "name": "Moharram Bek – El Mansha Street",
-     "address": "26 El Mansha Street, Moharram Bek",
-     "city": "الإسكندرية",
-     "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moharram%20Bek%20%E2%80%93%20El%20Mansha%20Street%2C%2026%20El%20Mansha%20Street%2C%20Moharram%20Bek%2C%20Egypt",
-     "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "note": "Not listed in the bim.eg store locator: Al Sharqia has only Blbis, Minia Elkameh and Zagazig counties, no 10th of Ramadan county (checked 11 Dec 2026)."
     },
     {
      "name": "Dokki – Lotfy Hassouna Street",
@@ -1226,11 +1415,12 @@
      "citySource": "moataz_file",
      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dokki%20%E2%80%93%20Lotfy%20Hassouna%20Street%2C%2030%20Lotfy%20Hassouna%20Street%2C%20Dokki%2C%20Egypt",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "note": "Not among the locator's Dokki county rows (checked 11 Dec 2026)."
     }
    ],
-   "branchListSource": "Moataz branches file (7 Dec 2026) — 8 row(s) for this store",
-   "branchListNote": "2026-12-07: Google Maps rows removed on user instruction (Maps-sourced branch data produced wrong addresses). Old note: branch locator is a governorate>district server postback cascade on bim.eg; district step could not be driven without resetting the page (2026-12-07)",
+   "branchListSource": "bim.eg store locator (english.bim.eg/Content-me/2/stores.aspx): 16 rows for Alexandria, 6 for Dokki county in Giza, read 11 Dec 2026; plus 2 rows from Moataz branches file (7 Dec 2026) that the locator does not list",
+   "branchListNote": "2026-12-11: locator driven at last. Open the locator with ?CityKey=<province key> and the county dropdown is filled by the postback; pick the county, press Search. Names are the locator's own, reworded to the feed's Area – Street style, with the printed name kept in officialName. The address column is copied as printed. The locator files Hadayek Al Ahram (ELGESH) under Alexandria; it is kept as Giza, as the store's own label says. No hours and no delivery terms are published.",
    "sourceKind": "aggregator:3orood.info",
    "sourceUrl": "https://3orood.info",
    "sourceNote": null,
@@ -1246,7 +1436,7 @@
    ],
    "complaintsPhone": "+2 015 33 23 41",
    "complaintsPhoneSource": "https://english.bim.eg/content-me/3/contact-us.aspx",
-   "lastChecked": "2026-12-08"
+   "lastChecked": "2026-12-11"
   },
   {
    "store": "كازيون",
@@ -1728,7 +1918,7 @@
    "email": "cs@fathallamarket.com.eg",
    "hours": "Daily 8:00 am - 2:00 am (official contact block)",
    "address": "السوق التجاري، سموحة، الإسكندرية، مصر",
-   "lastChecked": "2026-12-08"
+   "lastChecked": "2026-12-11"
   },
   {
    "store": "مترو ماركت",
@@ -2218,7 +2408,7 @@
    "sourceReason": "official deals page exists; dated coverage there not confirmed",
    "branchListNote": "rebuilt from the official branch page on 2026-12-07; Google Maps rows dropped on user instruction (2026-12-07). Coordinates: none — the official page only links out to a map. Hours added 2026-12-08 from the same official page, per branch as printed.",
    "email": "customer.service@spinneys-egypt.com",
-   "lastChecked": "2026-12-08"
+   "lastChecked": "2026-12-11"
   },
   {
    "store": "رويال هاوس",
