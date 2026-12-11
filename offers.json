@@ -163570,10 +163570,10 @@
   "alsoAt": [],
   "srcPage": "fl955",
   "srcBox": [
-   2.0,
-   3.0,
-   34.0,
-   34.3
+   22.0,
+   6.0,
+   71.0,
+   33.0
   ],
   "flyerFile": "flyers/fl955.jpg",
   "imgSheet": "",
@@ -163584,7 +163584,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "600 350|?"
+  "productKey": "600 350|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-955-01",
@@ -163602,10 +163603,10 @@
   "alsoAt": [],
   "srcPage": "fl955",
   "srcBox": [
-   34.0,
-   3.0,
-   66.0,
-   34.3
+   3.5,
+   38.5,
+   33.0,
+   55.6
   ],
   "flyerFile": "flyers/fl955.jpg",
   "imgSheet": "",
@@ -163618,7 +163619,8 @@
   "sizeUnit": "ml",
   "productKey": "30|30ml",
   "unitPrice": 3216.67,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-955-02",
@@ -163636,10 +163638,10 @@
   "alsoAt": [],
   "srcPage": "fl955",
   "srcBox": [
-   66.0,
-   3.0,
-   98.0,
-   34.3
+   33.5,
+   38.5,
+   62.4,
+   55.6
   ],
   "flyerFile": "flyers/fl955.jpg",
   "imgSheet": "",
@@ -163652,7 +163654,8 @@
   "sizeUnit": "ml",
   "productKey": "|300ml",
   "unitPrice": 180.83,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-955-03",
@@ -163670,10 +163673,10 @@
   "alsoAt": [],
   "srcPage": "fl955",
   "srcBox": [
-   2.0,
-   34.3,
-   34.0,
-   65.7
+   64.5,
+   38.5,
+   96.5,
+   55.6
   ],
   "flyerFile": "flyers/fl955.jpg",
   "imgSheet": "",
@@ -163686,7 +163689,8 @@
   "sizeUnit": "ml",
   "productKey": "350|350ml",
   "unitPrice": 155.0,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-955-04",
@@ -163704,10 +163708,10 @@
   "alsoAt": [],
   "srcPage": "fl955",
   "srcBox": [
-   34.0,
-   34.3,
-   66.0,
-   65.7
+   13.0,
+   55.0,
+   44.8,
+   71.0
   ],
   "flyerFile": "flyers/fl955.jpg",
   "imgSheet": "",
@@ -163720,7 +163724,8 @@
   "sizeUnit": "ml",
   "productKey": "300|300ml",
   "unitPrice": 164.17,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-955-05",
@@ -163738,10 +163743,10 @@
   "alsoAt": [],
   "srcPage": "fl955",
   "srcBox": [
-   66.0,
-   34.3,
-   98.0,
-   65.7
+   48.0,
+   55.0,
+   81.0,
+   71.0
   ],
   "flyerFile": "flyers/fl955.jpg",
   "imgSheet": "",
@@ -163754,7 +163759,8 @@
   "sizeUnit": "ml",
   "productKey": "200|200ml",
   "unitPrice": 273.75,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-955-06",
@@ -163772,9 +163778,9 @@
   "alsoAt": [],
   "srcPage": "fl955",
   "srcBox": [
-   2.0,
-   65.7,
-   34.0,
+   3.5,
+   80.5,
+   25.0,
    97.0
   ],
   "flyerFile": "flyers/fl955.jpg",
@@ -163788,7 +163794,8 @@
   "sizeUnit": "ml",
   "productKey": "350|350ml",
   "unitPrice": 165.71,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-955-07",
@@ -163806,9 +163813,9 @@
   "alsoAt": [],
   "srcPage": "fl955",
   "srcBox": [
-   34.0,
-   65.7,
-   66.0,
+   25.5,
+   74.0,
+   49.0,
    97.0
   ],
   "flyerFile": "flyers/fl955.jpg",
@@ -163822,7 +163829,8 @@
   "sizeUnit": "ml",
   "productKey": "600|600ml",
   "unitPrice": 143.75,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-955-08",
@@ -163840,10 +163848,10 @@
   "alsoAt": [],
   "srcPage": "fl955",
   "srcBox": [
-   66.0,
-   65.7,
-   98.0,
-   97.0
+   50.5,
+   74.5,
+   99.0,
+   99.5
   ],
   "flyerFile": "flyers/fl955.jpg",
   "imgSheet": "",
@@ -163856,7 +163864,8 @@
   "sizeUnit": "ml",
   "productKey": "600|600ml",
   "unitPrice": 48.33,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-956-00",
