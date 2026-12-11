@@ -159957,7 +159957,7 @@
  {
   "id": "samy-942-11",
   "store": "سامي سلامة",
-  "name": "واتر وايپس كيوي ٣*٦٠",
+  "name": "واتر وايپس ٣*٦٠",
   "price": 98.25,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -159984,7 +159984,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "nameNote": "المطبوع: واتر وايپس ٣*٦٠ (كان: كيوي) — كيوي هو العرض اللي بـ144.5"
  },
  {
   "id": "samy-942-12",
@@ -160053,7 +160054,7 @@
  {
   "id": "samy-942-14",
   "store": "سامي سلامة",
-  "name": "بيبي جوى ٥٨ حفاض مقاس ٦",
+  "name": "بيبي جوي ٥٨ حفاض مقاس ٥",
   "price": 344.75,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -160080,7 +160081,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "nameNote": "المطبوع: ٥٨ حفاض مقاس ٥ على العلبة (كان: مقاس ٦)"
  },
  {
   "id": "samy-942-15",
