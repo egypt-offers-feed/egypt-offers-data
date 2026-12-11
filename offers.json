@@ -154235,10 +154235,10 @@
   "alsoAt": [],
   "srcPage": "fl925",
   "srcBox": [
-   2.0,
-   3.0,
-   34.0,
-   26.5
+   1.6,
+   8.5,
+   32.0,
+   34.7
   ],
   "flyerFile": "flyers/fl925.jpg",
   "imgSheet": "",
@@ -154251,7 +154251,8 @@
   "sizeUnit": "g",
   "productKey": "|400g",
   "unitPrice": 38.75,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-925-01",
@@ -154269,10 +154270,10 @@
   "alsoAt": [],
   "srcPage": "fl925",
   "srcBox": [
-   34.0,
-   3.0,
-   66.0,
-   26.5
+   34.8,
+   8.5,
+   65.2,
+   34.7
   ],
   "flyerFile": "flyers/fl925.jpg",
   "imgSheet": "",
@@ -154285,7 +154286,8 @@
   "sizeUnit": "g",
   "productKey": "|400g",
   "unitPrice": 36.88,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-925-02",
@@ -154303,10 +154305,10 @@
   "alsoAt": [],
   "srcPage": "fl925",
   "srcBox": [
-   66.0,
-   3.0,
-   98.0,
-   26.5
+   67.7,
+   8.5,
+   98.2,
+   34.7
   ],
   "flyerFile": "flyers/fl925.jpg",
   "imgSheet": "",
@@ -154319,7 +154321,8 @@
   "sizeUnit": "g",
   "productKey": "|400g",
   "unitPrice": 75.0,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-925-03",
@@ -154337,10 +154340,10 @@
   "alsoAt": [],
   "srcPage": "fl925",
   "srcBox": [
-   2.0,
-   26.5,
-   34.0,
-   50.0
+   1.0,
+   35.2,
+   25.6,
+   61.3
   ],
   "flyerFile": "flyers/fl925.jpg",
   "imgSheet": "",
@@ -154353,7 +154356,8 @@
   "sizeUnit": "g",
   "productKey": "|850g",
   "unitPrice": 86.76,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-925-04",
@@ -154371,10 +154375,10 @@
   "alsoAt": [],
   "srcPage": "fl925",
   "srcBox": [
-   34.0,
-   26.5,
-   66.0,
-   50.0
+   26.0,
+   35.2,
+   50.6,
+   61.3
   ],
   "flyerFile": "flyers/fl925.jpg",
   "imgSheet": "",
@@ -154387,7 +154391,8 @@
   "sizeUnit": "g",
   "productKey": "|850g",
   "unitPrice": 86.76,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-925-05",
@@ -154405,10 +154410,10 @@
   "alsoAt": [],
   "srcPage": "fl925",
   "srcBox": [
-   66.0,
-   26.5,
-   98.0,
-   50.0
+   50.7,
+   35.2,
+   75.3,
+   61.3
   ],
   "flyerFile": "flyers/fl925.jpg",
   "imgSheet": "",
@@ -154421,7 +154426,8 @@
   "sizeUnit": "g",
   "productKey": "|430g",
   "unitPrice": 101.16,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-925-06",
@@ -154439,10 +154445,10 @@
   "alsoAt": [],
   "srcPage": "fl925",
   "srcBox": [
-   2.0,
-   50.0,
-   34.0,
-   73.5
+   75.2,
+   35.2,
+   99.8,
+   61.3
   ],
   "flyerFile": "flyers/fl925.jpg",
   "imgSheet": "",
@@ -154455,12 +154461,13 @@
   "sizeUnit": "g",
   "productKey": "|430g",
   "unitPrice": 89.53,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-925-07",
   "store": "سامي سلامة",
-  "name": "لنفيدا كاتشب ١ ك",
+  "name": "الفيدا كاتشب ١ ك",
   "price": 49.5,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -154473,10 +154480,10 @@
   "alsoAt": [],
   "srcPage": "fl925",
   "srcBox": [
-   34.0,
-   50.0,
-   66.0,
-   73.5
+   1.5,
+   62.3,
+   25.9,
+   88.7
   ],
   "flyerFile": "flyers/fl925.jpg",
   "imgSheet": "",
@@ -154487,12 +154494,14 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null,
+  "nameNote": "المطبوع: الفيدا كاتشب ١ ك (كان: لنفيدا كاتشب ١ ك)"
  },
  {
   "id": "samy-925-08",
   "store": "سامي سلامة",
-  "name": "لنفيدا باربيكيو ٣٤٠ مل",
+  "name": "الفيدا باربيكيو ٣٤٠ مللي",
   "price": 31.5,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -154505,10 +154514,10 @@
   "alsoAt": [],
   "srcPage": "fl925",
   "srcBox": [
-   66.0,
-   50.0,
-   98.0,
-   73.5
+   25.8,
+   62.3,
+   50.4,
+   88.7
   ],
   "flyerFile": "flyers/fl925.jpg",
   "imgSheet": "",
@@ -154521,12 +154530,14 @@
   "sizeUnit": "ml",
   "productKey": "|340ml",
   "unitPrice": 92.65,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null,
+  "nameNote": "المطبوع: الفيدا باربيكيو ٣٤٠ مللي (كان: لنفيدا باربيكيو ٣٤٠ مل)"
  },
  {
   "id": "samy-925-09",
   "store": "سامي سلامة",
-  "name": "لنفيدا كاتشب ٣٤٠ مل",
+  "name": "الفيدا كاتشب ٣٤٠ مللي",
   "price": 26.5,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -154539,10 +154550,10 @@
   "alsoAt": [],
   "srcPage": "fl925",
   "srcBox": [
-   2.0,
-   73.5,
-   50.0,
-   97.0
+   50.3,
+   62.3,
+   74.6,
+   88.7
   ],
   "flyerFile": "flyers/fl925.jpg",
   "imgSheet": "",
@@ -154555,12 +154566,14 @@
   "sizeUnit": "ml",
   "productKey": "|340ml",
   "unitPrice": 77.94,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null,
+  "nameNote": "المطبوع: الفيدا كاتشب ٣٤٠ مللي (كان: لنفيدا كاتشب ٣٤٠ مل)"
  },
  {
   "id": "samy-925-10",
   "store": "سامي سلامة",
-  "name": "امريكانا ذرة حلوة ٣٤٠ جم",
+  "name": "امريكانا ذرة سكرية ٣٤٠ جم",
   "price": 46.5,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -154573,10 +154586,10 @@
   "alsoAt": [],
   "srcPage": "fl925",
   "srcBox": [
-   50.0,
-   73.5,
-   98.0,
-   97.0
+   74.5,
+   62.3,
+   99.0,
+   88.7
   ],
   "flyerFile": "flyers/fl925.jpg",
   "imgSheet": "",
@@ -154589,7 +154602,9 @@
   "sizeUnit": "g",
   "productKey": "|340g",
   "unitPrice": 136.76,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null,
+  "nameNote": "المطبوع: امريكانا ذرة سكرية ٣٤٠ جم (كان: امريكانا ذرة حلوة ٣٤٠ جم)"
  },
  {
   "id": "samy-926-00",
