@@ -160801,10 +160801,10 @@
   "alsoAt": [],
   "srcPage": "fl945",
   "srcBox": [
-   2.0,
-   3.0,
-   34.0,
-   34.3
+   4.4,
+   51.2,
+   29.4,
+   68.4
   ],
   "flyerFile": "flyers/fl945.jpg",
   "imgSheet": "",
@@ -160815,7 +160815,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-945-01",
@@ -160833,10 +160834,10 @@
   "alsoAt": [],
   "srcPage": "fl945",
   "srcBox": [
-   34.0,
-   3.0,
-   66.0,
-   34.3
+   36.2,
+   51.2,
+   62.6,
+   68.4
   ],
   "flyerFile": "flyers/fl945.jpg",
   "imgSheet": "",
@@ -160847,7 +160848,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "x 30 all in one|?"
+  "productKey": "x 30 all in one|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-945-02",
@@ -160865,10 +160867,10 @@
   "alsoAt": [],
   "srcPage": "fl945",
   "srcBox": [
-   66.0,
-   3.0,
-   98.0,
-   34.3
+   67.4,
+   51.2,
+   89.8,
+   68.4
   ],
   "flyerFile": "flyers/fl945.jpg",
   "imgSheet": "",
@@ -160879,7 +160881,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "40 all in one|?"
+  "productKey": "40 all in one|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-945-03",
@@ -160897,10 +160900,10 @@
   "alsoAt": [],
   "srcPage": "fl945",
   "srcBox": [
-   2.0,
-   34.3,
-   34.0,
-   65.7
+   5.2,
+   68.6,
+   30.9,
+   84.6
   ],
   "flyerFile": "flyers/fl945.jpg",
   "imgSheet": "",
@@ -160913,7 +160916,8 @@
   "sizeUnit": "g",
   "productKey": "x|1000g",
   "unitPrice": 380.5,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-945-04",
@@ -160931,10 +160935,10 @@
   "alsoAt": [],
   "srcPage": "fl945",
   "srcBox": [
-   34.0,
-   34.3,
-   66.0,
-   65.7
+   30.55,
+   78.2,
+   48.2,
+   92.8
   ],
   "flyerFile": "flyers/fl945.jpg",
   "imgSheet": "",
@@ -160947,7 +160951,8 @@
   "sizeUnit": "ml",
   "productKey": "x|300ml",
   "unitPrice": 761.67,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-945-05",
@@ -160965,10 +160970,10 @@
   "alsoAt": [],
   "srcPage": "fl945",
   "srcBox": [
-   66.0,
-   34.3,
-   98.0,
-   65.7
+   53.9,
+   76.5,
+   73.7,
+   93.0
   ],
   "flyerFile": "flyers/fl945.jpg",
   "imgSheet": "",
@@ -160981,7 +160986,8 @@
   "sizeUnit": "ml",
   "productKey": "hdf|1000ml",
   "unitPrice": 143.75,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "srcBoxReason": null
  },
  {
   "id": "samy-945-06",
@@ -160999,10 +161005,10 @@
   "alsoAt": [],
   "srcPage": "fl945",
   "srcBox": [
-   2.0,
-   65.7,
-   98.0,
-   97.0
+   71.2,
+   69.4,
+   89.2,
+   84.7
   ],
   "flyerFile": "flyers/fl945.jpg",
   "imgSheet": "",
@@ -161015,7 +161021,8 @@
   "sizeUnit": "g",
   "productKey": "|5000g",
   "unitPrice": 42.6,
-  "unitBasis": "كجم"
+  "unitBasis": "كجم",
+  "srcBoxReason": null
  },
  {
   "id": "samy-946-00",
