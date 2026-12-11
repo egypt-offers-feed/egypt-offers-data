@@ -86,5 +86,9 @@
  "carrefour/weekend-offers-selected-stores-11-december": {
   "pages": 2,
   "dir": "magazines/carrefour/weekend-offers-selected-stores-11-december"
+ },
+ "beit-elgomla/weekend-offers-10-december": {
+  "pages": 25,
+  "dir": "magazines/beit-elgomla/weekend-offers-10-december"
  }
 }
