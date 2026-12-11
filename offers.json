@@ -162213,9 +162213,9 @@
   "srcPage": "fl950",
   "srcBox": [
    1.5,
-   27.6,
+   27.35,
    98.5,
-   44.2
+   45.2
   ],
   "flyerFile": "flyers/fl950.jpg",
   "imgSheet": "",
@@ -162248,9 +162248,9 @@
   "srcPage": "fl950",
   "srcBox": [
    1.5,
-   45.8,
+   45.2,
    98.5,
-   62.4
+   63.2
   ],
   "flyerFile": "flyers/fl950.jpg",
   "imgSheet": "",
@@ -162282,10 +162282,10 @@
   "alsoAt": [],
   "srcPage": "fl950",
   "srcBox": [
-   1.5,
-   64.2,
+   30.3,
+   63.2,
    98.5,
-   78.3
+   79.85
   ],
   "flyerFile": "flyers/fl950.jpg",
   "imgSheet": "",
@@ -162318,9 +162318,9 @@
   "srcPage": "fl950",
   "srcBox": [
    1.5,
-   78.6,
-   54.0,
-   97.2
+   79.8,
+   53.0,
+   96.0
   ],
   "flyerFile": "flyers/fl950.jpg",
   "imgSheet": "",
@@ -162353,9 +162353,9 @@
   "srcPage": "fl950",
   "srcBox": [
    54.0,
-   78.6,
+   82.8,
    98.5,
-   97.2
+   96.0
   ],
   "flyerFile": "flyers/fl950.jpg",
   "imgSheet": "",
