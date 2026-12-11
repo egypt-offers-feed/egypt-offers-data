@@ -78,5 +78,13 @@
  "el-fergany-market/winter-offers-10-december": {
   "pages": 47,
   "dir": "magazines/el-fergany-market/winter-offers-10-december"
+ },
+ "carrefour/christmas-offers-13-december": {
+  "pages": 32,
+  "dir": "magazines/carrefour/christmas-offers-13-december"
+ },
+ "carrefour/weekend-offers-selected-stores-11-december": {
+  "pages": 2,
+  "dir": "magazines/carrefour/weekend-offers-selected-stores-11-december"
  }
 }
