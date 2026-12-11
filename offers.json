@@ -155734,10 +155734,10 @@
   "alsoAt": [],
   "srcPage": "fl930",
   "srcBox": [
-   2.0,
-   3.0,
-   34.0,
-   26.5
+   7.0,
+   15.5,
+   31.0,
+   34.0
   ],
   "flyerFile": "flyers/fl930.jpg",
   "imgSheet": "",
@@ -155748,7 +155748,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-930-01",
@@ -155766,10 +155767,10 @@
   "alsoAt": [],
   "srcPage": "fl930",
   "srcBox": [
-   34.0,
-   3.0,
-   66.0,
-   26.5
+   36.5,
+   15.5,
+   60.5,
+   34.0
   ],
   "flyerFile": "flyers/fl930.jpg",
   "imgSheet": "",
@@ -155780,7 +155781,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-930-02",
@@ -155798,10 +155800,10 @@
   "alsoAt": [],
   "srcPage": "fl930",
   "srcBox": [
-   66.0,
-   3.0,
-   98.0,
-   26.5
+   69.5,
+   15.5,
+   93.5,
+   34.0
   ],
   "flyerFile": "flyers/fl930.jpg",
   "imgSheet": "",
@@ -155812,7 +155814,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-930-03",
@@ -155830,10 +155833,10 @@
   "alsoAt": [],
   "srcPage": "fl930",
   "srcBox": [
-   2.0,
-   26.5,
-   34.0,
-   50.0
+   7.5,
+   34.6,
+   31.0,
+   55.6
   ],
   "flyerFile": "flyers/fl930.jpg",
   "imgSheet": "",
@@ -155844,7 +155847,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-930-04",
@@ -155862,10 +155866,10 @@
   "alsoAt": [],
   "srcPage": "fl930",
   "srcBox": [
-   34.0,
-   26.5,
-   66.0,
-   50.0
+   38.5,
+   34.6,
+   60.0,
+   55.6
   ],
   "flyerFile": "flyers/fl930.jpg",
   "imgSheet": "",
@@ -155876,7 +155880,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-930-05",
@@ -155894,10 +155899,10 @@
   "alsoAt": [],
   "srcPage": "fl930",
   "srcBox": [
-   66.0,
-   26.5,
-   98.0,
-   50.0
+   71.0,
+   34.6,
+   94.0,
+   55.6
   ],
   "flyerFile": "flyers/fl930.jpg",
   "imgSheet": "",
@@ -155908,7 +155913,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-930-06",
@@ -155926,10 +155932,10 @@
   "alsoAt": [],
   "srcPage": "fl930",
   "srcBox": [
-   2.0,
-   50.0,
-   50.0,
-   73.5
+   17.5,
+   56.0,
+   46.0,
+   77.2
   ],
   "flyerFile": "flyers/fl930.jpg",
   "imgSheet": "",
@@ -155940,7 +155946,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-930-07",
@@ -155958,10 +155965,10 @@
   "alsoAt": [],
   "srcPage": "fl930",
   "srcBox": [
-   50.0,
-   50.0,
-   98.0,
-   73.5
+   51.5,
+   56.0,
+   76.5,
+   77.2
   ],
   "flyerFile": "flyers/fl930.jpg",
   "imgSheet": "",
@@ -155972,7 +155979,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-930-08",
@@ -155990,10 +155998,10 @@
   "alsoAt": [],
   "srcPage": "fl930",
   "srcBox": [
-   2.0,
-   73.5,
-   50.0,
-   97.0
+   17.5,
+   77.6,
+   45.5,
+   97.8
   ],
   "flyerFile": "flyers/fl930.jpg",
   "imgSheet": "",
@@ -156004,7 +156012,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-930-09",
@@ -156022,10 +156031,10 @@
   "alsoAt": [],
   "srcPage": "fl930",
   "srcBox": [
-   50.0,
-   73.5,
-   98.0,
-   97.0
+   51.5,
+   77.6,
+   75.5,
+   97.8
   ],
   "flyerFile": "flyers/fl930.jpg",
   "imgSheet": "",
@@ -156036,7 +156045,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "srcBoxReason": null
  },
  {
   "id": "samy-931-00",
