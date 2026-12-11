@@ -159098,7 +159098,7 @@
  {
   "id": "samy-941-00",
   "store": "سامي سلامة",
-  "name": "ديتول مطهر ٤٧٠ مل",
+  "name": "ديتول ٤٧٥ مل",
   "price": 305.25,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -159111,10 +159111,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   2.0,
-   3.0,
-   34.0,
-   21.8
+   5.4,
+   26.0,
+   26.4,
+   42.0
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159127,12 +159127,13 @@
   "sizeUnit": "ml",
   "productKey": "|470ml",
   "unitPrice": 649.47,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "nameNote": "المطبوع: ديتول ٤٧٥ مل (كان: ديتول مطهر ٤٧٠ مل)"
  },
  {
   "id": "samy-941-01",
   "store": "سامي سلامة",
-  "name": "ديتول مطهر ٩٥٠ مل",
+  "name": "ديتول مطهر ٩٠٠ مل",
   "price": 588.5,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -159145,10 +159146,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   34.0,
-   3.0,
-   66.0,
-   21.8
+   27.9,
+   26.0,
+   48.8,
+   42.0
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159161,12 +159162,13 @@
   "sizeUnit": "ml",
   "productKey": "|950ml",
   "unitPrice": 619.47,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "nameNote": "المطبوع: ديتول مطهر ٩٠٠ مل (كان: ٩٥٠ مل)"
  },
  {
   "id": "samy-941-02",
   "store": "سامي سلامة",
-  "name": "ديتول ماك أنواع ٦٥٠ مل ثنائي خصم ١٠٪",
+  "name": "ديتول ماك أنواع ٦٠٠ مل ثنائي خصم ١٠٪",
   "price": 93.5,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -159179,10 +159181,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   66.0,
-   3.0,
-   98.0,
-   21.8
+   49.3,
+   26.0,
+   71.8,
+   42.0
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159195,7 +159197,8 @@
   "sizeUnit": "ml",
   "productKey": "|650ml",
   "unitPrice": 143.85,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "nameNote": "المطبوع: ٦٠٠ مل (كان: ٦٥٠ مل)"
  },
  {
   "id": "samy-941-03",
@@ -159213,10 +159216,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   2.0,
-   21.8,
-   34.0,
-   40.6
+   71.7,
+   26.0,
+   94.3,
+   42.0
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159247,10 +159250,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   34.0,
-   21.8,
-   66.0,
-   40.6
+   3.2,
+   42.4,
+   26.4,
+   60.2
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159281,10 +159284,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   66.0,
-   21.8,
-   98.0,
-   40.6
+   26.8,
+   42.8,
+   49.9,
+   60.6
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159315,10 +159318,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   2.0,
-   40.6,
-   34.0,
-   59.4
+   49.3,
+   49.0,
+   71.8,
+   63.9
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159347,10 +159350,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   34.0,
-   40.6,
-   66.0,
-   59.4
+   72.3,
+   49.0,
+   94.8,
+   63.9
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159366,7 +159369,7 @@
  {
   "id": "samy-941-08",
   "store": "سامي سلامة",
-  "name": "ديتول صابون سائل ٤ مل منعش/أق خصم ٣٥٪",
+  "name": "ديتول صابون سائل ٤٠٠ مل منعش ٤ ق خصم ٣٥٪",
   "price": 253.25,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -159379,10 +159382,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   66.0,
-   40.6,
-   98.0,
-   59.4
+   3.8,
+   60.7,
+   26.9,
+   76.4
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159395,12 +159398,13 @@
   "sizeUnit": "ml",
   "productKey": "|4ml",
   "unitPrice": 63312.5,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "nameNote": "المطبوع: ٤٠٠ مل منعش ٤ ق (كان: ٤ مل منعش/أق)"
  },
  {
   "id": "samy-941-09",
   "store": "سامي سلامة",
-  "name": "فريش/اصلي ٣٠٠ مل (١+٢)",
+  "name": "ديتول صابون سائل ٣٠٠ مل (١+٢) فريش/اصلي",
   "price": 279.75,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -159413,10 +159417,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   2.0,
-   59.4,
-   34.0,
-   78.2
+   26.8,
+   60.3,
+   49.9,
+   76.6
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159427,7 +159431,8 @@
   "unitType": null,
   "sizeValue": null,
   "sizeUnit": null,
-  "productKey": "|?"
+  "productKey": "|?",
+  "nameNote": "المطبوع: ديتول صابون سائل ٣٠٠ مل (١+٢) فريش/اصلي"
  },
  {
   "id": "samy-941-10",
@@ -159445,10 +159450,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   34.0,
-   59.4,
-   66.0,
-   78.2
+   49.8,
+   65.4,
+   71.8,
+   80.4
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159477,10 +159482,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   66.0,
-   59.4,
-   98.0,
-   78.2
+   72.3,
+   65.4,
+   94.3,
+   80.4
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159498,7 +159503,7 @@
  {
   "id": "samy-941-12",
   "store": "سامي سلامة",
-  "name": "ديتول صابون سائل ٤ مل عناية/منعش أق خصم ٣٥٪",
+  "name": "ديتول صابون سائل ٤٠٠ مل عناية/منعش أق خصم ٣٥٪",
   "price": 146.0,
   "oldPrice": null,
   "startDate": "2026-12-01",
@@ -159511,10 +159516,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   2.0,
-   78.2,
-   34.0,
-   97.0
+   4.3,
+   77.9,
+   27.4,
+   93.6
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159527,7 +159532,8 @@
   "sizeUnit": "ml",
   "productKey": "|4ml",
   "unitPrice": 36500.0,
-  "unitBasis": "لتر"
+  "unitBasis": "لتر",
+  "nameNote": "المطبوع: ٤٠٠ مل (كان: ٤ مل)"
  },
  {
   "id": "samy-941-13",
@@ -159545,10 +159551,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   34.0,
-   78.2,
-   66.0,
-   97.0
+   27.9,
+   77.9,
+   49.9,
+   94.6
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
@@ -159579,10 +159585,10 @@
   "alsoAt": [],
   "srcPage": "fl941",
   "srcBox": [
-   66.0,
-   78.2,
-   98.0,
-   97.0
+   61.0,
+   80.0,
+   84.0,
+   95.4
   ],
   "flyerFile": "flyers/fl941.jpg",
   "imgSheet": "",
