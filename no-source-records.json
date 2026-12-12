@@ -1,0 +1,21 @@
+[
+ {
+  "id": "hyper-3388db0986",
+  "name": "سيجنال مكافح التسوس 120مل",
+  "price": 49.95,
+  "oldPrice": 55.95,
+  "store": "هايبر بنده",
+  "size": "120مل",
+  "srcPage": "fl82",
+  "srcBox": [
+   3.8,
+   81.2,
+   33.4,
+   97.0
+  ],
+  "flyerFile": "flyers/fl82.webp",
+  "photoNowOn": "hyper-393966d5ab",
+  "reason": "srcBox points at the Signal White Now 75ml+brush cell (printed 72.95, struck 84.95). That cell already has its own record hyper-393966d5ab with the same name and prices, so this record has no cell of its own on fl82. Name/price unconfirmed.",
+  "status": "pending_review"
+ }
+]
