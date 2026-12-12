@@ -1,0 +1,64 @@
+{
+ "range": "fl910-fl958",
+ "rule": "crop = printed card frame + full caption band, 12px side margin, trimmed 2px inside any neighbouring card frame",
+ "known_limits": {
+  "banner_layouts_not_rebuilt": [
+   "fl940",
+   "fl944",
+   "fl947",
+   "fl954"
+  ],
+  "reason": "offers designed as banners; repo boxes are a generic 3x2 grid, boxes left unchanged in this commit"
+ },
+ "accepted_exceptions_under_6px": {
+  "fl913": [
+   10,
+   11,
+   12
+  ],
+  "fl923": [
+   4
+  ],
+  "fl924": [
+   1
+  ],
+  "fl926": [
+   1
+  ],
+  "fl927": [
+   1
+  ],
+  "fl928": [
+   1
+  ],
+  "fl929": [
+   1,
+   2,
+   3
+  ],
+  "fl933": [
+   1
+  ],
+  "fl934": [
+   4,
+   5,
+   6
+  ],
+  "fl935": [
+   1
+  ],
+  "fl937": [
+   1
+  ],
+  "fl942": [
+   7
+  ],
+  "fl952": [
+   2
+  ],
+  "fl958": [
+   3
+  ]
+ },
+ "reason_under_6px": "the flyer prints neighbouring cards flush against each other; the crop is capped 2px inside the neighbour frame so no caption is cut, but less than 6px of margin is physically available"
+}
