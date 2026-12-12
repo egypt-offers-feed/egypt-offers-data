@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "rule": "One verdict per store, written by the daily 04:00 review. Only a value the store publishes on its own site or flyer is recorded; a field nobody publishes stays empty. deadEnds lists routes already tried so the next run does not repeat them.",
   "codesAndInstallments": {
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
     "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
-    "result": "Re-read the CIB offers page: Carrefour up to 20% online (codes MA15 and MA20) to 31/12/2026, HyperOne 12 months 0% 01/11/2026-31/12/2026, Fathallah Markets 6 months 0% 01/11/2026-31/12/2026. All three still listed and unchanged, so codes.json and bank-offers.json were left untouched."
+    "result": "Read each supermarket offer through the page's own search box: HyperOne 12 months 0% (started 01/11/2026, valid until 31/12/2026), Fathallah Markets 6 months 0% (01/11/2026-31/12/2026), Carrefour up to 20% discount online (valid until 31/12/2026). All three unchanged, so codes.json and bank-offers.json were left untouched."
   },
   "stores": [
     {
@@ -207,18 +207,18 @@
     {
       "store": "فتح الله ماركت",
       "verdict": "verified",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         "https://www.fathallamarket.com.eg/"
       ],
       "done": [
-        "Re-read the official home page 11 Dec: same 25 named branch rows, same hours (daily 8:00am-2:00am), same contact block (15260, cs@fathallamarket.com.eg); unchanged."
+        "Re-read the official branches section 12 Dec: it now renders all 35 branches with a name, a region and an address (on 8-11 Dec it rendered 25 named rows plus unnamed address lines).",
+        "10 branch rows added (سيدي جابر 1-3, جاردينيا, سيدي بشر ملك حفني, أكتوبر النخيل, الدخيلة 2, نيس 1, نيس 2, أمواج) and the city filled for the 7 rows where the earlier read printed no region.",
+        "Hours (daily 8:00am-2:00am), 15260 and cs@fathallamarket.com.eg unchanged."
       ],
       "deadEnds": [],
-      "gaps": [
-        "The section header claims 35 branches but the page renders 25 named rows plus 6 address lines with no name, which were left out rather than named by guess."
-      ],
-      "nextTry": "Re-read the section next run in case the remaining rows render; do not name the unnamed address lines."
+      "gaps": [],
+      "nextTry": "Re-read the section next run; nothing outstanding."
     },
     {
       "store": "مترو ماركت",
@@ -299,13 +299,13 @@
     {
       "store": "سبينس",
       "verdict": "verified",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         "https://spinneys-egypt.com/ar/stores",
         "https://spinneys-egypt.com/ar/contact"
       ],
       "done": [
-        "Re-read /ar/stores 11 Dec: same 32 branches and the same 22 with printed hours, unchanged."
+        "Re-read /ar/stores 12 Dec: same 32 branches, same 22 with printed hours; unchanged."
       ],
       "deadEnds": [],
       "gaps": [
@@ -347,6 +347,22 @@
         "No hours, no delivery terms published."
       ],
       "nextTry": "Nothing outstanding."
+    },
+    {
+      "store": "سامي سلامة",
+      "verdict": "dead_end",
+      "checkedAt": "2026-12-12",
+      "sources": [],
+      "done": [
+        "Looked for an official site or page on 12 Dec: no chain website and no official Facebook page found. What exists is aggregator listings only (yellowpages.com.eg, menuegypt, tsawq, localegypt, dalil140, to-all, egcoupons), which place branches around Gesr El Suez, Heliopolis and Nasr City."
+      ],
+      "deadEnds": [
+        "No official site and no official social page, so no phone, branch list or hours can be sourced. Aggregator listings are not a valid source and their hints were not written."
+      ],
+      "gaps": [
+        "No phone, no branches, no hours, no delivery number."
+      ],
+      "nextTry": "Only a flyer that prints a hotline or a branch address would fill anything; the store has no web presence to read."
     }
   ],
   "removedStores": [

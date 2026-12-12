@@ -1681,7 +1681,8 @@
      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%AE%D9%84%D9%81%20%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D9%85%D9%86%D8%8C%20%D8%B3%D9%85%D9%88%D8%AD%D8%A9%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
-     "branchSource": "official_site"
+     "branchSource": "official_site",
+     "mainBranch": true
     },
     {
      "name": "سموحة 2",
@@ -1720,6 +1721,33 @@
      "branchSource": "official_site"
     },
     {
+     "name": "سيدي جابر 1",
+     "address": "مول محطة قطار سيدي جابر",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%88%D9%84%20%D9%85%D8%AD%D8%B7%D8%A9%20%D9%82%D8%B7%D8%A7%D8%B1%20%D8%B3%D9%8A%D8%AF%D9%8A%20%D8%AC%D8%A7%D8%A8%D8%B1%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "addressSource": "official_site",
+     "branchSource": "official_site"
+    },
+    {
+     "name": "سيدي جابر 2",
+     "address": "خلف محطة سيدي جابر",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%AE%D9%84%D9%81%20%D9%85%D8%AD%D8%B7%D8%A9%20%D8%B3%D9%8A%D8%AF%D9%8A%20%D8%AC%D8%A7%D8%A8%D8%B1%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "addressSource": "official_site",
+     "branchSource": "official_site"
+    },
+    {
+     "name": "سيدي جابر 3",
+     "address": "مول سيتي سكوير، سيدي جابر",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%88%D9%84%20%D8%B3%D9%8A%D8%AA%D9%8A%20%D8%B3%D9%83%D9%88%D9%8A%D8%B1%D8%8C%20%D8%B3%D9%8A%D8%AF%D9%8A%20%D8%AC%D8%A7%D8%A8%D8%B1%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "addressSource": "official_site",
+     "branchSource": "official_site"
+    },
+    {
      "name": "ستانلي",
      "address": "شارع عبد الحميد العبادي، ستانلي",
      "city": "الإسكندرية",
@@ -1731,8 +1759,17 @@
     {
      "name": "فلمنج",
      "address": "شارع مصطفى كامل، فلمنج",
-     "city": null,
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D9%83%D8%A7%D9%85%D9%84%D8%8C%20%D9%81%D9%84%D9%85%D9%86%D8%AC%2C%20Egypt",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D9%83%D8%A7%D9%85%D9%84%D8%8C%20%D9%81%D9%84%D9%85%D9%86%D8%AC%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "addressSource": "official_site",
+     "branchSource": "official_site"
+    },
+    {
+     "name": "جاردينيا",
+     "address": "مدينة جاردينيا السيوف",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%AC%D8%A7%D8%B1%D8%AF%D9%8A%D9%86%D9%8A%D8%A7%20%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%81%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
      "branchSource": "official_site"
@@ -1742,6 +1779,15 @@
      "address": "35 ش الصاغ عبد السلام، سيدي بشر",
      "city": "الإسكندرية",
      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35%20%D8%B4%20%D8%A7%D9%84%D8%B5%D8%A7%D8%BA%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B3%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%B4%D8%B1%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "addressSource": "official_site",
+     "branchSource": "official_site"
+    },
+    {
+     "name": "سيدي بشر ملك حفني",
+     "address": "شارع ملك حفني، سيدي بشر",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%85%D9%84%D9%83%20%D8%AD%D9%81%D9%86%D9%8A%D8%8C%20%D8%B3%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%B4%D8%B1%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
      "branchSource": "official_site"
@@ -1767,8 +1813,8 @@
     {
      "name": "مطروح",
      "address": "فندق سميراميس مطروح (نيو رويال سابقاً)، ش الكورنيش",
-     "city": null,
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%86%D8%AF%D9%82%20%D8%B3%D9%85%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%B3%20%D9%85%D8%B7%D8%B1%D9%88%D8%AD%20%28%D9%86%D9%8A%D9%88%20%D8%B1%D9%88%D9%8A%D8%A7%D9%84%20%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D9%8B%29%D8%8C%20%D8%B4%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%2C%20Egypt",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%86%D8%AF%D9%82%20%D8%B3%D9%85%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%B3%20%D9%85%D8%B7%D8%B1%D9%88%D8%AD%20%28%D9%86%D9%8A%D9%88%20%D8%B1%D9%88%D9%8A%D8%A7%D9%84%20%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D9%8B%29%D8%8C%20%D8%B4%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
      "branchSource": "official_site"
@@ -1776,8 +1822,17 @@
     {
      "name": "العجمي",
      "address": "مول العجمي ستار، العجمي",
-     "city": null,
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%88%D9%84%20%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%20%D8%B3%D8%AA%D8%A7%D8%B1%D8%8C%20%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%2C%20Egypt",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%88%D9%84%20%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%20%D8%B3%D8%AA%D8%A7%D8%B1%D8%8C%20%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%8A%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "addressSource": "official_site",
+     "branchSource": "official_site"
+    },
+    {
+     "name": "أكتوبر النخيل",
+     "address": "محل رقم 1 بالعقار 27، ش جلال الدين سرى، أكتوبر النخيل",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%84%20%D8%B1%D9%82%D9%85%201%20%D8%A8%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%2027%D8%8C%20%D8%B4%20%D8%AC%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D8%B3%D8%B1%D9%89%D8%8C%20%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1%20%D8%A7%D9%84%D9%86%D8%AE%D9%8A%D9%84%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
      "branchSource": "official_site"
@@ -1785,8 +1840,8 @@
     {
      "name": "الهانوفيل",
      "address": "قطعة رقم 187، مشروع زهرة العجمى، الهانوفيل",
-     "city": null,
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B7%D8%B9%D8%A9%20%D8%B1%D9%82%D9%85%20187%D8%8C%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%B2%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%89%D8%8C%20%D8%A7%D9%84%D9%87%D8%A7%D9%86%D9%88%D9%81%D9%8A%D9%84%2C%20Egypt",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B7%D8%B9%D8%A9%20%D8%B1%D9%82%D9%85%20187%D8%8C%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%B2%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D9%89%D8%8C%20%D8%A7%D9%84%D9%87%D8%A7%D9%86%D9%88%D9%81%D9%8A%D9%84%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
      "branchSource": "official_site"
@@ -1794,8 +1849,17 @@
     {
      "name": "الدخيلة 1",
      "address": "كورنيش الدخيلة، برج المنى",
-     "city": null,
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D8%AF%D8%AE%D9%8A%D9%84%D8%A9%D8%8C%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D9%85%D9%86%D9%89%2C%20Egypt",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D8%AF%D8%AE%D9%8A%D9%84%D8%A9%D8%8C%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D9%85%D9%86%D9%89%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "addressSource": "official_site",
+     "branchSource": "official_site"
+    },
+    {
+     "name": "الدخيلة 2",
+     "address": "الدخيلة القبلية، برج الهادي بجوار البوسطة القديمة",
+     "city": "الإسكندرية",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AF%D8%AE%D9%8A%D9%84%D8%A9%20%D8%A7%D9%84%D9%82%D8%A8%D9%84%D9%8A%D8%A9%D8%8C%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D9%8A%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D8%B7%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%2C%20Egypt",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
      "branchSource": "official_site"
@@ -1803,8 +1867,35 @@
     {
      "name": "روزانا",
      "address": "قرية روزانا، الساحل الشمالى الكيلو 54",
-     "city": null,
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D8%A7%D8%8C%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%89%20%D8%A7%D9%84%D9%83%D9%8A%D9%84%D9%88%2054%2C%20Egypt",
+     "city": "الساحل الشمالي",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D8%A7%D8%8C%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%89%20%D8%A7%D9%84%D9%83%D9%8A%D9%84%D9%88%2054%2C%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "addressSource": "official_site",
+     "branchSource": "official_site"
+    },
+    {
+     "name": "نيس 1",
+     "address": "قرية نيس، الساحل الشمالى الكيلو 65",
+     "city": "الساحل الشمالي",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D9%86%D9%8A%D8%B3%D8%8C%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%89%20%D8%A7%D9%84%D9%83%D9%8A%D9%84%D9%88%2065%2C%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "addressSource": "official_site",
+     "branchSource": "official_site"
+    },
+    {
+     "name": "نيس 2",
+     "address": "الساحل الشمالي الكيلو 65",
+     "city": "الساحل الشمالي",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D9%83%D9%8A%D9%84%D9%88%2065%2C%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%2C%20Egypt",
+     "mapsUrlSource": "official_address_search",
+     "addressSource": "official_site",
+     "branchSource": "official_site"
+    },
+    {
+     "name": "أمواج",
+     "address": "قرية أمواج، بوابة 2، الكيلو 136",
+     "city": "الساحل الشمالي",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A3%D9%85%D9%88%D8%A7%D8%AC%D8%8C%20%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%202%D8%8C%20%D8%A7%D9%84%D9%83%D9%8A%D9%84%D9%88%20136%2C%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%2C%20Egypt",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
      "branchSource": "official_site"
@@ -1875,8 +1966,8 @@
     {
      "name": "بدر",
      "address": "الفود كورت، مدينة بدر، محافظة القاهرة",
-     "city": null,
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%81%D9%88%D8%AF%20%D9%83%D9%88%D8%B1%D8%AA%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A8%D8%AF%D8%B1%D8%8C%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+     "city": "القاهرة",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%81%D9%88%D8%AF%20%D9%83%D9%88%D8%B1%D8%AA%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A8%D8%AF%D8%B1%D8%8C%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
      "branchSource": "official_site"
@@ -1914,7 +2005,7 @@
      "offers": 49
     }
    ],
-   "branchListNote": "Rebuilt 2026-12-08 from the official site branches section: 25 named branches with the address and city printed there. The section header says 35 branches but the page renders these 25; 6 further address lines appear with no branch name and were left out rather than named by guess.",
+   "branchListNote": "Rebuilt 2026-12-12 in the site's own order from the official branches section, which now prints all 35 branches with name, region and address (on 8 Dec it rendered only 25 named rows). The region line is the city; it was missing for 7 rows on the earlier read and is now filled from the page. سموحة 1 carries the site's الفرع الرئيسي badge, recorded as mainBranch.",
    "email": "cs@fathallamarket.com.eg",
    "hours": "Daily 8:00 am - 2:00 am (official contact block)",
    "address": "السوق التجاري، سموحة، الإسكندرية، مصر",
