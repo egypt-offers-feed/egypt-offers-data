@@ -1,0 +1,32 @@
+# Ready to install as .github/workflows/check-index-keys.yml.
+# It is kept here because pushing a file under .github/workflows/ needs a GitHub
+# token with the workflow scope. Copy it there (web UI or a scoped token) and the
+# key check runs on every push, in every clone, not just where the pre-commit hook lives.
+name: check-index-keys
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Every pushed commit keeps every key in every index file
+        run: |
+          BEFORE="${{ github.event.before }}"
+          BASE="${{ github.event.pull_request.base.sha }}"
+          [ -n "$BASE" ] && BEFORE="$BASE"
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            BEFORE="$(git rev-parse HEAD~1 2>/dev/null || true)"
+          fi
+          if [ -z "$BEFORE" ]; then
+            echo "no parent commit to compare against, nothing to check"
+            exit 0
+          fi
+          python3 tools/check-index-keys.py --range "$BEFORE..${{ github.sha }}"
