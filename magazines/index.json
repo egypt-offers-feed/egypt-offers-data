@@ -63,5 +63,9 @@
  "carrefour/fresh-food-offers-10-december": {
   "pages": 7,
   "dir": "magazines/carrefour/fresh-food-offers-10-december"
+ },
+ "bim/household-cleaning-offers-10-december": {
+  "pages": 1,
+  "dir": "magazines/bim/household-cleaning-offers-10-december"
  }
 }
