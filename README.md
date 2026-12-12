@@ -8,6 +8,19 @@ Public data only. No code, no personal data.
 
 Files are replaced whenever new offers are published. Prices come from store flyers and official pages and may be out of date; check with the store.
 
+## Index files (required)
+
+`magazines/index.json`, `photos.json`, `stores.json`, `sources.json`, `codes.json` and
+`bank-offers.json` map keys to small values, and they are edited one key at a time. Never
+write one of them from a merged copy: a snapshot pasted over an index file silently drops
+every key it does not carry, which is how 10 magazine declarations disappeared in a single
+merge (`ca541e6`, 11 December 2026) and stayed missing for 11 days.
+
+- Add or change a key with `python3 tools/index-add.py <file> <key> '<json>'`. It changes that
+  one key and refuses to write if any existing key would disappear.
+- `tools/check-index-keys.py` stops a commit that shrinks an index file, and the
+  `check-index-keys` workflow runs the same check over every pushed commit.
+
 ## Image cut style (required)
 
 Every product image is a crop of the WHOLE tile as printed on the flyer:
