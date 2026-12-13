@@ -75,5 +75,21 @@
  "bim/household-cleaning-offers-10-december": {
   "pages": 1,
   "dir": "magazines/bim/household-cleaning-offers-10-december"
+ },
+ "kazyon/one-day-offer-14-december": {
+  "pages": 4,
+  "dir": "magazines/kazyon/one-day-offer-14-december"
+ },
+ "kazyon/fresh-offers-14-december": {
+  "pages": 2,
+  "dir": "magazines/kazyon/fresh-offers-14-december"
+ },
+ "bim/three-day-essentials-offers-14-december": {
+  "pages": 3,
+  "dir": "magazines/bim/three-day-essentials-offers-14-december"
+ },
+ "lulu/monday-fresh-14-december": {
+  "pages": 3,
+  "dir": "magazines/lulu/monday-fresh-14-december"
  }
 }
