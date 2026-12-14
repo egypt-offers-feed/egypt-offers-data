@@ -1,95 +1,99 @@
 {
- "kheir-zaman/year-end-savings-december": {
-  "pages": 21,
-  "dir": "magazines/kheir-zaman/year-end-savings-december"
- },
- "hyper-one/golden-days-second-edition": {
-  "pages": 28,
-  "dir": "magazines/hyper-one/golden-days-second-edition"
- },
- "beit-elgomla/winter-savings": {
-  "pages": 34,
-  "dir": "magazines/beit-elgomla/winter-savings"
- },
- "zahran-market/big-saving-3-december": {
-  "pages": 38,
-  "dir": "magazines/zahran-market/big-saving-3-december"
- },
- "beit-elgomla/fresh-food-offers-7-december": {
-  "pages": 13,
-  "dir": "magazines/beit-elgomla/fresh-food-offers-7-december"
- },
- "royal-house-supermarket/monthly-offers": {
-  "pages": 43,
-  "dir": "magazines/royal-house-supermarket/monthly-offers"
- },
- "bim/weekly-household-essentials-7-december": {
-  "pages": 8,
-  "dir": "magazines/bim/weekly-household-essentials-7-december"
- },
- "kazyon/one-day-offer-9-december": {
-  "pages": 3,
-  "dir": "magazines/kazyon/one-day-offer-9-december"
- },
- "spinneys/extra-weekly-offers-9-december": {
-  "pages": 4,
-  "dir": "magazines/spinneys/extra-weekly-offers-9-december"
- },
- "lulu/exclusive-offers-park-mall-9-december": {
-  "pages": 5,
-  "dir": "magazines/lulu/exclusive-offers-park-mall-9-december"
- },
- "kazyon/weekly-savings-8-december": {
-  "pages": 23,
-  "dir": "magazines/kazyon/weekly-savings-8-december"
- },
- "lulu/seasonal-delights-9-december": {
-  "pages": 37,
-  "dir": "magazines/lulu/seasonal-delights-9-december"
- },
- "abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december": {
-  "pages": 8,
-  "dir": "magazines/abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december"
- },
- "abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram": {
-  "pages": 2,
-  "dir": "magazines/abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram"
- },
- "beit-elgomla/weekend-offers-10-december": {
-  "pages": 25,
-  "dir": "magazines/beit-elgomla/weekend-offers-10-december"
- },
- "basem/winter-offers-sharm-el-sheikh-10-december": {
-  "pages": 31,
-  "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
-  "note": "فروع شرم الشيخ فقط"
- },
- "samy-salama/anniversary-64-years-1-december": {
-  "pages": 50,
-  "dir": "magazines/samy-salama/anniversary-64-years-1-december"
- },
- "carrefour/fresh-food-offers-10-december": {
-  "pages": 7,
-  "dir": "magazines/carrefour/fresh-food-offers-10-december"
- },
- "bim/household-cleaning-offers-10-december": {
-  "pages": 1,
-  "dir": "magazines/bim/household-cleaning-offers-10-december"
- },
- "kazyon/one-day-offer-14-december": {
-  "pages": 4,
-  "dir": "magazines/kazyon/one-day-offer-14-december"
- },
- "kazyon/fresh-offers-14-december": {
-  "pages": 2,
-  "dir": "magazines/kazyon/fresh-offers-14-december"
- },
- "bim/three-day-essentials-offers-14-december": {
-  "pages": 3,
-  "dir": "magazines/bim/three-day-essentials-offers-14-december"
- },
- "lulu/monday-fresh-14-december": {
-  "pages": 3,
-  "dir": "magazines/lulu/monday-fresh-14-december"
- }
+  "abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram": {
+    "dir": "magazines/abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram",
+    "pages": 2
+  },
+  "abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december": {
+    "dir": "magazines/abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december",
+    "pages": 8
+  },
+  "basem/winter-offers-sharm-el-sheikh-10-december": {
+    "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
+    "note": "فروع شرم الشيخ فقط",
+    "pages": 31
+  },
+  "beit-elgomla/fresh-food-offers-7-december": {
+    "dir": "magazines/beit-elgomla/fresh-food-offers-7-december",
+    "pages": 13
+  },
+  "beit-elgomla/weekend-offers-10-december": {
+    "dir": "magazines/beit-elgomla/weekend-offers-10-december",
+    "pages": 25
+  },
+  "beit-elgomla/winter-savings": {
+    "dir": "magazines/beit-elgomla/winter-savings",
+    "pages": 34
+  },
+  "bim/household-cleaning-offers-10-december": {
+    "dir": "magazines/bim/household-cleaning-offers-10-december",
+    "pages": 1
+  },
+  "bim/three-day-essentials-offers-14-december": {
+    "dir": "magazines/bim/three-day-essentials-offers-14-december",
+    "pages": 3
+  },
+  "bim/weekly-household-essentials-7-december": {
+    "dir": "magazines/bim/weekly-household-essentials-7-december",
+    "pages": 8
+  },
+  "carrefour/fresh-food-offers-10-december": {
+    "dir": "magazines/carrefour/fresh-food-offers-10-december",
+    "pages": 7
+  },
+  "hyper-one/golden-days-second-edition": {
+    "dir": "magazines/hyper-one/golden-days-second-edition",
+    "pages": 28
+  },
+  "hyper-panda/monday-one-day-offers-14-december": {
+    "dir": "magazines/hyper-panda/monday-one-day-offers-14-december",
+    "pages": 11
+  },
+  "kazyon/fresh-offers-14-december": {
+    "dir": "magazines/kazyon/fresh-offers-14-december",
+    "pages": 2
+  },
+  "kazyon/one-day-offer-14-december": {
+    "dir": "magazines/kazyon/one-day-offer-14-december",
+    "pages": 4
+  },
+  "kazyon/one-day-offer-9-december": {
+    "dir": "magazines/kazyon/one-day-offer-9-december",
+    "pages": 3
+  },
+  "kazyon/weekly-savings-8-december": {
+    "dir": "magazines/kazyon/weekly-savings-8-december",
+    "pages": 23
+  },
+  "kheir-zaman/year-end-savings-december": {
+    "dir": "magazines/kheir-zaman/year-end-savings-december",
+    "pages": 21
+  },
+  "lulu/exclusive-offers-park-mall-9-december": {
+    "dir": "magazines/lulu/exclusive-offers-park-mall-9-december",
+    "pages": 5
+  },
+  "lulu/monday-fresh-14-december": {
+    "dir": "magazines/lulu/monday-fresh-14-december",
+    "pages": 3
+  },
+  "lulu/seasonal-delights-9-december": {
+    "dir": "magazines/lulu/seasonal-delights-9-december",
+    "pages": 37
+  },
+  "royal-house-supermarket/monthly-offers": {
+    "dir": "magazines/royal-house-supermarket/monthly-offers",
+    "pages": 43
+  },
+  "samy-salama/anniversary-64-years-1-december": {
+    "dir": "magazines/samy-salama/anniversary-64-years-1-december",
+    "pages": 50
+  },
+  "spinneys/extra-weekly-offers-9-december": {
+    "dir": "magazines/spinneys/extra-weekly-offers-9-december",
+    "pages": 4
+  },
+  "zahran-market/big-saving-3-december": {
+    "dir": "magazines/zahran-market/big-saving-3-december",
+    "pages": 38
+  }
 }
