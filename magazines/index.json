@@ -99,5 +99,9 @@
  "carrefour/fresh-food-offers-14-december": {
   "dir": "magazines/carrefour/fresh-food-offers-14-december",
   "pages": 7
+ },
+ "carrefour/christmas-offers-13-december": {
+  "dir": "magazines/carrefour/christmas-offers-13-december",
+  "pages": 32
  }
 }
