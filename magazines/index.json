@@ -103,5 +103,9 @@
  "carrefour/christmas-offers-13-december": {
   "dir": "magazines/carrefour/christmas-offers-13-december",
   "pages": 32
+ },
+ "kazyon/weekly-price-surprise-15-december": {
+  "dir": "magazines/kazyon/weekly-price-surprise-15-december",
+  "pages": 24
  }
 }
