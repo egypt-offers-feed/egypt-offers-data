@@ -250,5 +250,23 @@
   "oldPrice_after": null,
   "source": "magazines/el-fergany-market/winter-offers-10-december/p27.jpg",
   "note": "المشطوب ٥٠٫٩٥ والسعر ٥٤٫٩٩ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "مترو ماركت",
+  "id": "metro-caca4236",
+  "name": "بطاطس كرانش ٤٨ - ٥٨ جرام",
+  "field": "size/unitPrice",
+  "old": [
+   "80جم",
+   null
+  ],
+  "new": [
+   "٤٨–٥٨ جم",
+   166.67
+  ],
+  "source": "flyers/fl252.jpg (metro p28 card)",
+  "note": "الكارت مطبوع «٤٨ - ٥٨ جرام» والسعر ٨٫٠٠؛ البارسير قرا ٥٨ كـ٨٠ وخد أكبر رقم. الحجم بقى المدى المطبوع، وسعر الكيلو اتحسب على أصغر حجم (٤٨ جم) = ١٦٦٫٦٧/كجم."
  }
 ]
