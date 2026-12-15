@@ -1047,5 +1047,129 @@
   ],
   "source": "printed flyer card (size range)",
   "note": "المدى 85-97 جم (فرق 14.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_corrected",
+  "store": "مترو ماركت",
+  "id": "metro-caca4236",
+  "field": "name/size/sizeValue/unitPrice",
+  "old": [
+   "بطاطس كرانش ٤٨ - ٥٨ جم",
+   "٤٨ - ٥٨ جم",
+   48.0,
+   null
+  ],
+  "new": [
+   "بطاطس كرانشي 48 - 80 جرام",
+   "48-80جم",
+   48.0,
+   null
+  ],
+  "source": "printed flyer card fl252 (the caption prints ٤٨ - ٨٠) + the row's own name, which already said 48 - 80",
+  "note": "غلط قراءة مني: قريت ٨٠ على إنها ٥٨ وقلبت الترتيب، وعدّلت الاسم كمان. الكارت مطبوع 48-80 (فرق 67%) فسعر الوحدة null. رجّعت الاسم لأصله."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_restored_unsure",
+  "store": "مترو ماركت",
+  "id": "metro-14fde40a",
+  "field": "size/sizeValue/unitPrice/sizeUnit/unitType/pricePer100g",
+  "old": [
+   "100جم",
+   null,
+   null
+  ],
+  "new": [
+   "٥٠ - ١٠٠ جرام",
+   50.0,
+   null
+  ],
+  "source": "printed flyer card vs the row's own name — they disagree",
+  "note": "الكارت مطبوع «ميلكا ٩٠ - ١٠٠ جرام» والاسم في الداتا مشوّه «4 - 50 - 100» — مش متأكد — رجعته لأصله قبل تعديلي، مستني قرار المالك."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_restored_unsure",
+  "store": "مترو ماركت",
+  "id": "metro-1e57ae02",
+  "field": "size/sizeValue/unitPrice/sizeUnit/unitType/pricePer100g",
+  "old": [
+   "1000جم",
+   null,
+   null
+  ],
+  "new": [
+   "٩٠٠ - ١٠٠٠ جم",
+   900.0,
+   null
+  ],
+  "source": "printed flyer card vs the row's own name — they disagree",
+  "note": "الكارت مطبوع «١٠٠٠ - ١١٠٠ جرام» والاسم بيقول 900-1000 (اسم مكرر من كارت 182.99) — مش متأكد — رجعته لأصله قبل تعديلي، مستني قرار المالك."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_restored_unsure",
+  "store": "هايبر بنده",
+  "id": "hyper-91b8003b35",
+  "field": "size/sizeValue/unitPrice/sizeUnit/unitType/pricePer100g",
+  "old": [
+   "156جم",
+   null,
+   1153.5256
+  ],
+  "new": [
+   "١٤٥ - ١٥٦ جم",
+   145.0,
+   1241.03
+  ],
+  "source": "printed flyer card vs the row's own name — they disagree",
+  "note": "الكارت اللي اتقص بيطبع «سادة - 156 جم» بس، والاسم بيقول 145-156 — مش متأكد — رجعته لأصله قبل تعديلي، مستني قرار المالك."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_text_digit_script",
+  "ids": [
+   "hyper-9a0a15161f",
+   "zahran-1cd5bfdb",
+   "zahran-fefb7e7a",
+   "metro-56ff75c2",
+   "metro-187f2e9b",
+   "spinneys-8bdbe91e",
+   "spinneys-0499f460",
+   "spinneys-c7469555",
+   "spinneys-c6908149",
+   "spinneys-75ea400f",
+   "spinneys-07f0af08",
+   "spinneys-08f8650f",
+   "othaim-73ad145393",
+   "hyperone-2ad203be7b",
+   "spinneys-24020e75",
+   "spinneys-b2637518",
+   "spinneys-f105a66b",
+   "bassem-753-06",
+   "royalhouse-00adbf2b",
+   "spinneys-374ff811eb",
+   "lulusd-697ff9828f",
+   "spinneys-9c413f7f",
+   "othaim-902de6ba",
+   "othaim-58472606",
+   "spinneys-edda83ca",
+   "cfx-p09-1-3",
+   "cfx-p09-1-4",
+   "bim-c30876af",
+   "cff-p02-3-1",
+   "cff-p03-2-1",
+   "cff-p03-3-1",
+   "cff-p03-4-1",
+   "cff-p03-4-2",
+   "kazyon-p23-02",
+   "kazyon-p23-04"
+  ],
+  "field": "size",
+  "old": "أرقام هندية في نص الحجم (مثال «٦٥ - ٧٥ جم»)",
+  "new": "أرقام لاتينية زي باقي الريبو (مثال «65 - 75 جم»)",
+  "source": "repo convention: 3254 rows use ASCII digits in size vs 76 with Arabic-Indic",
+  "note": "رجّعت كتابة الأرقام في نص الحجم للاتيني؛ الأرقام نفسها ما اتغيرتش. sizeValue وunitPrice زي ما هما بالقاعدة."
  }
 ]
