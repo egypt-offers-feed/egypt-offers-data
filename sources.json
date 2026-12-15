@@ -210,7 +210,7 @@
    "aggregators": [
     {
      "name": "wowdeals",
-     "url": "https://cdn.wowdeals.me/uploads/catalogues/issues/416/274535/1800x1800/01.jpg",
+     "url": "https://www.wowdeals.me/ar/eg/hyper-samy-salama-sons",
      "dated": true
     },
     {
@@ -224,7 +224,7 @@
    ],
    "cadence": "a new flyer every few weeks; the December edition is the 64th-anniversary flyer, 50 pages",
    "liveOfferChecked": "Anniversary Offers - December, 1-15 December 2026, 50 pages, read from wowdeals on 2026-12-13; pages 01, 07 and 33 compared against our own copy of the same flyer and they match product for product and price for price",
-   "note": "wowdeals is the reading source now; elofy (eg.ilofo.com) is the fallback and is currently blocked for us. No wowdeals store page was found for samy salama, so the catalogue is read from the page images: https://cdn.wowdeals.me/uploads/catalogues/issues/416/274535/1800x1800/NN.jpg with NN = 01..50. Same edition we already have, so no offer update came from this source change."
+   "note": "wowdeals has a store page for samy salama: https://www.wowdeals.me/ar/eg/hyper-samy-salama-sons (checked 2026-12-16: returns 200 and links the catalogue issue 416/274535), so poll that page for new issues. The page images stay the reading source: https://cdn.wowdeals.me/uploads/catalogues/issues/<issue>/<id>/1800x1800/NN.jpg. elofy (eg.ilofo.com) is the fallback and is currently blocked for us."
   }
  ]
 }
