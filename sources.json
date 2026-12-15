@@ -200,6 +200,31 @@
      "url": "https://www.wowdeals.me/eg/bassem-market/catalogs"
     }
    ]
+  },
+  {
+   "store": "سامي سلامة",
+   "officialSite": null,
+   "officialOffersPage": null,
+   "facebook": null,
+   "instagram": null,
+   "aggregators": [
+    {
+     "name": "wowdeals",
+     "url": "https://cdn.wowdeals.me/uploads/catalogues/issues/416/274535/1800x1800/01.jpg",
+     "dated": true
+    },
+    {
+     "name": "elofy",
+     "url": "https://eg.ilofo.com/en/samy-salama-sons-hypermarket/catalogs/89041",
+     "dated": true
+    }
+   ],
+   "datedSources": [
+    "wowdeals"
+   ],
+   "cadence": "a new flyer every few weeks; the December edition is the 64th-anniversary flyer, 50 pages",
+   "liveOfferChecked": "Anniversary Offers - December, 1-15 December 2026, 50 pages, read from wowdeals on 2026-12-13; pages 01, 07 and 33 compared against our own copy of the same flyer and they match product for product and price for price",
+   "note": "wowdeals is the reading source now; elofy (eg.ilofo.com) is the fallback and is currently blocked for us. No wowdeals store page was found for samy salama, so the catalogue is read from the page images: https://cdn.wowdeals.me/uploads/catalogues/issues/416/274535/1800x1800/NN.jpg with NN = 01..50. Same edition we already have, so no offer update came from this source change."
   }
  ]
 }
