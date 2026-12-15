@@ -268,5 +268,784 @@
   ],
   "source": "flyers/fl252.jpg (metro p28 card)",
   "note": "الكارت مطبوع «٤٨ - ٥٨ جرام» والسعر ٨٫٠٠؛ البارسير قرا ٥٨ كـ٨٠ وخد أكبر رقم. الحجم بقى المدى المطبوع، وسعر الكيلو اتحسب على أصغر حجم (٤٨ جم) = ١٦٦٫٦٧/كجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "هايبر بنده",
+  "id": "hyper-9a0a15161f",
+  "field": "size/unitPrice",
+  "old": [
+   "73جم",
+   "None",
+   "116.4384"
+  ],
+  "new": [
+   "٦٣ - ٧٣ جم",
+   "63.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 63-73 (فرق 15.9%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "هايبر بنده",
+  "id": "hyper-91b8003b35",
+  "field": "size/unitPrice",
+  "old": [
+   "156جم",
+   "None",
+   "1153.5256"
+  ],
+  "new": [
+   "١٤٥ - ١٥٦ جم",
+   "145.0",
+   "1241.03",
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 145-156 (فرق 7.6%) — الحجم بقى أصغر رقم، وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "زهران ماركت",
+  "id": "zahran-1cd5bfdb",
+  "field": "size/unitPrice",
+  "old": [
+   "1200جم",
+   "None",
+   "None"
+  ],
+  "new": [
+   "١١٠٠ - ١٢٠٠ جم",
+   "1100.0",
+   "154.5",
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 1100-1200 (فرق 9.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "زهران ماركت",
+  "id": "zahran-fefb7e7a",
+  "field": "size/unitPrice",
+  "old": [
+   "750جم",
+   "None",
+   "None"
+  ],
+  "new": [
+   "٥٠٠ - ٧٥٠ جم",
+   "500.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 500-750 (فرق 50.0%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "مترو ماركت",
+  "id": "metro-56ff75c2",
+  "field": "size/unitPrice",
+  "old": [
+   "1000جم",
+   "None",
+   "None"
+  ],
+  "new": [
+   "٩٠٠ - ١٠٠٠ جم",
+   "900.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 900-1000 (فرق 11.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "مترو ماركت",
+  "id": "metro-1e57ae02",
+  "field": "size/unitPrice",
+  "old": [
+   "1000جم",
+   "None",
+   "None"
+  ],
+  "new": [
+   "٩٠٠ - ١٠٠٠ جم",
+   "900.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 900-1000 (فرق 11.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "مترو ماركت",
+  "id": "metro-187f2e9b",
+  "field": "size/unitPrice",
+  "old": [
+   "1000جم",
+   "None",
+   "None"
+  ],
+  "new": [
+   "٩٠٠ - ١٠٠٠ جم",
+   "900.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 900-1000 (فرق 11.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "مترو ماركت",
+  "id": "metro-caca4236",
+  "field": "size/unitPrice",
+  "old": [
+   "٤٨–٥٨ جم",
+   "48",
+   "166.67"
+  ],
+  "new": [
+   "٤٨ - ٥٨ جم",
+   "48.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 48-58 (فرق 20.8%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "سبينس",
+  "id": "spinneys-8bdbe91e",
+  "field": "size/unitPrice",
+  "old": [
+   "16قطعه",
+   "None",
+   "None"
+  ],
+  "new": [
+   "١٤ - ١٦ قطعة",
+   "14.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 14-16 (فرق 14.3%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "سبينس",
+  "id": "spinneys-0499f460",
+  "field": "size/unitPrice",
+  "old": [
+   "16قطعه",
+   "None",
+   "None"
+  ],
+  "new": [
+   "١٤ - ١٦ قطعة",
+   "14.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 14-16 (فرق 14.3%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "سبينس",
+  "id": "spinneys-c7469555",
+  "field": "size/unitPrice",
+  "old": [
+   "78جم",
+   "None",
+   "None"
+  ],
+  "new": [
+   "٧٠ - ٧٨ جم",
+   "70.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 70-78 (فرق 11.4%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "سبينس",
+  "id": "spinneys-c6908149",
+  "field": "size/unitPrice",
+  "old": [
+   "60جم",
+   "None",
+   "None"
+  ],
+  "new": [
+   "٥٠ - ٦٠ جم × ٣",
+   "150.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 50-60 (فرق 20.0%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "سبينس",
+  "id": "spinneys-75ea400f",
+  "field": "size/unitPrice",
+  "old": [
+   "66جم",
+   "None",
+   "None"
+  ],
+  "new": [
+   "٥٦ - ٦٦ جم",
+   "56.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 56-66 (فرق 17.9%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "سبينس",
+  "id": "spinneys-07f0af08",
+  "field": "size/unitPrice",
+  "old": [
+   "100جم",
+   "None",
+   "None"
+  ],
+  "new": [
+   "٩٠ - ١٠٠ جم",
+   "90.0",
+   "None",
+   "None"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 90-100 (فرق 11.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "سبينس",
+  "id": "spinneys-08f8650f",
+  "field": "size/unitPrice",
+  "old": [
+   "1200جم",
+   "None",
+   "None"
+  ],
+  "new": [
+   "١١٠٠ - ١٢٠٠ جم",
+   "1100.0",
+   "202.68",
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 1100-1200 (فرق 9.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "سبينس",
+  "id": "spinneys-9c413f7f",
+  "field": "size/unitPrice",
+  "old": [
+   "3000جم",
+   "None",
+   "None"
+  ],
+  "new": [
+   "٢٩٠٠ - ٣٠٠٠ جم",
+   "2900.0",
+   "136.19",
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 2900-3000 (فرق 3.4%) — الحجم بقى أصغر رقم، وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "لولو",
+  "id": "lulusd-697ff9828f",
+  "field": "size/unitPrice",
+  "old": [
+   "1000-1100 جم",
+   "1100",
+   "177.27"
+  ],
+  "new": [
+   "١٠٠٠ - ١١٠٠ جم",
+   "1000.0",
+   "195.0",
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى المطبوع 1000-1100 (فرق 10.0%) — الحجم بقى أصغر رقم، وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_read_as_max",
+  "store": "سبينس",
+  "id": "spinneys-374ff811eb",
+  "field": "size/unitPrice",
+  "old": [
+   "",
+   56,
+   7.32
+  ],
+  "new": [
+   "٣٦ - ٥٦ قطعة",
+   36,
+   null
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "بامبرز شورت ٣٦-٥٦ قطعة حسب المقاس (3-4-5-6): فرق ٥٥٪ — الحجم بقى ٣٦ وسعر القطعة اتشال."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "مترو ماركت",
+  "id": "metro-14fde40a",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "100جم",
+   null,
+   null
+  ],
+  "new": [
+   "٥٠ - ١٠٠ جرام",
+   50.0,
+   null,
+   null
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 50-100 جرام (فرق 100.0%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "العثيم",
+  "id": "othaim-73ad145393",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "900-1000جرام",
+   null,
+   null
+  ],
+  "new": [
+   "٩٠٠ - ١٠٠٠ جم",
+   900.0,
+   null,
+   null
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 900-1000 جم (فرق 11.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "هايبر وان",
+  "id": "hyperone-2ad203be7b",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "850-900جم",
+   null,
+   null
+  ],
+  "new": [
+   "٨٥٠ - ٩٠٠ جم",
+   850.0,
+   117.59,
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 850-900 جم (فرق 5.9%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "سبينس",
+  "id": "spinneys-24020e75",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "1100-1200 جم",
+   null,
+   146.95
+  ],
+  "new": [
+   "١١٠٠ - ١٢٠٠ جم",
+   1100.0,
+   133.59,
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "سبينس",
+  "id": "spinneys-b2637518",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "38-62 قطعة",
+   null,
+   399
+  ],
+  "new": [
+   "٣٨ - ٦٢ قطعة",
+   38.0,
+   null,
+   null
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 38-62 قطعة (فرق 63.2%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "سبينس",
+  "id": "spinneys-f105a66b",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   null,
+   null,
+   394.95
+  ],
+  "new": [
+   "٢٩٠٠ - ٣٠٠٠ جم",
+   2900.0,
+   136.19,
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 2900-3000 جم (فرق 3.4%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "باسم ماركت",
+  "id": "bassem-753-06",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "",
+   null,
+   null
+  ],
+  "new": [
+   "١١٠٠ - ١٢٠٠ جم",
+   1100.0,
+   168.09,
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "رويال هاوس",
+  "id": "royalhouse-00adbf2b",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "500-700 مل",
+   null,
+   null
+  ],
+  "new": [
+   "٥٠٠ - ٧٠٠ مل",
+   500.0,
+   null,
+   null
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 500-700 مل (فرق 40.0%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "العثيم",
+  "id": "othaim-902de6ba",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "900-1000 جم",
+   null,
+   null
+  ],
+  "new": [
+   "٩٠٠ - ١٠٠٠ جم",
+   900.0,
+   null,
+   null
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 900-1000 جم (فرق 11.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "العثيم",
+  "id": "othaim-58472606",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "450-500 جم",
+   null,
+   null
+  ],
+  "new": [
+   "٤٥٠ - ٥٠٠ جم",
+   450.0,
+   null,
+   null
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 450-500 جم (فرق 11.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "سبينس",
+  "id": "spinneys-edda83ca",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   null,
+   null,
+   222.95
+  ],
+  "new": [
+   "١١٠٠ - ١٢٠٠ جم",
+   1100.0,
+   202.68,
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "كارفور",
+  "id": "cfx-p09-1-3",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "1100-1200 جم",
+   null,
+   null
+  ],
+  "new": [
+   "١١٠٠ - ١٢٠٠ جم",
+   1100.0,
+   154.54,
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "كارفور",
+  "id": "cfx-p09-1-4",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "1000-1100 جم",
+   null,
+   null
+  ],
+  "new": [
+   "١٠٠٠ - ١١٠٠ جم",
+   1000.0,
+   154.99,
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 1000-1100 جم (فرق 10.0%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "بيم",
+  "id": "bim-c30876af",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "70-78 جم",
+   null,
+   13.45
+  ],
+  "new": [
+   "٧٠ - ٧٨ جم",
+   70.0,
+   null,
+   null
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 70-78 جم (فرق 11.4%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "كارفور",
+  "id": "cff-p02-3-1",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "300-350 جم",
+   null,
+   null
+  ],
+  "new": [
+   "٣٠٠ - ٣٥٠ جم",
+   300.0,
+   null,
+   null
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 300-350 جم (فرق 16.7%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "كارفور",
+  "id": "cff-p03-2-1",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "1100-1200 جم",
+   null,
+   null
+  ],
+  "new": [
+   "١١٠٠ - ١٢٠٠ جم",
+   1100.0,
+   181.81,
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "كارفور",
+  "id": "cff-p03-3-1",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "600-650 جم",
+   null,
+   null
+  ],
+  "new": [
+   "٦٠٠ - ٦٥٠ جم",
+   600.0,
+   183.32,
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 600-650 جم (فرق 8.3%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "كارفور",
+  "id": "cff-p03-4-1",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "2 × 800-850 جم",
+   null,
+   null
+  ],
+  "new": [
+   "٨٠٠ - ٨٥٠ جم × ٢",
+   1600.0,
+   181.24,
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 800-850 جم (فرق 6.2%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "كارفور",
+  "id": "cff-p03-4-2",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "1000-1100 جم",
+   null,
+   null
+  ],
+  "new": [
+   "١٠٠٠ - ١١٠٠ جم",
+   1000.0,
+   194.99,
+   "كجم"
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 1000-1100 جم (فرق 10.0%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "كازيون",
+  "id": "kazyon-p23-02",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "65 - 75 جم",
+   null,
+   null
+  ],
+  "new": [
+   "٦٥ - ٧٥ جم",
+   65.0,
+   null,
+   null
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 65-75 جم (فرق 15.4%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "size_range_rule_applied",
+  "store": "كازيون",
+  "id": "kazyon-p23-04",
+  "field": "size/sizeValue/unitPrice",
+  "old": [
+   "85 - 97 جم",
+   null,
+   null
+  ],
+  "new": [
+   "٨٥ - ٩٧ جم",
+   85.0,
+   null,
+   null
+  ],
+  "source": "printed flyer card (size range)",
+  "note": "المدى 85-97 جم (فرق 14.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
  }
 ]
