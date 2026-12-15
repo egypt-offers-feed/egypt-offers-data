@@ -120,5 +120,9 @@
  "spinneys/dokki-opening-offers": {
   "dir": "magazines/spinneys/dokki-opening-offers",
   "pages": 3
+ },
+ "lulu/seasonal-delights-appliances-home": {
+  "dir": "magazines/lulu/seasonal-delights-appliances-home",
+  "pages": 25
  }
 }
