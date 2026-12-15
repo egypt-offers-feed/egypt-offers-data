@@ -202,5 +202,53 @@
   "source": "Seoudi GraphQL product feed (sku 6223014210164)",
   "note": "special_price أعلى من regular_price — بيانات المتجر متناقضة؛ القاعدة: final_price هو السعر المنشور. الصنف اتنشر بـ final_price. oldPrice اتحول لـnull لأن regular_price = final_price (مفيش خصم حقيقي).",
   "oldPrice": null
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "oldPrice_below_price",
+  "store": "العثيم",
+  "id": "othaim-d4f7022e",
+  "name": "نوتيلا كريمة شيكولاتة 630 جم",
+  "price": 381.45,
+  "oldPrice_before": 340,
+  "oldPrice_after": null,
+  "source": "flyers/fl618.jpg",
+  "note": "المشطوب ٣٤٠٫٠٠ والسعر ٣٨١٫٤٥ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "oldPrice_below_price",
+  "store": "الفرجاني",
+  "id": "fergany-p16-1-2",
+  "name": "ابو الوليد جبنة مثلثات",
+  "price": 32.95,
+  "oldPrice_before": 30.95,
+  "oldPrice_after": null,
+  "source": "magazines/el-fergany-market/winter-offers-10-december/p16.jpg",
+  "note": "المشطوب ٣٠٫٩٥ والسعر ٣٢٫٩٥ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "oldPrice_below_price",
+  "store": "الفرجاني",
+  "id": "fergany-p23-1-1",
+  "name": "توليدو مشروم قطع س.ف.",
+  "price": 31.95,
+  "oldPrice_before": 30.95,
+  "oldPrice_after": null,
+  "source": "magazines/el-fergany-market/winter-offers-10-december/p23.jpg",
+  "note": "المشطوب ٣٠٫٩٥ والسعر ٣١٫٩٥ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "oldPrice_below_price",
+  "store": "الفرجاني",
+  "id": "fergany-p27-2-3",
+  "name": "ايلوو جود فرنش تكساس برجر صوص",
+  "price": 54.99,
+  "oldPrice_before": 50.95,
+  "oldPrice_after": null,
+  "source": "magazines/el-fergany-market/winter-offers-10-december/p27.jpg",
+  "note": "المشطوب ٥٠٫٩٥ والسعر ٥٤٫٩٩ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب."
  }
 ]
