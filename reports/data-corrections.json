@@ -183,7 +183,8 @@
   "old": null,
   "new": 64.95,
   "source": "Seoudi GraphQL product feed (sku 6223014211956)",
-  "note": "special_price أعلى من regular_price — بيانات المتجر متناقضة؛ القاعدة: final_price هو السعر المنشور. الصنف اتنشر بـ final_price."
+  "note": "special_price أعلى من regular_price — بيانات المتجر متناقضة؛ القاعدة: final_price هو السعر المنشور. الصنف اتنشر بـ final_price. oldPrice اتحول لـnull لأن regular_price = final_price (مفيش خصم حقيقي).",
+  "oldPrice": null
  },
  {
   "date": "2026-12-15",
@@ -199,6 +200,7 @@
   "old": null,
   "new": 64.95,
   "source": "Seoudi GraphQL product feed (sku 6223014210164)",
-  "note": "special_price أعلى من regular_price — بيانات المتجر متناقضة؛ القاعدة: final_price هو السعر المنشور. الصنف اتنشر بـ final_price."
+  "note": "special_price أعلى من regular_price — بيانات المتجر متناقضة؛ القاعدة: final_price هو السعر المنشور. الصنف اتنشر بـ final_price. oldPrice اتحول لـnull لأن regular_price = final_price (مفيش خصم حقيقي).",
+  "oldPrice": null
  }
 ]
