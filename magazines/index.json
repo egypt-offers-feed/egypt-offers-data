@@ -28,6 +28,10 @@
   "dir": "magazines/bim/household-cleaning-offers-10-december",
   "pages": 1
  },
+ "bim/one-day-fresh-produce-offers-15-december": {
+  "dir": "magazines/bim/one-day-fresh-produce-offers-15-december",
+  "pages": 4
+ },
  "bim/three-day-essentials-offers-14-december": {
   "dir": "magazines/bim/three-day-essentials-offers-14-december",
   "pages": 3
@@ -36,8 +40,16 @@
   "dir": "magazines/bim/weekly-household-essentials-7-december",
   "pages": 8
  },
+ "carrefour/christmas-offers-13-december": {
+  "dir": "magazines/carrefour/christmas-offers-13-december",
+  "pages": 32
+ },
  "carrefour/fresh-food-offers-10-december": {
   "dir": "magazines/carrefour/fresh-food-offers-10-december",
+  "pages": 7
+ },
+ "carrefour/fresh-food-offers-14-december": {
+  "dir": "magazines/carrefour/fresh-food-offers-14-december",
   "pages": 7
  },
  "hyper-one/golden-days-second-edition": {
@@ -59,6 +71,10 @@
  "kazyon/one-day-offer-9-december": {
   "dir": "magazines/kazyon/one-day-offer-9-december",
   "pages": 3
+ },
+ "kazyon/weekly-price-surprise-15-december": {
+  "dir": "magazines/kazyon/weekly-price-surprise-15-december",
+  "pages": 24
  },
  "kazyon/weekly-savings-8-december": {
   "dir": "magazines/kazyon/weekly-savings-8-december",
@@ -95,17 +111,5 @@
  "zahran-market/big-saving-3-december": {
   "dir": "magazines/zahran-market/big-saving-3-december",
   "pages": 38
- },
- "carrefour/fresh-food-offers-14-december": {
-  "dir": "magazines/carrefour/fresh-food-offers-14-december",
-  "pages": 7
- },
- "carrefour/christmas-offers-13-december": {
-  "dir": "magazines/carrefour/christmas-offers-13-december",
-  "pages": 32
- },
- "kazyon/weekly-price-surprise-15-december": {
-  "dir": "magazines/kazyon/weekly-price-surprise-15-december",
-  "pages": 24
  }
 }
