@@ -152,5 +152,53 @@
   },
   "source": "magazines/kheir-zaman/year-end-savings-december/p17.jpg",
   "note": "نفس الكارت اتسجل مرتين (سجل قديم + سجل جديد) — دمج في السجل القديم وحذف المكرر"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "api_price_conflict",
+  "store": "سعودي ماركت",
+  "id": "seoudi-5eee582b3c",
+  "sku": "6223004149283",
+  "name": "Glassy Plus Spray Glass Cleaner, 600 ml + Refill - 600 ml",
+  "special_price": 69.95,
+  "regular_price": 69.95,
+  "final_price": 68.5,
+  "field": "price",
+  "old": 69.95,
+  "new": 68.5,
+  "source": "Seoudi GraphQL product feed (sku 6223004149283)",
+  "note": "السعر المسجل كان special_price؛ final_price أقل. القاعدة: final_price هو السعر المنشور."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "api_price_conflict",
+  "store": "سعودي ماركت",
+  "id": "seoudi-3cf45d7c",
+  "sku": "6223014211956",
+  "name": "Brix Disinfectant Stain Remover For Colored Cloth, Lavender Scent - 950 ml",
+  "special_price": 65.25,
+  "regular_price": 64.95,
+  "final_price": 64.95,
+  "field": "price",
+  "old": null,
+  "new": 64.95,
+  "source": "Seoudi GraphQL product feed (sku 6223014211956)",
+  "note": "special_price أعلى من regular_price — بيانات المتجر متناقضة؛ القاعدة: final_price هو السعر المنشور. الصنف اتنشر بـ final_price."
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "api_price_conflict",
+  "store": "سعودي ماركت",
+  "id": "seoudi-586eedac",
+  "sku": "6223014210164",
+  "name": "Brix Disinfectant Stain Remover For Colored Cloth - 950 ml",
+  "special_price": 65.25,
+  "regular_price": 64.95,
+  "final_price": 64.95,
+  "field": "price",
+  "old": null,
+  "new": 64.95,
+  "source": "Seoudi GraphQL product feed (sku 6223014210164)",
+  "note": "special_price أعلى من regular_price — بيانات المتجر متناقضة؛ القاعدة: final_price هو السعر المنشور. الصنف اتنشر بـ final_price."
  }
 ]
