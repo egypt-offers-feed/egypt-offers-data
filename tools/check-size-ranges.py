@@ -42,6 +42,22 @@ def norm(s):
     return s.replace('٫', '.').replace(',', '')
 
 
+# Owner's rule, 16 December 2026: a NON-FOOD product sized 50 g or 50 ml or
+# less carries no unit price. Nobody compares a 10 ml concealer by the litre,
+# and the number reads as a mistake to the customer. Food keeps its unit price
+# even at 40-50 g, because the per-kg number is the comparison the site exists
+# for. A category token list is used instead of one exact string because the
+# data carries variants: العناية الشخصية / عناية شخصية, منظفات المنزل / منظفات,
+# منزل وأجهزة / أجهزة منزلية / أدوات منزلية.
+NONFOOD_TOKENS = ('عناية', 'منظف', 'منزل', 'أجهزة', 'أدوات', 'مناديل', 'ملابس',
+                  'مفروشات', 'إلكترونيات', 'كريسماس', 'عطور', 'تجميل')
+
+
+def is_nonfood(category):
+    cat = str(category or '')
+    return any(tok in cat for tok in NONFOOD_TOKENS)
+
+
 def main(path='offers.json'):
     data = json.load(open(path))
     rows = data['offers'] if isinstance(data, dict) else data
@@ -82,10 +98,22 @@ def main(path='offers.json'):
             errors.append((r['id'], 'unitPrice %s set although the spread is %.1f%%' % (up, spread)))
         if spread <= 10 and up is None:
             errors.append((r['id'], 'unitPrice missing although the spread is %.1f%%' % spread))
+    small_pc = 0
+    for r in rows:
+        if not is_nonfood(r.get('category')):
+            continue
+        sv, su, up = r.get('sizeValue'), r.get('sizeUnit'), r.get('unitPrice')
+        if not sv or su not in ('g', 'ml') or float(sv) > 50:
+            continue
+        if up is not None:
+            errors.append((r['id'], 'non-food %s at %g %s carries a unit price %s'
+                           % (r.get('category'), sv, su, up)))
+        else:
+            small_pc += 1
     for e in errors:
         print('ERROR', e)
-    print('%d rows, %d errors, %d rows print several sizes (no single size)'
-          % (len(rows), len(errors), len(multi)))
+    print('%d rows, %d errors, %d rows print several sizes (no single size), %d non-food rows at 50 g/ml or less correctly without a unit price'
+          % (len(rows), len(errors), len(multi), small_pc))
     return 1 if errors else 0
 
 
