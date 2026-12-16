@@ -165,3 +165,5 @@ lulu-b0b57b57
 lulu-efbec759
 lulu-37c5f747
 lulu-2f04d639
+# 2026-12-16: tiny spice sachet card, one cell of a dense grid (verified fix-batch3.png)
+othaim-5406cb6f
