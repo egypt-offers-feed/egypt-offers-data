@@ -3691,5 +3691,45 @@
   "srcPage": "magazines/fathalla-market/household-grocery-offers-15-december/p44",
   "source": "card read 16 Dec at 4-6x from the downloaded flyer page",
   "note": "name prints ١٢×١ قطعة"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "size_and_unit_fix",
+  "id": "royalhouse-c64f6b1e",
+  "store": "رويال هاوس",
+  "field": "size/sizeValue/unitPrice",
+  "old": {
+   "size": "30 جم",
+   "sizeValue": 30,
+   "unitPrice": 5258.33
+  },
+  "new": {
+   "size": "٣٠٠ جم",
+   "sizeValue": 300,
+   "unitPrice": 525.83
+  },
+  "srcPage": "magazines/royal-house-supermarket/monthly-offers/p30",
+  "source": "card read 16 Dec: caption prints «ريلافنت دبل تويست شوكولاتة ٣٠٠ جم» - a trailing zero was lost",
+  "note": "found by tools/check-small-size-report.py (small pack, per-kilo price in the thousands)"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "size_and_unit_fix",
+  "id": "royalhouse-04668360",
+  "store": "رويال هاوس",
+  "field": "size/sizeValue/unitPrice",
+  "old": {
+   "size": "10 جم",
+   "sizeValue": 10,
+   "unitPrice": 4350.0
+  },
+  "new": {
+   "size": "١٠٠ جم",
+   "sizeValue": 100,
+   "unitPrice": 435.0
+  },
+  "srcPage": "magazines/royal-house-supermarket/monthly-offers/p24",
+  "source": "card read 16 Dec: caption prints «جامي ويفر رولز ١٠٠ جم (بندق - شوكولاتة)» - a trailing zero was lost",
+  "note": "found by tools/check-small-size-report.py"
  }
 ]
