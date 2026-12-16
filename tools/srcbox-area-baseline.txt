@@ -62,12 +62,8 @@ kheir-1968c5d7
 kheir-25a7ccf1
 kheir-33baa6b4
 kheir-35d4c11c
-kheir-39eabe9a
 kheir-4bfed351
-kheir-4e585162
 kheir-65f279d0
-kheir-68a9c1bc
-kheir-7f954a00
 kheir-7ffd7071
 kheir-b0d5bf0c
 kheir-d5d76f0e
