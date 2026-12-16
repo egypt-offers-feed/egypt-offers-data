@@ -45,3 +45,13 @@ Left alone, needs a decision or a manual pass:
   crop shows several products.
 - `magazines/spinneys/dokki-opening-offers-16-december/` — boxes sit above the cards, 4-col grid on 3-col rows.
 - 6 stores done last: بيت الجملة · الراية ماركت · لولو · كازيون · بيم · فتح الله ماركت (فتح الله had only 1 bad box).
+
+## The 79 offers with no image (16 Dec 2026)
+
+- 29 of them are سعودي ماركت, and **no** Seoudi row (0 of 588) has a `flyerFile` or `srcPage`, so there is no
+  page to crop. They need an image URL from the Seoudi site, not a srcBox.
+- The other 50 already have a srcBox. 43 of them crop to a clear product card with price and name (checked by
+  eye on two contact sheets, `/downloads/sb/miss-1.png` and `miss-2.png`), so their missing image is an
+  image-pipeline issue on the build side, not a data one.
+- 7 are genuinely mis-boxed, all خير زمان: `1aad16a2` `7b5ab289` `d9c121e5` `e751e698` on p04 (y 92.3, the
+  footer strip) and `35d4c11c` `65f279d0` `d5d76f0e` on p16 (y 98.6-100, the bottom edge).
