@@ -3457,5 +3457,91 @@
   "srcPage": "magazines/beit-elgomla/year-end-clearance-cairo-shibin-el-kom/p04",
   "source": "owner rule 16 Dec: no unit price under 50 g/ml in personal care/cosmetics/perfume",
   "note": "size 30.0 ml - a per-litre/per-kilo figure is arithmetically right but meaningless for the shopper"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "size_and_unit_fix",
+  "id": "zahran-5faea286",
+  "store": "زهران ماركت",
+  "field": "size/sizeValue/packCount/unitPrice",
+  "old": {
+   "size": "1.5لتر",
+   "sizeValue": 1500,
+   "packCount": 1,
+   "unitPrice": 73.33
+  },
+  "new": {
+   "size": "١٢ × ١ لتر",
+   "sizeValue": 12000,
+   "packCount": 12,
+   "unitPrice": 9.17
+  },
+  "srcPage": "fl210",
+  "source": "card read 16 Dec: carton prints «1.0 لتر × 12 عبوة»; the 20×600ml carton beside it is also 12 L",
+  "note": "both cartons on the card are 12 litres, so the 20-vs-12 question does not change the number"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "name_fix",
+  "id": "othaim-6bc2c79413",
+  "store": "العثيم",
+  "field": "name",
+  "old": {
+   "name": "امتنان عسل اسكويز برسيم / ربيع 50 جم"
+  },
+  "new": {
+   "name": "امتنان عسل اسكويز برسيم / ربيع ٤٥٠ جم"
+  },
+  "srcPage": "fl508",
+  "source": "card read 16 Dec: caption prints ٤٥٠ جم; sizeValue 450 and 311/kg were already correct",
+  "note": ""
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "name_fix",
+  "id": "bassem-723-00",
+  "store": "باسم ماركت",
+  "field": "name",
+  "old": {
+   "name": "بوردون تانق هوت دوج 10×400 جم"
+  },
+  "new": {
+   "name": "بوردون نقانق هوت دوج ١٠ قطع ٤٠٠ جم"
+  },
+  "srcPage": "fl723",
+  "source": "card read 16 Dec: «بوردون نقانق هوت دوج ١٠ ق ٤٠٠ جم» - 10 pieces in a 400 g can, not 10×400 g",
+  "note": "sizeValue 400 and 149.75/kg unchanged"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "kheir-*",
+  "store": "خير زمان",
+  "field": "printedDiscount",
+  "old": {
+   "printedDiscount": "52 rows carried a printed badge"
+  },
+  "new": {
+   "printedDiscount": null
+  },
+  "srcPage": "magazines/kheir-zaman/new-year-savings-16-to-31-december",
+  "source": "owner order 16 Dec: the printed badge compares against a market price, not the struck price - the site computes the real percentage",
+  "note": "49 of them disagreed with (old-price)/old-price; cleared on all 52"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "kheir-564bdd15",
+  "store": "خير زمان",
+  "field": "oldPrice",
+  "old": {
+   "oldPrice": 16.9
+  },
+  "new": {
+   "oldPrice": null
+  },
+  "srcPage": "magazines/kheir-zaman/new-year-savings-16-to-31-december/p05",
+  "source": "owner order 16 Dec: an old price below the current price is a read from a neighbouring card, not a price",
+  "note": "also kheir-b1b465fb (104.99) and kheir-ba1487bf (33.0)"
  }
 ]
