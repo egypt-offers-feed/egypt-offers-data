@@ -43,3 +43,5 @@ Left alone, needs a decision or a manual pass:
 - 3 khair rows on p16 at y 98.6-100 are on the 79 missing-photo list.
 - Rows whose box is 2-20x the page's median cell (a whole section): per data-rules 46 not a data error, but the
   crop shows several products.
+- `magazines/spinneys/dokki-opening-offers-16-december/` — boxes sit above the cards, 4-col grid on 3-col rows.
+- 6 stores done last: بيت الجملة · الراية ماركت · لولو · كازيون · بيم · فتح الله ماركت (فتح الله had only 1 bad box).
