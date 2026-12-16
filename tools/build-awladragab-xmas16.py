@@ -18,6 +18,9 @@ COLS = [(1.7, 31.8), (35.0, 31.8), (68.3, 30.6)]
 ROWS = [(15.3, 35.2), (53.5, 34.9)]
 # p05 row 2 carries four cards instead of three.
 COLS4 = [(2.3, 23.3), (26.1, 22.8), (49.4, 22.8), (73.2, 23.3)]
+# p15 (seafood) is a 2x2 grid of wide cards.
+COLS2 = [(8.5, 38.0), (53.5, 38.0)]
+ROWS2 = [(16.0, 23.5), (53.5, 24.0)]
 
 # (page, row, col, name, price, oldPrice, size, sizeValue, sizeUnit, category, printedDiscount)
 DATA = [
@@ -98,6 +101,10 @@ DATA = [
     (14, 2, 1, "جهينة زيادي يوناني عبوة سادة دسم انواع ١٨٠ جم", 38.99, None, "١٨٠ جم", 180.0, "g", "ألبان وأجبان", None),
     (14, 2, 2, "جهينة زيادي يوناني فاكهة عبوة ١٨٠ جم", 41.99, None, "١٨٠ جم", 180.0, "g", "ألبان وأجبان", None),
     (14, 2, 3, "جهينة حلوي البودينج شيكولاتة/كراميل/فانيليا ٤ قطعة", 21.99, None, "٤ قطعة", None, None, "ألبان وأجبان", None),
+    (15, 1, 1, "جمبري بالقشر ٣٠٠-٤٠٠ اكيلو", 459.95, None, "", None, None, "لحوم ودواجن وأسماك", None),
+    (15, 1, 2, "سمك بلطي وسط ٢/٣ اكيلو", 84.95, None, "", None, None, "لحوم ودواجن وأسماك", None),
+    (15, 2, 1, "سمك ماكريل ياباني اكيلو", 139.95, None, "١ كيلو", 1000.0, "g", "لحوم ودواجن وأسماك", None),
+    (15, 2, 2, "سمك سردين مستورد اكيلو", 94.95, None, "١ كيلو", 1000.0, "g", "لحوم ودواجن وأسماك", None),
 ]
 
 
@@ -106,7 +113,8 @@ def main():
     have = {r["id"] for r in rows}
     added = 0
     for page, ri, ci, name, price, old, size, sv, su, cat, disc in DATA:
-        rid = "ragab-xmas16-p%02d-%02d" % (page, (ri - 1) * 3 + ci)
+        per_row = 2 if page == 15 else 3
+        rid = "ragab-xmas16-p%02d-%02d" % (page, (ri - 1) * per_row + ci)
         if rid in have:
             continue
         up = basis = utype = None
@@ -120,9 +128,10 @@ def main():
                 basis = "لتر" if su == "ml" else "كجم"
                 utype = "حجم" if su == "ml" else "وزن"
                 up = round(price / (sv / 1000.0), 2)
-        cols = COLS4 if (page, ri) in ((5, 2), (8, 2)) else COLS
+        cols = COLS2 if page == 15 else (COLS4 if (page, ri) in ((5, 2), (8, 2)) else COLS)
+        rws = ROWS2 if page == 15 else ROWS
         bx, bw = cols[ci - 1]
-        by, bh = ROWS[ri - 1]
+        by, bh = rws[ri - 1]
         rows.append({
             "id": rid, "store": STORE, "name": name, "price": price, "oldPrice": old,
             "startDate": START, "endDate": END, "dateText": DATETEXT, "endType": "date",
