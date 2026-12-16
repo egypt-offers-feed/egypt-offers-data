@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""Review aid (not a build gate): two rows whose srcBoxes overlap by >=35% of the
+smaller box cannot both be right - at least one is pointing at another item's card.
+This is the hard signal for the "box on the wrong product" defect; the order heuristic
+in check-srcbox-order.py is the soft one.
+
+Exact duplicate boxes are skipped (multi-variant offers legitimately share one cell),
+so the pairs printed are containment/partial overlaps only.
+Usage: python3 tools/check-srcbox-overlap.py [offers.json] [min_fraction]
+"""
+import json, sys, collections
+
+def overlap(a, b):
+    dx = min(a[0]+a[2], b[0]+b[2]) - max(a[0], b[0])
+    dy = min(a[1]+a[3], b[1]+b[3]) - max(a[1], b[1])
+    return max(0.0, dx) * max(0.0, dy)
+
+def main(path='offers.json', minfrac=0.35):
+    rows = json.load(open(path))
+    pages = collections.defaultdict(list)
+    for r in rows:
+        b = r.get('srcBox')
+        if b and len(b) == 4:
+            pages[r.get('flyerFile') or r.get('srcPage') or '?'].append(r)
+    out = []
+    for pg, rs in pages.items():
+        for i in range(len(rs)):
+            for j in range(i+1, len(rs)):
+                a, b = rs[i]['srcBox'], rs[j]['srcBox']
+                if a == b:
+                    continue
+                small = min(a[2]*a[3], b[2]*b[3])
+                if small <= 0:
+                    continue
+                f = overlap(a, b) / small
+                if f >= minfrac:
+                    out.append((f, pg, rs[i]['id'], rs[j]['id']))
+    out.sort(reverse=True)
+    ids = set()
+    for f, pg, a, b in out:
+        ids.add(a); ids.add(b)
+        print('%.2f  %-58s %s  %s' % (f, pg, a, b))
+    print('\n%d pairs on %d pages, %d distinct rows' % (len(out), len({o[1] for o in out}), len(ids)))
+
+if __name__ == '__main__':
+    main(sys.argv[1] if len(sys.argv) > 1 else 'offers.json',
+         float(sys.argv[2]) if len(sys.argv) > 2 else 0.35)

@@ -54,7 +54,7 @@ def main(path='offers.json'):
         if flags:
             flagged_pages += 1
             total += len(flags)
-            print('== %s (%d rows)' % (pg.split('/')[-1], len(rs)))
+            print('== %s (%d rows)' % (pg, len(rs)))
             for cid, msg in flags:
                 print('   %-18s %s' % (cid, msg))
     print('\n%d pages checked, %d pages flagged, %d flags' % (len(pages), flagged_pages, total))
