@@ -119,11 +119,18 @@ def main(path='offers.json'):
         if not is_nonfood(r.get('category')):
             continue
         sv, su, up = r.get('sizeValue'), r.get('sizeUnit'), r.get('unitPrice')
+        ub = str(r.get('unitBasis') or '').strip()
         if not sv or su not in ('g', 'ml') or float(sv) > 50:
             continue
+        # The site recomputes a per-unit figure from sizeValue whenever unitBasis is
+        # present (site/js/model.js canShowUnit), so an empty unitPrice with a basis is
+        # just as wrong as a written one: it is the same absurd number, computed later.
         if up is not None:
             errors.append((r['id'], 'non-food %s at %g %s carries a unit price %s'
                            % (r.get('category'), sv, su, up)))
+        elif ub:
+            errors.append((r['id'], 'non-food %s at %g %s carries unitBasis %r with no unit price - '
+                           'the site would recompute one' % (r.get('category'), sv, su, ub)))
         else:
             small_pc += 1
     for e in errors:
