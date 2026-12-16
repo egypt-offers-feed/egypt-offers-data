@@ -148,5 +148,14 @@
  "hyper-one/mobile-christmas-savings-16-december": {
   "dir": "magazines/hyper-one/mobile-christmas-savings-16-december",
   "pages": 7
+ },
+ "alrayah-market/hello-winter-16-december": {
+  "dir": "magazines/alrayah-market/hello-winter-16-december",
+  "pages": 28,
+  "store": "الراية ماركت",
+  "issue": "373/275095",
+  "start": "2026-12-16",
+  "end": "2026-12-26",
+  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/hello-winter-16-december"
  }
 }
