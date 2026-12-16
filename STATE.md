@@ -31,3 +31,15 @@ Every batch starts by reading `offers.json` from the current GitHub main commit,
 - `magazines/spinneys/dokki-opening-offers-16-december/` — boxes sit ~11% above the cards and use a
   uniform 4-column grid on pages whose lower rows are 3 columns. Converting the convention does not
   fix them; they need a manual crop pass. Left untouched on 16 Dec 2026 (26 rows).
+
+## srcBox sweep progress (16 Dec 2026)
+
+Fixed store by store with `tools/srcbox-fix.py` (convert + ink/black check + crop sheet).
+Commits: العثيم `88f4b1f` (662) · باسم ماركت `f5f66aa` (469) · سبينس `3a154ec` (318, dokki flyer left) ·
+كارفور `133a2c3` (359) · زهران + خير زمان `9ecc6ee` (267 + 217).
+
+Left alone, needs a decision or a manual pass:
+- `kheir-39eabe9a`, `kheir-68a9c1bc`, `kheir-7f954a00`, `kheir-4e585162` - boxes point at the p11 footer strip.
+- 3 khair rows on p16 at y 98.6-100 are on the 79 missing-photo list.
+- Rows whose box is 2-20x the page's median cell (a whole section): per data-rules 46 not a data error, but the
+  crop shows several products.
