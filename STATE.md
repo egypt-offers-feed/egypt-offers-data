@@ -12,6 +12,12 @@ It is not `[x0, y0, x1, y1]`, and not 0-1 fractions.
   where `4.66` is meant), which rendered as empty images on the site. All converted to percent since.
   Rule: any box whose four values are all <= 1 is a fraction set — multiply by 100, then check the crop by eye.
   If it reappears, look for an extractor that normalises by image width/height instead of writing percent.
+- Second legacy defect, fixed 16 Dec 2026 on `رويال هاوس` (271 rows): boxes stored as `x0, y0, x1, y1`
+  (e.g. `[49.4, 85.7, 82.4, 99.6]`). Detection: under the correct reading `x + w > 100` or `y + h > 100`,
+  so the crop runs off the page and fills black. Fix: `[x0, y0, x1-x0, y1-y0]`, then check by eye.
+  Ambiguous boxes (valid under both readings) are the grid pages: if the height is more than ~1.6x the
+  page's usual cell height, it spans several rows and is really `x0, y0, x1, y1`.
+  Repo-wide count at that date: 2753 of 6294 boxes with srcBox, across 14 other stores — not fixed yet.
 - Before trusting a crop, render it: `python3 ~/brand-audit.py` writes dated contact sheets plus
   `manifest.tsv` under `/downloads/brand-audit/<date>/`.
 
