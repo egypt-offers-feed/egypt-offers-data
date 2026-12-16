@@ -21,6 +21,16 @@ merge (`ca541e6`, 11 December 2026) and stayed missing for 11 days.
 - `tools/check-index-keys.py` stops a commit that shrinks an index file, and the
   `check-index-keys` workflow runs the same check over every pushed commit.
 
+## Struck prices (required)
+
+A flyer's struck-through price is always higher than the current price it sits next to.
+When a row comes in the other way round, the two numbers were read swapped or one of them
+is not a price at all; never publish it as is.
+
+- `tools/check-old-price.py` fails when any row has `oldPrice <= price`. Run it before every
+  upload, with `--store <name>` to scope it to the store you are working on.
+- `tools/check-old-price.workflow.yml` is the same check as a workflow, ready to install.
+
 ## Image cut style (required)
 
 Every product image is a crop of the WHOLE tile as printed on the flyer:

@@ -1,0 +1,21 @@
+# Ready to install as .github/workflows/check-old-price.yml.
+# It is kept here because pushing a file under .github/workflows/ needs a GitHub
+# token with the workflow scope. Copy it there (web UI or a scoped token) and the
+# struck-price check runs on every push.
+name: check-old-price
+on:
+  push:
+    branches: [main]
+    paths: ['offers.json']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every struck price is higher than the current price
+        run: python3 tools/check-old-price.py
