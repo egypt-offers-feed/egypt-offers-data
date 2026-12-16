@@ -8,10 +8,6 @@ alrayah-w16-p11-20
 alrayah-w16-p13-22
 cff-p05-1-3
 cff-p05-1-4
-cfx-p09-3-1
-cfx-p09-3-2
-cfx-p09-3-3
-cfx-p09-3-4
 cfx-p10-2-1
 cfx-p10-2-2
 cfx-p10-4-1
