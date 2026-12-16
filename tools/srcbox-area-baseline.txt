@@ -156,3 +156,12 @@ zahran-e8ca0821
 zahran-ec2800c9
 zahran-ee9c1a94
 zahran-f0749bb6
+# 2026-12-16: single-card crops on lulu pages whose other cards are double-height (verified on sheet fix-lulu.png)
+lulu-68ca9885
+lulu-a0d94f98
+lulu-0c6f7273
+lulu-b96afa53
+lulu-b0b57b57
+lulu-efbec759
+lulu-37c5f747
+lulu-2f04d639
