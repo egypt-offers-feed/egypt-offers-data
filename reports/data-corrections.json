@@ -213,7 +213,8 @@
   "oldPrice_before": 340,
   "oldPrice_after": null,
   "source": "flyers/fl618.jpg",
-  "note": "المشطوب ٣٤٠٫٠٠ والسعر ٣٨١٫٤٥ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب."
+  "note": "المشطوب ٣٤٠٫٠٠ والسعر ٣٨١٫٤٥ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب.",
+  "srcPage": "fl618"
  },
  {
   "date": "2026-12-15",
@@ -225,7 +226,8 @@
   "oldPrice_before": 30.95,
   "oldPrice_after": null,
   "source": "magazines/el-fergany-market/winter-offers-10-december/p16.jpg",
-  "note": "المشطوب ٣٠٫٩٥ والسعر ٣٢٫٩٥ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب."
+  "note": "المشطوب ٣٠٫٩٥ والسعر ٣٢٫٩٥ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب.",
+  "srcPage": "el-fergany-market/winter-offers-10-december/p16"
  },
  {
   "date": "2026-12-15",
@@ -237,7 +239,8 @@
   "oldPrice_before": 30.95,
   "oldPrice_after": null,
   "source": "magazines/el-fergany-market/winter-offers-10-december/p23.jpg",
-  "note": "المشطوب ٣٠٫٩٥ والسعر ٣١٫٩٥ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب."
+  "note": "المشطوب ٣٠٫٩٥ والسعر ٣١٫٩٥ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب.",
+  "srcPage": "el-fergany-market/winter-offers-10-december/p23"
  },
  {
   "date": "2026-12-15",
@@ -249,7 +252,8 @@
   "oldPrice_before": 50.95,
   "oldPrice_after": null,
   "source": "magazines/el-fergany-market/winter-offers-10-december/p27.jpg",
-  "note": "المشطوب ٥٠٫٩٥ والسعر ٥٤٫٩٩ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب."
+  "note": "المشطوب ٥٠٫٩٥ والسعر ٥٤٫٩٩ — الفلاير مطبوع كده، مفيش خصم — oldPrice اتحول لـnull: مفيش خصم حقيقي، والكارت ما يعرضش خصم بالسالب.",
+  "srcPage": "el-fergany-market/winter-offers-10-december/p27"
  },
  {
   "date": "2026-12-15",
@@ -327,7 +331,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى المطبوع 1100-1200 (فرق 9.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى المطبوع 1100-1200 (فرق 9.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "fl196"
  },
  {
   "date": "2026-12-15",
@@ -347,7 +352,8 @@
    "None"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى المطبوع 500-750 (فرق 50.0%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+  "note": "المدى المطبوع 500-750 (فرق 50.0%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪).",
+  "srcPage": "fl196"
  },
  {
   "date": "2026-12-15",
@@ -447,7 +453,8 @@
    "None"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى المطبوع 14-16 (فرق 14.3%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+  "note": "المدى المطبوع 14-16 (فرق 14.3%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪).",
+  "srcPage": "fl272"
  },
  {
   "date": "2026-12-15",
@@ -467,7 +474,8 @@
    "None"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى المطبوع 14-16 (فرق 14.3%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+  "note": "المدى المطبوع 14-16 (فرق 14.3%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪).",
+  "srcPage": "fl272"
  },
  {
   "date": "2026-12-15",
@@ -487,7 +495,8 @@
    "None"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى المطبوع 70-78 (فرق 11.4%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+  "note": "المدى المطبوع 70-78 (فرق 11.4%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪).",
+  "srcPage": "fl282"
  },
  {
   "date": "2026-12-15",
@@ -507,7 +516,8 @@
    "None"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى المطبوع 50-60 (فرق 20.0%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+  "note": "المدى المطبوع 50-60 (فرق 20.0%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪).",
+  "srcPage": "fl282"
  },
  {
   "date": "2026-12-15",
@@ -527,7 +537,8 @@
    "None"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى المطبوع 56-66 (فرق 17.9%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+  "note": "المدى المطبوع 56-66 (فرق 17.9%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪).",
+  "srcPage": "fl283"
  },
  {
   "date": "2026-12-15",
@@ -547,7 +558,8 @@
    "None"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى المطبوع 90-100 (فرق 11.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪)."
+  "note": "المدى المطبوع 90-100 (فرق 11.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتشال (فرق أكبر من ١٠٪).",
+  "srcPage": "fl286"
  },
  {
   "date": "2026-12-15",
@@ -567,7 +579,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى المطبوع 1100-1200 (فرق 9.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى المطبوع 1100-1200 (فرق 9.1%) — الحجم بقى أصغر رقم، وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "fl305"
  },
  {
   "date": "2026-12-15",
@@ -587,7 +600,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى المطبوع 2900-3000 (فرق 3.4%) — الحجم بقى أصغر رقم، وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى المطبوع 2900-3000 (فرق 3.4%) — الحجم بقى أصغر رقم، وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "fl296"
  },
  {
   "date": "2026-12-15",
@@ -686,7 +700,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 850-900 جم (فرق 5.9%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى 850-900 جم (فرق 5.9%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "fl556"
  },
  {
   "date": "2026-12-15",
@@ -746,7 +761,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 2900-3000 جم (فرق 3.4%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى 2900-3000 جم (فرق 3.4%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "fl665"
  },
  {
   "date": "2026-12-15",
@@ -766,7 +782,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "fl753"
  },
  {
   "date": "2026-12-15",
@@ -786,7 +803,8 @@
    null
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 500-700 مل (فرق 40.0%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+  "note": "المدى 500-700 مل (فرق 40.0%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪).",
+  "srcPage": "royal-house-supermarket/monthly-offers/p40"
  },
  {
   "date": "2026-12-15",
@@ -806,7 +824,8 @@
    null
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 900-1000 جم (فرق 11.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+  "note": "المدى 900-1000 جم (فرق 11.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪).",
+  "srcPage": "fl608"
  },
  {
   "date": "2026-12-15",
@@ -826,7 +845,8 @@
    null
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 450-500 جم (فرق 11.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+  "note": "المدى 450-500 جم (فرق 11.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪).",
+  "srcPage": "fl618"
  },
  {
   "date": "2026-12-15",
@@ -846,7 +866,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "fl675"
  },
  {
   "date": "2026-12-15",
@@ -866,7 +887,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "carrefour/christmas-offers-13-december/p09"
  },
  {
   "date": "2026-12-15",
@@ -886,7 +908,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 1000-1100 جم (فرق 10.0%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى 1000-1100 جم (فرق 10.0%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "carrefour/christmas-offers-13-december/p09"
  },
  {
   "date": "2026-12-15",
@@ -906,7 +929,8 @@
    null
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 70-78 جم (فرق 11.4%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+  "note": "المدى 70-78 جم (فرق 11.4%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪).",
+  "srcPage": "bim/three-day-essentials-offers-14-december/p03"
  },
  {
   "date": "2026-12-15",
@@ -926,7 +950,8 @@
    null
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 300-350 جم (فرق 16.7%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+  "note": "المدى 300-350 جم (فرق 16.7%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪).",
+  "srcPage": "carrefour/fresh-food-offers-14-december/p02"
  },
  {
   "date": "2026-12-15",
@@ -946,7 +971,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى 1100-1200 جم (فرق 9.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "carrefour/fresh-food-offers-14-december/p03"
  },
  {
   "date": "2026-12-15",
@@ -966,7 +992,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 600-650 جم (فرق 8.3%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى 600-650 جم (فرق 8.3%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "carrefour/fresh-food-offers-14-december/p03"
  },
  {
   "date": "2026-12-15",
@@ -986,7 +1013,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 800-850 جم (فرق 6.2%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى 800-850 جم (فرق 6.2%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "carrefour/fresh-food-offers-14-december/p03"
  },
  {
   "date": "2026-12-15",
@@ -1006,7 +1034,8 @@
    "كجم"
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 1000-1100 جم (فرق 10.0%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم."
+  "note": "المدى 1000-1100 جم (فرق 10.0%) — الحجم بقى أصغر رقم وسعر الوحدة اتحسب على أصغر حجم.",
+  "srcPage": "carrefour/fresh-food-offers-14-december/p03"
  },
  {
   "date": "2026-12-15",
@@ -1026,7 +1055,8 @@
    null
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 65-75 جم (فرق 15.4%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+  "note": "المدى 65-75 جم (فرق 15.4%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪).",
+  "srcPage": "kazyon/weekly-price-surprise-15-december/p23"
  },
  {
   "date": "2026-12-15",
@@ -1046,7 +1076,8 @@
    null
   ],
   "source": "printed flyer card (size range)",
-  "note": "المدى 85-97 جم (فرق 14.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪)."
+  "note": "المدى 85-97 جم (فرق 14.1%) — الحجم بقى أصغر رقم وسعر الوحدة اتشال (فوق ١٠٪).",
+  "srcPage": "kazyon/weekly-price-surprise-15-december/p23"
  },
  {
   "date": "2026-12-15",
@@ -1244,5 +1275,2107 @@
   "new": "رقم واحد = مفيش فحص؛ رقمين = قاعدة المدى؛ ٣ أرقام أو أكتر = أحجام متعددة، sizeValue وunitPrice لازم null ومش خطأ",
   "source": "owner ruling 15 Dec, 8:37 AM",
   "note": "الفاحص اللي بيزعّق على حالة مش خطأ بيتجاهله الناس — فبقى بيفرّق بين المدى والأحجام المتعددة."
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-c3d8e1c9",
+  "store": "زهران ماركت",
+  "field": "size",
+  "old": {
+   "size": "1.8جم"
+  },
+  "new": {
+   "size": "8 ظرف × 1.8 جم"
+  },
+  "srcPage": "fl209",
+  "source": "card evidence (zahran/spinneys/othaim/bassem/beitelgomla flyers)",
+  "note": "pack totals from the printed cards"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-3fa4d0be",
+  "store": "زهران ماركت",
+  "field": "packCount, pricePer100g, pricePerPiece, productKey, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": 12,
+   "unitPrice": 5833.33,
+   "sizeValue": 12,
+   "pricePerPiece": 70,
+   "packCount": 1,
+   "qtyText": "12جم",
+   "size": "12جم",
+   "productKey": "بنجورنو قهوه كوفي ميكس|0.012kg",
+   "pricePer100g": 583.33
+  },
+  "new": {
+   "totalQty": 144,
+   "unitPrice": 486.11,
+   "sizeValue": 144,
+   "pricePerPiece": 5.83,
+   "packCount": 12,
+   "qtyText": "12 ظرف × 12 جم",
+   "size": "12 ظرف × 12 جم",
+   "productKey": "بنجورنو قهوه كوفي ميكس|0.144kg",
+   "pricePer100g": 48.61
+  },
+  "srcPage": "fl209",
+  "source": "card evidence (zahran/spinneys/othaim/bassem/beitelgomla flyers)",
+  "note": "pack totals from the printed cards"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-46a9ef77",
+  "store": "زهران ماركت",
+  "field": "packCount, pricePer100g, pricePerPiece, productKey, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": 18.5,
+   "unitPrice": 8216.22,
+   "sizeValue": 18.5,
+   "pricePerPiece": 152,
+   "packCount": 1,
+   "qtyText": "18.5جم",
+   "size": "18.5جم",
+   "productKey": "جولد كابوتشينو لاتيه نستله|0.0185kg",
+   "pricePer100g": 821.62
+  },
+  "new": {
+   "totalQty": 222,
+   "unitPrice": 684.68,
+   "sizeValue": 222,
+   "pricePerPiece": 12.67,
+   "packCount": 12,
+   "qtyText": "12 ظرف × 18.5 جم",
+   "size": "12 ظرف × 18.5 جم",
+   "productKey": "جولد كابوتشينو لاته نستله|0.222kg",
+   "pricePer100g": 68.47
+  },
+  "srcPage": "fl209",
+  "source": "card evidence (zahran/spinneys/othaim/bassem/beitelgomla flyers)",
+  "note": "pack totals from the printed cards"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-29466871",
+  "store": "سبينس",
+  "field": "name, packCount, pricePer100ml, pricePerPiece, productKey, qtyText, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": 58,
+   "pricePer100ml": 396.47,
+   "name": "جلاد معطر غير أوتوماتيك 29 ملل × 2",
+   "sizeValue": 58,
+   "pricePerPiece": 114.97,
+   "packCount": 2,
+   "productKey": "اوتوماتيك جلاد غير معطر|0.058l",
+   "unitPrice": 3964.66,
+   "qtyText": "جلاد معطر غير أوتوماتيك 29 ملل × 2"
+  },
+  "new": {
+   "totalQty": 29,
+   "pricePer100ml": 792.93,
+   "name": "جلاد معطر غير أوتوماتيك 29 ملل",
+   "sizeValue": 29,
+   "pricePerPiece": 229.95,
+   "packCount": 1,
+   "productKey": "اوتوماتيك جلاد غير معطر|0.029l",
+   "unitPrice": 7929.31,
+   "qtyText": "جلاد معطر غير أوتوماتيك 29 ملل"
+  },
+  "srcPage": "fl270",
+  "source": "card evidence (zahran/spinneys/othaim/bassem/beitelgomla flyers)",
+  "note": "pack totals from the printed cards"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-94b49666",
+  "store": "سبينس",
+  "field": "unitPrice",
+  "old": {
+   "unitPrice": 16894.83
+  },
+  "new": {
+   "unitPrice": null
+  },
+  "srcPage": "fl270",
+  "source": "card evidence (zahran/spinneys/othaim/bassem/beitelgomla flyers)",
+  "note": "pack totals from the printed cards"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-b10fa213",
+  "store": "العثيم",
+  "field": "productKey, size, sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 4345.65,
+   "sizeValue": 23,
+   "size": "5 قطع",
+   "productKey": "اسناس سنيكرز|0.023kg"
+  },
+  "new": {
+   "unitPrice": 869.13,
+   "sizeValue": 115,
+   "size": "5 قطع × 23 جم",
+   "productKey": "اسناس سنيكرز|0.115kg"
+  },
+  "srcPage": "fl617",
+  "source": "card evidence (zahran/spinneys/othaim/bassem/beitelgomla flyers)",
+  "note": "pack totals from the printed cards"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "bassem-718-08",
+  "store": "باسم ماركت",
+  "field": "name, productKey, size",
+  "old": {
+   "name": "دافيدوف نسكافيه 90 جم",
+   "size": "",
+   "productKey": "دافيدوف نسكافيه|0.09kg"
+  },
+  "new": {
+   "name": "دافيدوف كوفي 90 جم",
+   "size": "90 جم",
+   "productKey": "دافيدوف كوفي|0.09kg"
+  },
+  "srcPage": "fl718",
+  "source": "card evidence (zahran/spinneys/othaim/bassem/beitelgomla flyers)",
+  "note": "pack totals from the printed cards"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-76724f3e",
+  "store": "زهران ماركت",
+  "field": "name, packCount, pricePer100g, pricePerPiece, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": 11,
+   "name": "نستله نسكافيه 3×1 ريش 11 جم",
+   "unitPrice": 11727.27,
+   "sizeValue": 11,
+   "pricePerPiece": 129,
+   "packCount": 1,
+   "qtyText": "11جم",
+   "size": "11جم",
+   "pricePer100g": 1172.73
+  },
+  "new": {
+   "totalQty": 132,
+   "name": "نستله نسكافيه 3×1 ريش علبة 12 ظرف × 11 جم",
+   "unitPrice": 977.27,
+   "sizeValue": 132,
+   "pricePerPiece": 10.75,
+   "packCount": 12,
+   "qtyText": "12 ظرف × 11 جم",
+   "size": "12 ظرف × 11 جم",
+   "pricePer100g": 97.73
+  },
+  "srcPage": "fl209",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-05613da1",
+  "store": "زهران ماركت",
+  "field": "name, packCount, pricePer100g, pricePerPiece, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": 10,
+   "name": "نستله نسكافيه 2×1 10 جم",
+   "unitPrice": 14200,
+   "sizeValue": 10,
+   "pricePerPiece": 142,
+   "packCount": 1,
+   "qtyText": "10جم",
+   "size": "10جم",
+   "pricePer100g": 1420
+  },
+  "new": {
+   "totalQty": 240,
+   "name": "نستله نسكافيه 2×1 علبة 24 ظرف × 10 جم",
+   "unitPrice": 591.67,
+   "sizeValue": 240,
+   "pricePerPiece": 5.92,
+   "packCount": 24,
+   "qtyText": "24 ظرف × 10 جم",
+   "size": "24 ظرف × 10 جم",
+   "pricePer100g": 59.17
+  },
+  "srcPage": "fl209",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-1b77c302",
+  "store": "زهران ماركت",
+  "field": "name, packCount, pricePer100ml, pricePerPiece, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": 1500,
+   "pricePer100ml": 6.33,
+   "name": "ايزيس مياه 1.5 لتر كرتونة",
+   "unitPrice": 63.33,
+   "sizeValue": 1500,
+   "pricePerPiece": 95,
+   "packCount": 1,
+   "qtyText": "1.5لتر",
+   "size": "1.5لتر"
+  },
+  "new": {
+   "totalQty": 12000,
+   "pricePer100ml": 0.79,
+   "name": "ايزيس مياه 600 مل كرتونة",
+   "unitPrice": 7.92,
+   "sizeValue": 12000,
+   "pricePerPiece": 4.75,
+   "packCount": 20,
+   "qtyText": "20 × 600 مل",
+   "size": "20 × 600 مل"
+  },
+  "srcPage": "fl210",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-5c4cad3a",
+  "store": "زهران ماركت",
+  "field": "name, pricePer100ml, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": 1000,
+   "pricePer100ml": 47,
+   "name": "هاري تواليت انواع 1 لتر 3 قطع",
+   "unitPrice": 470,
+   "sizeValue": 1000,
+   "qtyText": "1لتر (3)",
+   "size": "1لتر"
+  },
+  "new": {
+   "totalQty": 2100,
+   "pricePer100ml": 22.38,
+   "name": "هاريبيك تواليت انواع 700 مل 3 قطع",
+   "unitPrice": 223.81,
+   "sizeValue": 2100,
+   "qtyText": "700 مل × 3",
+   "size": "700 مل × 3"
+  },
+  "srcPage": "fl213",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-938f4418",
+  "store": "زهران ماركت",
+  "field": "qtyText, size, sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 39.33,
+   "sizeValue": 3,
+   "qtyText": "6",
+   "size": ""
+  },
+  "new": {
+   "unitPrice": 19.67,
+   "sizeValue": 6,
+   "qtyText": "6 قطع",
+   "size": "6 قطع"
+  },
+  "srcPage": "fl218",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-0330a17b",
+  "store": "زهران ماركت",
+  "field": "qtyText, size, sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 41.33,
+   "sizeValue": 3,
+   "qtyText": "12",
+   "size": ""
+  },
+  "new": {
+   "unitPrice": 10.33,
+   "sizeValue": 12,
+   "qtyText": "12 قطعة",
+   "size": "12 قطعة"
+  },
+  "srcPage": "fl218",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-38dfcd3a",
+  "store": "زهران ماركت",
+  "field": "qtyText, size, sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 21.67,
+   "sizeValue": 3,
+   "qtyText": "6",
+   "size": ""
+  },
+  "new": {
+   "unitPrice": 10.83,
+   "sizeValue": 6,
+   "qtyText": "6 قطع",
+   "size": "6 قطع"
+  },
+  "srcPage": "fl218",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-8dc9f49a",
+  "store": "زهران ماركت",
+  "field": "name, size, sizeValue, unitPrice",
+  "old": {
+   "name": "طقم علبة ثلاجة 6 قطع مستطيل",
+   "unitPrice": 35.83,
+   "sizeValue": 6,
+   "size": ""
+  },
+  "new": {
+   "name": "طقم علبة ثلاجة 5 قطع مستطيل",
+   "unitPrice": 43.0,
+   "sizeValue": 5,
+   "size": "5 قطع"
+  },
+  "srcPage": "fl224",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-6bc2c79413",
+  "store": "العثيم",
+  "field": "size, sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 2799,
+   "sizeValue": 50,
+   "size": "50جرام"
+  },
+  "new": {
+   "unitPrice": 311.0,
+   "sizeValue": 450,
+   "size": "450 جم"
+  },
+  "srcPage": "fl508",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-e234f93c13",
+  "store": "العثيم",
+  "field": "productKey, size",
+  "old": {
+   "size": "كرتونة",
+   "productKey": "ايلانو مياه|carton"
+  },
+  "new": {
+   "size": "12 × 600 مل",
+   "productKey": "ايلانو مياه|7.2l"
+  },
+  "srcPage": "fl509",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-aba5d91e4d",
+  "store": "العثيم",
+  "field": "size",
+  "old": {
+   "size": "6لفة"
+  },
+  "new": {
+   "size": "6 لفات"
+  },
+  "srcPage": "fl521",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-ec6648f1de",
+  "store": "العثيم",
+  "field": "size",
+  "old": {
+   "size": "لفة"
+  },
+  "new": {
+   "size": "6 لفات"
+  },
+  "srcPage": "fl521",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-5df6590c",
+  "store": "العثيم",
+  "field": "size, sizeUnit, sizeValue, unitBasis, unitPrice, unitType",
+  "old": {
+   "unitPrice": null,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "size": "18 جم"
+  },
+  "new": {
+   "unitPrice": 199.72,
+   "sizeValue": 180,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "size": "180 جم"
+  },
+  "srcPage": "fl617",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-61011d7a",
+  "store": "العثيم",
+  "field": "name, size, sizeValue, unitPrice",
+  "old": {
+   "name": "اوكسي مسحوق أوتوماتيك 1 كجم + 8 هدية",
+   "unitPrice": 489.95,
+   "sizeValue": 1000,
+   "size": "1 كجم"
+  },
+  "new": {
+   "name": "اوكسي مسحوق أوتوماتيك 9 كجم (1 كجم وزن زيادة)",
+   "unitPrice": 54.44,
+   "sizeValue": 9000,
+   "size": "9 كجم"
+  },
+  "srcPage": "fl625",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "royalhouse-b20d0a23",
+  "store": "رويال هاوس",
+  "field": "name, size, sizeValue, unitPrice",
+  "old": {
+   "name": "ديتول هاندووش 400 مل ١ + ٢",
+   "unitPrice": 270.79,
+   "sizeValue": 1200,
+   "size": "3 × 400 مل"
+  },
+  "new": {
+   "name": "ديتول هاندووش 200 مل 1+2",
+   "unitPrice": 541.58,
+   "sizeValue": 600,
+   "size": "3 × 200 مل"
+  },
+  "srcPage": "royal-house-supermarket/monthly-offers/p41",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "royalhouse-280c5b68",
+  "store": "رويال هاوس",
+  "field": "productKey, size",
+  "old": {
+   "size": "1.5 لتر / 600 مل",
+   "productKey": "ايلانو مياه|?"
+  },
+  "new": {
+   "size": "12 × 600 مل",
+   "productKey": "ايلانو مياه|7.2l"
+  },
+  "srcPage": "royal-house-supermarket/monthly-offers/p27",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-818a48d3",
+  "store": "العثيم",
+  "field": "packCount, qtyText, size, sizeUnit, sizeValue, unitBasis, unitPrice, unitType",
+  "old": {
+   "unitPrice": null,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "packCount": null,
+   "unitBasis": null,
+   "qtyText": null,
+   "unitType": null,
+   "size": "1.5 كجم"
+  },
+  "new": {
+   "unitPrice": 71.39,
+   "sizeValue": 1260,
+   "sizeUnit": "g",
+   "packCount": 12,
+   "unitBasis": "كجم",
+   "qtyText": "105 جم × 9+3",
+   "unitType": "وزن",
+   "size": "105 جم × 9+3"
+  },
+  "srcPage": "fl606",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "fergany-p29-2-2",
+  "store": "الفرجاني",
+  "field": "size, sizeUnit, sizeValue, unitBasis, unitPrice, unitType",
+  "old": {
+   "unitPrice": null,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "size": "450 جم"
+  },
+  "new": {
+   "unitPrice": 48.78,
+   "sizeValue": 450,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم",
+   "size": "450 مل"
+  },
+  "srcPage": "el-fergany-market/winter-offers-10-december/p29",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "fergany-p42-1-1",
+  "store": "الفرجاني",
+  "field": "name, packCount, pricePerPiece",
+  "old": {
+   "name": "كلوز اب معجون اسنان 1 ق + 1",
+   "pricePerPiece": 37.5,
+   "packCount": 2
+  },
+  "new": {
+   "name": "كلوز اب معجون اسنان 100 مل",
+   "pricePerPiece": 74.99,
+   "packCount": 1
+  },
+  "srcPage": "el-fergany-market/winter-offers-10-december/p42",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "cfx-p06-4-1",
+  "store": "كارفور",
+  "field": "name, size, sizeUnit, sizeValue, unitBasis, unitPrice, unitType",
+  "old": {
+   "name": "الزعيم ارز مصري 1ك / Zaeem Rice - 1 Kg",
+   "unitPrice": null,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "size": "1 ك"
+  },
+  "new": {
+   "name": "الزعيم ارز مصري 3 كجم / Zaeem Rice - 3 Kg",
+   "unitPrice": 30.0,
+   "sizeValue": 3000,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "size": "3 × 1 كجم"
+  },
+  "srcPage": "carrefour/christmas-offers-13-december/p06",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "bim-c49d4607",
+  "store": "بيم",
+  "field": "sizeUnit, sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 149.9,
+   "sizeValue": null,
+   "sizeUnit": null
+  },
+  "new": {
+   "unitPrice": 1499.0,
+   "sizeValue": 50,
+   "sizeUnit": "ml"
+  },
+  "srcPage": "bim/three-day-essentials-offers-14-december/p02",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "bim-0025f1bd",
+  "store": "بيم",
+  "field": "name, size, sizeUnit, sizeValue, unitPrice",
+  "old": {
+   "name": "اطياب برجر بقري 400 جم",
+   "unitPrice": 687.38,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "size": "400 جم"
+  },
+  "new": {
+   "name": "اطياب برجر بقري 1 كجم",
+   "unitPrice": 274.95,
+   "sizeValue": 1000,
+   "sizeUnit": "g",
+   "size": "1 كجم"
+  },
+  "srcPage": "bim/three-day-essentials-offers-14-december/p03",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "bim-5cebfa41",
+  "store": "بيم",
+  "field": "name, size, sizeUnit, sizeValue, unitPrice",
+  "old": {
+   "name": "دومتي جبنه طبيعي انواع 500 جم",
+   "unitPrice": 220.0,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "size": "500 جم"
+  },
+  "new": {
+   "name": "دومتي جبنه طبيعي انواع 450 جم",
+   "unitPrice": 244.44,
+   "sizeValue": 450,
+   "sizeUnit": "g",
+   "size": "450 جم"
+  },
+  "srcPage": "bim/three-day-essentials-offers-14-december/p03",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "kazyon-p11-01",
+  "store": "كازيون",
+  "field": "name, size, sizeValue, unitPrice",
+  "old": {
+   "name": "كوزي دورو صلصة طماطم 320 جم",
+   "unitPrice": 93.59,
+   "sizeValue": 320,
+   "size": "320 جم"
+  },
+  "new": {
+   "name": "كوزي دورو صلصة طماطم 360 جم",
+   "unitPrice": 83.19,
+   "sizeValue": 360,
+   "size": "360 جم"
+  },
+  "srcPage": "kazyon/weekly-price-surprise-15-december/p11",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "beitelgomla-b31cf6bc",
+  "store": "بيت الجملة",
+  "field": "pricePer100ml, qtyText, size, sizeValue, unitPrice",
+  "old": {
+   "pricePer100ml": 128.69,
+   "unitPrice": 1286.88,
+   "sizeValue": 80.0,
+   "qtyText": "٨٠ مل",
+   "size": "٨٠ مل"
+  },
+  "new": {
+   "pricePer100ml": 12.87,
+   "unitPrice": 128.69,
+   "sizeValue": 800,
+   "qtyText": "800 مل",
+   "size": "800 مل"
+  },
+  "srcPage": "magazines/beit-elgomla/year-end-clearance-cairo-shibin-el-kom/p12",
+  "source": "overlay-handover-c07e9950.csv entry_note (flyer page printed)",
+  "note": "overlay handover A1: printed sizes, counts and units"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-abc91a38",
+  "store": "سبينس",
+  "field": "name, packCount, productKey, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "name": "بانتين شامبو 400 ملل او بلسم 360 ملل او بديل الزيت 275 ملل أنواع مختلفة",
+   "unitPrice": 581.64,
+   "sizeValue": 275,
+   "packCount": null,
+   "qtyText": null,
+   "size": "400ملل",
+   "productKey": "بانتين بديل بلسم زيت شامبو مختلفه|0.275l"
+  },
+  "new": {
+   "totalQty": 400,
+   "name": "بانتين شامبو دايلي كير 400 ملل",
+   "unitPrice": 399.88,
+   "sizeValue": 400,
+   "packCount": 1,
+   "qtyText": "400 مل",
+   "size": "400 مل",
+   "productKey": "بانتين شامبو دايلي كير|0.4l"
+  },
+  "srcPage": "fl274",
+  "source": "flyer fl274 caption",
+  "note": "spinneys-abc91a38 split: one card, three products"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "row_added",
+  "id": "spinneys-abc91a38-2",
+  "store": "سبينس",
+  "field": "new row",
+  "old": null,
+  "new": {
+   "name": "بانتين بلسم 3 مينت ميراكل دايلي كير 360 ملل",
+   "size": "360 مل",
+   "sizeValue": 360,
+   "unitPrice": 444.31
+  },
+  "srcPage": "fl274",
+  "source": "flyer fl274 caption",
+  "note": "spinneys-abc91a38 split: one card, three products"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "row_added",
+  "id": "spinneys-abc91a38-3",
+  "store": "سبينس",
+  "field": "new row",
+  "old": null,
+  "new": {
+   "name": "بانتين بديل الزيت دايلي كير 275 ملل",
+   "size": "275 مل",
+   "sizeValue": 275,
+   "unitPrice": 581.64
+  },
+  "srcPage": "fl274",
+  "source": "flyer fl274 caption",
+  "note": "spinneys-abc91a38 split: one card, three products"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-778174e6",
+  "store": "سبينس",
+  "field": "name, packCount, productKey, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "name": "سيجنال كومبليت معجون اسنان 100 ملل + 20 ملل او كلوس اب معجون 75 ملل",
+   "unitPrice": 799.33,
+   "sizeValue": 75,
+   "packCount": null,
+   "qtyText": null,
+   "size": "100ملل",
+   "productKey": "اب اسنان سيجنال كلوس كومبليت معجون|0.075l"
+  },
+  "new": {
+   "totalQty": 120,
+   "name": "سيجنال كومبليت معجون اسنان 100 مل + 20 مل",
+   "unitPrice": 499.58,
+   "sizeValue": 120,
+   "packCount": 1,
+   "qtyText": "100 مل + 20 مل",
+   "size": "100 مل + 20 مل",
+   "productKey": "سيجنال كومبليت معجون اسنان|0.12l"
+  },
+  "srcPage": "fl272",
+  "source": "flyer captions (fl272, fl274, fl284)",
+  "note": "4 one-card-multi-product offers split"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "row_added",
+  "id": "spinneys-778174e6-2",
+  "store": "سبينس",
+  "field": "new row",
+  "old": null,
+  "new": {
+   "name": "كلوس اب معجون اسنان 75 مل",
+   "size": "75 مل",
+   "sizeValue": 75,
+   "unitPrice": 799.33
+  },
+  "srcPage": "fl272",
+  "source": "flyer captions (fl272, fl274, fl284)",
+  "note": "4 one-card-multi-product offers split"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-86ede4bf",
+  "store": "سبينس",
+  "field": "name, packCount, productKey, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "name": "بوبانا شامبو 400 ملل او ليف ان 200 ملل",
+   "unitPrice": 724.75,
+   "sizeValue": 200,
+   "packCount": null,
+   "qtyText": null,
+   "size": "400ملل",
+   "productKey": "ان بوبانا شامبو ليف|0.2l"
+  },
+  "new": {
+   "totalQty": 400,
+   "name": "بوبانا شامبو ارجان اويل 400 مل",
+   "unitPrice": 362.38,
+   "sizeValue": 400,
+   "packCount": 1,
+   "qtyText": "400 مل",
+   "size": "400 مل",
+   "productKey": "بوبانا شامبو ارجان اويل|0.4l"
+  },
+  "srcPage": "fl274",
+  "source": "flyer captions (fl272, fl274, fl284)",
+  "note": "4 one-card-multi-product offers split"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "row_added",
+  "id": "spinneys-86ede4bf-2",
+  "store": "سبينس",
+  "field": "new row",
+  "old": null,
+  "new": {
+   "name": "بوبانا ليف ان كريم 200 مل",
+   "size": "200 مل",
+   "sizeValue": 200,
+   "unitPrice": 724.75
+  },
+  "srcPage": "fl274",
+  "source": "flyer captions (fl272, fl274, fl284)",
+  "note": "4 one-card-multi-product offers split"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-a06741fc",
+  "store": "سبينس",
+  "field": "name, packCount, productKey, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "name": "رو افريكان شامبو او بلسم 500 ملل او فوليكل بوستر 300 ملل",
+   "unitPrice": 699.83,
+   "sizeValue": 300,
+   "packCount": null,
+   "qtyText": null,
+   "size": "500ملل",
+   "productKey": "افريكان بلسم بوستر رو شامبو فوليكل|0.3l"
+  },
+  "new": {
+   "totalQty": 500,
+   "name": "رو افريكان شامبو او بلسم 500 مل",
+   "unitPrice": 419.9,
+   "sizeValue": 500,
+   "packCount": 1,
+   "qtyText": "500 مل",
+   "size": "500 مل",
+   "productKey": "رو افريكان شامبو او بلسم|0.5l"
+  },
+  "srcPage": "fl274",
+  "source": "flyer captions (fl272, fl274, fl284)",
+  "note": "4 one-card-multi-product offers split"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "row_added",
+  "id": "spinneys-a06741fc-2",
+  "store": "سبينس",
+  "field": "new row",
+  "old": null,
+  "new": {
+   "name": "رو افريكان فوليكال بوستر 300 مل",
+   "size": "300 مل",
+   "sizeValue": 300,
+   "unitPrice": 699.83
+  },
+  "srcPage": "fl274",
+  "source": "flyer captions (fl272, fl274, fl284)",
+  "note": "4 one-card-multi-product offers split"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-3a4feae7",
+  "store": "سبينس",
+  "field": "name, productKey, size",
+  "old": {
+   "name": "سولا اكيلير كراميل محشو الشوكولاتة 45 جرام او بارادايس توفي مشكل 100 قطعة او شيكوهند شوكولاتة محشو جوز الهند 28 قطعة",
+   "size": "45جم",
+   "productKey": "اكيلير بارادايس توفي جوز سولا شوكولاته شيكوهند كراميل محشو مشكل هند|4.5kg"
+  },
+  "new": {
+   "name": "سولا اكيلير كراميل محشو الشوكولاتة 45 جم",
+   "size": "45 جم",
+   "productKey": "سولا اكيلير كراميل محشو الشوكولاته|0.045kg"
+  },
+  "srcPage": "fl284",
+  "source": "flyer captions (fl272, fl274, fl284)",
+  "note": "4 one-card-multi-product offers split"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "row_added",
+  "id": "spinneys-3a4feae7-2",
+  "store": "سبينس",
+  "field": "new row",
+  "old": null,
+  "new": {
+   "name": "بارادايس توفي مشكل 100 قطعة",
+   "size": "100 قطعة",
+   "sizeValue": 100,
+   "unitPrice": 0.56
+  },
+  "srcPage": "fl284",
+  "source": "flyer captions (fl272, fl274, fl284)",
+  "note": "4 one-card-multi-product offers split"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "row_added",
+  "id": "spinneys-3a4feae7-3",
+  "store": "سبينس",
+  "field": "new row",
+  "old": null,
+  "new": {
+   "name": "شيكوهند شوكولاتة محشو جوز الهند 28 قطعة",
+   "size": "28 قطعة",
+   "sizeValue": 28,
+   "unitPrice": 2.01
+  },
+  "srcPage": "fl284",
+  "source": "flyer captions (fl272, fl274, fl284)",
+  "note": "4 one-card-multi-product offers split"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-fefb7e7a",
+  "store": "زهران ماركت",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 339.9,
+   "unitBasis": "كجم",
+   "pricePer100g": 33.99
+  },
+  "srcPage": "fl196",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-8bdbe91e",
+  "store": "سبينس",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 8.57,
+   "unitBasis": "قطعة",
+   "pricePer100g": 856.79
+  },
+  "srcPage": "fl272",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-0499f460",
+  "store": "سبينس",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 9.28,
+   "unitBasis": "قطعة",
+   "pricePer100g": 928.21
+  },
+  "srcPage": "fl272",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-c7469555",
+  "store": "سبينس",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 242.86,
+   "unitBasis": "كجم",
+   "pricePer100g": 24.29
+  },
+  "srcPage": "fl282",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-c6908149",
+  "store": "سبينس",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 203.33,
+   "unitBasis": "كجم",
+   "pricePer100g": 20.33
+  },
+  "srcPage": "fl282",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-75ea400f",
+  "store": "سبينس",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 151.79,
+   "unitBasis": "كجم",
+   "pricePer100g": 15.18
+  },
+  "srcPage": "fl283",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-07f0af08",
+  "store": "سبينس",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 888.33,
+   "unitBasis": "كجم",
+   "pricePer100g": 88.83
+  },
+  "srcPage": "fl286",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-73ad145393",
+  "store": "العثيم",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 141.06,
+   "unitBasis": "كجم",
+   "pricePer100g": 14.11
+  },
+  "srcPage": "fl498",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "royalhouse-eed6f34b",
+  "store": "رويال هاوس",
+  "field": "unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null
+  },
+  "new": {
+   "unitPrice": 0.06,
+   "unitBasis": "قطعة"
+  },
+  "srcPage": "royal-house-supermarket/monthly-offers/p35",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "royalhouse-3fd31897",
+  "store": "رويال هاوس",
+  "field": "unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null
+  },
+  "new": {
+   "unitPrice": 0.06,
+   "unitBasis": "قطعة"
+  },
+  "srcPage": "royal-house-supermarket/monthly-offers/p35",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "royalhouse-00adbf2b",
+  "store": "رويال هاوس",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 197.0,
+   "unitBasis": "لتر",
+   "pricePer100g": 19.7
+  },
+  "srcPage": "royal-house-supermarket/monthly-offers/p40",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-902de6ba",
+  "store": "العثيم",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 141.06,
+   "unitBasis": "كجم",
+   "pricePer100g": 14.11
+  },
+  "srcPage": "fl608",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-d4f7022e",
+  "store": "العثيم",
+  "field": "unitBasis, unitPrice, unitType",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "unitType": null
+  },
+  "new": {
+   "unitPrice": 605.48,
+   "unitBasis": "كجم",
+   "unitType": "وزن"
+  },
+  "srcPage": "fl618",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-535f99cb",
+  "store": "العثيم",
+  "field": "unitBasis, unitPrice, unitType",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "unitType": null
+  },
+  "new": {
+   "unitPrice": 688.43,
+   "unitBasis": "كجم",
+   "unitType": "وزن"
+  },
+  "srcPage": "fl618",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-58472606",
+  "store": "العثيم",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 88.78,
+   "unitBasis": "كجم",
+   "pricePer100g": 8.88
+  },
+  "srcPage": "fl618",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-6f55a981",
+  "store": "العثيم",
+  "field": "unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null
+  },
+  "new": {
+   "unitPrice": 0.05,
+   "unitBasis": "قطعة"
+  },
+  "srcPage": "fl632",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "othaim-d1782666",
+  "store": "العثيم",
+  "field": "unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null
+  },
+  "new": {
+   "unitPrice": 0.06,
+   "unitBasis": "قطعة"
+  },
+  "srcPage": "fl632",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "bim-c30876af",
+  "store": "بيم",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 192.14,
+   "unitBasis": "كجم",
+   "pricePer100g": 19.21
+  },
+  "srcPage": "bim/three-day-essentials-offers-14-december/p03",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "cff-p02-3-1",
+  "store": "كارفور",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 263.33,
+   "unitBasis": "كجم",
+   "pricePer100g": 26.33
+  },
+  "srcPage": "carrefour/fresh-food-offers-14-december/p02",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "kazyon-p23-02",
+  "store": "كازيون",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 196.15,
+   "unitBasis": "كجم",
+   "pricePer100g": 19.62
+  },
+  "srcPage": "kazyon/weekly-price-surprise-15-december/p23",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "kazyon-p23-04",
+  "store": "كازيون",
+  "field": "pricePer100g, unitBasis, unitPrice",
+  "old": {
+   "unitPrice": null,
+   "unitBasis": null,
+   "pricePer100g": null
+  },
+  "new": {
+   "unitPrice": 940.59,
+   "unitBasis": "كجم",
+   "pricePer100g": 94.06
+  },
+  "srcPage": "kazyon/weekly-price-surprise-15-december/p23",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "beitelgomla-74666958",
+  "store": "بيت الجملة",
+  "field": "sizeUnit, unitBasis, unitPrice, unitType",
+  "old": {
+   "unitPrice": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null
+  },
+  "new": {
+   "unitPrice": 519.9,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم"
+  },
+  "srcPage": "magazines/beit-elgomla/year-end-clearance-cairo-shibin-el-kom/p03",
+  "source": "owner rule 16 Dec: low end of a printed range",
+  "note": "range size: basis and unit price on the low end"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-8bdbe91e",
+  "store": "سبينس",
+  "field": "name, packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "name": "مولبد فوط ٢ + ٢ فوطه 14-16 قطعة",
+   "unitPrice": 8.57,
+   "sizeValue": 14.0,
+   "packCount": null,
+   "qtyText": null,
+   "size": "14-16قطعه"
+  },
+  "new": {
+   "totalQty": 42,
+   "name": "مولبد فوط 3 عبوة + 2 فوطة 14-16 قطعة",
+   "unitPrice": 2.86,
+   "sizeValue": 42,
+   "packCount": 3,
+   "qtyText": "3 × 14-16 قطعة",
+   "size": "3 × 14-16 قطعة"
+  },
+  "srcPage": "fl272",
+  "source": "flyer fl272 (3 packs printed), beitelgomla p03",
+  "note": "Molped/Sofy are 3 packs of 14; H&S range has no single unit price; duplicate dropped"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-0499f460",
+  "store": "سبينس",
+  "field": "name, packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "name": "سوفت فوط ماكس ماسك او عادي 14-16 قطعة",
+   "unitPrice": 9.28,
+   "sizeValue": 14.0,
+   "packCount": null,
+   "qtyText": null,
+   "size": "14-16قطعه"
+  },
+  "new": {
+   "totalQty": 42,
+   "name": "سوفي فوط ماكسى مسك أو عادي 3 × 14-16 قطعة",
+   "unitPrice": 3.09,
+   "sizeValue": 42,
+   "packCount": 3,
+   "qtyText": "3 × 14-16 قطعة",
+   "size": "3 × 14-16 قطعة"
+  },
+  "srcPage": "fl272",
+  "source": "flyer fl272 (3 packs printed), beitelgomla p03",
+  "note": "Molped/Sofy are 3 packs of 14; H&S range has no single unit price; duplicate dropped"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "beitelgomla-74666958",
+  "store": "بيت الجملة",
+  "field": "unitPrice",
+  "old": {
+   "unitPrice": 519.9
+  },
+  "new": {
+   "unitPrice": null
+  },
+  "srcPage": "magazines/beit-elgomla/year-end-clearance-cairo-shibin-el-kom/p03",
+  "source": "flyer fl272 (3 packs printed), beitelgomla p03",
+  "note": "Molped/Sofy are 3 packs of 14; H&S range has no single unit price; duplicate dropped"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "row_removed",
+  "id": "othaim-73ad145393",
+  "store": "العثيم",
+  "field": "whole row",
+  "old": {
+   "name": "وادي فود دجاج مجمد 900 - 1000 جم",
+   "price": 126.95,
+   "size": "900-1000جرام",
+   "unitPrice": 141.06
+  },
+  "new": null,
+  "srcPage": "fl498",
+  "source": "flyer fl272 (3 packs printed), beitelgomla p03",
+  "note": "Molped/Sofy are 3 packs of 14; H&S range has no single unit price; duplicate dropped"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-d38b9192",
+  "store": "زهران ماركت",
+  "field": "sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 11.08,
+   "sizeValue": 12
+  },
+  "new": {
+   "unitPrice": 33.25,
+   "sizeValue": 4
+  },
+  "srcPage": "fl216",
+  "source": "name arithmetic (rolls x ply)",
+  "note": "tissue rows: sizeValue was rolls x ply"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-8e053065",
+  "store": "زهران ماركت",
+  "field": "sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 10,
+   "sizeValue": 12
+  },
+  "new": {
+   "unitPrice": 30.0,
+   "sizeValue": 4
+  },
+  "srcPage": "fl216",
+  "source": "name arithmetic (rolls x ply)",
+  "note": "tissue rows: sizeValue was rolls x ply"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-80e46c98",
+  "store": "زهران ماركت",
+  "field": "sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 11.11,
+   "sizeValue": 9
+  },
+  "new": {
+   "unitPrice": 33.33,
+   "sizeValue": 3
+  },
+  "srcPage": "fl216",
+  "source": "name arithmetic (rolls x ply)",
+  "note": "tissue rows: sizeValue was rolls x ply"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-55718bcc",
+  "store": "زهران ماركت",
+  "field": "sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 6.25,
+   "sizeValue": 12
+  },
+  "new": {
+   "unitPrice": 18.75,
+   "sizeValue": 4
+  },
+  "srcPage": "fl216",
+  "source": "name arithmetic (rolls x ply)",
+  "note": "tissue rows: sizeValue was rolls x ply"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-1aa55f2c",
+  "store": "زهران ماركت",
+  "field": "unitPrice",
+  "old": {
+   "unitPrice": 23.75
+  },
+  "new": {
+   "unitPrice": null
+  },
+  "srcPage": "fl218",
+  "source": "name arithmetic (rolls x ply)",
+  "note": "tissue rows: sizeValue was rolls x ply"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-d204ef7f",
+  "store": "زهران ماركت",
+  "field": "packCount, sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 42.5,
+   "sizeValue": 2,
+   "packCount": null
+  },
+  "new": {
+   "unitPrice": 28.33,
+   "sizeValue": 3,
+   "packCount": 3
+  },
+  "srcPage": "fl218",
+  "source": "name arithmetic (rolls x ply)",
+  "note": "tissue rows: sizeValue was rolls x ply"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-b9ac3b80",
+  "store": "زهران ماركت",
+  "field": "packCount, sizeValue, unitPrice",
+  "old": {
+   "unitPrice": 41.25,
+   "sizeValue": 4,
+   "packCount": null
+  },
+  "new": {
+   "unitPrice": 27.5,
+   "sizeValue": 6,
+   "packCount": 6
+  },
+  "srcPage": "fl218",
+  "source": "name arithmetic (rolls x ply)",
+  "note": "tissue rows: sizeValue was rolls x ply"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "zahran-271f86d8",
+  "store": "زهران ماركت",
+  "field": "name, packCount, size, sizeValue, unitPrice",
+  "old": {
+   "name": "مناديل زينة الترا 3 طبقات 4 منديل 6 قطع",
+   "unitPrice": 19.58,
+   "sizeValue": 12,
+   "packCount": 4,
+   "size": ""
+  },
+  "new": {
+   "name": "مناديل زينة الترا 3 طبقات 480 منديل 6 قطع",
+   "unitPrice": 0.08,
+   "sizeValue": 2880,
+   "packCount": 6,
+   "size": "6 × 480 منديل"
+  },
+  "srcPage": "fl216",
+  "source": "flyer fl216 caption",
+  "note": "zahran-271f86d8: 480 tissues x 6 pieces"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-b6345a7e64",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 84.98,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 240,
+   "unitPrice": 1.06,
+   "sizeValue": 240,
+   "packCount": 3,
+   "qtyText": "3 × 80 قطعة",
+   "size": "3 × 80 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-825f8bd416",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 43.33,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 120,
+   "unitPrice": 1.08,
+   "sizeValue": 120,
+   "packCount": 3,
+   "qtyText": "3 × 40 قطعة",
+   "size": "3 × 40 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-cdd65eb9fc",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 44.32,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 120,
+   "unitPrice": 1.11,
+   "sizeValue": 120,
+   "packCount": 3,
+   "qtyText": "3 × 40 قطعة",
+   "size": "3 × 40 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-71dfd3d344",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 86.15,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 180,
+   "unitPrice": 1.44,
+   "sizeValue": 180,
+   "packCount": 3,
+   "qtyText": "3 × 60 قطعة",
+   "size": "3 × 60 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-47881faac7",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 87.88,
+   "sizeValue": 2,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 120,
+   "unitPrice": 1.46,
+   "sizeValue": 120,
+   "packCount": 2,
+   "qtyText": "2 × 60 قطعة",
+   "size": "2 × 60 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-fd3c8208b2",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 84.98,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 240,
+   "unitPrice": 1.06,
+   "sizeValue": 240,
+   "packCount": 3,
+   "qtyText": "3 × 80 قطعة",
+   "size": "3 × 80 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-87e029e970",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 84.98,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 240,
+   "unitPrice": 1.06,
+   "sizeValue": 240,
+   "packCount": 3,
+   "qtyText": "3 × 80 قطعة",
+   "size": "3 × 80 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-c501481adf",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 43.33,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 120,
+   "unitPrice": 1.08,
+   "sizeValue": 120,
+   "packCount": 3,
+   "qtyText": "3 × 40 قطعة",
+   "size": "3 × 40 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-f7703c171e",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 62.25,
+   "sizeValue": 2,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 144,
+   "unitPrice": 0.86,
+   "sizeValue": 144,
+   "packCount": 2,
+   "qtyText": "2 × 72 قطعة",
+   "size": "2 × 72 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-8512443e71",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 56.98,
+   "sizeValue": 2,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 144,
+   "unitPrice": 0.79,
+   "sizeValue": 144,
+   "packCount": 2,
+   "qtyText": "2 × 72 قطعة",
+   "size": "2 × 72 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-ad48c2f4f4",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 44.98,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 48,
+   "unitPrice": 2.81,
+   "sizeValue": 48,
+   "packCount": 3,
+   "qtyText": "3 × 16 قطعة",
+   "size": "3 × 16 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-45e3843557",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 44.98,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 48,
+   "unitPrice": 2.81,
+   "sizeValue": 48,
+   "packCount": 3,
+   "qtyText": "3 × 16 قطعة",
+   "size": "3 × 16 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-f83905f736",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 44.98,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 42,
+   "unitPrice": 3.21,
+   "sizeValue": 42,
+   "packCount": 3,
+   "qtyText": "3 × 14 قطعة",
+   "size": "3 × 14 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-1b2ff15d3c",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 44.98,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 42,
+   "unitPrice": 3.21,
+   "sizeValue": 42,
+   "packCount": 3,
+   "qtyText": "3 × 14 قطعة",
+   "size": "3 × 14 قطعة"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-80f1ee72fb",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 29.98,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 1500,
+   "unitPrice": 0.06,
+   "sizeValue": 1500,
+   "packCount": 3,
+   "qtyText": "3 × 500 منديل",
+   "size": "3 × 500 منديل"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "seoudi-8940123966",
+  "store": "سعودي ماركت",
+  "field": "packCount, qtyText, size, sizeValue, totalQty, unitPrice",
+  "old": {
+   "totalQty": null,
+   "unitPrice": 33.32,
+   "sizeValue": 3,
+   "packCount": null,
+   "qtyText": null,
+   "size": null
+  },
+  "new": {
+   "totalQty": 1500,
+   "unitPrice": 0.07,
+   "sizeValue": 1500,
+   "packCount": 3,
+   "qtyText": "3 × 500 منديل",
+   "size": "3 × 500 منديل"
+  },
+  "source": "english catalogue name: N pieces - Pack of M",
+  "note": "seoudi: pack count stored as piece count"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "bulk_label_fill",
+  "field": "size (text label only)",
+  "old": "size = \"\" while sizeValue and unitPrice were already set",
+  "new": "size written from sizeValue+sizeUnit: «400 جم» / «1 كجم» / «500 مل» / «1.5 لتر»",
+  "count": 1066,
+  "source": "site comparison reads size text (site/js/app.js cmpDetailRow ~1281), not sizeValue",
+  "note": "weight/volume rows only; the 155 pcs + 2 pack rows were excluded because 52 of them store the ply count in sizeValue"
  }
 ]
