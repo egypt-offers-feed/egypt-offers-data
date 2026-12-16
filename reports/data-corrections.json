@@ -3543,5 +3543,153 @@
   "srcPage": "magazines/kheir-zaman/new-year-savings-16-to-31-december/p05",
   "source": "owner order 16 Dec: an old price below the current price is a read from a neighbouring card, not a price",
   "note": "also kheir-b1b465fb (104.99) and kheir-ba1487bf (33.0)"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "size_and_unit_fix",
+  "id": "fathalla-29d62693 (and -2, -3)",
+  "store": "فتح الله ماركت",
+  "field": "size/sizeValue/unitPrice",
+  "old": {
+   "size": "٥٠ جم",
+   "sizeValue": 50,
+   "unitPrice": 3400.0
+  },
+  "new": {
+   "size": "٩٠ جم",
+   "sizeValue": 90,
+   "unitPrice": 1888.89
+  },
+  "srcPage": "magazines/fathalla-market/household-grocery-offers-15-december/p17",
+  "source": "card read 16 Dec at 4-6x from the downloaded flyer page",
+  "note": "caption prints «الحموي قهوة سادة و وسط/فاتح ٩٠ جم» - the ٥ in ٩٠ was read as ٥٠"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "size_and_unit_fix",
+  "id": "fathalla-24c87fe5 (and -2, -3, -4)",
+  "store": "فتح الله ماركت",
+  "field": "size/sizeValue/unitPrice",
+  "old": {
+   "size": "٥٠ جم",
+   "sizeValue": 50,
+   "unitPrice": 4320.0
+  },
+  "new": {
+   "size": "٩٠ جم",
+   "sizeValue": 90,
+   "unitPrice": 2400.0
+  },
+  "srcPage": "magazines/fathalla-market/household-grocery-offers-15-december/p17",
+  "source": "card read 16 Dec at 4-6x from the downloaded flyer page",
+  "note": "same caption: ٩٠ جم, not ٥٠ جم"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "size_and_unit_fix",
+  "id": "fathalla-e09048f6 (and -2, -3)",
+  "store": "فتح الله ماركت",
+  "field": "size/sizeValue/unitPrice",
+  "old": {
+   "size": "٢٠ جم",
+   "sizeValue": 20,
+   "unitPrice": 4300.0
+  },
+  "new": {
+   "size": "٢٠٠ جم",
+   "sizeValue": 200,
+   "unitPrice": 430.0
+  },
+  "srcPage": "magazines/fathalla-market/household-grocery-offers-15-december/p17",
+  "source": "card read 16 Dec at 4-6x from the downloaded flyer page",
+  "note": "caption prints «تميز شوكو بومس/سكوبس/رايس ٢٠٠ جم» - a trailing zero was lost"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "size_and_unit_fix",
+  "id": "fathalla-84225cb0 (and -2, -3)",
+  "store": "فتح الله ماركت",
+  "field": "size/sizeValue/unitPrice",
+  "old": {
+   "size": "٥٠ جم",
+   "sizeValue": 50,
+   "unitPrice": 2000.0
+  },
+  "new": {
+   "size": "٢٥٠ جم",
+   "sizeValue": 250,
+   "unitPrice": 400.0
+  },
+  "srcPage": "magazines/fathalla-market/household-grocery-offers-15-december/p08",
+  "source": "card read 16 Dec at 4-6x from the downloaded flyer page",
+  "note": "caption prints «لانشون رول ٢٥٠ جم (دجاج سادة-لحم زيتون-لحم سادة)» - ٢٥٠ read as ٥٠"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "size_and_unit_fix",
+  "id": "fathalla-5c1fd465",
+  "store": "فتح الله ماركت",
+  "field": "size/sizeValue/unitPrice",
+  "old": {
+   "size": "٦٥ جم",
+   "sizeValue": 65,
+   "unitPrice": 1846.15
+  },
+  "new": {
+   "size": "٢٥٠ جم",
+   "sizeValue": 250,
+   "unitPrice": 480.0
+  },
+  "srcPage": "magazines/fathalla-market/household-grocery-offers-15-december/p17",
+  "source": "card read 16 Dec at 4-6x from the downloaded flyer page",
+  "note": "caption prints «سليمان بن سادة ٢٥٠ جم»"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "badge_fix",
+  "id": "fathalla-279d50e0",
+  "store": "فتح الله ماركت",
+  "field": "printedDiscount",
+  "old": {
+   "printedDiscount": 20
+  },
+  "new": {
+   "printedDiscount": null
+  },
+  "srcPage": "magazines/fathalla-market/household-grocery-offers-15-december/p16",
+  "source": "card read 16 Dec at 4-6x from the downloaded flyer page",
+  "note": "card badge prints 20% SAVING, the two prices give 18.4% - the site shows its own computed figure"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "badge_fix",
+  "id": "fathalla-fbee6d33",
+  "store": "فتح الله ماركت",
+  "field": "printedDiscount",
+  "old": {
+   "printedDiscount": 18
+  },
+  "new": {
+   "printedDiscount": null
+  },
+  "srcPage": "magazines/fathalla-market/household-grocery-offers-15-december/p28",
+  "source": "card read 16 Dec at 4-6x from the downloaded flyer page",
+  "note": "card badge prints 18%, the two prices give 25.75%"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "packcount_fix",
+  "id": "panda-p44-5",
+  "store": "فتح الله ماركت",
+  "field": "packCount",
+  "old": {
+   "packCount": null
+  },
+  "new": {
+   "packCount": 12
+  },
+  "srcPage": "magazines/fathalla-market/household-grocery-offers-15-december/p44",
+  "source": "card read 16 Dec at 4-6x from the downloaded flyer page",
+  "note": "name prints ١٢×١ قطعة"
  }
 ]
