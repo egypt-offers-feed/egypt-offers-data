@@ -23,8 +23,10 @@ AR = '٠١٢٣٤٥٦٧٨٩'
 FACTOR = {'جم': 1, 'جرام': 1, 'جرامات': 1, 'كجم': 1000, 'كيلو': 1000,
           'كيلوجرام': 1000, 'ك': 1000, 'مل': 1, 'ملل': 1, 'ملي': 1,
           'مللي': 1, 'لتر': 1000, 'لترات': 1000}
-UNIT = '(' + '|'.join(sorted(FACTOR, key=len, reverse=True)) + ')'
-PAIR = re.compile(r'(\d+(?:\.\d+)?)\s*' + UNIT)
+# A bare 'ك' is shorthand for kilo, but only as a standalone token:
+# '١٢ كوب' is twelve cups, not 12,000 of anything.
+UNIT = '(' + '|'.join(sorted(FACTOR, key=len, reverse=True)) + ')(?![\u0621-\u064A])'
+NUM_UNIT = r'(\d+(?:\.\d+)?)\s*(' + UNIT + ')?'
 
 
 def norm(s):
@@ -41,7 +43,7 @@ def terms(row):
     """
     txt = norm(row.get('size') or '') + ' ' + norm(row.get('name') or '')
     out = []
-    for m in re.finditer(r'(\d+(?:\.\d+)?)\s*(' + '|'.join(sorted(FACTOR, key=len, reverse=True)) + ')?', txt):
+    for m in re.finditer(NUM_UNIT, txt):
         f = FACTOR.get(m.group(2) or '', 1)
         out.append((float(m.group(1)), f))
     if re.search(r'1\s*/\s*2', txt):
