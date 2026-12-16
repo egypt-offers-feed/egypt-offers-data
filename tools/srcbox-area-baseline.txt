@@ -58,14 +58,10 @@ hyperone-be148435b5
 hyperone-c165512840
 hyperone-c71dd81020
 hyperone-da7c3df1da
-kheir-1968c5d7
-kheir-25a7ccf1
-kheir-33baa6b4
 kheir-35d4c11c
 kheir-4bfed351
 kheir-65f279d0
 kheir-7ffd7071
-kheir-b0d5bf0c
 kheir-d5d76f0e
 lulu-f7f7561c
 othaim-12303b04
