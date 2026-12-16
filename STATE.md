@@ -25,3 +25,9 @@ It is not `[x0, y0, x1, y1]`, and not 0-1 fractions.
 
 Single-line minified JSON, no trailing newline. Other JSON files in the repo indent by 1.
 Every batch starts by reading `offers.json` from the current GitHub main commit, not the working tree.
+
+## Known bad flyers (srcBox does not match the printed cards)
+
+- `magazines/spinneys/dokki-opening-offers-16-december/` — boxes sit ~11% above the cards and use a
+  uniform 4-column grid on pages whose lower rows are 3 columns. Converting the convention does not
+  fix them; they need a manual crop pass. Left untouched on 16 Dec 2026 (26 rows).
