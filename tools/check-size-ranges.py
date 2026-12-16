@@ -98,6 +98,22 @@ def main(path='offers.json'):
             errors.append((r['id'], 'unitPrice %s set although the spread is %.1f%%' % (up, spread)))
         if spread <= 10 and up is None:
             errors.append((r['id'], 'unitPrice missing although the spread is %.1f%%' % spread))
+    # Owner's rule, 16 Dec 2026: when the name prints a pack split ("5+1",
+    # "8+1", "2+1") and the size divides exactly by that split, the pack count
+    # is printed on the card and must be filled. An empty packCount here is how
+    # a row publishes with no quantity the customer can compare.
+    split = re.compile(r'(\d+)\s*\+\s*(\d+)')
+    for r in rows:
+        if r.get('packCount') or r.get('unitPrice') is None:
+            continue
+        m = split.search(norm(str(r.get('name') or '')))
+        sv = r.get('sizeValue')
+        if not m or not sv:
+            continue
+        tot = int(m.group(1)) + int(m.group(2))
+        if tot and abs(float(sv) / tot - round(float(sv) / tot)) < 1e-9:
+            errors.append((r['id'], 'name prints %s and sizeValue %g divides by it, but packCount is empty'
+                           % (m.group(0), sv)))
     small_pc = 0
     for r in rows:
         if not is_nonfood(r.get('category')):
