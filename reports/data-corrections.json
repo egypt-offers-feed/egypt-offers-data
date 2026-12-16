@@ -3377,5 +3377,85 @@
   "count": 1066,
   "source": "site comparison reads size text (site/js/app.js cmpDetailRow ~1281), not sizeValue",
   "note": "weight/volume rows only; the 155 pcs + 2 pack rows were excluded because 52 of them store the ply count in sizeValue"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "kazyon-p04-05",
+  "store": "كازيون",
+  "field": "unitBasis",
+  "old": {
+   "unitBasis": "لفة"
+  },
+  "new": {
+   "unitBasis": "قطعة"
+  },
+  "srcPage": "kazyon/weekly-price-surprise-15-december/p04",
+  "source": "owner rule 16 Dec: only كجم/لتر/قطعة; لفة was showing on the live site",
+  "note": "canonical basis: the unit price is per piece either way, number unchanged"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "kazyon-p04-10",
+  "store": "كازيون",
+  "field": "unitBasis",
+  "old": {
+   "unitBasis": "لفة"
+  },
+  "new": {
+   "unitBasis": "قطعة"
+  },
+  "srcPage": "kazyon/weekly-price-surprise-15-december/p04",
+  "source": "owner rule 16 Dec: only كجم/لتر/قطعة; لفة was showing on the live site",
+  "note": "canonical basis: the unit price is per piece either way, number unchanged"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "kazyon-p04-11",
+  "store": "كازيون",
+  "field": "unitBasis",
+  "old": {
+   "unitBasis": "لفة"
+  },
+  "new": {
+   "unitBasis": "قطعة"
+  },
+  "srcPage": "kazyon/weekly-price-surprise-15-december/p04",
+  "source": "owner rule 16 Dec: only كجم/لتر/قطعة; لفة was showing on the live site",
+  "note": "canonical basis: the unit price is per piece either way, number unchanged"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "spinneys-c3dc76ab",
+  "store": "سبينس",
+  "field": "unitPrice",
+  "old": {
+   "unitPrice": 956.25
+  },
+  "new": {
+   "unitPrice": null
+  },
+  "srcPage": "fl282",
+  "source": "owner rule 16 Dec: no unit price under 50 g/ml in personal care/cosmetics/perfume",
+  "note": "size 40 g - a per-litre/per-kilo figure is arithmetically right but meaningless for the shopper"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "field_fix",
+  "id": "beitelgomla-d83c660e",
+  "store": "بيت الجملة",
+  "field": "unitPrice",
+  "old": {
+   "unitPrice": 3831.67
+  },
+  "new": {
+   "unitPrice": null
+  },
+  "srcPage": "magazines/beit-elgomla/year-end-clearance-cairo-shibin-el-kom/p04",
+  "source": "owner rule 16 Dec: no unit price under 50 g/ml in personal care/cosmetics/perfume",
+  "note": "size 30.0 ml - a per-litre/per-kilo figure is arithmetically right but meaningless for the shopper"
  }
 ]
