@@ -43,6 +43,17 @@ Every product image is a crop of the WHOLE tile as printed on the flyer:
 Not a product-only cutout on a whitened background. Applies to every store and every flyer.
 Reference crops approved by Moataz: flyers/fl236.jpg tiles (مترو ماركت), December 2026.
 
+## srcBox format (required)
+
+`srcBox` is `[x, y, width, height]` in percent of the page image, for every row and every store:
+`x`/`y` are the top-left corner, `width`/`height` the size. It is never `[x0, y0, x1, y1]`.
+A row written as corners runs past 100 and its crop falls off the page.
+
+- `tools/check-srcbox.py` fails when a box is not four numbers in 0..100, when a side is too
+  small to crop, or when `x + width` / `y + height` runs past 100. Run it before every upload.
+  A corners-written box that still fits inside 100 cannot be told apart by the check: open the
+  crop before trusting such a row.
+
 ## Offers sourced from a store's own social post
 Some offers come from a store's official Instagram post rather than a flyer page. Those records
 carry the post URL in srcWeb and no flyer page, so srcPage and the image fields are empty.
