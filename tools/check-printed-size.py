@@ -29,6 +29,7 @@ AR = '٠١٢٣٤٥٦٧٨٩'
 UNIT = r'(?:جم|جرام|جرامات|كجم|كيلو|كيلوجرام|مل|ملل|ملي|لتر|لترات)'
 QTY = re.compile(r'(\d+(?:\.\d+)?)\s*' + UNIT)
 COMPOUND_HINTS = ('+', ' أو ', 'مجان', 'هدية', 'هديه', '×', '*')
+GIFT = ('هدية', 'هديه', 'مجان', 'فرشاة', 'فرشه')
 APPLIANCE = ('غسالة', 'ثلاجة', 'تلاجة', 'فرن', 'سخان', 'غلاية', 'ميكروويف', 'قلاية',
              'خلاط', 'قطاعة', 'فريزر', 'تلفزيون', 'بوتاجاز', 'مكنسة', 'مروحة', 'مكواة',
              'LED', 'موبايل', 'MOBILE', 'لاب توب', 'شاشة', 'غساله', 'ثلاجه')
@@ -43,6 +44,8 @@ def classify(row):
     name = norm(row.get('name') or '')
     if row.get('category') == 'منزل وأجهزة' or any(k in name for k in APPLIANCE):
         return 'appliance'
+    if any(k in name for k in GIFT):
+        return 'gift'
     qtys = QTY.findall(size)
     if not qtys:
         return None
@@ -58,7 +61,7 @@ def classify(row):
 def main(path='offers.json'):
     doc = json.load(open(path, encoding='utf-8'))
     rows = doc['offers'] if isinstance(doc, dict) else doc
-    simple, compound, appliance = [], [], []
+    simple, compound, appliance, gift = [], [], [], []
     for o in rows:
         if o.get('sizeValue'):
             continue
@@ -69,12 +72,18 @@ def main(path='offers.json'):
             compound.append(o)
         elif kind == 'appliance':
             appliance.append(o)
-    print('%d rows print a weight/volume with no sizeValue: %d to fill, %d compound, %d appliance specs'
-          % (len(simple) + len(compound) + len(appliance), len(simple), len(compound), len(appliance)))
+        elif kind == 'gift':
+            gift.append(o)
+    print('%d rows print a weight/volume with no sizeValue: %d to fill, %d compound, %d gift cards, %d appliance specs'
+          % (len(simple) + len(compound) + len(appliance) + len(gift), len(simple), len(compound), len(gift), len(appliance)))
     print('\nSIMPLE (fill these):')
     for o in simple:
         print('  %-22s %-13s %-42s size=%-16s price=%s'
               % (o['id'], o['store'], o['name'][:40], str(o.get('size'))[:14], o.get('price')))
+    print('\nGIFT cards (a bonus item shares the price, leave alone):')
+    for o in gift:
+        print('  %-22s %-13s %-42s size=%s'
+              % (o['id'], o['store'], o['name'][:40], str(o.get('size'))[:24]))
     print('\nAPPLIANCE specs (leave alone, never fill):')
     for o in appliance:
         print('  %-22s %-13s %-42s size=%s'
