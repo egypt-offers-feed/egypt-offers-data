@@ -2828,12 +2828,11 @@
      "mapsUrl": "https://bassemmarket.com/ar/Branch/%d8%a7%d9%84%d8%af%d8%a8%d9%84%d9%88%d9%85%d8%a7%d8%b3%d9%8a%d9%8a%d9%86-2/",
      "city": "الساحل الشمالي",
      "citySource": "official branch page",
-     "lat": 31.01048848154131,
-     "lng": 29.61084001513816,
      "mapsPlace": "Bassem Market",
-     "coordSource": "store branch page Google Maps embed",
+     "coordSource": "removed: official page embed puts it in the sea",
      "branchSource": "official_site",
-     "source": "https://bassemmarket.com/ar/Branch/ pages 1-4 and each branch own page (checked 2026-12-07)"
+     "source": "https://bassemmarket.com/ar/Branch/ pages 1-4 and each branch own page (checked 2026-12-07)",
+     "coordNote": "إحداثي الصفحة الرسمية للفرع ده (31.010488, 29.610840) واقع في البحر على بعد كام كيلو من الساحل — غلط. اتشال لحد ما يتأكد."
     },
     {
      "name": "قناة السويس",
