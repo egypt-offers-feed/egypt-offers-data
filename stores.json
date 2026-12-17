@@ -491,12 +491,15 @@
     {
      "name": "كارفور داندى مول",
      "address": "Km 28, Cairo–Alexandria Desert Road, Ground Floor, Dandy Mega Mall",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dandy%20Mega%20Mall%2C%20Km%2028%2C%20Cairo%E2%80%93Alexandria%20Desert%20Road%2C%20Ground%20Floor%2C%20Dandy%20Mega%20Mall%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/Carrefour+Dandy+Mall/data=!3d30.0631941!4d31.027472",
      "deliveryPhone": null,
      "city": "الشيخ زايد",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.0631941,
+     "lng": 31.027472,
+     "coordSource": "Google Maps place page — Google Maps place «Carrefour Dandy Mall» = the row (Dandy Mega Mall on the desert road)"
     },
     {
      "name": "Mazar Mall – Al Haram",
@@ -1629,12 +1632,15 @@
     {
      "name": "Panda Supermarket Maadi Branch/ سوبر ماركت بنده فرع المعادي",
      "address": "7A Corniche El Nil, Dallah Tower, below Vodafone Egypt, Maadi",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maadi%20%E2%80%93%20Dallah%20Tower%2C%207A%20Corniche%20El%20Nil%2C%20Dallah%20Tower%2C%20below%20Vodafone%20Egypt%2C%20Maadi%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/Panda+Supermarket+Maadi+Branch%2F+%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A8%D9%86%D8%AF%D9%87+%D9%81%D8%B1%D8%B9+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A/data=!4m7!3m6!1s0x1458473c5728c6ef:0xa06813a420e792aa!8m2!3d29.9614895!4d31.2471794",
      "deliveryPhone": null,
      "city": "القاهرة",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 29.9614895,
+     "lng": 31.2471794,
+     "coordSource": "Google Maps place page — Google Maps place, name matches the row exactly; Maps address «Corniche El Nile» matches the data street"
     },
     {
      "name": "Nasr City – Makram Ebeid",
@@ -1692,22 +1698,28 @@
     {
      "name": "أسواق العثيم - ميدان تريومف",
      "address": "130 El Nozha Street, Triumph Square, Heliopolis",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Heliopolis%20%E2%80%93%20Triumph%20Square%2C%20130%20El%20Nozha%20Street%2C%20Triumph%20Square%2C%20Heliopolis%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/%D8%A3%D8%B3%D9%88%D8%A7%D9%82+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85+-+%D9%85%D9%8A%D8%AF%D8%A7%D9%86+%D8%AA%D8%B1%D9%8A%D9%88%D9%85%D9%81/data=!3d30.1012976!4d31.3429115",
      "deliveryPhone": null,
      "city": "القاهرة",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.1012976,
+     "lng": 31.3429115,
+     "coordSource": "Google Maps place page — Google Maps place, name matches the row exactly (Triumph Square = the data address square)"
     },
     {
      "name": "سوبر ماركت اسواق عبدالله العثيم فرع عدن",
      "address": "7 El Mosiqar Ali Ismail Street (formerly Aden Street), off El Tahrir Street, Dokki",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dokki%20%E2%80%93%20Ali%20Ismail%20Street%2C%207%20El%20Mosiqar%20Ali%20Ismail%20Street%20%28formerly%20Aden%20Street%29%2C%20off%20El%20Tahrir%20Street%2C%20Dokki%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D8%B3%D9%88%D8%A7%D9%82+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87+%D8%A7%D9%84%D8%B9%D8%AB%D9%8A%D9%85+%D9%81%D8%B1%D8%B9+%D8%B9%D8%AF%D9%86/data=!3d30.0517019!4d31.1926253",
      "deliveryPhone": null,
      "city": "الجيزة",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.0517019,
+     "lng": 31.1926253,
+     "coordSource": "Google Maps place page — Google Maps place, name matches the row exactly"
     },
     {
      "name": "Abdullah Al Othaim Market",
