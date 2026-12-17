@@ -228,5 +228,10 @@
   "dir": "magazines/saudi/daily-home-care-30-november",
   "pages": 87,
   "cover": "p01.jpg"
+ },
+ "spinneys/extra-weekly-offers-16-december": {
+  "dir": "magazines/spinneys/extra-weekly-offers-16-december",
+  "pages": 5,
+  "cover": "p01.jpg"
  }
 }
