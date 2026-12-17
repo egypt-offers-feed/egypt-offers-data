@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""هايبر بنده — عروض نهاية الأسبوع ١٧ حتى ١٩ ديسمبر ٢٠٢٦ (١٧ صفحة).
+المصدر: https://www.wowdeals.me/eg/hyper-panda/catalogs/weekend-offers-17-to-19-december
+"""
+import json
+
+ED = 'weekend-offers-17-to-19-december'
+SRC = f'hyper-panda/{ED}'
+WEB = 'https://www.wowdeals.me/eg/hyper-panda/catalogs/weekend-offers-17-to-19-december'
+DATE_TEXT = 'العروض سارية من ١٧ ديسمبر ٢٠٢٦ وحتى ١٩ ديسمبر ٢٠٢٦ أو حتى نفاد الكمية'
+START, END = '2026-12-17', '2026-12-19'
+
+def row(page, n, box, name, price, old, cat, size, sv, su, up, basis, utype):
+    return {
+        'id': f'panda-we17-p{page:02d}-{n:02d}',
+        'store': 'هايبر بنده',
+        'name': name,
+        'price': price,
+        'oldPrice': old,
+        'startDate': START,
+        'endDate': END,
+        'dateText': DATE_TEXT,
+        'category': cat,
+        'size': size,
+        'image': '',
+        'alsoAt': [],
+        'srcPage': f'{SRC}/p{page:02d}',
+        'srcBox': box,
+        'flyerFile': f'magazines/{SRC}/p{page:02d}.jpg',
+        'pageNo': page,
+        'srcWeb': WEB,
+        'sizeValue': sv,
+        'sizeUnit': su,
+        'unitPrice': up,
+        'unitBasis': basis,
+        'unitType': utype,
+    }
+
+KG = ('١ كجم', 1000, 'g', 'كجم', 'وزن')
+
+def kg(page, n, box, name, price, old, cat):
+    size, sv, su, basis, utype = KG
+    return row(page, n, box, name, price, old, cat, size, sv, su, price, basis, utype)
+
+rows = [
+    # ---- صفحة ٢ ----
+    kg(2, 1, [4, 24, 49, 29], 'أوراك دجاج احجم', 99.95, 109.95, 'لحوم ودواجن وأسماك'),
+    kg(2, 2, [53, 24, 42, 29], 'صدور بانيه دجاج احجم', 199.95, 229.95, 'لحوم ودواجن وأسماك'),
+    kg(2, 3, [4, 55, 31, 34], 'شيش دجاج احجم', 169.95, 199.95, 'لحوم ودواجن وأسماك'),
+    kg(2, 4, [35, 55, 29, 34], 'اجنحه دجاج احجم', 59.95, 73.95, 'لحوم ودواجن وأسماك'),
+    kg(2, 5, [64, 55, 31, 34], 'دبوس دجاج احجم', 119.95, 129.95, 'لحوم ودواجن وأسماك'),
+]
+
+if __name__ == '__main__':
+    data = json.load(open('offers.json', encoding='utf-8'))
+    ids = {r['id'] for r in rows}
+    out = [r for r in data if r['id'] not in ids] + rows
+    out.sort(key=lambda r: (r.get('store', ''), r.get('id', '')))
+    open('offers.json', 'w', encoding='utf-8').write(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
+    print('total', len(out), 'rows_in_builder', len(rows))
