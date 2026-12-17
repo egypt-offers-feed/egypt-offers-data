@@ -2123,12 +2123,15 @@
     {
      "name": "Nasr City – Hassan El Maamoun Street",
      "address": "Hassan El Maamoun Street, Sixth District, Nasr City",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nasr%20City%20%E2%80%93%20Hassan%20El%20Maamoun%20Street%2C%20Hassan%20El%20Maamoun%20Street%2C%20Sixth%20District%2C%20Nasr%20City%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.0677909,31.3565392",
      "deliveryPhone": null,
      "city": "القاهرة",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.0677909,
+     "lng": 31.3565392,
+     "coordSource": "Google Maps «مترو ماركت» — العنوان على ماب «84 حسن مأمون» = Hassan El Maamoun في الداتا"
     },
     {
      "name": "Madinaty – B1",
