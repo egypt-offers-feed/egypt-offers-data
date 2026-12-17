@@ -27,6 +27,9 @@ suspects=[]
 for r in rows:
     for field in ('name','size'):
         v=r.get(field) or ''
+        # bilingual rows are "عربي / English": the English half is a real product
+        # name, so only the Arabic half is checked ("EL BAWADI", "OLIVE OIL", "5L")
+        v=v.split('/')[0]
         if not ARABIC.search(v):        # English-only: not a misread
             continue
         for tok in sorted(set(LATIN_RUN.findall(v))|set(DIGIT_LETTER.findall(v))):
