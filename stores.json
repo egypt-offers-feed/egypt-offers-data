@@ -3377,10 +3377,13 @@
      "address": "29 Sheikh Mohamed Abdallah Deraz Street, Ard El Golf, Heliopolis",
      "city": null,
      "pageGroup": "Cairo Branches",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=29%20Sheikh%20Mohamed%20Abdallah%20Deraz%20Street%2C%20Ard%20El%20Golf%2C%20Heliopolis%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/بيت+الجمله+فتح+الله+ماركت+ارض+الجولف/@30.0827691,31.3343129,17z/data=!4m6!3m5!1s0x0:0x0!8m2!3d30.0827691!4d31.3343129",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
-     "branchSource": "official_site"
+     "branchSource": "official_site",
+     "lat": 30.0827691,
+     "lng": 31.3343129,
+     "coordSource": "Google Maps place: بيت الجمله فتح الله ماركت ارض الجولف — ٢٩ شارع عبدالله دراز، أرض الجولف"
     },
     {
      "name": "October",
@@ -3407,10 +3410,13 @@
      "address": "Inside Future Mall, next to the German University",
      "city": null,
      "pageGroup": "Cairo Branches",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inside%20Future%20Mall%2C%20next%20to%20the%20German%20University%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/سوبر+ماركت+بيت+الجملة/@29.9818764,31.4260868,17z/data=!4m6!3m5!1s0x0:0x0!8m2!3d29.9818764!4d31.4260868",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
-     "branchSource": "official_site"
+     "branchSource": "official_site",
+     "lat": 29.9818764,
+     "lng": 31.4260868,
+     "coordSource": "Google Maps place: سوبر ماركت بيت الجملة — future mall, New Cairo 3"
     },
     {
      "name": "Maadi",
