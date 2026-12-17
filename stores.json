@@ -15,12 +15,16 @@
      "name": "احمد فخرى",
      "address": "10 شارع احمد فخرى بجوار مستشفى حسبو",
      "city": "القاهرة",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=10%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D8%AD%D9%85%D8%AF%20%D9%81%D8%AE%D8%B1%D9%89%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%AD%D8%B3%D8%A8%D9%88%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/Awlad+Ragab+%D8%A7%D9%88%D9%84%D8%A7%D8%AF+%D8%B1%D8%AC%D8%A8+%D9%81%D8%B1%D8%B9+%D8%A7%D8%AD%D9%85%D8%AF+%D9%81%D8%AE%D8%B1%D9%89/@30.0677105,31.3491918,17z/data=!4m6!3m5!1s0x14583e0b7aa17b1b:0x85d1d31af42ec91!8m2!3d30.0677105!4d31.3491918",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
      "branchSource": "official_site",
      "phone": "01152242114",
-     "phoneSource": "https://www.awladragab.com/ar/Branches.aspx"
+     "phoneSource": "https://www.awladragab.com/ar/Branches.aspx",
+     "lat": 30.0677105,
+     "lng": 31.3491918,
+     "coordSource": "Google Maps place: Awlad Ragab اولاد رجب فرع احمد فخرى (name + street + landmark مستشفى حسبو match)",
+     "coordNote": "جوجل: 5 شارع أحمد فخرى بجوار مستشفى حسبو · الداتا: 10 شارع أحمد فخرى — نفس الشارع ونفس العلامة"
     },
     {
      "name": "ميدان الجزائر",
