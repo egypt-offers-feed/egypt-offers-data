@@ -1646,13 +1646,17 @@
     {
      "name": "سوبر ماركت بنده العبور",
      "address": "Salman El Farsi Street, opposite Al Obour Club, Neighborhood 8, First District, Al Obour",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Al%20Obour%20%E2%80%93%20Salman%20El%20Farsi%20Street%2C%20Salman%20El%20Farsi%20Street%2C%20opposite%20Al%20Obour%20Club%2C%20Neighborhood%208%2C%20First%20District%2C%20Al%20Obour%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/Panda+Supermarket/@30.2322396,31.4602676,17z/data=!4m6!3m5!1s0x0:0x0!8m2!3d30.2322396!4d31.4602676",
      "phone": null,
      "deliveryPhone": null,
      "city": "العبور",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.2322396,
+     "lng": 31.4602676,
+     "coordSource": "Google Maps place: Panda Supermarket — Salaman El Farsey, Obour",
+     "coordNote": "الداتا: شارع سلمان الفارسي أمام نادي العبور — جوجل: شارع سلمان الفارسي، العبور (نفس الشارع)"
     },
     {
      "name": "Panda Supermarket Maadi Branch/ سوبر ماركت بنده فرع المعادي",
