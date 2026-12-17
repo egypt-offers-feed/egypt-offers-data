@@ -3286,30 +3286,39 @@
      "address": "Madinaty B12",
      "city": null,
      "pageGroup": "Cairo Branches",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madinaty%20B12%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B004'52.9%22N+31%C2%B040'26.1%22E/@30.0808895,31.6726878,16.25z/data=!4m4!3m3!8m2!3d30.0813611!4d31.6739167?entry=tts&g_ep=EgoyMDI0MDkwNC4wKgBIAVAD",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
-     "branchSource": "official_site"
+     "branchSource": "official_site",
+     "lat": 30.0813611,
+     "lng": 31.6739167,
+     "coordSource": "https://www.bgomla.com/branches (official branch map link)"
     },
     {
      "name": "Madinaty 2",
      "address": "Madinaty, Craft Zone, Block 7",
      "city": null,
      "pageGroup": "Cairo Branches",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madinaty%2C%20Craft%20Zone%2C%20Block%207%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/search/30.074103,+31.674932?entry=tts&g_ep=EgoyMDI0MTIxMS4wIPu8ASoASAFQAw%3D%3D",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
-     "branchSource": "official_site"
+     "branchSource": "official_site",
+     "lat": 30.074103,
+     "lng": 31.674932,
+     "coordSource": "https://www.bgomla.com/branches (official branch map link)"
     },
     {
      "name": "Fifth Settlement",
      "address": "5th District – Inside Mercato Mall",
      "city": null,
      "pageGroup": "Cairo Branches",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=5th%20District%20%E2%80%93%20Inside%20Mercato%20Mall%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/Marcato+Mall/@30.0004147,31.4113337,17z/data=!3m1!4b1!4m6!3m5!1s0x14583c91a16a7f7d:0xa2fbc5e9e71ddfc7!8m2!3d30.0004101!4d31.4139086!16s%2Fg%2F11cl_jvj4f?entry=tts",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
-     "branchSource": "official_site"
+     "branchSource": "official_site",
+     "lat": 30.0004101,
+     "lng": 31.4139086,
+     "coordSource": "https://www.bgomla.com/branches (official branch map link)"
     },
     {
      "name": "Ard El Golf",
@@ -3356,10 +3365,13 @@
      "address": "Hussein Sedky Square, in front of Maadi Hotel",
      "city": null,
      "pageGroup": "Cairo Branches",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hussein%20Sedky%20Square%2C%20in%20front%20of%20Maadi%20Hotel%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9+%D8%B3%D9%88%D8%A8%D8%B1+%D9%85%D8%A7%D8%B1%D9%83%D8%AA+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%E2%80%AD/@29.9587484,31.2537762,17z/data=!3m1!4b1!4m6!3m5!1s0x1458477427ca3c35:0x73c22ccea9873c87!8m2!3d29.9587438!4d31.2512013!16s%2Fg%2F11mng13zt8?coh=219816&entry=tts&g_ep=EgoyMDI0MDgxOS4wKgBIAVAD",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
-     "branchSource": "official_site"
+     "branchSource": "official_site",
+     "lat": 29.9587438,
+     "lng": 31.2512013,
+     "coordSource": "https://www.bgomla.com/branches (official branch map link)"
     },
     {
      "name": "Hosary",
