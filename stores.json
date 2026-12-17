@@ -3635,6 +3635,177 @@
    "slug": "samy-salama",
    "nameEn": "Samy Salama",
    "sourceNote": "added from the offers feed: the chain runs live flyer editions (anniversary 64 years, 1-15 December 2026); no website, phone or branch list confirmed yet"
+  },
+  {
+   "store": "الراية ماركت",
+   "website": null,
+   "phone": "16508",
+   "phoneKind": "hotline (contact block, every branch)",
+   "delivery": null,
+   "branches": "https://www.wowdeals.me/eg/alrayah-market",
+   "source": "https://www.wowdeals.me/eg/alrayah-market",
+   "sourceKind": "aggregator",
+   "sourceNote": "offers and branch list published by wowdeals (Hello Winter, 16-26 December 2026); no official site verified",
+   "branchList": [
+    {
+     "name": "المنيا – شارع طه حسين",
+     "address": "شارع طه حسين، خلف فندق إيتاب، بجوار مؤمن",
+     "city": "المنيا",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B7%D9%87%20%D8%AD%D8%B3%D9%8A%D9%86%D8%8C%20%D8%AE%D9%84%D9%81%20%D9%81%D9%86%D8%AF%D9%82%20%D8%A5%D9%8A%D8%AA%D8%A7%D8%A8%D8%8C%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%A4%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%A7",
+     "phone": "16508"
+    },
+    {
+     "name": "المنيا – شارع الجيش",
+     "address": "٣٣ شارع الجيش، امتداد ميدان الساعة، بجوار بي تك",
+     "city": "المنيا",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D9%A3%D9%A3%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B4%D8%8C%20%D8%A7%D9%85%D8%AA%D8%AF%D8%A7%D8%AF%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9%D8%8C%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D8%A8%D9%8A%20%D8%AA%D9%83%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%A7",
+     "phone": "16508"
+    },
+    {
+     "name": "المنيا – كورنيش النيل",
+     "address": "كورنيش النيل، أمام أبراج نقابة الأطباء",
+     "city": "المنيا",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D9%86%D9%8A%D9%84%D8%8C%20%D8%A3%D9%85%D8%A7%D9%85%20%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC%20%D9%86%D9%82%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%A7",
+     "phone": "16508"
+    },
+    {
+     "name": "أسوان – كورنيش النيل",
+     "address": "١٤٩ كورنيش النيل، أبراج زهرة أسوان، بجوار غبور",
+     "city": "أسوان",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D9%A1%D9%A4%D9%A9%20%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D9%86%D9%8A%D9%84%D8%8C%20%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%B2%D9%87%D8%B1%D8%A9%20%D8%A3%D8%B3%D9%88%D8%A7%D9%86%D8%8C%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D8%BA%D8%A8%D9%88%D8%B1%20%D8%A3%D8%B3%D9%88%D8%A7%D9%86",
+     "phone": "16508"
+    },
+    {
+     "name": "أسوان – العقاد",
+     "address": "قطعة ٣٨، حوض المنشية، بندر أسوان",
+     "city": "أسوان",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D9%82%D8%B7%D8%B9%D8%A9%20%D9%A3%D9%A8%D8%8C%20%D8%AD%D9%88%D8%B6%20%D8%A7%D9%84%D9%85%D9%86%D8%B4%D9%8A%D8%A9%D8%8C%20%D8%A8%D9%86%D8%AF%D8%B1%20%D8%A3%D8%B3%D9%88%D8%A7%D9%86%20%D8%A3%D8%B3%D9%88%D8%A7%D9%86",
+     "phone": "16508"
+    },
+    {
+     "name": "أسوان – الطابية",
+     "address": "شارع شرق البندر عند شارع عباس فريد، أمام بنك التعمير والإسكان ومستشفى الهلال الأحمر، بجوار مسجد الطابية",
+     "city": "أسوان",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B4%D8%B1%D9%82%20%D8%A7%D9%84%D8%A8%D9%86%D8%AF%D8%B1%20%D8%B9%D9%86%D8%AF%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%A8%D8%A7%D8%B3%20%D9%81%D8%B1%D9%8A%D8%AF%D8%8C%20%D8%A3%D9%85%D8%A7%D9%85%20%D8%A8%D9%86%D9%83%20%D8%A7%D9%84%D8%AA%D8%B9%D9%85%D9%8A%D8%B1%20%D9%88%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86%20%D9%88%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1%D8%8C%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9%20%D8%A3%D8%B3%D9%88%D8%A7%D9%86",
+     "phone": "16508"
+    },
+    {
+     "name": "أسيوط – شارع المحافظة",
+     "address": "شارع المحافظة، بجوار مدرسة الوحدة العربية",
+     "city": "أسيوط",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%D8%8C%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A3%D8%B3%D9%8A%D9%88%D8%B7",
+     "phone": "16508"
+    },
+    {
+     "name": "مصر الجديدة – الشيراتون، سقر قريش",
+     "address": "٥٩ عمارات سقر قريش، خلف مسجد الفاروق، إسكان الشيراتون، مصر الجديدة",
+     "city": "القاهرة",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D9%A5%D9%A9%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B3%D9%82%D8%B1%20%D9%82%D8%B1%D9%8A%D8%B4%D8%8C%20%D8%AE%D9%84%D9%81%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D9%88%D9%82%D8%8C%20%D8%A5%D8%B3%D9%83%D8%A7%D9%86%20%D8%A7%D9%84%D8%B4%D9%8A%D8%B1%D8%A7%D8%AA%D9%88%D9%86%D8%8C%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+     "phone": "16508"
+    },
+    {
+     "name": "مدينة نصر – شارع ذاكر حسين",
+     "address": "١٣ شارع ذاكر حسين، الحي السابع، مدينة نصر",
+     "city": "القاهرة",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D9%A1%D9%A3%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B0%D8%A7%D9%83%D8%B1%20%D8%AD%D8%B3%D9%8A%D9%86%D8%8C%20%D8%A7%D9%84%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+     "phone": "16508"
+    },
+    {
+     "name": "مدينة نصر – الواحة",
+     "address": "شارع مهدي عرفة، ميدان الواحة، الحي العاشر، مدينة نصر",
+     "city": "القاهرة",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%85%D9%87%D8%AF%D9%8A%20%D8%B9%D8%B1%D9%81%D8%A9%D8%8C%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A9%D8%8C%20%D8%A7%D9%84%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+     "phone": "16508"
+    },
+    {
+     "name": "مدينة نصر – الوفاء والأمل",
+     "address": "شارع نجاحي سراج، أمام بوابة الوفاء والأمل، مدينة نصر",
+     "city": "القاهرة",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%86%D8%AC%D8%A7%D8%AD%D9%8A%20%D8%B3%D8%B1%D8%A7%D8%AC%D8%8C%20%D8%A3%D9%85%D8%A7%D9%85%20%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D9%88%D9%81%D8%A7%D8%A1%20%D9%88%D8%A7%D9%84%D8%A3%D9%85%D9%84%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+     "phone": "16508"
+    },
+    {
+     "name": "المقطم – شارع ٩",
+     "address": "قطعة ٩١٢٨، شارع ٩، بجوار مستشفى المقطم التخصصي",
+     "city": "القاهرة",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D9%82%D8%B7%D8%B9%D8%A9%20%D9%A9%D9%A1%D9%A2%D9%A8%D8%8C%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A9%D8%8C%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%85%D9%82%D8%B7%D9%85%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+     "phone": "16508"
+    },
+    {
+     "name": "المعادي – شارع ١٠٥",
+     "address": "شارع ١٠٥، مقر عمر أفندي سابقًا، المعادي",
+     "city": "القاهرة",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A1%D9%A0%D9%A5%D8%8C%20%D9%85%D9%82%D8%B1%20%D8%B9%D9%85%D8%B1%20%D8%A3%D9%81%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A7%D8%A8%D9%82%D9%8B%D8%A7%D8%8C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+     "phone": "16508"
+    },
+    {
+     "name": "المهندسين – شارع السودان",
+     "address": "٤٣٥ شارع السودان، مقر أسواق القصر سابقًا، المهندسين",
+     "city": "الجيزة",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D9%A4%D9%A3%D9%A5%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D8%8C%20%D9%85%D9%82%D8%B1%20%D8%A3%D8%B3%D9%88%D8%A7%D9%82%20%D8%A7%D9%84%D9%82%D8%B5%D8%B1%20%D8%B3%D8%A7%D8%A8%D9%82%D9%8B%D8%A7%D8%8C%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+     "phone": "16508"
+    },
+    {
+     "name": "فيصل – المريوطية",
+     "address": "١٠٦ شارع الملك فيصل، المريوطية، بجوار كشري الأعرابي ومطعم مصرواي",
+     "city": "الجيزة",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D9%A1%D9%A0%D9%A6%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D9%81%D9%8A%D8%B5%D9%84%D8%8C%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%88%D8%B7%D9%8A%D8%A9%D8%8C%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%83%D8%B4%D8%B1%D9%8A%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A%20%D9%88%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%B5%D8%B1%D9%88%D8%A7%D9%8A%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+     "phone": "16508"
+    },
+    {
+     "name": "الأقصر – لوكسور ريزورت",
+     "address": "عمارة ١٠، كمبوند لوكسور ريزورت على النيل",
+     "city": "الأقصر",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A9%20%D9%A1%D9%A0%D8%8C%20%D9%83%D9%85%D8%A8%D9%88%D9%86%D8%AF%20%D9%84%D9%88%D9%83%D8%B3%D9%88%D8%B1%20%D8%B1%D9%8A%D8%B2%D9%88%D8%B1%D8%AA%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%86%D9%8A%D9%84%20%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1",
+     "phone": "16508"
+    },
+    {
+     "name": "الأقصر – العوامية",
+     "address": "شارع المدينة المنورة، جزيرة العوامية",
+     "city": "الأقصر",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9%D8%8C%20%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1",
+     "phone": "16508"
+    },
+    {
+     "name": "سوهاج – المصنوعات",
+     "address": "عمارات الأوقاف، شارع المدارس، مدينة ناصر",
+     "city": "سوهاج",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A3%D9%88%D9%82%D8%A7%D9%81%D8%8C%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%A7%D8%B5%D8%B1%20%D8%B3%D9%88%D9%87%D8%A7%D8%AC",
+     "phone": "16508"
+    },
+    {
+     "name": "سوهاج – برج الخليفة",
+     "address": "برج الخليفة، شارع الثقافة، أمام الملاعب المفتوحة",
+     "city": "سوهاج",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%81%D8%A9%D8%8C%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9%D8%8C%20%D8%A3%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%B9%D8%A8%20%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9%20%D8%B3%D9%88%D9%87%D8%A7%D8%AC",
+     "phone": "16508"
+    },
+    {
+     "name": "الزقازيق – القومية",
+     "address": "شارع الغشام، برج الشنشال، بجوار مستشفى صلاح سالم",
+     "city": "الزقازيق",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%BA%D8%B4%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%B4%D9%86%D8%B4%D8%A7%D9%84%D8%8C%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%B5%D9%84%D8%A7%D8%AD%20%D8%B3%D8%A7%D9%84%D9%85%20%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82",
+     "phone": "16508"
+    },
+    {
+     "name": "الزقازيق – شارع الجلاء",
+     "address": "شارع الجلاء، بجوار الكفراوي موتورز وعمر أفندي",
+     "city": "الزقازيق",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D8%A1%D8%8C%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D8%A7%D9%84%D9%83%D9%81%D8%B1%D8%A7%D9%88%D9%8A%20%D9%85%D9%88%D8%AA%D9%88%D8%B1%D8%B2%20%D9%88%D8%B9%D9%85%D8%B1%20%D8%A3%D9%81%D9%86%D8%AF%D9%8A%20%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82",
+     "phone": "16508"
+    }
+   ],
+   "branchListSource": "https://www.wowdeals.me/eg/alrayah-market",
+   "branchListNote": "branch names and addresses as published by the flyer source; phone is the chain hotline 16508 on every branch; not checked against an official store site",
+   "catalogues": [
+    {
+     "title": "Hello Winter",
+     "url": "https://www.wowdeals.me/eg/alrayah-market/catalogs/hello-winter-16-december",
+     "validFrom": "2026-12-16",
+     "validTo": "2026-12-26"
+    }
+   ],
+   "lastChecked": "2026-12-16"
   }
  ],
  "reviewedAt": "2026-12-10"
