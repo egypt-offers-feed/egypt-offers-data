@@ -181,7 +181,7 @@
  },
  "metro/surprise-savings-16-to-31-december": {
   "dir": "magazines/metro/surprise-savings-16-to-31-december",
-  "pages": 49,
+  "pages": 61,
   "cover": "p01.jpg"
  },
  "el-fergany-market/winter-offers-10-december": {
@@ -197,6 +197,36 @@
  "carrefour/fresh-food-offers-17-december": {
   "dir": "magazines/carrefour/fresh-food-offers-17-december",
   "pages": 7,
+  "cover": "p01.jpg"
+ },
+ "bim/weekend-offers-10-december": {
+  "dir": "magazines/bim/weekend-offers-10-december",
+  "pages": 3,
+  "cover": "p01.jpg"
+ },
+ "carrefour/weekend-home-furniture-offers-10-december": {
+  "dir": "magazines/carrefour/weekend-home-furniture-offers-10-december",
+  "pages": 37,
+  "cover": "p01.jpg"
+ },
+ "carrefour/weekend-offers-selected-stores-11-december": {
+  "dir": "magazines/carrefour/weekend-offers-selected-stores-11-december",
+  "pages": 2,
+  "cover": "p01.jpg"
+ },
+ "hyper-one/golden-days-weekend-mobile-offers-10-december": {
+  "dir": "magazines/hyper-one/golden-days-weekend-mobile-offers-10-december",
+  "pages": 4,
+  "cover": "p01.jpg"
+ },
+ "kazyon/fresh-offers-10-december": {
+  "dir": "magazines/kazyon/fresh-offers-10-december",
+  "pages": 2,
+  "cover": "p01.jpg"
+ },
+ "saudi/daily-home-care-30-november": {
+  "dir": "magazines/saudi/daily-home-care-30-november",
+  "pages": 87,
   "cover": "p01.jpg"
  }
 }
