@@ -63,9 +63,16 @@ for w in wow_slugs:
         if w.replace('-egypt','')==f.replace('-market','').replace('-egypt',''): best,score=f,999
     if best: mapping[w]=best
 
-def get(url):
+def get(url,retry=True):
     req=urllib.request.Request(url,headers={'User-Agent':UA})
-    return urllib.request.urlopen(req,timeout=20).read().decode('utf-8','replace')
+    try:
+        return urllib.request.urlopen(req,timeout=25).read().decode('utf-8','replace')
+    except urllib.error.HTTPError:
+        raise
+    except Exception:
+        if not retry: raise
+        time.sleep(4)          # one retry on a timeout/connection error, never on 429/503
+        return get(url,retry=False)
 
 # read every store page once, collecting slugs; learn folder mapping from real overlaps
 pages={}
