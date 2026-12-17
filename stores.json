@@ -155,62 +155,80 @@
     {
      "name": "Shubra – Rod El Farag",
      "address": "Rod El Farag, Shubra",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shubra%20%E2%80%93%20Rod%20El%20Farag%2C%20Rod%20El%20Farag%2C%20Shubra%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B004'52.7%22N+31%C2%B014'16.9%22E/@30.0812915,31.2354464,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.0812915!4d31.2380213?q=30.0812915,31.2380213&z=17&hl=en&entry=tts&shorturl=1",
      "deliveryPhone": null,
      "city": "القاهرة",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.0812915,
+     "lng": 31.2380213,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "El Herafeyeen – Gamal Abdel Nasser Street",
      "address": "Gamal Abdel Nasser Street, El Herafeyeen",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Herafeyeen%20%E2%80%93%20Gamal%20Abdel%20Nasser%20Street%2C%20Gamal%20Abdel%20Nasser%20Street%2C%20El%20Herafeyeen%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B008'45.9%22N+31%C2%B023'43.5%22E/@30.1460876,31.3928359,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.1460876!4d31.3954108?q=30.1460876,31.3954108&z=17&hl=en&entry=tts&shorturl=1",
      "deliveryPhone": null,
      "city": "القاهرة",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.1460876,
+     "lng": 31.3954108,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "Mohandessin – Ahmed Orabi Street",
      "address": "Ahmed Orabi Street, Mohandessin",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mohandessin%20%E2%80%93%20Ahmed%20Orabi%20Street%2C%20Ahmed%20Orabi%20Street%2C%20Mohandessin%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B004'07.5%22N+31%C2%B011'53.7%22E/@30.0687401,31.1956609,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.0687401!4d31.1982358?q=30.0687401,31.1982358&z=17&hl=en&entry=tts&shorturl=1",
      "deliveryPhone": null,
      "city": "الجيزة",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.0687401,
+     "lng": 31.1982358,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "6th of October – Gloria Mall",
      "address": "Inside Gloria Mall, 6th of October City",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=6th%20of%20October%20%E2%80%93%20Gloria%20Mall%2C%20Inside%20Gloria%20Mall%2C%206th%20of%20October%20City%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/29%C2%B057'36.2%22N+30%C2%B055'14.7%22E/@29.9600548,30.9181747,17z/data=!3m1!4b1!4m4!3m3!8m2!3d29.9600548!4d30.9207496?q=29.9600548,30.9207496&z=17&hl=en&entry=tts&shorturl=1",
      "deliveryPhone": null,
      "city": "السادس من أكتوبر",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 29.9600548,
+     "lng": 30.9207496,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "El Haram – El Orouba",
      "address": "El Orouba, El Haram",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Haram%20%E2%80%93%20El%20Orouba%2C%20El%20Orouba%2C%20El%20Haram%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/29%C2%B059'07.4%22N+31%C2%B010'05.4%22E/@29.985393,31.1655864,17z/data=!3m1!4b1!4m4!3m3!8m2!3d29.985393!4d31.1681613?q=29.985393,31.1681613&z=17&hl=en&entry=tts&shorturl=1",
      "deliveryPhone": null,
      "city": "الجيزة",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 29.985393,
+     "lng": 31.1681613,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "Ain Shams – Manshiyet El Tahrir",
      "address": "Manshiyet El Tahrir, Ain Shams",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ain%20Shams%20%E2%80%93%20Manshiyet%20El%20Tahrir%2C%20Manshiyet%20El%20Tahrir%2C%20Ain%20Shams%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B007'22.0%22N+31%C2%B019'19.1%22E/@30.1227801,31.3194094,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.1227801!4d31.3219843?q=30.1227801,31.3219843&z=17&hl=en&entry=tts&shorturl=1",
      "deliveryPhone": null,
      "city": "القاهرة",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.1227801,
+     "lng": 31.3219843,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "Bahtim – El Shabrawy Street",
@@ -226,9 +244,12 @@
      "address": "Helwan",
      "city": "القاهرة",
      "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Helwan%2C%20Helwan%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/29%C2%B050'34.7%22N+31%C2%B020'09.0%22E/@29.8429695,31.3332617,17z/data=!3m1!4b1!4m4!3m3!8m2!3d29.8429695!4d31.3358366?hl=en&entry=ttu&g_ep=EgoyMDI0MDkwNC4wIKXMDSoASAFQAw%3D%3D",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 29.8429695,
+     "lng": 31.3358366,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "Ain Shams – Ahmed Esmat Street",
@@ -244,63 +265,84 @@
      "address": "New Nozha",
      "city": "القاهرة",
      "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New%20Nozha%2C%20New%20Nozha%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B007'29.5%22N+31%C2%B022'01.6%22E/@30.1248513,31.3645218,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.1248513!4d31.3670967?q=30.1248513,31.3670967&z=17&hl=en&entry=tts&shorturl=1",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.1248513,
+     "lng": 31.3670967,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "Ain Shams – El Naam",
      "address": "El Naam, Ain Shams",
      "city": "القاهرة",
      "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ain%20Shams%20%E2%80%93%20El%20Naam%2C%20El%20Naam%2C%20Ain%20Shams%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B007'03.3%22N+31%C2%B019'02.8%22E/@30.1175921,31.3148736,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.1175921!4d31.3174485?q=30.1175921,31.3174485&z=17&hl=en&entry=tts&shorturl=1",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.1175921,
+     "lng": 31.3174485,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "Zahraa Ain Shams",
      "address": "Zahraa Ain Shams",
      "city": "القاهرة",
      "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zahraa%20Ain%20Shams%2C%20Zahraa%20Ain%20Shams%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B007'54.0%22N+31%C2%B020'03.6%22E/@30.1316667,31.3343333,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.1316667!4d31.3343333?hl=en&entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.1316667,
+     "lng": 31.3343333,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "Alf Maskan – Ahmed Ismail Street",
      "address": "Ahmed Ismail Street, Alf Maskan",
      "city": "القاهرة",
      "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Alf%20Maskan%20%E2%80%93%20Ahmed%20Ismail%20Street%2C%20Ahmed%20Ismail%20Street%2C%20Alf%20Maskan%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B007'06.8%22N+31%C2%B019'53.3%22E/@30.118557,31.3288889,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.118557!4d31.3314638?q=30.118557,31.3314638&z=17&hl=en&entry=tts&shorturl=1",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.118557,
+     "lng": 31.3314638,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "El Matareya",
      "address": "El Matareya",
      "city": "القاهرة",
      "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Matareya%2C%20El%20Matareya%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B006'40.6%22N+31%C2%B018'16.2%22E/@30.1112632,31.3019279,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.1112632!4d31.3045028?q=30.1112632,31.3045028&z=17&hl=en&entry=tts&shorturl=1",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.1112632,
+     "lng": 31.3045028,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "Faisal – Faculty of Physical Education",
      "address": "Faisal, near the Faculty of Physical Education",
      "city": "الجيزة",
      "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Faisal%20%E2%80%93%20Faculty%20of%20Physical%20Education%2C%20Faisal%2C%20near%20the%20Faculty%20of%20Physical%20Education%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/29%C2%B059'42.4%22N+31%C2%B011'19.1%22E/@30.0117709,31.1860632,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.0117709!4d31.1886381?q=30.0117709,31.1886381&z=17&hl=en&entry=tts&shorturl=1",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.0117709,
+     "lng": 31.1886381,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     },
     {
      "name": "Faisal – El Eshreen",
      "address": "El Eshreen, Faisal",
      "city": "الجيزة",
      "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Faisal%20%E2%80%93%20El%20Eshreen%2C%20El%20Eshreen%2C%20Faisal%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B001'09.4%22N+31%C2%B011'09.2%22E/@30.0192712,31.1833176,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.0192712!4d31.1858925?q=30.019271200000006,31.185892499999994&z=17&hl=en&entry=tts&shorturl=1",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.0192712,
+     "lng": 31.1858925,
+     "coordSource": "https://elfergany.com/branches (official branch map link)"
     }
    ],
    "branchListSource": "Moataz branches file (7 Dec 2026) — 16 row(s) for this store",
