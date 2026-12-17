@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""سبينيز إكسترا — Extra Weekly Offers ١٦–٢٢ ديسمبر ٢٠٢٦ (٥ صفحات).
+"""سبينس إكسترا — Extra Weekly Offers ١٦–٢٢ ديسمبر ٢٠٢٦ (٥ صفحات).
 المصدر: https://www.wowdeals.me/eg/spinneys-egypt/catalogs/extra-weekly-offers-16-december
 الفروع المطبوعة على الغلاف: مول العرب · مول طنطا · إيناوكس.
 """
@@ -29,7 +29,7 @@ HOME = 'منزل وأجهزة'
 def row(page, n, box, name, price, old, cat, size, sv, su, up, basis, utype,
         disc=None, save=None):
     return {
-        'id': f'spinneys-ew16-p{page:02d}-{n:02d}', 'store': 'سبينيز', 'name': name,
+        'id': f'spinneys-ew16-p{page:02d}-{n:02d}', 'store': 'سبينس', 'name': name,
         'price': price, 'oldPrice': old, 'startDate': START, 'endDate': END,
         'dateText': DATE_TEXT, 'category': cat, 'size': size, 'image': '', 'alsoAt': [],
         'srcPage': f'{SRC}/p{page:02d}', 'srcBox': box,
