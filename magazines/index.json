@@ -173,5 +173,25 @@
  "bim/three-day-weekend-offers-17-to-19-december": {
   "dir": "magazines/bim/three-day-weekend-offers-17-to-19-december",
   "pages": 10
+ },
+ "hyper-panda/weekend-offers-17-to-19-december": {
+  "dir": "magazines/hyper-panda/weekend-offers-17-to-19-december",
+  "pages": 17,
+  "cover": "p01.jpg"
+ },
+ "metro/surprise-savings-16-to-31-december": {
+  "dir": "magazines/metro/surprise-savings-16-to-31-december",
+  "pages": 49,
+  "cover": "p01.jpg"
+ },
+ "el-fergany-market/winter-offers-10-december": {
+  "dir": "magazines/el-fergany-market/winter-offers-10-december",
+  "pages": 47,
+  "cover": "p01.jpg"
+ },
+ "royal-house-supermarket/10-days-fresh-offers-11-december": {
+  "dir": "magazines/royal-house-supermarket/10-days-fresh-offers-11-december",
+  "pages": 4,
+  "cover": "p01.jpg"
  }
 }
