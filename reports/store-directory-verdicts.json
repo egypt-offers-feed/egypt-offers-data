@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-17",
   "rule": "One verdict per store, written by the daily 04:00 review. Only a value the store publishes on its own site or flyer is recorded; a field nobody publishes stays empty. deadEnds lists routes already tried so the next run does not repeat them.",
   "codesAndInstallments": {
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-17",
     "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
-    "result": "Read 15 Dec through the ?q= URLs: HyperOne 12 months 0% (started 01/11/2026, valid until 31/12/2026), Fathallah Markets 6 months 0% (01/11/2026-31/12/2026), Carrefour up to 20% discount online (started 01/09/2026, valid until 31/12/2026). All three unchanged, so codes.json and bank-offers.json were left untouched.",
+    "result": "Read 17 Dec through the ?q= URLs: HyperOne 12 months 0% (started 01/11/2026, valid until 31/12/2026), Fathallah Markets 6 months 0% (01/11/2026-31/12/2026), Carrefour up to 20% discount online (started 01/09/2026, valid until 31/12/2026). All three unchanged, so codes.json and bank-offers.json were left untouched.",
     "howToRead": "Open https://www.cibeg.com/en/personal/cib-offers/offers?q=HyperOne (and ?q=Fathalla, ?q=Carrefour) in the browser and read the page text: the offers list is paginated 12 of 74, so the plain page does not show every supermarket card, and the page's own search box is flaky in the browser (the submit button sits under the nav autocomplete). The ?q= URL is the reliable route."
   },
   "stores": [
@@ -52,23 +52,23 @@
     {
       "store": "لولو",
       "verdict": "blocked",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-17",
       "sources": [
         "https://www.luluhypermarket.com/en-eg",
         "https://www.luluhypermarket.com/en-eg/storelocator"
       ],
       "done": [
-        "Store locator retried: still a Cloudflare 522 origin timeout, third day running."
+        "Store locator retried on the weekly date: still a Cloudflare 522 origin timeout (17 Dec), the fourth failed run (8, 9, 10, 17 Dec)."
       ],
       "deadEnds": [
-        "Store locator still returns Cloudflare error 522, second day in a row: the store origin is down, not the page."
+        "The store origin is down, not the page: Cloudflare 522 'Connection timed out' every attempt since 8 Dec."
       ],
       "gaps": [
         "Only 1 branch row, no addresses, no hours, delivery terms not read."
       ],
-      "nextTry": "Weekly now, not daily: the store origin has returned Cloudflare 522 on three runs (8, 9, 10 Dec). Check again on or after 17 Dec; if the locator answers 200, go back to daily and read the branch list.",
+      "nextTry": "Stay weekly: check again on or after 24 Dec; if the locator answers 200, read the branch list and go back to daily.",
       "cadence": "weekly",
-      "nextCheckAfter": "2026-12-17"
+      "nextCheckAfter": "2026-12-24"
     },
     {
       "store": "كارفور",
@@ -191,13 +191,13 @@
     {
       "store": "بيت الجملة",
       "verdict": "verified",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sources": [
         "https://www.bgomla.com/contactus",
         "https://www.bgomla.com/branches"
       ],
       "done": [
-        "Contact page re-read: hotline 15677, head office number and address unchanged; no hours or delivery block added."
+        "Re-read 17 Dec: same 25 branches, hotline 15677 and head office +2033816112 unchanged; still no hours or delivery block on the site. The footer email Beitelgomla@mysite.com is a website-template placeholder and was not recorded."
       ],
       "deadEnds": [],
       "gaps": [
@@ -208,7 +208,7 @@
     {
       "store": "فتح الله ماركت",
       "verdict": "verified",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "sources": [
         "https://www.fathallamarket.com.eg/"
       ],
@@ -299,13 +299,13 @@
     {
       "store": "سبينس",
       "verdict": "verified",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
       "sources": [
         "https://spinneys-egypt.com/ar/stores",
         "https://spinneys-egypt.com/ar/contact"
       ],
       "done": [
-        "Re-read /ar/stores 15 Dec: same 32 branches, same 22 with printed hours; unchanged."
+        "Re-read /ar/stores 17 Dec: same 32 branches, same 22 with printed hours; unchanged."
       ],
       "deadEnds": [],
       "gaps": [
