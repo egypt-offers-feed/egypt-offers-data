@@ -343,6 +343,48 @@
      "lat": 30.0192712,
      "lng": 31.1858925,
      "coordSource": "https://elfergany.com/branches (official branch map link)"
+    },
+    {
+     "name": "العبور – الحي الأول",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B014'04.5%22N+31%C2%B028'05.7%22E/@30.2345809,31.4656869,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.2345809!4d31.4682618?q=30.2345809,31.4682618&z=17&hl=en&entry=tts&shorturl=1",
+     "lat": 30.2345809,
+     "lng": 31.4682618,
+     "coordSource": "https://elfergany.com/branches (official branch map link)",
+     "branchSource": "https://elfergany.com/branches",
+     "source": "https://elfergany.com/branches"
+    },
+    {
+     "name": "تريومف – مصر الجديدة",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B006'06.3%22N+31%C2%B020'42.1%22E/@30.1017588,31.3424524,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.1017588!4d31.3450273?hl=en&entry=tts&shorturl=1",
+     "lat": 30.1017588,
+     "lng": 31.3450273,
+     "coordSource": "https://elfergany.com/branches (official branch map link)",
+     "branchSource": "https://elfergany.com/branches",
+     "source": "https://elfergany.com/branches"
+    },
+    {
+     "name": "عباس العقاد – مدينة نصر",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B003'33.6%22N+31%C2%B020'12.7%22E/@30.0593455,31.3342754,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.0593455!4d31.3368503?q=30.0593455,31.3368503&z=17&hl=en&entry=tts&shorturl=1",
+     "lat": 30.0593455,
+     "lng": 31.3368503,
+     "coordSource": "https://elfergany.com/branches (official branch map link)",
+     "branchSource": "https://elfergany.com/branches",
+     "source": "https://elfergany.com/branches"
+    },
+    {
+     "name": "الزيتون – ترعة الجبل",
+     "mapsUrl": "https://www.google.com/maps/place/30%C2%B006'27.0%22N+31%C2%B018'27.9%22E/@30.1075102,31.3051605,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.1075102!4d31.3077354?q=30.1075102,31.3077354&z=17&hl=en&entry=tts&shorturl=1",
+     "lat": 30.1075102,
+     "lng": 31.3077354,
+     "coordSource": "https://elfergany.com/branches (official branch map link)",
+     "branchSource": "https://elfergany.com/branches",
+     "source": "https://elfergany.com/branches"
+    },
+    {
+     "name": "عين شمس",
+     "branchSource": "https://elfergany.com/branches",
+     "source": "https://elfergany.com/branches",
+     "coordNote": "صفحة المتجر بتدي الفرع ده نفس إحداثيات «أحمد عصمت» بالحرف — واحد منهم غلط، فماكتبتش إحداثي."
     }
    ],
    "branchListSource": "Moataz branches file (7 Dec 2026) — 16 row(s) for this store",
