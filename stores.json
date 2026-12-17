@@ -2239,7 +2239,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.0059689,30.9712212",
+     "lat": 30.0059689,
+     "lng": 30.9712212,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "الهرم",
@@ -2247,7 +2251,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 09: 00 am - 01:00 am | Thursday to Friday . 09: 00 am - 02:00 am",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=29.9894372,31.1470589",
+     "lat": 29.9894372,
+     "lng": 31.1470589,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "المنيا",
@@ -2255,7 +2263,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=28.085458755493164,30.803407669067383",
+     "lat": 28.085458755493164,
+     "lng": 30.803407669067383,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "مدينة نصر-توكانو مول",
@@ -2263,7 +2275,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.06116,31.322914",
+     "lat": 30.06116,
+     "lng": 31.322914,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "مدينة نصر- سالي مول",
@@ -2271,7 +2287,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.0498649,31.3501141",
+     "lat": 30.0498649,
+     "lng": 31.3501141,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "الغردقة- الدهار",
@@ -2279,7 +2299,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=27.2453443,33.8250448",
+     "lat": 27.2453443,
+     "lng": 33.8250448,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "الشيخ زايد- مزار مول",
@@ -2287,7 +2311,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Friday . 09: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.034011998609692,30.958142280578613",
+     "lat": 30.034011998609692,
+     "lng": 30.958142280578613,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "6 اكتوبر - سيتي سكيب مول",
@@ -2295,7 +2323,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Friday . 09: 00 am - 12:00 am",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=29.9628931,30.9271502",
+     "lat": 29.9628931,
+     "lng": 30.9271502,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "اسكندرية- سموحة",
@@ -2303,19 +2335,31 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=31.216545557298158,29.956100990021397",
+     "lat": 31.216545557298158,
+     "lng": 29.956100990021397,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "التجمع الخامس- بيرل دي روا",
      "address": "شارع الجامعة الامريكية- التجمع الخامس",
      "branchSource": "official_site",
-     "source": "https://spinneys-egypt.com/ar/stores"
+     "source": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.0036183,31.5040639",
+     "lat": 30.0036183,
+     "lng": 31.5040639,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "التجمع الخامس- ارينا مول",
      "address": "ارينا مول التجمع الخامس شارع البنوك",
      "branchSource": "official_site",
-     "source": "https://spinneys-egypt.com/ar/stores"
+     "source": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.01882553100586,31.425662994384766",
+     "lat": 30.01882553100586,
+     "lng": 31.425662994384766,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "طنطا",
@@ -2323,31 +2367,51 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.842655181884766,31.02029800415039",
+     "lat": 30.842655181884766,
+     "lng": 31.02029800415039,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "السادات",
      "address": "سفن ستارز مول المنطقة الخامسة المحور المركزي امام منطقة البنوك",
      "branchSource": "official_site",
-     "source": "https://spinneys-egypt.com/ar/stores"
+     "source": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.37273406982422,30.500370025634766",
+     "lat": 30.37273406982422,
+     "lng": 30.500370025634766,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "المقطم – شارع 9",
      "address": "شارع 9 بجوار ميدان النافورة، المقطم",
      "branchSource": "official_site",
-     "source": "https://spinneys-egypt.com/ar/stores"
+     "source": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.01485,31.2826472",
+     "lat": 30.01485,
+     "lng": 31.2826472,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "المهندسين - ش سوريا",
      "address": "42 شارع سوريا، ميت عقبة، حي العجوزة، الجيزة.",
      "branchSource": "official_site",
-     "source": "https://spinneys-egypt.com/ar/stores"
+     "source": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.05252685458191,31.19437486495253",
+     "lat": 30.05252685458191,
+     "lng": 31.19437486495253,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "المعادي- جراند مول",
      "address": "امام جراند مول بجوار فبنك HSBC",
      "branchSource": "official_site",
-     "source": "https://spinneys-egypt.com/ar/stores"
+     "source": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=29.9665528,31.2700761",
+     "lat": 29.9665528,
+     "lng": 31.2700761,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "الشروق",
@@ -2355,7 +2419,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.114523499999997,31.606975299999988",
+     "lat": 30.114523499999997,
+     "lng": 31.606975299999988,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "سنزو مول- الغردقة",
@@ -2363,7 +2431,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 10: 00 am - 11:00 pm | Thursday to Friday . 10: 00 am - 12:00 am",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=27.0954755,33.8219952",
+     "lat": 27.0954755,
+     "lng": 33.8219952,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "مارينا ڤالي",
@@ -2371,7 +2443,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.826950727838952,28.97499093934942",
+     "lat": 30.826950727838952,
+     "lng": 28.97499093934942,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "أمواچ ريڤيت مول",
@@ -2379,19 +2455,31 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.992765676090798,28.676410461375028",
+     "lat": 30.992765676090798,
+     "lng": 28.676410461375028,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "المهندسين - جزيرة العرب",
      "address": "54 جزيرة العرب، جزيرة ميت عقبة، حي العجوزة، الجيزة",
      "branchSource": "official_site",
-     "source": "https://spinneys-egypt.com/ar/stores"
+     "source": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.05601562224903,31.202146838516168",
+     "lat": 30.05601562224903,
+     "lng": 31.202146838516168,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "المنصورة",
      "address": "برج عوض الله – شارع الجيش – ميدان أم كلثوم، المنصورة",
      "branchSource": "official_site",
-     "source": "https://spinneys-egypt.com/ar/stores"
+     "source": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=31.04696267134559,31.39568577944918",
+     "lat": 31.04696267134559,
+     "lng": 31.39568577944918,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "زهراء المعادي",
@@ -2403,7 +2491,11 @@
      "name": "العبور",
      "address": "محور العبور الرئيسى ، هب مول، بجوار تشيل اوت بمدخل العبور",
      "branchSource": "official_site",
-     "source": "https://spinneys-egypt.com/ar/stores"
+     "source": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.178812,31.472142",
+     "lat": 30.178812,
+     "lng": 31.472142,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "الدقي",
@@ -2411,7 +2503,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.040937,31.218035",
+     "lat": 30.040937,
+     "lng": 31.218035,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "سويل لايك",
@@ -2419,7 +2515,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=29.990065,30.997278",
+     "lat": 29.990065,
+     "lng": 30.997278,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "الإسكندرية - جليم",
@@ -2427,7 +2527,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=31.238599,29.961722",
+     "lat": 31.238599,
+     "lng": 29.961722,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "إسترادا",
@@ -2435,7 +2539,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.02135377799922,30.982524957392698",
+     "lat": 30.02135377799922,
+     "lng": 30.982524957392698,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "التجمع الخامس - مول ايناواكس",
@@ -2443,7 +2551,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.019912503877794,31.464635631491017",
+     "lat": 30.019912503877794,
+     "lng": 31.464635631491017,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "العين السخنة",
@@ -2451,7 +2563,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Friday . 09: 00 am - 01:00 am",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=29.444154,32.485462",
+     "lat": 29.444154,
+     "lng": 32.485462,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "النزهة",
@@ -2459,7 +2575,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Wednesdays . 09: 00 am - 10:00 pm | Thursday to Friday . 09: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.13141788040849,31.38263176727474",
+     "lat": 30.13141788040849,
+     "lng": 31.38263176727474,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     },
     {
      "name": "مول ذا جراي",
@@ -2467,7 +2587,11 @@
      "branchSource": "official_site",
      "source": "https://spinneys-egypt.com/ar/stores",
      "hours": "Saturday to Friday . 10: 00 am - 11:00 pm",
-     "hoursSource": "https://spinneys-egypt.com/ar/stores"
+     "hoursSource": "https://spinneys-egypt.com/ar/stores",
+     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=30.086555,31.600813",
+     "lat": 30.086555,
+     "lng": 31.600813,
+     "coordSource": "https://spinneys-egypt.com/ar/stores (official branch map link)"
     }
    ],
    "branchListSource": "https://spinneys-egypt.com/ar/stores (official list, 32 branches, re-read 2026-12-07)",
