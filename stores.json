@@ -30,23 +30,30 @@
      "name": "ميدان الجزائر",
      "address": "149 شارع النصر - ميدان الجزائر - المعادي",
      "city": "القاهرة",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=149%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20-%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%20-%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/اولاد+رجب+Awlad+Ragab/@29.9746324,31.2772047,17z/data=!4m6!3m5!1s0x145838649161f38f:0x369ee460c4b77993!8m2!3d29.9746324!4d31.2772047",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
      "branchSource": "official_site",
      "phone": "01025555297",
-     "phoneSource": "https://www.awladragab.com/ar/Branches.aspx"
+     "phoneSource": "https://www.awladragab.com/ar/Branches.aspx",
+     "lat": 29.9746324,
+     "lng": 31.2772047,
+     "coordSource": "Google Maps place: اولاد رجب Awlad Ragab — شارع النصر، من ميدان الجزائر"
     },
     {
      "name": "حدائق حلوان",
      "address": "32 شارع حسن حسنى بجوار مترو حدائق حلوان",
      "city": "القاهرة",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=32%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%AD%D8%B3%D9%86%20%D8%AD%D8%B3%D9%86%D9%89%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%AA%D8%B1%D9%88%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/اولاد+رجب+Awlad+Ragab+حدائق+حلوان/@29.895821,31.3034333,17z/data=!4m6!3m5!1s0x145837abfbf61749:0x86a8abaf61961f3a!8m2!3d29.895821!4d31.3034333",
      "mapsUrlSource": "official_address_search",
      "addressSource": "official_site",
      "branchSource": "official_site",
      "phone": "01025555312",
-     "phoneSource": "https://www.awladragab.com/ar/Branches.aspx"
+     "phoneSource": "https://www.awladragab.com/ar/Branches.aspx",
+     "lat": 29.895821,
+     "lng": 31.3034333,
+     "coordSource": "Google Maps place: اولاد رجب Awlad Ragab حدائق حلوان — شارع حسن حسنى، حدائق حلوان",
+     "coordNote": "جوجل: 13 شارع حسن حسنى · الداتا: 32 — نفس الشارع والمنطقة"
     },
     {
      "name": "الظاهر",
@@ -478,12 +485,15 @@
     {
      "name": "Cairo Festival City Mall",
      "address": "Cairo Festival City Mall, Ring Road at Taha Hussein Axis, Fifth Settlement, New Cairo",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cairo%20Festival%20City%20Mall%2C%20Cairo%20Festival%20City%20Mall%2C%20Ring%20Road%20at%20Taha%20Hussein%20Axis%2C%20Fifth%20Settlement%2C%20New%20Cairo%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/Carrefour/@30.0288224,31.408168,17z/data=!4m6!3m5!1s0x0:0x0!8m2!3d30.0288224!4d31.408168",
      "deliveryPhone": null,
      "city": "مدينة القاهرة الجديدة",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.0288224,
+     "lng": 31.408168,
+     "coordSource": "Google Maps place: Carrefour — CFC Mall, Ring Rd, New Cairo 1"
     },
     {
      "name": "Pyramids Mall",
