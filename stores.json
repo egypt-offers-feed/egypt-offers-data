@@ -1497,10 +1497,14 @@
      "address": "4 Okasha St., El Mesaha, Dokki",
      "city": "الجيزة",
      "citySource": "official_site",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dokki%20%E2%80%93%20Okasha%20Street%20%28El%20Mesaha%29%2C%204%20Okasha%20St.%2C%20El%20Mesaha%2C%20Dokki%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/BIM+OKASHA+S.T/@30.0326678,31.2147847,17z/data=!4m6!3m5!1s0x0:0x0!8m2!3d30.0326678!4d31.2147847",
      "mapsUrlSource": "official_address_search",
      "branchSource": "official_site",
-     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=12&CountyKey=4074"
+     "source": "https://english.bim.eg/Content-me/2/stores.aspx?CityKey=12&CountyKey=4074",
+     "lat": 30.0326678,
+     "lng": 31.2147847,
+     "coordSource": "Google Maps place: BIM+OKASHA+S.T",
+     "coordNote": "جوجل: 12-4 شارع صالح سليم (ناصية عكاشة) والداتا 4 شارع عكاشة — الرقم 4 مطابق واسم المكان فيه عكاشة"
     },
     {
      "name": "10th of Ramadan – District 4",
@@ -1517,10 +1521,14 @@
      "address": "30 Lotfy Hassouna Street, Dokki",
      "city": "الجيزة",
      "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dokki%20%E2%80%93%20Lotfy%20Hassouna%20Street%2C%2030%20Lotfy%20Hassouna%20Street%2C%20Dokki%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/BIM/@30.045269,31.2174414,17z/data=!4m6!3m5!1s0x0:0x0!8m2!3d30.045269!4d31.2174414",
      "mapsUrlSource": "moataz_file_search",
      "branchSource": "moataz_file",
-     "note": "Not among the locator's Dokki county rows (checked 11 Dec 2026)."
+     "note": "Not among the locator's Dokki county rows (checked 11 Dec 2026).",
+     "lat": 30.045269,
+     "lng": 31.2174414,
+     "coordSource": "Google Maps place: BIM — 29 Lotfy Hassouna, Dokki",
+     "coordNote": "جوجل 29 · الداتا 30 — نفس الشارع"
     }
    ],
    "branchListSource": "bim.eg store locator (english.bim.eg/Content-me/2/stores.aspx): 16 rows for Alexandria, 6 for Dokki county in Giza, read 11 Dec 2026; plus 2 rows from Moataz branches file (7 Dec 2026) that the locator does not list",
