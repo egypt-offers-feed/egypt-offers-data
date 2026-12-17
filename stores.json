@@ -1749,12 +1749,16 @@
     {
      "name": "Abdullah Al Othaim Market",
      "address": "7A Taha Hussein Axis, Rich House Tower, New Nozha",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New%20Nozha%20%E2%80%93%20Rich%20House%20Tower%2C%207A%20Taha%20Hussein%20Axis%2C%20Rich%20House%20Tower%2C%20New%20Nozha%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/Rich+House/@30.1308709,31.3836347,17z/data=!4m6!3m5!1s0x0:0x0!8m2!3d30.1308709!4d31.3836347",
      "deliveryPhone": null,
      "city": "القاهرة",
      "addressSource": "moataz_file",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.1308709,
+     "lng": 31.3836347,
+     "coordSource": "Google Maps place: Rich House (Tower) — Huckstep, El Nozha",
+     "coordNote": "إحداثي برج ريتش هاوس نفسه اللي الداتا بتقول الفرع جواه (7A محور طه حسين)"
     },
     {
      "name": "Helwan – Saleh Sobhy Street",
@@ -2160,9 +2164,13 @@
      "address": "B1, beside the medical center, Madinaty",
      "city": "القاهرة",
      "citySource": "moataz_file",
-     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madinaty%20%E2%80%93%20B1%2C%20B1%2C%20beside%20the%20medical%20center%2C%20Madinaty%2C%20Egypt",
+     "mapsUrl": "https://www.google.com/maps/place/Metro+Market/@30.1029325,31.6377683,17z/data=!4m6!3m5!1s0x0:0x0!8m2!3d30.1029325!4d31.6377683",
      "mapsUrlSource": "moataz_file_search",
-     "branchSource": "moataz_file"
+     "branchSource": "moataz_file",
+     "lat": 30.1029325,
+     "lng": 31.6377683,
+     "coordSource": "Google Maps place: Metro Market — Second New Cairo (Madinaty)",
+     "coordNote": "جوجل بيدي اسم المدينة (Second New Cairo/مدينتي) مش B1 — الموقع جوه مدينتي وده الفرع الوحيد لمترو هناك"
     }
    ],
    "branchListSource": "Moataz branches file (7 Dec 2026) — 2 row(s) for this store",
