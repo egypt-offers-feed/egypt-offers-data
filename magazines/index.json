@@ -233,5 +233,9 @@
   "dir": "magazines/spinneys/extra-weekly-offers-16-december",
   "pages": 5,
   "cover": "p01.jpg"
+ },
+ "carrefour/christmas-weekend-home-furniture-17-december": {
+  "dir": "magazines/carrefour/christmas-weekend-home-furniture-17-december",
+  "pages": 35
  }
 }
