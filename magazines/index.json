@@ -193,5 +193,10 @@
   "dir": "magazines/royal-house-supermarket/10-days-fresh-offers-11-december",
   "pages": 4,
   "cover": "p01.jpg"
+ },
+ "carrefour/fresh-food-offers-17-december": {
+  "dir": "magazines/carrefour/fresh-food-offers-17-december",
+  "pages": 7,
+  "cover": "p01.jpg"
  }
 }
