@@ -24,12 +24,47 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.join(HERE, 'duplicate-baseline.json')
 
 
+AR = '٠١٢٣٤٥٦٧٨٩'
+UNITS = (('ملل', 'مل'), ('مليلتر', 'مل'), ('جرام', 'جم'), ('كيلوجرام', 'كجم'),
+         ('كيلو', 'كجم'), ('لترات', 'لتر'))
+
+
 def norm(s):
-    s = re.sub(r'\u0640', '', str(s or ''))
+    s = str(s or '').translate(str.maketrans(AR, '0123456789'))
+    s = re.sub(r'\u0640', '', s)
     s = re.sub(r'\s+', '', s)
     for a, b in (('أ', 'ا'), ('إ', 'ا'), ('آ', 'ا'), ('ى', 'ي'), ('ة', 'ه')):
         s = s.replace(a, b)
+    for a, b in UNITS:
+        s = s.replace(a, b)
     return s
+
+
+def tokens(name):
+    """Name words, normalised, for comparing two names that share a price and size."""
+    t = norm(name)
+    return set(x for x in re.split(r'[^\w\u0600-\u06FF]+', t) if x)
+
+
+# words that can appear in one name and not the other without making it a
+# different product: the count, the unit, «أنواع», a bonus word
+FILLER = {'انواع', 'قطعه', 'قطع', 'هديه', 'مجانا', 'فري', 'او', 'مع', 'بلس'}
+
+
+def same_product(a, b):
+    """True when one name is the other plus only quantities, units or filler."""
+    ta, tb = tokens(a), tokens(b)
+    if not ta or not tb:
+        return False
+    small, big = (ta, tb) if len(ta) <= len(tb) else (tb, ta)
+    extra = big - small
+    if len(small) < 2 or len(extra) > 6:
+        return False
+    for x in extra:
+        if x in FILLER or re.fullmatch(r'[\d.,]+[\u0600-\u06FF]{0,4}', x) or re.fullmatch(r'[\d.,]+', x):
+            continue
+        return False
+    return True
 
 
 def key(r):
@@ -44,6 +79,27 @@ def main(path='offers.json'):
     for r in rows:
         groups[key(r)].append(r['id'])
     dup = {k: v for k, v in groups.items() if len(v) > 1}
+    # a second pass: same store, same price, same size, and one name is the
+    # other plus a quantity. That is how the four Othaim pairs hid on 18
+    # December: «بودلز» against «يودلز», «250 جرام» appended in one name only.
+    pairs = set(tuple(sorted(v)) for v in dup.values())
+    by_price = collections.defaultdict(list)
+    for r in rows:
+        by_price[(r.get('store'), r.get('price'), norm(r.get('size')))].append(r)
+    for _, rs in by_price.items():
+        for i in range(len(rs)):
+            for j in range(i + 1, len(rs)):
+                a, b = rs[i], rs[j]
+                if a['id'] == b['id']:
+                    continue
+                pair = tuple(sorted([a['id'], b['id']]))
+                if pair in pairs:
+                    continue
+                if same_product(a.get('name'), b.get('name')):
+                    pairs.add(pair)
+                    k = '%s|%s|%s|%s  (name variant)' % (a.get('store'), norm(a.get('name')),
+                                                         a.get('price'), norm(a.get('size')))
+                    dup[k] = [a['id'], b['id']]
     try:
         base = set(json.load(open(BASE, encoding='utf-8')))
     except FileNotFoundError:
