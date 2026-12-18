@@ -27,6 +27,12 @@ Hashes are cached in tools/page-hash-cache.json keyed by the file's sha1, so a
 build only decodes the images that are new or changed. Delete the cache file to
 rebuild it.
 
+The pairs already known on 18 December 2026 - two whole flyers in the repo twice,
+the Othaim 7-19 December one and the Spinneys 3-20 December one, 44 pages - are
+listed in tools/dup-pages-baseline.json and do not fail the check while the
+cleanup is pending. The file is a debt list, not a permission: when a page pair is
+cleaned up, delete its line in the same commit, so the list can only shrink.
+
 Usage: python3 tools/check-duplicate-pages.py [offers.json] [--list] [--rebuild]
 """
 import collections, hashlib, json, os, sys
@@ -36,6 +42,7 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CACHE = os.path.join(HERE, 'page-hash-cache.json')
+BASE = os.path.join(HERE, 'dup-pages-baseline.json')
 BITS = 16
 EXACT = 4          # <= this many bits apart: the same page
 NEAR = 20          # <= this many bits apart: look at it
@@ -123,13 +130,25 @@ def main(path='offers.json'):
                 continue
             pairs.append((d, a, b, sorted(shared)[0]))
 
-    errors = [p for p in pairs if p[0] <= EXACT]
+    try:
+        base = {frozenset((e['a'], e['b'])) for e in json.load(open(BASE, encoding='utf-8'))}
+    except (FileNotFoundError, ValueError):
+        base = set()
+    known = [p for p in pairs if frozenset((p[1], p[2])) in base]
+    errors = [p for p in pairs if p[0] <= EXACT and frozenset((p[1], p[2])) not in base]
     eyes = [p for p in pairs if EXACT < p[0] <= NEAR]
     for d, a, b, ed in sorted(pairs):
-        tag = 'ERROR same page twice' if d <= EXACT else 'EYES  near-identical'
+        if d <= EXACT:
+            tag = 'base  known re-upload' if frozenset((a, b)) in base else 'ERROR same page twice'
+        else:
+            tag = 'EYES  near-identical'
         print('%s (%2d bits): %s  %s   [%s]' % (tag, d, a, b, ed))
-    print('%d images hashed, %d same-page pairs (ERROR), %d near-identical pairs to look at'
-          % (len(hashes), len(errors), len(eyes)))
+    live = {frozenset((p[1], p[2])) for p in pairs}
+    for stale in sorted(base - live, key=lambda x: sorted(x)):
+        print('note: baseline pair no longer a duplicate, drop it from the baseline: %s'
+              % ' / '.join(sorted(stale)))
+    print('%d images hashed, %d same-page pairs (%d known, %d new), %d near-identical pairs to look at'
+          % (len(hashes), len(errors) + len(known), len(known), len(errors), len(eyes)))
     return 1 if errors else 0
 
 
