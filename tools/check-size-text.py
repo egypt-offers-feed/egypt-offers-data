@@ -30,7 +30,10 @@ NUM_UNIT = r'(\d+(?:\.\d+)?)\s*(' + UNIT + ')?'
 
 
 def norm(s):
-    return ''.join(str(AR.index(c)) if c in AR else c for c in str(s))
+    s = ''.join(str(AR.index(c)) if c in AR else c for c in str(s))
+    # a comma between two digits is the decimal separator on these flyers
+    # («١,٩٥ لتر» = 1.95 l), not a thousands separator
+    return re.sub(r'(?<=\d)[,\u066b](?=\d)', '.', s)
 
 
 def terms(row):

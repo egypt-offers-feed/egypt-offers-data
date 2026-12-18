@@ -39,7 +39,11 @@ CHAIN = re.compile(r'((?:' + NUM + r')(?:\s*' + SEP + r'\s*' + NUM + r')+)\s*' +
 def norm(s):
     for i, ch in enumerate(AR):
         s = s.replace(ch, str(i))
-    return s.replace('٫', '.').replace(',', '')
+    s = s.replace('٫', '.')
+    # a comma between two digits is the decimal separator on these flyers
+    # («١,٩٥ لتر» = 1.95 l), not a thousands separator
+    s = re.sub(r'(?<=\d),(?=\d)', '.', s)
+    return s.replace(',', '')
 
 
 # Owner's rule, 16 December 2026: a NON-FOOD product sized 50 g or 50 ml or
