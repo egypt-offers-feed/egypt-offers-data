@@ -245,5 +245,13 @@
  "kazyon/smashing-prices-17-to-21-december": {
   "dir": "magazines/kazyon/smashing-prices-17-to-21-december",
   "pages": 2
+ },
+ "bim/two-day-egg-offers-18-to-19-december": {
+  "dir": "magazines/bim/two-day-egg-offers-18-to-19-december",
+  "pages": 4
+ },
+ "bim/two-day-offers-18-to-19-december": {
+  "dir": "magazines/bim/two-day-offers-18-to-19-december",
+  "pages": 1
  }
 }
