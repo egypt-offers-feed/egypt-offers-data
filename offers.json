@@ -207796,7 +207796,7 @@
   "flyerFile": "magazines/bim/three-day-pantry-offers-18-december/p01.jpg",
   "pageNo": 1,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/three-day-pantry-offers-18-december",
-  "sizeValue": 1,
+  "sizeValue": 1000,
   "srcBox": [
    49.0,
    50.0,
@@ -207827,7 +207827,7 @@
   "flyerFile": "magazines/bim/three-day-pantry-offers-18-december/p01.jpg",
   "pageNo": 1,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/three-day-pantry-offers-18-december",
-  "sizeValue": 1,
+  "sizeValue": 1000,
   "srcBox": [
    73.0,
    50.0,
@@ -207920,7 +207920,7 @@
   "flyerFile": "magazines/metro/weekend-offers-17-to-19-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/weekend-offers-17-to-19-december",
-  "sizeValue": 1,
+  "sizeValue": 1000,
   "srcBox": [
    5.0,
    6.0,
@@ -207951,7 +207951,7 @@
   "flyerFile": "magazines/metro/weekend-offers-17-to-19-december/p03.jpg",
   "pageNo": 3,
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/weekend-offers-17-to-19-december",
-  "sizeValue": 1,
+  "sizeValue": 1000,
   "srcBox": [
    5.0,
    6.0,
@@ -208013,17 +208013,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 1.4,
   "srcBox": [
    1.0,
    13.0,
    32.0,
    20.0
   ],
-  "sizeUnit": "g",
-  "unitPrice": 377.86,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 17.1,
   "id": "raneen-28272-p02-01"
  },
@@ -208044,17 +208039,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 1.5,
   "srcBox": [
    34.0,
    13.0,
    32.0,
    20.0
   ],
-  "sizeUnit": "g",
-  "unitPrice": 366.0,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 24.1,
   "id": "raneen-28272-p02-02"
  },
@@ -208075,17 +208065,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 1.5,
   "srcBox": [
    67.0,
    13.0,
    32.0,
    20.0
   ],
-  "sizeUnit": "g",
-  "unitPrice": 446.0,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 21.6,
   "id": "raneen-28272-p02-03"
  },
@@ -208133,17 +208118,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 3,
   "srcBox": [
    34.0,
    33.5,
    32.0,
    20.0
   ],
-  "sizeUnit": "g",
-  "unitPrice": 283.0,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 12.3,
   "id": "raneen-28272-p02-05"
  },
@@ -208164,17 +208144,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 2.8,
   "srcBox": [
    67.0,
    33.5,
    32.0,
    20.0
   ],
-  "sizeUnit": "g",
-  "unitPrice": 356.79,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 9.1,
   "id": "raneen-28272-p02-06"
  },
@@ -208195,17 +208170,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 4,
   "srcBox": [
    1.0,
    54.5,
    32.0,
    20.0
   ],
-  "sizeUnit": "g",
-  "unitPrice": 274.75,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 10.6,
   "id": "raneen-28272-p02-07"
  },
@@ -208226,17 +208196,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 4,
   "srcBox": [
    34.0,
    54.5,
    32.0,
    20.0
   ],
-  "sizeUnit": "g",
-  "unitPrice": 324.75,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 27.4,
   "id": "raneen-28272-p02-08"
  },
@@ -208257,17 +208222,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 6,
   "srcBox": [
    67.0,
    54.5,
    32.0,
    20.0
   ],
-  "sizeUnit": "g",
-  "unitPrice": 283.17,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 9.1,
   "id": "raneen-28272-p02-09"
  },
@@ -208288,17 +208248,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 8,
   "srcBox": [
    1.0,
    75.0,
    32.0,
    20.0
   ],
-  "sizeUnit": "g",
-  "unitPrice": 237.38,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 9.5,
   "id": "raneen-28272-p02-10"
  },
@@ -208319,17 +208274,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 5.5,
   "srcBox": [
    34.0,
    75.0,
    32.0,
    20.0
   ],
-  "sizeUnit": "g",
-  "unitPrice": 363.45,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 10.8,
   "id": "raneen-28272-p02-11"
  },
@@ -208350,17 +208300,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p02.jpg",
   "pageNo": 2,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 7,
   "srcBox": [
    67.0,
    75.0,
    32.0,
    20.0
   ],
-  "sizeUnit": "g",
-  "unitPrice": 249.86,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 24.6,
   "id": "raneen-28272-p02-12"
  },
@@ -208381,17 +208326,12 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p03.jpg",
   "pageNo": 3,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 2,
   "srcBox": [
    1.0,
    13.5,
    32.0,
    22.5
   ],
-  "sizeUnit": "g",
-  "unitPrice": 199.5,
-  "unitBasis": "كجم",
-  "unitType": "وزن",
   "discountCalc": 24.6,
   "id": "raneen-28272-p03-01"
  },
@@ -209077,7 +209017,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p05.jpg",
   "pageNo": 5,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 50,
+  "sizeValue": 50000,
   "srcBox": [
    1.0,
    13.5,
@@ -209108,7 +209048,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p05.jpg",
   "pageNo": 5,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 55,
+  "sizeValue": 55000,
   "srcBox": [
    34.0,
    13.5,
@@ -209139,7 +209079,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p05.jpg",
   "pageNo": 5,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 80,
+  "sizeValue": 80000,
   "srcBox": [
    67.0,
    13.5,
@@ -209170,7 +209110,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p05.jpg",
   "pageNo": 5,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 30,
+  "sizeValue": 30000,
   "srcBox": [
    1.0,
    47.0,
@@ -209201,7 +209141,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p05.jpg",
   "pageNo": 5,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 35,
+  "sizeValue": 35000,
   "srcBox": [
    34.0,
    47.0,
@@ -209232,7 +209172,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p05.jpg",
   "pageNo": 5,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 40,
+  "sizeValue": 40000,
   "srcBox": [
    67.0,
    47.0,
@@ -209263,7 +209203,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p05.jpg",
   "pageNo": 5,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 30,
+  "sizeValue": 30000,
   "srcBox": [
    1.0,
    73.5,
@@ -209294,7 +209234,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p05.jpg",
   "pageNo": 5,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 45,
+  "sizeValue": 45000,
   "srcBox": [
    34.0,
    73.5,
@@ -209325,7 +209265,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p05.jpg",
   "pageNo": 5,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 50,
+  "sizeValue": 50000,
   "srcBox": [
    67.0,
    73.5,
@@ -209356,7 +209296,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p06.jpg",
   "pageNo": 6,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 10,
+  "sizeValue": 10000,
   "srcBox": [
    1.0,
    13.5,
@@ -209387,7 +209327,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p06.jpg",
   "pageNo": 6,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 9,
+  "sizeValue": 9000,
   "srcBox": [
    34.0,
    13.5,
@@ -209418,7 +209358,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p06.jpg",
   "pageNo": 6,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 11,
+  "sizeValue": 11000,
   "srcBox": [
    67.0,
    13.5,
@@ -209449,7 +209389,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p06.jpg",
   "pageNo": 6,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 9,
+  "sizeValue": 9000,
   "srcBox": [
    1.0,
    40.0,
@@ -209480,7 +209420,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p06.jpg",
   "pageNo": 6,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 10,
+  "sizeValue": 10000,
   "srcBox": [
    34.0,
    40.0,
@@ -209511,7 +209451,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p06.jpg",
   "pageNo": 6,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 10,
+  "sizeValue": 10000,
   "srcBox": [
    67.0,
    40.0,
@@ -209542,7 +209482,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p06.jpg",
   "pageNo": 6,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 6,
+  "sizeValue": 6000,
   "srcBox": [
    1.0,
    67.0,
@@ -209573,7 +209513,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p06.jpg",
   "pageNo": 6,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 6,
+  "sizeValue": 6000,
   "srcBox": [
    34.0,
    67.0,
@@ -209604,7 +209544,7 @@
   "flyerFile": "magazines/raneen/winter-home-savings-17-to-23-december/p06.jpg",
   "pageNo": 6,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/winter-home-savings-17-to-23-december",
-  "sizeValue": 6,
+  "sizeValue": 6000,
   "srcBox": [
    67.0,
    67.0,
