@@ -257,5 +257,20 @@
  "kazyon/one-day-offer-18-december": {
   "dir": "magazines/kazyon/one-day-offer-18-december",
   "pages": 3
+ },
+ "bim/three-day-pantry-offers-18-december": {
+  "dir": "magazines/bim/three-day-pantry-offers-18-december",
+  "pages": 1,
+  "cover": "p01.jpg"
+ },
+ "metro/weekend-offers-17-to-19-december": {
+  "dir": "magazines/metro/weekend-offers-17-to-19-december",
+  "pages": 4,
+  "cover": "p01.jpg"
+ },
+ "raneen/winter-home-savings-17-to-23-december": {
+  "dir": "magazines/raneen/winter-home-savings-17-to-23-december",
+  "pages": 6,
+  "cover": "p01.jpg"
  }
 }
