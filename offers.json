@@ -44992,13 +44992,10 @@
   ],
   "srcBoxStatus": "none",
   "srcBoxScore": null,
-  "unitType": "حجم",
   "sizeValue": 650.0,
   "sizeUnit": "ml",
   "productKey": null,
-  "pageNo": 47,
-  "unitBasis": "لتر",
-  "unitPrice": 269.15
+  "pageNo": 47
  },
  {
   "id": "bassem-714-00",
@@ -94410,8 +94407,6 @@
   "totalUnit": "ml",
   "pricePer100ml": 114.27,
   "pricePerPiece": 7999,
-  "unitPrice": 1142.71,
-  "unitBasis": "لتر",
   "imgSheet": "sheets/s126.webp",
   "imgCol": 4,
   "imgRow": 0,
@@ -94423,7 +94418,6 @@
   ],
   "srcBoxStatus": "manual",
   "srcBoxScore": 0.9732,
-  "unitType": "حجم",
   "sizeValue": 7000,
   "sizeUnit": "ml",
   "productKey": "اكريليك ايزي تحمير فراي قلايه|7l"
@@ -97308,8 +97302,6 @@
   "totalUnit": "ml",
   "pricePer100ml": 152.88,
   "pricePerPiece": 2599,
-  "unitPrice": 1528.82,
-  "unitBasis": "لتر",
   "imgSheet": "sheets/s126.webp",
   "imgCol": 7,
   "imgRow": 0,
@@ -97321,7 +97313,6 @@
   ],
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9807,
-  "unitType": "حجم",
   "sizeValue": 1700,
   "sizeUnit": "ml",
   "productKey": "تيفال زجاج سعه غلايه وات|1.7l"
@@ -108775,8 +108766,6 @@
   "totalUnit": "ml",
   "pricePer100ml": 27.93,
   "pricePerPiece": 419,
-  "unitPrice": 279.33,
-  "unitBasis": "لتر",
   "imgSheet": "sheets/s88.webp",
   "imgCol": 8,
   "imgRow": 0,
@@ -108788,7 +108777,6 @@
   ],
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9742,
-  "unitType": "حجم",
   "sizeValue": 1500,
   "sizeUnit": "ml",
   "productKey": "تاتش جوكر ستانلس غلايه وات|1.5l"
@@ -112059,8 +112047,6 @@
   "totalUnit": "ml",
   "pricePer100ml": 90.61,
   "pricePerPiece": 7249,
-  "unitPrice": 906.12,
-  "unitBasis": "لتر",
   "imgSheet": "sheets/s88.webp",
   "imgCol": 6,
   "imgRow": 0,
@@ -112072,7 +112058,6 @@
   ],
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9769,
-  "unitType": "حجم",
   "sizeValue": 8000,
   "sizeUnit": "ml",
   "productKey": "تورنادو قلايه هواييه|8l"
@@ -117479,8 +117464,6 @@
   "totalUnit": "ml",
   "pricePer100ml": 7.63,
   "pricePerPiece": 4199,
-  "unitPrice": 76.35,
-  "unitBasis": "لتر",
   "imgSheet": "sheets/s88.webp",
   "imgCol": 0,
   "imgRow": 0,
@@ -117492,7 +117475,6 @@
   ],
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.981,
-  "unitType": "حجم",
   "sizeValue": 55000,
   "sizeUnit": "ml",
   "productKey": "Veg ارستون اريستون روبس سخان سليم كهرباء|55l"
@@ -120056,8 +120038,6 @@
   "totalUnit": "ml",
   "pricePer100ml": 63.49,
   "pricePerPiece": 6349,
-  "unitPrice": 634.9,
-  "unitBasis": "لتر",
   "imgSheet": "sheets/s88.webp",
   "imgCol": 1,
   "imgRow": 0,
@@ -120069,7 +120049,6 @@
   ],
   "srcBoxStatus": "matched",
   "srcBoxScore": 0.9689,
-  "unitType": "حجم",
   "sizeValue": 10000,
   "sizeUnit": "ml",
   "productKey": "ابيض اوليمبيك اومنيبك دلتا ديجيتال سخان غاز|10l"
@@ -122029,9 +122008,6 @@
   "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/extra-weekly-offers-16-december",
   "sizeValue": 50,
   "sizeUnit": "L",
-  "unitPrice": 80.88,
-  "unitBasis": "لتر",
-  "unitType": "حجم",
   "printedDiscount": null,
   "printedSavings": 455
  },
@@ -163642,10 +163618,7 @@
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/christmas-offers-13-december",
   "promoNote": "العروض سارية حتى نفاد الكمية.",
   "sizeValue": 24000.0,
-  "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 16.62
+  "sizeUnit": "ml"
  },
  {
   "id": "cfx-p22-3-1",
@@ -164745,10 +164718,7 @@
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/christmas-offers-13-december",
   "promoNote": "العروض سارية حتى نفاد الكمية.",
   "sizeValue": 500.0,
-  "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 298.0
+  "sizeUnit": "ml"
  },
  {
   "id": "cfx-p26-3-1",
@@ -186434,9 +186404,6 @@
   "size": "360 مل",
   "sizeValue": 360,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 249.86,
   "category": "مستلزمات الكريسماس",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p01",
   "srcBox": [
@@ -188019,9 +187986,6 @@
   "size": "3.2 لتر",
   "sizeValue": 3200.0,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 53.11,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p07",
   "srcBox": [
@@ -188047,9 +188011,6 @@
   "size": "2 لتر",
   "sizeValue": 2000,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 62.48,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p07",
   "srcBox": [
@@ -188075,9 +188036,6 @@
   "size": "1.75 لتر",
   "sizeValue": 1750.0,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 62.83,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p07",
   "srcBox": [
@@ -188103,9 +188061,6 @@
   "size": "1 لتر",
   "sizeValue": 1000,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 59.95,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p07",
   "srcBox": [
@@ -188131,9 +188086,6 @@
   "size": "3 لتر",
   "sizeValue": 3000,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 73.32,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p07",
   "srcBox": [
@@ -188246,9 +188198,6 @@
   "size": "44 لتر",
   "sizeValue": 44000,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 11.36,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p07",
   "srcBox": [
@@ -188274,9 +188223,6 @@
   "size": "1.8 لتر",
   "sizeValue": 1800.0,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 94.42,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p07",
   "srcBox": [
@@ -188302,9 +188248,6 @@
   "size": "400 مل",
   "sizeValue": 400,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 162.38,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p07",
   "srcBox": [
@@ -188330,9 +188273,6 @@
   "size": "400 مل",
   "sizeValue": 400,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 162.38,
   "sizeNote": "الكارت مطبوع «مج كوفي ٤٠٠ مل» - التصميم مطبوع على المج DARK SIDE",
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p07",
@@ -188359,9 +188299,6 @@
   "size": "400 مل",
   "sizeValue": 400,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 112.38,
   "sizeNote": "الكارت مطبوع «مج كوفي ٤٠٠ مل» - التصميم مطبوع على المج HOUSE",
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p07",
@@ -188388,9 +188325,6 @@
   "size": "370 مل",
   "sizeValue": 370,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 162.03,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p07",
   "srcBox": [
@@ -188445,9 +188379,6 @@
   "size": "1 لتر",
   "sizeValue": 1000,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 299.0,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p08",
   "srcBox": [
@@ -188945,9 +188876,6 @@
   "size": "60 لتر",
   "sizeValue": 60000,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 4.58,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p08",
   "srcBox": [
@@ -189005,9 +188933,6 @@
   "size": "60 لتر",
   "sizeValue": 60000,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 5.83,
   "sizeNote": "السعر التاني على نفس الكارت",
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p08",
@@ -189574,9 +189499,6 @@
   "size": "480 مل",
   "sizeValue": 480,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 72.81,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p10",
   "srcBox": [
@@ -189720,9 +189642,6 @@
   "size": "4 لتر",
   "sizeValue": 4000,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 49.99,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p10",
   "srcBox": [
@@ -189748,9 +189667,6 @@
   "size": "6 لتر",
   "sizeValue": 6000,
   "sizeUnit": "ml",
-  "unitType": "حجم",
-  "unitBasis": "لتر",
-  "unitPrice": 54.99,
   "category": "منزل وأجهزة",
   "srcPage": "hyper-panda/year-end-and-new-year-savings-16-december/p10",
   "srcBox": [
@@ -205837,10 +205753,7 @@
   "pageNo": 17,
   "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/weekend-offers-17-to-19-december",
   "sizeValue": 50,
-  "sizeUnit": "L",
-  "unitPrice": 71.98,
-  "unitBasis": "لتر",
-  "unitType": "حجم"
+  "sizeUnit": "L"
  },
  {
   "id": "hyperone-xmas-p02-11",
