@@ -69,6 +69,11 @@ for one offer is what the customer sees, and it reads as a mistake.
   the 6-pack of Família face tissues are both 165, and the two 126 tissues differ by a word in
   the caption. Open the page before deleting anything.
 
+- `tools/scan-pack-count.py` is a report, not a gate: it lists rows where the piece count in the
+  name and the count in the size share no value, the error class of 18 December 2026 (a 4×235 ml
+  juice written from the 2-pack, «3*80» on a one-pack of 80 nappies). Run it after a batch and
+  read the cards it lists; a bonus pack («٥+١ مجانًا» against «6 لفة») is not a suspect.
+
 ## Offers sourced from a store's own social post
 Some offers come from a store's official Instagram post rather than a flyer page. Those records
 carry the post URL in srcWeb and no flyer page, so srcPage and the image fields are empty.
