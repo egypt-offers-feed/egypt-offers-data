@@ -32,6 +32,19 @@ Every batch starts by reading `offers.json` from the current GitHub main commit,
   uniform 4-column grid on pages whose lower rows are 3 columns. Converting the convention does not
   fix them; they need a manual crop pass. Left untouched on 16 Dec 2026 (26 rows).
 
+## Duplicate flyer imports (18 Dec 2026) — build-side note
+
+The same flyer page was imported twice under two flyer ids, so every card on it produced two
+rows: `fl521`/`fl632`, `fl507`/`fl617`, `fl600`/`fl490` (العثيم), `fl670`/`fl300`, `fl671`/`fl301`,
+`fl672`/`fl302`, `fl674`/`fl304`, `fl666`/`fl297` (سبينس), `fl515`/`fl626` (العثيم, personal care).
+The pairs are the same image — mean pixel difference 0.1-0.3 of 255 at the same dimensions — and
+all 699 flyer images arrived in one import (`2a179a9`, 15 December), so there is no flyer-level key
+to delete: `magazines/index.json` keys wowdeals catalogues (dir + pages), not flyer ids.
+
+The 17 duplicate rows they produced were removed one by one on 18 December (`edaff6b`, `removed-offers.json`).
+That is a cleanup, not a fix: the next import of the same leaflet will duplicate it again. The fix
+belongs on the ingest side — hash the page image on upload and skip a page already imported.
+
 ## srcBox sweep progress (16 Dec 2026)
 
 Fixed store by store with `tools/srcbox-fix.py` (convert + ink/black check + crop sheet).
