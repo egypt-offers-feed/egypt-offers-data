@@ -36,12 +36,20 @@ Every batch starts by reading `offers.json` from the current GitHub main commit,
 
 The same flyer page was imported twice under two flyer ids, so every card on it produced two
 rows: `fl521`/`fl632`, `fl507`/`fl617`, `fl600`/`fl490` (العثيم), `fl670`/`fl300`, `fl671`/`fl301`,
-`fl672`/`fl302`, `fl674`/`fl304`, `fl666`/`fl297` (سبينس), `fl515`/`fl626` (العثيم, personal care).
+`fl672`/`fl302`, `fl674`/`fl304`, `fl666`/`fl297` (سبينس), `fl515`/`fl626` (العثيم, personal care),
+`fl496`/`fl606` (العثيم, ألبان وأجبان — 13 cards, 26 rows).
 The pairs are the same image — mean pixel difference 0.1-0.3 of 255 at the same dimensions — and
 all 699 flyer images arrived in one import (`2a179a9`, 15 December), so there is no flyer-level key
 to delete: `magazines/index.json` keys wowdeals catalogues (dir + pages), not flyer ids.
 
 The 17 duplicate rows they produced were removed one by one on 18 December (`edaff6b`, `removed-offers.json`).
+
+`fl496`/`fl606` is the same page image (same 1475×2048, 0.11/255 mean difference, webp vs jpg
+encoding only) and holds 13 cards, so it left 13 pairs, not one. Only one of them —
+`othaim-434d84bf` (المراعي تريتس) — was removed tonight, on the owner's order. The other 12 pairs
+are still in `offers.json` and disagree on six sizes (بوجو 250/330 مل، المراعي لبن رايب 330/440 مل،
+هاي برو جريك 200/150 جم، دانون هاي برو 260/200 جم، لبتيا 1.5كجم+5 مقابل 105جم×9+3، المراعي
+1.5كجم+3 مقابل 9+3): each needs its card read before the losing row goes.
 That is a cleanup, not a fix: the next import of the same leaflet will duplicate it again. The fix
 belongs on the ingest side — hash the page image on upload and skip a page already imported.
 
