@@ -2,6 +2,28 @@
 
 Durable notes about this data repo. Keep it short; facts that a wrong guess would break.
 
+## Build queue
+
+### 1. Reject a page image that is already in the index (hash on ingest)
+
+Every duplicate group in this repo came from one page image being imported twice under two flyer
+ids with different file names (`fl496.webp` / `fl606.jpg` and the pairs in the next section). Removing
+rows fixes the symptom; the cause is on ingest, so the fix belongs there and comes first.
+
+- Compute a **perceptual** hash of the page image at ingest: grayscale, resize to 8x8 or 9x8, average,
+  threshold to 64 bits. Do not use a plain file hash: `fl496.webp` and `fl606.jpg` differ byte for byte
+  (132 KB vs 483 KB, webp vs jpg) yet are the same page (0.11/255 mean pixel difference), so a file
+  hash would miss exactly the case we hit.
+- Keep a map `flyers/hashes.json`: page id -> 64-bit hash (about 20 bytes per page, ~15 KB for the
+  current 699 flyers). Before importing a page, compare against it; if the Hamming distance is <= 4,
+  skip the page and append it to `reports/duplicate-pages.json` with both ids.
+- Cost estimate: ~30 lines of code, about an hour including the backfill over the 699 existing flyers
+  and a test that the known pairs (`fl496`/`fl606`, `fl515`/`fl626`, `fl521`/`fl632`, `fl507`/`fl617`,
+  `fl600`/`fl490`, `fl670`/`fl300`, `fl671`/`fl301`, `fl672`/`fl302`, `fl674`/`fl304`, `fl666`/`fl297`)
+  are all caught and that two genuinely different pages are not. Runtime ~5-10 ms per page, well under
+  a second for a 34-page flyer.
+- Until this lands, every re-import of an already-imported leaflet will duplicate all of its cards again.
+
 ## srcBox
 
 `srcBox` is `[x, y, width, height]` in **percent of the page image (0-100)** — data-rules item 63.
