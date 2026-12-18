@@ -74,6 +74,20 @@ for one offer is what the customer sees, and it reads as a mistake.
   juice written from the 2-pack, «3*80» on a one-pack of 80 nappies). Run it after a batch and
   read the cards it lists; a bonus pack («٥+١ مجانًا» against «6 لفة») is not a suspect.
 
+## Rows that need the store to confirm (required)
+
+Some cards cannot be settled from the flyer: the pack prints one quantity and the caption
+another, or the size is printed too small to read. Those rows go into
+`needs-merchant-check.json` instead of carrying a guess — the owner is given one number,
+«فيه N صف محتاج تأكيد من المتجر», not a trail of commit messages.
+
+- Every entry carries `id`, `kind` (`contradiction` or `unreadable`), `what` (`count`, `size`,
+  `weight`, `price`, `name`), the Arabic `reason` and where the card is.
+- A row in this list carries no unit price and no guessed quantity; the note in the row says why.
+- `tools/check-needs-merchant.py` fails when an entry's row no longer exists (fix the row, delete
+  the entry in the same commit), when the same row is listed twice, or when an entry has no
+  reason. The list only shrinks when a card is actually resolved.
+
 ## Offers sourced from a store's own social post
 Some offers come from a store's official Instagram post rather than a flyer page. Those records
 carry the post URL in srcWeb and no flyer page, so srcPage and the image fields are empty.
