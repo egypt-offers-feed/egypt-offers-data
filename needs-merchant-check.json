@@ -174,5 +174,71 @@
   "where": "فلاير fl515 · العناية الشخصية",
   "price": 276.95,
   "addedOn": "2026-12-18"
+ },
+ {
+  "id": "lulu-1e64075f",
+  "store": "لولو",
+  "name": "طقم أكواب بورسلين مكون من ٣ قطع",
+  "price": 99.0,
+  "kind": "contradiction",
+  "what": "price",
+  "reason": "البادج المطبوع 39٪ والسعرين 199.0 ← 99.0 يحسبوا 50٪ — فرق 11 نقطة",
+  "where": "p03.jpg · p03",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "id": "lulu-44c87d0a",
+  "store": "لولو",
+  "name": "سمك بلطي طازة",
+  "price": 74.95,
+  "kind": "contradiction",
+  "what": "price",
+  "reason": "البادج المطبوع 22٪ والسعرين 89.95 ← 74.95 يحسبوا 17٪ — فرق 5 نقطة",
+  "where": "p07.jpg · p07",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "id": "lulu-9303b94a",
+  "store": "لولو",
+  "name": "بسبوسه ساده",
+  "price": 84.95,
+  "kind": "contradiction",
+  "what": "price",
+  "reason": "البادج المطبوع 33٪ والسعرين 135.0 ← 84.95 يحسبوا 37٪ — فرق 4 نقطة",
+  "where": "p08.jpg · p08",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "id": "lulu-be8aef05",
+  "store": "لولو",
+  "name": "سخان كهرباء زانوسي",
+  "price": 4199.0,
+  "kind": "contradiction",
+  "what": "price",
+  "reason": "البادج المطبوع 27٪ والسعرين 5979.0 ← 4199.0 يحسبوا 30٪ — فرق 3 نقطة",
+  "where": "p02.jpg · p02",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "id": "lulu-f7f7561c",
+  "store": "لولو",
+  "name": "كيس هدايا مشكل ٢٣ قطعة",
+  "price": 119.0,
+  "kind": "contradiction",
+  "what": "price",
+  "reason": "البادج المطبوع 15٪ والسعرين 149.0 ← 119.0 يحسبوا 20٪ — فرق 5 نقطة",
+  "where": "p04.jpg · p04",
+  "addedOn": "2026-12-18"
+ },
+ {
+  "id": "othaim-8bcdb92d91",
+  "store": "العثيم",
+  "name": "ماكسي مشروب غازي أنواع",
+  "price": 8.95,
+  "kind": "contradiction",
+  "what": "price",
+  "reason": "البادج المطبوع ٢٥٪ والسعرين ١٢.٩٥ ← ٨.٩٥ يحسبوا ٣١٪ — فرق ٦ نقاط",
+  "where": "العثيم · Grand Opening – Al Lebini · ص05",
+  "addedOn": "2026-12-18"
  }
 ]
