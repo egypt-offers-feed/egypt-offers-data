@@ -253,5 +253,9 @@
  "bim/two-day-offers-18-to-19-december": {
   "dir": "magazines/bim/two-day-offers-18-to-19-december",
   "pages": 1
+ },
+ "kazyon/one-day-offer-18-december": {
+  "dir": "magazines/kazyon/one-day-offer-18-december",
+  "pages": 3
  }
 }
