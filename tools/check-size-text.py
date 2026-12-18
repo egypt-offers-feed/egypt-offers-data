@@ -72,6 +72,14 @@ def readings(row):
     txt_all = norm(row.get('size') or '') + ' ' + norm(row.get('name') or '')
     for a, b, u in re.findall(r'(\d+(?:\.\d+)?)\s*\+\s*(\d+(?:\.\d+)?)\s*(' + '|'.join(sorted(FACTOR, key=len, reverse=True)) + ')', txt_all):
         vals.add((float(a) + float(b)) * FACTOR[u])
+    # "450 جم + 5 × 30 جم" reads as 450 + 5*30 = 600 g: one main pack plus a
+    # bonus of several small packs. Added 18 Dec 2026 for alrayah-w16-p04-31
+    # (كلوروكس ٤٥٠ جم + ٥ × ٣٠ جم), where the card prints both parts.
+    for a, ua, n, b, ub in re.findall(
+            r'(\d+(?:\.\d+)?)\s*(' + '|'.join(sorted(FACTOR, key=len, reverse=True)) + r')'
+            r'\s*\+\s*(\d+(?:\.\d+)?)\s*[×xX*]\s*(\d+(?:\.\d+)?)\s*('
+            + '|'.join(sorted(FACTOR, key=len, reverse=True)) + r')', txt_all):
+        vals.add(float(a) * FACTOR[ua] + float(n) * float(b) * FACTOR[ub])
     bare = [n for n, f in t if f == 1]
     for k in (2, 3):
         for combo in itertools.combinations(bare, k):
