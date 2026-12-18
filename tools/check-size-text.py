@@ -57,6 +57,12 @@ def terms(row):
 def readings(row):
     t = terms(row)
     vals = set()
+    # «سعر الكيلو» / «سعر اللتر» is a printed size with no digit in it: the row sells by the kilo (or litre) and
+    # sizeValue carries 1000 g/ml. Seven Halal Market rows print exactly that (18 Dec 2026). Read as one kilo,
+    # nothing else relaxed.
+    txt_sz = norm(row.get('size') or '') + ' ' + norm(row.get('name') or '')
+    if re.search(r'سعر\s*(?:ال)?كيلو', txt_sz) or re.search(r'سعر\s*(?:ال)?لتر', txt_sz):
+        vals.add(1000.0)
     for n, f in t:
         vals.add(n * f)
     ns = [n for n, _ in t]
