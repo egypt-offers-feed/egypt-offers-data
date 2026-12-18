@@ -241,5 +241,9 @@
  "kazyon/fresh-offers-17-to-19-december": {
   "dir": "magazines/kazyon/fresh-offers-17-to-19-december",
   "pages": 3
+ },
+ "kazyon/smashing-prices-17-to-21-december": {
+  "dir": "magazines/kazyon/smashing-prices-17-to-21-december",
+  "pages": 2
  }
 }
