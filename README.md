@@ -54,6 +54,21 @@ A row written as corners runs past 100 and its crop falls off the page.
   A corners-written box that still fits inside 100 cannot be told apart by the check: open the
   crop before trusting such a row.
 
+## One offer, one row (required)
+
+The same offer must not appear twice: same store, same product, same price, same size, even
+when it is printed on two different flyers of the same store, or when the two rows spell the
+size differently (`50مل` / `50 مل`) or the name differently (`أو حريمي` / `او حريري`). Two cards
+for one offer is what the customer sees, and it reads as a mistake.
+
+- `tools/check-duplicates.py` compares store + normalised name + price + normalised size and
+  fails on a new duplicate group. Rows already known on 18 December 2026 are listed in
+  `tools/duplicate-baseline.json` and are being checked against their flyers one by one;
+  delete a baseline line in the same commit that fixes its group, so the list only shrinks.
+- Two rows that look identical can still be two different cards: on Fathalla p57 the 3-pack and
+  the 6-pack of Família face tissues are both 165, and the two 126 tissues differ by a word in
+  the caption. Open the page before deleting anything.
+
 ## Offers sourced from a store's own social post
 Some offers come from a store's official Instagram post rather than a flyer page. Those records
 carry the post URL in srcWeb and no flyer page, so srcPage and the image fields are empty.
