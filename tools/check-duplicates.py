@@ -62,11 +62,40 @@ def tokens(name):
 
 # words that can appear in one name and not the other without making it a
 # different product: the count, the unit, «أنواع», a bonus word
-FILLER = {'انواع', 'قطعه', 'قطع', 'هديه', 'مجانا', 'فري', 'او', 'مع', 'بلس'}
+FILLER = {'انواع', 'قطعه', 'قطع', 'هديه', 'مجانا', 'فري', 'او', 'مع'}
+
+
+SPEC = re.compile(r'مقاس|دسم|fat|size|%|٪', re.I)
+PACK = re.compile(r'(\d+)[^\d×xX*]{0,14}[×xX*]\s*(\d+)')
+
+
+def spec_numbers(text):
+    """Numbers that name a variant, not a quantity: a fat percentage, a size.
+
+    «Almarai Greek Yogurt 0 Fat» and «… 2 Fat» are two products at one price, and
+    so are diaper «Size 3» and «Size 4». Treated as filler they made both pairs
+    look like one offer on 18 December.
+    """
+    t = norm(text)
+    out = set()
+    for m in re.finditer(r'\d+(?:\.\d+)?', t):
+        window = t[max(0, m.start() - 6):m.end() + 6]
+        if SPEC.search(window):
+            out.add(m.group(0))
+    return out
+
+
+def pack_shape(r):
+    """The printed «200 منديل × 6» structure, so two different bundles at one price
+    (White Flex 200x6 against 400x3, both 1200 tissues) are not one offer."""
+    return tuple(sorted(tuple(p) for p in PACK.findall(
+        norm(r.get('name') or '') + ' ' + norm(r.get('size') or ''))))
 
 
 def same_product(a, b):
     """True when one name is the other plus only quantities, units or filler."""
+    if spec_numbers(a) != spec_numbers(b):
+        return False
     ta, tb = tokens(a), tokens(b)
     if not ta or not tb:
         return False
@@ -107,8 +136,10 @@ def quantity_agrees(a, b):
     if not has_quantity(a) or not has_quantity(b):
         return True
     va, vb = a.get('sizeValue'), b.get('sizeValue')
-    if va and vb and a.get('sizeUnit') == b.get('sizeUnit'):
-        return abs(va - vb) <= max(va, vb) * 0.01
+    if va and vb:
+        if a.get('sizeUnit') == b.get('sizeUnit'):
+            return abs(va - vb) <= max(va, vb) * 0.01
+        return False
     return norm(a.get('size')) == norm(b.get('size'))
 
 
@@ -170,6 +201,9 @@ def main(path='offers.json'):
                 if not dates_overlap(a, b) or not same_product(a.get('name'), b.get('name')):
                     continue
                 if not quantity_agrees(a, b) or dims(a) != dims(b):
+                    continue
+                pa, pb = pack_shape(a), pack_shape(b)
+                if pa and pb and pa != pb:
                     continue
                 pairs.add(pair)
                 k = '%s|%s|%s|%s  (size variant)' % (a.get('store'), norm(a.get('name')),
