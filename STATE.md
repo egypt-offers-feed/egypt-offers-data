@@ -494,3 +494,20 @@ direction of the multiplication before applying any fix file that arrives from o
 changes no price. On 19 December it was filled for 60 rows (53 rows whose size prints an explicit
 multiplication and 7 plural rows) from the build's `quantity-plural-fix` file, with `price`,
 `sizeValue` and `unitPrice` verified unchanged row by row.
+
+## Backlog: endType disagrees with the printed text on 785 rows (19 December 2026)
+
+`endType` is our own classification; `dateText` is what the card prints. On 785 rows the printed line
+says «حتى نفاد الكمية» while `endType` is `date` or empty (كارفور 385 · الفرجاني 209 · كازيون 91 ·
+هايبر بنده 49 · هايبر إيجل 32 · حلال ماركت 19). `availabilityNote` now follows the printed text, so
+the customer sees the condition either way, but `endType` itself is still inconsistent and needs a
+review pass of its own. Not fixed here.
+
+## availabilityNote: the printed condition, not our classification (19 December 2026)
+
+`availabilityNote` carries the wording printed on the card, verbatim: «حتى نفاد الكمية» and, where
+كازيون prints it, «حتى نفاد الكمية (الكمية محدودة)». The wording is not normalised: two printed
+variants stay two values. A branch scope printed on the same line («فروع القاهرة وشبين الكوم» at بيت
+الجملة) goes into `branchNote`, never into `availabilityNote`, because it says where the offer runs,
+not how long. رويال هاوس is left empty: 572 of its rows carry `endType: until_stock` but no printed
+condition, so there is nothing to quote.
