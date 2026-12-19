@@ -66,8 +66,16 @@ for k,v in sorted(bad.items(),key=lambda kv:-kv[1]):
 if blank: print(f'MISSING STORE field: {blank} rows')
 behind=sorted(served-repo)
 ahead=sorted(repo-served)
-if behind: print(f'note: served but not in repo stores.json: {behind} (repo directory behind; not a failure)')
+# A store the site serves but the repo file does not list is the 19 December bug:
+# 32 هايبر إيجل rows with no directory row here, so the next deploy of this file
+# would drop the store's details. Reported as a failure when those rows exist.
+rows_here=collections.Counter((r.get('store') or '').strip() for r in rows)
+behind_with_rows={k:rows_here[k] for k in behind if rows_here.get(k)}
+if behind_with_rows:
+    print(f'STORE IN OFFERS BUT NOT IN REPO stores.json: {behind_with_rows} - add the row here')
+if behind and not behind_with_rows:
+    print(f'note: served but not in repo stores.json: {behind} (repo directory behind; not a failure)')
 if ahead: print(f'note: in repo stores.json but not served yet: {ahead}')
 print(f'{len(rows)} rows checked, {sum(bad.values())+blank} with a store name the site does not know, '
       f'{len(known)} known stores (repo {len(repo)}, served {live_note})')
-sys.exit(1 if (bad or blank) else 0)
+sys.exit(1 if (bad or blank or behind_with_rows) else 0)

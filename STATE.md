@@ -400,3 +400,21 @@ card reaches 74, so the box was still inside it. p07-02 بابيا got oldPrice 
 The other three oldPrice values the monitor read (كلوركس 30, وايز 141, نيفيا 92) were already in the
 data from the earlier pass, so nothing changed there. p08-06 نيفيا lost unitPrice/unitBasis/unitType:
 50 ml is not a priced unit. gift-size went 4156 to 4155, and that one row is the whole difference.
+
+## هايبر إيجل was missing from stores.json (19 December 2026)
+
+The store had 32 rows in `offers.json` and a magazine registered, but no row in `stores.json`: the repo
+file listed 23 stores while the file the site serves listed 24, and the missing one was هايبر إيجل.
+The row was added from the served file, word for word (same `sourceKind: none` placeholder as سوپيكو,
+with the note that the official page and hotline are not collected yet). The other 23 entries were
+compared field by field against the served file and are identical, so nothing else was stale.
+
+`check-store-names.py` used to report a served-but-missing store as a note and pass. That is how this
+went unnoticed: a store with rows but no directory row is exactly the silent loss the guard exists to
+catch. It now fails when a store that has rows in `offers.json` is missing from the repo file, and the
+mutation test confirms it: drop the entry and it exits 1 with the 32 rows named. No other store in the
+data is missing from `stores.json`. سامي سلامة is the reverse case, a directory row with no offers,
+which is not a defect.
+
+The build side already serves the store and its slug is `hyper-eagle` (the row ids carry it), so
+`STORE_SLUGS` has it; nothing to register there.

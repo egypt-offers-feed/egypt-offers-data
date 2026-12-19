@@ -3842,6 +3842,18 @@
       "sourceKind": "none",
       "sourceNote": "store details not collected yet - appears in the 19 December batch (year-end savings, 16 to 31 December 2026, 61 rows, 8 pages); the catalogue cover prints the name above the Latin 'supeco'. Add the official page and hotline when someone reads them.",
       "branchList": []
+    },
+    {
+      "store": "هايبر إيجل",
+      "website": null,
+      "phone": null,
+      "phoneKind": null,
+      "delivery": null,
+      "branches": null,
+      "source": null,
+      "sourceKind": "none",
+      "sourceNote": "store details not collected yet - appears in the 18 December batch (Christmas offers 18-31 December). Add the official page and hotline when someone reads them.",
+      "branchList": []
     }
   ],
   "reviewedAt": "2026-12-10"
