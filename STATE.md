@@ -479,3 +479,18 @@ pair, so cards whose circle disagrees with their own prices (بليزو ٢٥٪ p
 A "one product per page" catalogue reader does not exist. When it is built, it is built because a
 large catalogue of that shape arrives - not for a handful of rows. Eight rows do not justify a second
 reader; the grid reader plus manual reading covers them.
+
+## Rule: sizeValue is the total weight or volume, never the weight of one piece (19 December 2026)
+
+`sizeValue` always carries the whole printed pack: «١٢٠ جم × ٤ قطع» is `sizeValue 480`, «٢٢ جم × ١٢»
+is `264`. The per-piece weight lives in the name or in the printed size text, never in `sizeValue`.
+So `unitPrice` is `price / sizeValue`, full stop. Any calculation that multiplies by the printed count
+on top of `sizeValue` counts the pack twice and makes the unit price 2 to 12 times too low: it would
+have put 4 bars of soap at 29.14/kg instead of 116.56, and a 6 x 250 ml milk pack at 7.39/litre
+instead of 44.33. This is the second time in one day that a number was multiplied twice; check the
+direction of the multiplication before applying any fix file that arrives from outside this repo.
+
+`packCount` is separate metadata: it is the number of pieces printed on the card, and filling it
+changes no price. On 19 December it was filled for 60 rows (53 rows whose size prints an explicit
+multiplication and 7 plural rows) from the build's `quantity-plural-fix` file, with `price`,
+`sizeValue` and `unitPrice` verified unchanged row by row.
