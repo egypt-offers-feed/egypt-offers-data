@@ -170,3 +170,26 @@ contradict each other), plus «سنيكرز» whose quantity line is not readabl
 The remaining overlap pairs are now mostly **box** errors, not duplicate rows: `spinneys-070e266b`
 (جمبري) and `spinneys-b7afa29e` (جمبري بانيه) both sit on the «ملوكي كفتة» card. Those need the box
 moved to the right card, not a row deleted.
+
+## Batch 2c-2d: the last 60 pairs, and what the card settled (19 December 2026)
+
+Thirty pairs in 2c and twenty-two in 2d closed on the printed card. The card corrected the row
+almost every time, not just the size:
+
+- «جاكوز» is **جاكوار** (JAGUAR Stix / PRIME on the pack).
+- «ديتول سائل مطهر» is **ديفا** (Diva 010 on the bottle); «ديتول صابون» is 4 bars of **115 g**, not
+  110 g × 3.
+- «لبتيا» is **لبنيتا** (Labanita on both the triangles box and the ghee jar).
+- «شيكيتا» is **شيكينتا** (Chikinta on the bag).
+- «شيبخون»/«شيكون» is **شيخون** (Shaykhon printed in Latin), same as the Spinneys olives fix.
+- «حابي» medjool dates are **HAPI**, not Linah Farms.
+- مولفيكس/مولبيد counts came off the pack badges: 76, 66, 56, 70, and «(١١ أو ١٤ ق)» for the
+  Dream Soft 3-pack offer.
+- «نسكافية جولد» كيس = **95 جم**; «نسكافية ريتش» = **١٣ ظرف × ١٨ جم**; «نسكافية 2 في 1» = 24 × 10 جم.
+- «جرين هاوس ملوخية»: 55.95 → 46.5 is 14% off **one** 400 جم pack, so the row keeps 400 جم.
+
+Ten overlap pairs are left, and six of them are not duplicates at all: on fl299 (رول قرفة 25.95 vs
+باجيت 17.95), fl601 (سجق/برجر 409.95 vs شيش طاووق 224.95) and fl295 (جمبري سي كيوب vs كفتة ميلوكي)
+two different products share a box area, so the box needs moving, not a row deleting. The other four
+are genuinely unreadable: سنيكرز quantity, طحينة ٥ ضد ٦, فايف مينتس أم علي (two contradictory reads),
+مولبيد دريم 12 ضد 22, جهينة 1 ضد 1.5 لتر, إيلانو carton count.
