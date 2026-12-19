@@ -1,0 +1,342 @@
+{
+ "note": "Overlapping srcBox pairs accepted on review before 19 Dec 2026, carried from scripts/box-overlap-baseline.json so the site guard and the data repo read the same list. A pair NOT listed here that overlaps more than 20% of the smaller box (and is under 98%, which is two rows on one printed cell) refuses the publish. ratio = intersection / smaller box area.",
+ "updated": "2026-12-19",
+ "pairs": [
+  {
+   "a": "zahran-6ae871fe",
+   "b": "zahran-91e87ff6",
+   "page": "fl192.jpg",
+   "file": "flyers/fl192.jpg",
+   "ratio": 0.323
+  },
+  {
+   "a": "zahran-9df97f37",
+   "b": "zahran-c0b2500d",
+   "page": "fl192.jpg",
+   "file": "flyers/fl192.jpg",
+   "ratio": 0.342
+  },
+  {
+   "a": "zahran-748dc622",
+   "b": "zahran-c3c5b214",
+   "page": "fl193.jpg",
+   "file": "flyers/fl193.jpg",
+   "ratio": 0.217
+  },
+  {
+   "a": "zahran-13c9bdf6",
+   "b": "zahran-5faea286",
+   "page": "fl210.jpg",
+   "file": "flyers/fl210.jpg",
+   "ratio": 0.205
+  },
+  {
+   "a": "zahran-3192f172",
+   "b": "zahran-359a3093",
+   "page": "fl213.jpg",
+   "file": "flyers/fl213.jpg",
+   "ratio": 0.288
+  },
+  {
+   "a": "spinneys-742e0cf5",
+   "b": "spinneys-c7469555",
+   "page": "fl282.jpg",
+   "file": "flyers/fl282.jpg",
+   "ratio": 0.269
+  },
+  {
+   "a": "kazyon-p04-14",
+   "b": "kazyon-p04-15",
+   "page": "p04.jpg",
+   "file": "magazines/kazyon/weekly-price-surprise-15-december/p04.jpg",
+   "ratio": 0.226
+  },
+  {
+   "a": "royalhouse-2ac2403b",
+   "b": "royalhouse-44b07df6",
+   "page": "p04.jpg",
+   "file": "magazines/royal-house-supermarket/10-days-fresh-offers-11-december/p04.jpg",
+   "ratio": 0.225
+  },
+  {
+   "a": "alrayah-w16-p05-41",
+   "b": "alrayah-w16-p05-51",
+   "page": "p05.jpg",
+   "file": "magazines/alrayah-market/hello-winter-16-december/p05.jpg",
+   "ratio": 0.339
+  },
+  {
+   "a": "fergany-p06-2-1",
+   "b": "fergany-p06-2-2",
+   "page": "p06.jpg",
+   "file": "magazines/el-fergany-market/winter-offers-10-december/p06.jpg",
+   "ratio": 0.208
+  },
+  {
+   "a": "hyperone-xmas-p06-11",
+   "b": "hyperone-xmas-p06-21",
+   "page": "p06.jpg",
+   "file": "magazines/hyper-one/mobile-christmas-savings-16-december/p06.jpg",
+   "ratio": 0.206
+  },
+  {
+   "a": "fathalla-62585514",
+   "b": "fathalla-7c13b2e9",
+   "page": "p09.jpg",
+   "file": "magazines/fathalla-market/household-grocery-offers-15-december/p09.jpg",
+   "ratio": 0.235
+  },
+  {
+   "a": "panda-p09-10",
+   "b": "panda-p09-12",
+   "page": "p09.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p09.jpg",
+   "ratio": 0.242
+  },
+  {
+   "a": "panda-p09-11",
+   "b": "panda-p09-8",
+   "page": "p09.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p09.jpg",
+   "ratio": 0.25
+  },
+  {
+   "a": "panda-p11-3",
+   "b": "panda-p11-4",
+   "page": "p11.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p11.jpg",
+   "ratio": 0.205
+  },
+  {
+   "a": "royalhouse-9e43bf0b",
+   "b": "royalhouse-b9a25e30",
+   "page": "p13.jpg",
+   "file": "magazines/royal-house-supermarket/monthly-offers/p13.jpg",
+   "ratio": 0.348
+  },
+  {
+   "a": "fathalla-1264ea39",
+   "b": "fathalla-69279d31",
+   "page": "p14.jpg",
+   "file": "magazines/fathalla-market/household-grocery-offers-15-december/p14.jpg",
+   "ratio": 0.243
+  },
+  {
+   "a": "panda-p16-10",
+   "b": "panda-p16-11",
+   "page": "p16.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p16.jpg",
+   "ratio": 0.34
+  },
+  {
+   "a": "panda-p16-3",
+   "b": "panda-p16-4",
+   "page": "p16.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p16.jpg",
+   "ratio": 0.25
+  },
+  {
+   "a": "fathalla-e4340793",
+   "b": "fathalla-ed0ca477",
+   "page": "p19.jpg",
+   "file": "magazines/fathalla-market/household-grocery-offers-15-december/p19.jpg",
+   "ratio": 0.294
+  },
+  {
+   "a": "royalhouse-683c564b",
+   "b": "royalhouse-eff55629",
+   "page": "p20.jpg",
+   "file": "magazines/royal-house-supermarket/monthly-offers/p20.jpg",
+   "ratio": 0.94
+  },
+  {
+   "a": "royalhouse-683c564b",
+   "b": "royalhouse-fae89c7d",
+   "page": "p20.jpg",
+   "file": "magazines/royal-house-supermarket/monthly-offers/p20.jpg",
+   "ratio": 0.933
+  },
+  {
+   "a": "fathalla-14f9357c",
+   "b": "fathalla-70a4837f",
+   "page": "p21.jpg",
+   "file": "magazines/fathalla-market/household-grocery-offers-15-december/p21.jpg",
+   "ratio": 0.25
+  },
+  {
+   "a": "fathalla-5d48f720",
+   "b": "fathalla-d1630e3d",
+   "page": "p21.jpg",
+   "file": "magazines/fathalla-market/household-grocery-offers-15-december/p21.jpg",
+   "ratio": 0.25
+  },
+  {
+   "a": "fathalla-7b587d8f",
+   "b": "fathalla-e614167b",
+   "page": "p21.jpg",
+   "file": "magazines/fathalla-market/household-grocery-offers-15-december/p21.jpg",
+   "ratio": 0.25
+  },
+  {
+   "a": "kheir-1ed48f08",
+   "b": "kheir-95c8b175",
+   "page": "p23.jpg",
+   "file": "magazines/kheir-zaman/new-year-savings-16-to-31-december/p23.jpg",
+   "ratio": 0.239
+  },
+  {
+   "a": "fathalla-4b76d99f",
+   "b": "fathalla-b901edf6",
+   "page": "p29.jpg",
+   "file": "magazines/fathalla-market/household-grocery-offers-15-december/p29.jpg",
+   "ratio": 0.279
+  },
+  {
+   "a": "fathalla-4b76d99f-2",
+   "b": "fathalla-b901edf6",
+   "page": "p29.jpg",
+   "file": "magazines/fathalla-market/household-grocery-offers-15-december/p29.jpg",
+   "ratio": 0.279
+  },
+  {
+   "a": "fathalla-50bffdc8",
+   "b": "fathalla-cbc87b4a",
+   "page": "p30.jpg",
+   "file": "magazines/fathalla-market/household-grocery-offers-15-december/p30.jpg",
+   "ratio": 0.235
+  },
+  {
+   "a": "fathalla-768b359e",
+   "b": "fathalla-d8ede82b",
+   "page": "p30.jpg",
+   "file": "magazines/fathalla-market/household-grocery-offers-15-december/p30.jpg",
+   "ratio": 0.235
+  },
+  {
+   "a": "panda-p32-1",
+   "b": "panda-p32-3",
+   "page": "p32.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p32.jpg",
+   "ratio": 0.204
+  },
+  {
+   "a": "fathalla-3bed2a5c",
+   "b": "fathalla-c44f0892",
+   "page": "p33.jpg",
+   "file": "magazines/fathalla-market/household-grocery-offers-15-december/p33.jpg",
+   "ratio": 0.241
+  },
+  {
+   "a": "panda-p35-10",
+   "b": "panda-p35-13",
+   "page": "p35.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p35.jpg",
+   "ratio": 0.222
+  },
+  {
+   "a": "panda-p35-11",
+   "b": "panda-p35-14",
+   "page": "p35.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p35.jpg",
+   "ratio": 0.222
+  },
+  {
+   "a": "panda-p35-12",
+   "b": "panda-p35-9",
+   "page": "p35.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p35.jpg",
+   "ratio": 0.222
+  },
+  {
+   "a": "fergany-p36-1-1",
+   "b": "fergany-p36-1-3",
+   "page": "p36.jpg",
+   "file": "magazines/el-fergany-market/winter-offers-10-december/p36.jpg",
+   "ratio": 0.348
+  },
+  {
+   "a": "fergany-p36-1-1",
+   "b": "fergany-p36-1-4",
+   "page": "p36.jpg",
+   "file": "magazines/el-fergany-market/winter-offers-10-december/p36.jpg",
+   "ratio": 0.239
+  },
+  {
+   "a": "panda-p36-7",
+   "b": "panda-p36-8",
+   "page": "p36.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p36.jpg",
+   "ratio": 0.333
+  },
+  {
+   "a": "fergany-p40-1-2",
+   "b": "fergany-p40-1-3",
+   "page": "p40.jpg",
+   "file": "magazines/el-fergany-market/winter-offers-10-december/p40.jpg",
+   "ratio": 0.521
+  },
+  {
+   "a": "fergany-p40-1-3",
+   "b": "fergany-p40-1-4",
+   "page": "p40.jpg",
+   "file": "magazines/el-fergany-market/winter-offers-10-december/p40.jpg",
+   "ratio": 0.66
+  },
+  {
+   "a": "fergany-p40-2-2",
+   "b": "fergany-p40-2-3",
+   "page": "p40.jpg",
+   "file": "magazines/el-fergany-market/winter-offers-10-december/p40.jpg",
+   "ratio": 0.664
+  },
+  {
+   "a": "fergany-p41-2-2",
+   "b": "fergany-p41-2-3",
+   "page": "p41.jpg",
+   "file": "magazines/el-fergany-market/winter-offers-10-december/p41.jpg",
+   "ratio": 0.222
+  },
+  {
+   "a": "royalhouse-1ddf687e",
+   "b": "royalhouse-b62aee77",
+   "page": "p42.jpg",
+   "file": "magazines/royal-house-supermarket/monthly-offers/p42.jpg",
+   "ratio": 0.668
+  },
+  {
+   "a": "fergany-p46-1-2",
+   "b": "fergany-p46-1-3",
+   "page": "p46.jpg",
+   "file": "magazines/el-fergany-market/winter-offers-10-december/p46.jpg",
+   "ratio": 0.24
+  },
+  {
+   "a": "panda-p52-2",
+   "b": "panda-p52-6",
+   "page": "p52.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p52.jpg",
+   "ratio": 0.229
+  },
+  {
+   "a": "panda-p52-3",
+   "b": "panda-p52-7",
+   "page": "p52.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p52.jpg",
+   "ratio": 0.247
+  },
+  {
+   "a": "panda-p52-4",
+   "b": "panda-p52-8",
+   "page": "p52.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p52.jpg",
+   "ratio": 0.247
+  },
+  {
+   "a": "panda-p58-4",
+   "b": "panda-p58-5",
+   "page": "p58.jpg",
+   "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p58.jpg",
+   "ratio": 0.273
+  }
+ ]
+}

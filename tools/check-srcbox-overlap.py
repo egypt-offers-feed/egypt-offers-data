@@ -33,11 +33,16 @@ def main(path='offers.json', minfrac=0.20):
                             'data', 'box-overlap-baseline.json')):
         if not os.path.exists(bp):
             continue
-        for line in json.load(open(bp)):
+        doc = json.load(open(bp))
+        if isinstance(doc, dict):
+            doc = doc.get('pairs') or []
+        for line in doc:
             if isinstance(line, str):
                 if '|' not in line:
                     continue
                 a, b = line.split('|')
+            elif isinstance(line, dict):
+                a, b = line['a'], line['b']
             else:
                 a, b = line[0], line[1]
             base.add((a, b)); base.add((b, a))

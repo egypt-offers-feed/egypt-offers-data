@@ -369,3 +369,22 @@ The guard now measures what the site build measures: overlap as a fraction of th
 threshold, a pair at 98% or more treated as one printed cell and skipped, and it reads
 `data/box-overlap-baseline.json` when the build hands that file over. 24 pairs remain in the 20-25%
 band, unreviewed and not in any baseline.
+
+## Guards read the same overlap list as the site build (19 December 2026)
+
+`data/box-overlap-baseline.json` is the build's list of 48 reviewed pairs, copied in as handed over
+(41 of the old 76 were dropped: their ids or pages no longer exist). `tools/check-srcbox-overlap.py`
+reads it when present, skips a pair at 98% or more as one printed cell, and blocks only on a pair
+above 20% that is not on the list. On the 6344 rows it now reports 23 pairs, all 23 on the list, none
+new. One pair above the threshold was not on the list - `fathalla-86a6e512 / fathalla-b05a4760` on
+household-grocery p27 at exactly 20% - and the flour box was starting 8 points inside the pasta bag,
+so it was narrowed to x=52 and the pair went away.
+
+## Deferred: CI for the guards (19 December 2026)
+
+`.github/workflows/` could not be pushed: GitHub refuses a personal access token without `workflow`
+scope («refusing to allow a Personal Access Token to create or update workflow ... without
+`workflow` scope»). The two workflow files are parked in `tools/` (check-index-keys.yml,
+check-srcbox.yml) and the run was reverted. To finish it: a token with `workflow` scope from Moataz,
+or the two files uploaded through the web UI. Not asked of him today - the guards run locally before
+every commit either way.
