@@ -137,3 +137,16 @@ duplicate pair, not as a box to be moved.
 `zahran-419ea422` «جبنة كيري (سادة-بسطرمة-رومي) 250 جرام» (32.00, fl192) had its srcBox sitting
 inside the neighbouring «ماينز ريكفورد دماركي» card (150.00). No name comparison would ever pair
 those two rows; only the box did. It is now boxed on its own card at [73.4, 63.4, 26.4, 28.6].
+
+## Read the card, not the row (19 December 2026, batch 2)
+
+Second batch of the merge dedupe needed the flyer itself, and the card disagreed with both rows
+often enough to matter:
+
+- `othaim-*` «فريدا فابريك معطر ملابس» on fl630: the tag prints **٢ لتر**, both rows said 3 لتر.
+  The row now says 2 لتر and 69.98/لتر.
+- «قيتيلو جبن ملح خفيف» on fl605: rows said «قفايو» and «قنبلة», the card prints «قيتيلو», and the
+  old price is 50.95, not 56.
+- Spinneys olives/pickles brand is printed **شيخون** (Shaykhon), not «شيبخون» nor «شيكون».
+- «حلواني طحينة» on fl616 prints ٥٧٠ جم, but the two rows say 400 and 670. ٥ against ٦ is not
+  readable at this print size, so the pair stays open rather than guessed.
