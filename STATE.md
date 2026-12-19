@@ -150,3 +150,23 @@ often enough to matter:
 - Spinneys olives/pickles brand is printed **شيخون** (Shaykhon), not «شيبخون» nor «شيكون».
 - «حلواني طحينة» on fl616 prints ٥٧٠ جم, but the two rows say 400 and 670. ٥ against ٦ is not
   readable at this print size, so the pair stays open rather than guessed.
+
+## Batch 2b: the card keeps winning (19 December 2026)
+
+Twenty-six more duplicate pairs closed on the merged pages, and again the card beat both rows:
+
+- «ديري جبنة مثلثات» on fl607 prints **٨ القطعة** (and the box prints 16 triangles, i.e. 8 portions).
+  The two rows said 6 and 4; neither was right.
+- «بن العربي» on fl623 prints **50g** on the bag with «محوج وسط»; the 100 جم «سادة فاتح» row was a
+  misread of the same card.
+- «فريدا» at 69.95 on fl630 is the **وود منظف الأثاث ٣٠٠ جم** tag, not the carpet foam row it was
+  paired with.
+- «نسكافيه ريتش» on fl620 prints **١٣ ظرف × ١٨ جم**; the row had 24 ظرف and no gram figure.
+
+Two pairs stayed open on purpose: «طحينة ٤٠٠/٦٧٠» (٥ against ٦ unreadable) and «فايف مينتس ام علي»
+(the print reads either «قشطة ٥٤٠ جم / مكسرات ٣٠ جم» or «فستقة ٥٤٠ / مكسرات ٥٤٠», two readings that
+contradict each other), plus «سنيكرز» whose quantity line is not readable at all.
+
+The remaining overlap pairs are now mostly **box** errors, not duplicate rows: `spinneys-070e266b`
+(جمبري) and `spinneys-b7afa29e` (جمبري بانيه) both sit on the «ملوكي كفتة» card. Those need the box
+moved to the right card, not a row deleted.
