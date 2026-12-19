@@ -209,3 +209,16 @@ The six that remain are the eye list itself: two rows on one card where the prin
 read. Deleting either side means picking a size by guess, which the rule forbids. They are listed in
 `tools/srcbox-overlap-baseline.json`, and `check-srcbox-overlap.py` now prints KNOWN vs NEW and exits
 non-zero on a new pair, so the gate fails on anything new while the six stay open for review.
+
+## The lentils card carries two prices (19 December 2026)
+
+`othaim-d8a0f6db83` «هالي عدس بجبة / عدس أصفر 500 جرام» 29.95 was flagged as a possible wrong
+deletion because the row it was merged into, «هالي عدس بجبة» 24.95, sits at a different price. The
+card on fl603 does carry two products at two prices: عدس بجبة 24.95 (was 26) and عدس أصفر 29.95
+(was 32). But the yellow lentils were never lost: `othaim-e6c851cb` «هالي عدس أصفر 500 جرام» 29.95
+is a live row of its own. The deleted row was the one whose name mixed both variants, so it was a
+real duplicate and its `keptAs` simply pointed at the wrong twin.
+
+Both variants now have their own box on their own bag (brown [24, 43.5, 15, 15.5], yellow
+[8, 43.5, 16, 15.5]) instead of one wide box over the whole card, and both old prices match the
+print. That was the only same-card/different-price case in the whole dedupe.
