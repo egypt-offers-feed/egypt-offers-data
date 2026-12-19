@@ -276,3 +276,18 @@ Sizes that are printed but impossible are not recorded either: p07 prints «٤٠
 fridge and p08 prints «١٩ لتر» on a White Point mini bar. Appliances carry no unit price, so the size
 there is descriptive, and a wrong capacity reads as a wrong fact on the site. `size`, `sizeValue` and
 `sizeUnit` stay empty and the number is dropped from the name.
+
+## Stage 2 of فتح الله `year-end-appliance-offers` (p11-p17, 19 December 2026)
+
+65 rows added across p11-p17, with no collage on any page. Five cards print only a BEST PRICE sticker
+and no price at all and were skipped rather than given a guessed price: the three oil heaters on p11
+(بالك اند جيدر ١٣ ريشة · ديلونجي ١١ ريشة TRRS12 · ديلونجي ٩ ريشة TRRS092), the أباجورة طبق on p16, and the
+Braun AIO3500 on p17.
+
+Rule, as the owner set it: a `BEST PRICE` badge that takes the place of the card's own price badge means
+**no price printed**, not a hidden price. The card stays out of the data. On p17 the sticker sits in the
+badge slot of the card itself, so it is not always a page logo sitting under a neighbouring card.
+
+A wattage that stayed unreadable at 3.4x magnification is dropped from the name instead of guessed:
+p14's نوفال بويلي, غلاية بيركس and اوشن بورسلينا rows carry no wattage. Capacity, price and struck price on
+those three are printed and clear.
