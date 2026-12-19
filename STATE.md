@@ -120,3 +120,20 @@ They are open questions, not approved duplicates:
   ٢٣٥ مل) is still unsettled, so no millilitres are written on the row.
 - **اوريو / بوريو** `panda-p43-4` / `panda-p43-5`: one keystroke apart, two different brands on
   two different cards. Kept as the example of why a near-match is a lead, not a verdict.
+
+## The box-overlap guard catches what a name comparison misses (19 December 2026)
+
+When the 44 duplicate flyer pages were merged into their jpg copies, `check-srcbox-overlap.py`
+reported 193 overlapping pairs. The first instinct was a scaling error, but the two copies of each
+page are the same pixel size (1475x2048, 1080x1440, 1448x2048, 1460x2048, 1241x1754) and the same
+crop of the same box on both copies is identical. So the geometry never moved; the boxes were
+pointing at cards that already had their own row. The overlap was duplicate rows, and the guard was
+the only checker that saw them because the names differed by a letter or two and the duplicate
+detector compared names strictly.
+
+The lesson: on a merged page, two boxes that overlap mean two rows on one card. Read them as a
+duplicate pair, not as a box to be moved.
+
+`zahran-419ea422` «جبنة كيري (سادة-بسطرمة-رومي) 250 جرام» (32.00, fl192) had its srcBox sitting
+inside the neighbouring «ماينز ريكفورد دماركي» card (150.00). No name comparison would ever pair
+those two rows; only the box did. It is now boxed on its own card at [73.4, 63.4, 26.4, 28.6].
