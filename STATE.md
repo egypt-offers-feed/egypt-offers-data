@@ -262,3 +262,17 @@ catalogue, with a new start date. Before extracting one, search the store's othe
 page first. On 19 December الراية `wholesale-offers-18-december` turned out to be the same five cards as
 `hello-winter-16-december` p27 - same names, sizes, prices, struck prices and the same 26 December end
 date - so it was registered with `rowsAdded: 0` and `duplicateOf` instead of adding five duplicate rows.
+
+## The badge under a card names the card below it (19 December 2026, owner rule)
+
+On فتح الله's appliance pages the brand badge or logo printed at the foot of a card belongs to the
+card underneath it, not the one above. Read the caption printed on the card itself before recording a
+brand. On `year-end-appliance-offers` p05 the LG 43NU850B6LA card carries a «TCL» badge under it, and
+that badge names the TCL 43S5K card below; the «SARY» badge under that one names the third-row SARY
+card. p09's green «هيرازي» oval is a distributor badge, not the brand: both Kiriazi captions print
+«كريازي», so those rows stay Kiriazi.
+
+Sizes that are printed but impossible are not recorded either: p07 prints «٤٠ لتر» on a full-size LG
+fridge and p08 prints «١٩ لتر» on a White Point mini bar. Appliances carry no unit price, so the size
+there is descriptive, and a wrong capacity reads as a wrong fact on the site. `size`, `sizeValue` and
+`sizeUnit` stay empty and the number is dropped from the name.

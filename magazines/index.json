@@ -414,5 +414,13 @@
  "zahran-market/big-saving-3-december": {
   "dir": "magazines/zahran-market/big-saving-3-december",
   "pages": 38
+ },
+ "fathalla-market/year-end-appliance-offers": {
+  "dir": "magazines/fathalla-market/year-end-appliance-offers",
+  "pages": 17,
+  "store": "فتح الله ماركت",
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/year-end-appliance-offers",
+  "start": "2026-12-17",
+  "end": "2026-12-29"
  }
 }
