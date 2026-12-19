@@ -309,3 +309,42 @@ and the store is not counted as live.
 ended at 71% and box 06 started at 66%. The real card divider sits at about 71%, so 06 now starts there
 and is 22 wide instead of 24, `[71, 48, 22, 22]`. Cropped and looked at both cards before the move: the
 new box holds the vinegar bottle, its وفّر badge and its 17.00 tag, and no part of the tahini price tag.
+
+## The guards, verified one by one (19 December 2026)
+
+On 19 December two guards were giving false comfort in the same day: `check-quantity` was an old copy,
+and `check-srcbox-overlap` never fired on a real 21% overlap. So every guard in `tools/` was given a
+deliberate defect and had to catch it. The mutation used is recorded here so the test can be repeated.
+
+| guard | the defect it was given, and caught |
+| --- | --- |
+| check-crop-content | a box moved onto the page header: «tags=0 product=0.08%» |
+| check-duplicate-pages | p03 copied to p77 inside the same edition: «ERROR same page twice» |
+| check-duplicates | a row duplicated verbatim under a new id: «ERROR new duplicate» |
+| check-gift-size | «١ لتر + ٥٠٠ مل هدية» with sizeValue 500: «gift not counted» |
+| check-index-keys | one key deleted from magazines/index.json: refuses the shrink |
+| check-index-pages | a page count raised by one: «index says 9 pages, 8 files on disk» |
+| check-latin-digit-misread | the historical «تمارا مناديل EEE» name: printed the row |
+| check-needs-merchant | an id that is not in offers.json: «not in offers.json any more» |
+| check-old-price | oldPrice set below price: «oldPrice 106.99» |
+| check-printed-discount | printedDiscount 50 on a row that saves 2.6%: printed the row |
+| check-printed-size | size «٤٠٠ جم» with no sizeValue: listed under SIMPLE |
+| check-quantity | «٨ × ٣ قطع» with no packCount: «size prints 8 × 3 but packCount is empty» |
+| check-rare-words | one letter changed (طحينة → طحبنة): printed the pair |
+| check-size-ranges | a two-number range with a unit price on the larger number: «spread is 66.7%» |
+| check-size-text | size «٧٢٠ جم» with sizeValue 72: printed the row |
+| check-small-size-report | 50 جم at 5000/kg: listed the row |
+| check-srcbox-area | a box at 154 against a page median of 576: violations() returns it |
+| check-srcbox-order | a row moved above the one before it: «y goes back» |
+| check-srcbox-overlap | the real supeco p03 pair at 21%: «NEW 0.21» |
+| check-srcbox | a box at [90,90,20,20]: «runs past the page» |
+| check-store-names | a store renamed «سبينيز»: «1 with a store name the site does not know» |
+
+`check-srcbox-overlap` was not broken, its line was drawn too low: 35% of the smaller box. It is now
+20%, the same as the site build's box-overlap-guard. At 20% it finds 43 pairs already in the data on
+31 pages - a review queue, not a clearance. Nothing is in tools/srcbox-overlap-baseline.json until a
+pair has been looked at.
+
+`check-crop-content.py` could not be run at all: it had no `__main__` and nothing called it, so it
+protected nothing while sitting in the tools directory. It now has a report-only CLI
+(`python3 tools/check-crop-content.py offers.json [flyerFile]`); it is a review aid, not a gate.

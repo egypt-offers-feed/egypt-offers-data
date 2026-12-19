@@ -9,7 +9,7 @@ A crop passes when it holds:
 No OCR is involved (no Arabic model is installed). This only proves the crop is not a
 bare product shot and not a bare price strip; a human still reviews the before/after sheet.
 """
-import json,sys
+import collections,json,os,sys
 import numpy as np
 from PIL import Image
 from scipy import ndimage
@@ -56,3 +56,37 @@ def check(path,boxes):
             if n: prod=max(ndimage.sum(ink,lab,range(1,n+1)))/(H*W)*100
         res[rid]=(bool(tg) and prod>=0.35,len(tg),round(prod,2))
     return res
+
+
+def main(path='offers.json', only=None):
+    """Report-only: print every crop that shows no printed price tag or no product.
+
+    Review aid, not a gate: a card whose product sits under the tag, or a page
+    with no saturated tag, is flagged without being wrong. Exit is always 0.
+    Run it on one page with: python3 tools/check-crop-content.py offers.json <flyerFile>
+    """
+    doc = json.load(open(path, encoding='utf-8'))
+    rows = doc['offers'] if isinstance(doc, dict) else doc
+    by = collections.defaultdict(dict)
+    for r in rows:
+        b = r.get('srcBox')
+        f = r.get('flyerFile')
+        if b and len(b) == 4 and f and (only is None or f == only):
+            by[f][r['id']] = b
+    checked = bad = 0
+    for page in sorted(by):
+        if not os.path.exists(page):
+            continue
+        for rid, (ok, ntags, prod) in sorted(check(page, by[page]).items()):
+            checked += 1
+            if not ok:
+                bad += 1
+                print('REVIEW %-24s %-66s tags=%d product=%.2f%%' % (rid, page, ntags, prod))
+    print('%d crops checked, %d show no printed price tag or no product - look at those by eye'
+          % (checked, bad))
+    return 0
+
+
+if __name__ == '__main__':
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    sys.exit(main(args[0] if args else 'offers.json', args[1] if len(args) > 1 else None))

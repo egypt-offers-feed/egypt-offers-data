@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Review aid (not a build gate): two rows whose srcBoxes overlap by >=35% of the
+"""Review aid (not a build gate): two rows whose srcBoxes overlap by >=20% of the
 smaller box cannot both be right - at least one is pointing at another item's card.
 This is the hard signal for the "box on the wrong product" defect; the order heuristic
 in check-srcbox-order.py is the soft one.
+
+The threshold is 20% of the smaller box, the same as the site build's box-overlap-guard.
+It was 35% until 19 December 2026, and at 35% it missed a real 21% pair on
+supeco p03 (p03-05 / p03-06): the guard was not broken, its line was drawn too low.
 
 Exact duplicate boxes are skipped (multi-variant offers legitimately share one cell),
 so the pairs printed are containment/partial overlaps only.
@@ -15,7 +19,7 @@ def overlap(a, b):
     dy = min(a[1]+a[3], b[1]+b[3]) - max(a[1], b[1])
     return max(0.0, dx) * max(0.0, dy)
 
-def main(path='offers.json', minfrac=0.35):
+def main(path='offers.json', minfrac=0.20):
     rows = json.load(open(path))
     pages = collections.defaultdict(list)
     for r in rows:
@@ -56,4 +60,4 @@ def main(path='offers.json', minfrac=0.35):
 
 if __name__ == '__main__':
     sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else 'offers.json',
-                  float(sys.argv[2]) if len(sys.argv) > 2 else 0.35))
+                  float(sys.argv[2]) if len(sys.argv) > 2 else 0.20))
