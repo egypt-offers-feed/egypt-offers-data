@@ -348,3 +348,24 @@ pair has been looked at.
 `check-crop-content.py` could not be run at all: it had no `__main__` and nothing called it, so it
 protected nothing while sitting in the tools directory. It now has a report-only CLI
 (`python3 tools/check-crop-content.py offers.json [flyerFile]`); it is a review aid, not a gate.
+
+## Overlapping srcBoxes: 21 boxes narrowed (19 December 2026)
+
+The 20% overlap guard flagged 43 pairs. Every pair at 25% or more was opened and fixed: 18 pairs,
+21 boxes (three rows sat in more than one pair). None of the 18 turned out to be a false alarm - in
+each one a box did reach into the card next door.
+
+The repeated defect, and the rule it gives: on فتح الله `household-grocery-offers-15-december` the
+three columns are 1-33.5 / 34-66.5 / 67-100, but five middle-column boxes were 38 to 42 wide, so they
+ran 7 to 10 points into the right-hand card and covered its price tag. Middle column is 32 wide from
+x=34-35. Pages p19, p21 and p29 had the same mistake.
+
+The rest were single boxes whose edge sat over the neighbour: a card box that ran past the column
+divider (zahran fl192 and fl213, royalhouse p13, panda p58), a box whose height reached into the row
+below (fergany p36, alrayah p05, panda p36, spinneys fl282, panda p09), and two Panda p16 boxes that
+started too far left.
+
+The guard now measures what the site build measures: overlap as a fraction of the smaller box at a 20%
+threshold, a pair at 98% or more treated as one printed cell and skipped, and it reads
+`data/box-overlap-baseline.json` when the build hands that file over. 24 pairs remain in the 20-25%
+band, unreviewed and not in any baseline.

@@ -27,12 +27,22 @@ def main(path='offers.json', minfrac=0.20):
         if b and len(b) == 4:
             pages[r.get('flyerFile') or r.get('srcPage') or '?'].append(r)
     base = set()
-    bp = os.path.join(os.path.dirname(__file__), 'srcbox-overlap-baseline.json')
-    if os.path.exists(bp):
+    # two files: our own list, and the build's list once it is handed over
+    for bp in (os.path.join(os.path.dirname(__file__), 'srcbox-overlap-baseline.json'),
+               os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            'data', 'box-overlap-baseline.json')):
+        if not os.path.exists(bp):
+            continue
         for line in json.load(open(bp)):
-            a, b = line.split('|')
+            if isinstance(line, str):
+                if '|' not in line:
+                    continue
+                a, b = line.split('|')
+            else:
+                a, b = line[0], line[1]
             base.add((a, b)); base.add((b, a))
     out = []
+    samecell = 0
     for pg, rs in pages.items():
         for i in range(len(rs)):
             for j in range(i+1, len(rs)):
@@ -43,6 +53,11 @@ def main(path='offers.json', minfrac=0.20):
                 if small <= 0:
                     continue
                 f = overlap(a, b) / small
+                # two rows sharing one printed cell are one card, not a box on the
+                # wrong card: the build's guard skips these the same way
+                if f >= 0.98:
+                    samecell += 1
+                    continue
                 if f >= minfrac:
                     out.append((f, pg, rs[i]['id'], rs[j]['id']))
     out.sort(reverse=True)
@@ -54,8 +69,8 @@ def main(path='offers.json', minfrac=0.20):
         if not known:
             new.append((f, pg, a, b))
         print('%s %.2f  %-58s %s  %s' % ('KNOWN' if known else 'NEW  ', f, pg, a, b))
-    print('\n%d pairs on %d pages, %d distinct rows (%d known, %d new)'
-          % (len(out), len({o[1] for o in out}), len(ids), len(out) - len(new), len(new)))
+    print('\n%d pairs on %d pages, %d distinct rows (%d known, %d new), %d same-cell pairs skipped'
+          % (len(out), len({o[1] for o in out}), len(ids), len(out) - len(new), len(new), samecell))
     return 1 if new else 0
 
 if __name__ == '__main__':
