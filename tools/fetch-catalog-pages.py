@@ -26,6 +26,20 @@ def fetch(url):
 
 def page_urls(html):
     html = html.replace('\\/', '/')
+    # Current reader: the page list sits in a JSON array inside <script id="catalog-sources">
+    # (checked 19 Dec 2026 - the old /pages/<n>-<n>.jpg URLs are no longer emitted).
+    m = re.search(r'id="catalog-sources"[^>]*>(.*?)</script>', html, re.S)
+    if m:
+        try:
+            srcs = json.loads(m.group(1))
+            out = {}
+            for i, u in enumerate(srcs, 1):
+                n = int(re.search(r'/(\d+)\.jpg$', u).group(1))
+                out[n] = u
+            if out:
+                return out
+        except Exception:
+            pass
     urls = set(re.findall(r'https://cdn\.wowdeals\.me/uploads/catalogues/issues/\d+/\d+/pages/\d+-(\d+)\.jpg', html))
     full = set(re.findall(r'https://cdn\.wowdeals\.me/uploads/catalogues/issues/\d+/\d+/pages/\d+-\d+\.jpg', html))
     out = {}
