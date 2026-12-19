@@ -241,3 +241,13 @@ pruned (28 catalogues, 300 pages) and their index entries keep `pages`, plus `en
 
 Rule from here: a catalogue is not "pulled" until someone knows how it becomes rows. The hourly poll
 now says, for every new slug, whether a build script exists and when the catalogue expires.
+
+## The size is part of the key (19 December 2026, owner rule)
+
+Two rows with the same name and a different size are not duplicates. A size may only be folded into
+another row when the printed card is read and shows one size for both rows; a price that "looks like"
+the 1.5 لتر price is not enough. Of today's 329 removals, 174 name the printed card in their reason and
+only two leaned on other stores' prices: جهينة حليب (the card prints «١,٥ لتر» on both cartons and
+"1.5 L" in English, so the 1 لتر row was a misread) and إيلانو (the card prints «٦٠٠ مل / ١,٥ لتر
+كرتونة» with no count at all, so both rows had invented counts; the row now says «كرتونة» with no
+unit price rather than a guess).
