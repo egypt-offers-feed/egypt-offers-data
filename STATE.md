@@ -106,3 +106,17 @@ On 19 December 2026 the row detector paired `panda-p43-4` «اوريو بسكو�
 name. They are two different brands on two different cards (different srcBox), so both stayed. The
 one-keystroke tolerance that catches بودلز/يودلز also catches اوريو/بوريو; what separates them is the
 box on the page, so read the card before deleting either row.
+
+## Open in tools/duplicate-baseline.json (19 December 2026) - do not assume closed
+
+Three duplicate pairs stay in the baseline because the printed digits could not be settled.
+They are open questions, not approved duplicates:
+
+- **كاتشب آد مي** `othaim-027b73fc` (450 جرام) / `othaim-28612c3135` (420 جرام), 56.95, fl616.
+  The caption ends «…٢٠ جرام» and the leading digit reads ٣ or ٤ on this print. Neither 450 nor
+  420 can be confirmed, so both rows stay.
+- **عصير كل يوم** `othaim-62862c4c8b`: the card prints five packs (five cartons in the photo and a
+  «٥ قطعة» badge) and the row now says «٥ قطع» at 5.99/قطعة. The per-pack volume (٢٢٥ against
+  ٢٣٥ مل) is still unsettled, so no millilitres are written on the row.
+- **اوريو / بوريو** `panda-p43-4` / `panda-p43-5`: one keystroke apart, two different brands on
+  two different cards. Kept as the example of why a near-match is a lead, not a verdict.
