@@ -24,7 +24,7 @@ Usage
   python3 tools/poll-store-pages.py --all           # list every unindexed slug
   python3 tools/poll-store-pages.py --state DIR     # other state directory
 """
-import json,os,re,sys,time,urllib.request,urllib.error,datetime as dt
+import glob,json,os,re,sys,time,urllib.request,urllib.error,datetime as dt
 
 here=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 args=sys.argv[1:]
@@ -137,7 +137,42 @@ for n in alert:
 if alert:
     json.dump(sorted(seen|{n['slug'] for n in alert}),open(seen_path,'w',encoding='utf-8'),ensure_ascii=False)
 
+BUILDS={}
+for bp in glob.glob(os.path.join(here,'tools','build-*.py')):
+    try: BUILDS[os.path.basename(bp)]=open(bp,encoding='utf-8',errors='replace').read()
+    except Exception: pass
+
+def build_script(folder,slug):
+    """Name of the build script that turns this catalogue into rows, or None."""
+    needle=f'magazines/{folder}/{slug}'
+    for name,txt in BUILDS.items():
+        if needle in txt or (slug in txt and folder in txt): return name
+    return None
+
+ROWS={}
+for r in offers:
+    m=re.search(r'/catalogs/([a-z0-9-]+)\s*$',str(r.get('srcWeb') or ''))
+    if m: ROWS[m.group(1)]=ROWS.get(m.group(1),0)+1
+
+def rows_from(slug):
+    """Offers already built from this catalogue slug (0 when it never became rows)."""
+    return ROWS.get(slug,0)
+
+def catalogue_ends(url):
+    """Last printed date on the catalogue page, as yyyy-mm-dd, or None."""
+    try:
+        h=get(url,retry=False)
+    except Exception:
+        return None
+    ds=re.findall(r'20\d\d-\d\d-\d\d',h)
+    return max(ds) if ds else None
+
 print(f'poll {now}: {len(pages)} store pages read, {sum(len(s) for s in pages.values())} catalogues listed, '
       f'{len(new)} without an index key, {len(alert)} new since last alert')
 for n in alert:
-    print(f"NEW {n['wowStore']}/{n['slug']}  {n['url']}")
+    ends=catalogue_ends(n['url'])
+    script=build_script(n.get('folder') or n['wowStore'],n['slug'])
+    n['ends']=ends; n['buildScript']=script
+    with open(log_path,'a',encoding='utf-8') as f: f.write(json.dumps(n,ensure_ascii=False)+'\n')
+    n['rows']=rows_from(n['slug'])
+    print(f"NEW {n['wowStore']}/{n['slug']}  ends {ends or '?'}  rows: {n['rows']}  script: {script or 'NO'}  {n['url']}")
