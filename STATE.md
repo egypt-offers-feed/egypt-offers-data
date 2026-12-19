@@ -418,3 +418,33 @@ which is not a defect.
 
 The build side already serves the store and its slug is `hyper-eagle` (the row ids carry it), so
 `STORE_SLUGS` has it; nothing to register there.
+
+## رنين mobiles-accessories-discounts-20-december: 27 rows (19 December 2026)
+
+The catalogue is 5 pages: a cover, then 4 grid pages (p02 phones, p03 sound systems, p04 accessories,
+p05 accessories again). 27 rows, all with an explicit category «إلكترونيات». The box for each card was
+measured from the red price badges found on the page rather than eyeballed: a badge sits at a fixed
+inset from its card's left edge and its bottom is the card's bottom, so the rows and columns come out
+of the badge positions. Every struck price was re-read on a 2x zoom of its badge before being written;
+that is where a wrong digit hides, and one card (Connectme watch, 832 to 299) is a large enough drop
+that it was checked twice.
+
+Naming keeps the card's own words: brand and model in Latin as printed (SAMSUNG Galaxy S26 Ultra
+12GB/256GB, PLATINUM Trolly speaker AH-8050), no transliteration invented. The warranty badge goes into
+`promoNote` where one is printed, and stays empty where none is - the absence is the card's information.
+
+## Backlog: a one-product-per-page reader (19 December 2026)
+
+raneen/home-decor-discounts-20-december is deferred, not rejected: 45 pages, 44 products, and the
+section it feeds (مفروشات) has 7 rows. The five Raneen catalogues closed on 19 December (clothing-shoes,
+furniture-rugs-mattress, kitchen-products, year-end-sheikh-zayed) share its layout: one product per
+page, price badge bottom-left, name bottom-right, sizes in the caption. That layout needs a reader of
+its own, simpler than the grid one; it is not built yet because nothing live uses it. Build it when
+home-decor comes back.
+
+## Rule: no row without an explicit category (19 December 2026)
+
+A row whose `category` is empty falls into «عروض متنوعة» (689 rows on 19 December), so it is on the
+site but hidden among the miscellany. Every new catalogue states its categories before extraction, and
+a type the site does not have yet is raised with Moataz rather than invented. «ملابس» is its own
+section on the site (`isClothing` in site/js/model.js); every other category becomes a tab.
