@@ -8,7 +8,7 @@ Exact duplicate boxes are skipped (multi-variant offers legitimately share one c
 so the pairs printed are containment/partial overlaps only.
 Usage: python3 tools/check-srcbox-overlap.py [offers.json] [min_fraction]
 """
-import json, sys, collections
+import json, sys, collections, os
 
 def overlap(a, b):
     dx = min(a[0]+a[2], b[0]+b[2]) - max(a[0], b[0])
@@ -22,6 +22,12 @@ def main(path='offers.json', minfrac=0.35):
         b = r.get('srcBox')
         if b and len(b) == 4:
             pages[r.get('flyerFile') or r.get('srcPage') or '?'].append(r)
+    base = set()
+    bp = os.path.join(os.path.dirname(__file__), 'srcbox-overlap-baseline.json')
+    if os.path.exists(bp):
+        for line in json.load(open(bp)):
+            a, b = line.split('|')
+            base.add((a, b)); base.add((b, a))
     out = []
     for pg, rs in pages.items():
         for i in range(len(rs)):
@@ -37,11 +43,17 @@ def main(path='offers.json', minfrac=0.35):
                     out.append((f, pg, rs[i]['id'], rs[j]['id']))
     out.sort(reverse=True)
     ids = set()
+    new = []
     for f, pg, a, b in out:
         ids.add(a); ids.add(b)
-        print('%.2f  %-58s %s  %s' % (f, pg, a, b))
-    print('\n%d pairs on %d pages, %d distinct rows' % (len(out), len({o[1] for o in out}), len(ids)))
+        known = (a, b) in base
+        if not known:
+            new.append((f, pg, a, b))
+        print('%s %.2f  %-58s %s  %s' % ('KNOWN' if known else 'NEW  ', f, pg, a, b))
+    print('\n%d pairs on %d pages, %d distinct rows (%d known, %d new)'
+          % (len(out), len({o[1] for o in out}), len(ids), len(out) - len(new), len(new)))
+    return 1 if new else 0
 
 if __name__ == '__main__':
-    main(sys.argv[1] if len(sys.argv) > 1 else 'offers.json',
-         float(sys.argv[2]) if len(sys.argv) > 2 else 0.35)
+    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else 'offers.json',
+                  float(sys.argv[2]) if len(sys.argv) > 2 else 0.35))

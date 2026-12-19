@@ -193,3 +193,19 @@ Ten overlap pairs are left, and six of them are not duplicates at all: on fl299 
 two different products share a box area, so the box needs moving, not a row deleting. The other four
 are genuinely unreadable: سنيكرز quantity, طحينة ٥ ضد ٦, فايف مينتس أم علي (two contradictory reads),
 مولبيد دريم 12 ضد 22, جهينة 1 ضد 1.5 لتر, إيلانو carton count.
+
+## Box moves, and why box-overlap cannot be literally zero (19 December 2026)
+
+Four of the ten overlap pairs were never duplicates: two different products had boxes on the same
+area. The rows stayed; the boxes moved, each verified by cropping the new box and looking at it:
+
+- `spinneys-070e266b` (سي كيوب جمبري 465) sat on the kofta card *and* the molokhia card. It now sits
+  on its own card at [56, 22, 43, 22]. That closed two pairs at once.
+- `spinneys-703b74ba` (رول قرفة 25.95) reached down over the baguette card; now [1.5, 31.9, 47.8, 34.5].
+- `othaim-7d208f4a25` (سجق/برجر/كفتة 409.95) reached down over the شيش طاووق card; now
+  [2.4, 11.0, 49.5, 18.5].
+
+The six that remain are the eye list itself: two rows on one card where the printed size cannot be
+read. Deleting either side means picking a size by guess, which the rule forbids. They are listed in
+`tools/srcbox-overlap-baseline.json`, and `check-srcbox-overlap.py` now prints KNOWN vs NEW and exits
+non-zero on a new pair, so the gate fails on anything new while the six stay open for review.
