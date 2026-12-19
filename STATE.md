@@ -222,3 +222,22 @@ real duplicate and its `keptAs` simply pointed at the wrong twin.
 Both variants now have their own box on their own bag (brown [24, 43.5, 15, 15.5], yellow
 [8, 43.5, 16, 15.5]) instead of one wide box over the whole card, and both old prices match the
 print. That was the only same-card/different-price case in the whole dedupe.
+
+## The zero-offer shelf (19 December 2026)
+
+`magazines/index.json` listed 65 catalogues; 34 of them had no offers at all. The reason was not a
+broken extractor: every catalogue is turned into rows by a hand-written `tools/build-*.py` (32 of
+them), and the ones nobody built just sat there. Both Carrefour home & furniture catalogues were in
+that group, which is why the furniture pages looked like a pipeline failure.
+
+Measured against the source, 29 of the 34 had already expired (latest 16 December), 2 ended on
+20 December (Carrefour's 35 pages and Zahran's 38), and 3 could not be dated because their wowdeals
+pages return 404 (two of them, `saudi` and `samy-salama`, are not stores we carry).
+
+So the backlog was not worth an extractor: 73 live pages against 303 dead ones. The dead ones are
+pruned (28 catalogues, 300 pages) and their index entries keep `pages`, plus `endDate`,
+`pagesRemoved` and `pruneReason`. `spinneys/dokki-opening-offers` stays: 26 offers point at its
+`srcPage` even though no `flyerFile` does, which is why a flyerFile-only count said zero.
+
+Rule from here: a catalogue is not "pulled" until someone knows how it becomes rows. The hourly poll
+now says, for every new slug, whether a build script exists and when the catalogue expires.
