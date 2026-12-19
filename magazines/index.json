@@ -20,11 +20,6 @@
   "dir": "magazines/awlad-ragab/merry-christmas-10-december",
   "pages": 19
  },
- "basem/winter-offers-sharm-el-sheikh-10-december": {
-  "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
-  "note": "فروع شرم الشيخ فقط",
-  "pages": 31
- },
  "beit-elgomla/fresh-food-offers-7-december": {
   "dir": "magazines/beit-elgomla/fresh-food-offers-7-december",
   "pages": 13
@@ -280,5 +275,11 @@
  "zahran-market/big-saving-3-december": {
   "dir": "magazines/zahran-market/big-saving-3-december",
   "pages": 38
+ },
+ "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
+  "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
+  "note": "فروع شرم الشيخ فقط",
+  "pages": 31,
+  "cover": "p01.jpg"
  }
 }
