@@ -62,7 +62,14 @@ def tokens(name):
 
 # words that can appear in one name and not the other without making it a
 # different product: the count, the unit, «أنواع», a bonus word
-FILLER = {'انواع', 'قطعه', 'قطع', 'هديه', 'مجانا', 'فري', 'او', 'مع'}
+FILLER = {'انواع', 'قطعه', 'قطع', 'هديه', 'مجانا', 'فري', 'او', 'مع',
+          # units: a name that repeats its own size («… 100 جرام» against «…») is
+          # the same product. They were missing until 19 December 2026, which is
+          # why othaim-5406cb6f against othaim-5b3a37dfde read as one row twice.
+          'جم', 'جرام', 'جرامات', 'كجم', 'كيلو', 'كيلوجرام', 'مل', 'ملل',
+          'ملي', 'مللي', 'لتر', 'لترات',
+          # packaging words: «توك بسكويت ٣٢ جم علبة» and «توك بسكويت» are one product
+          'علبه', 'كيس', 'ظرف', 'برطمان', 'كرتونه', 'باكت'}
 
 
 SPEC = re.compile(r'مقاس|دسم|fat|size|%|٪', re.I)
@@ -92,22 +99,71 @@ def pack_shape(r):
         norm(r.get('name') or '') + ' ' + norm(r.get('size') or ''))))
 
 
-def same_product(a, b):
-    """True when one name is the other plus only quantities, units or filler."""
-    if spec_numbers(a) != spec_numbers(b):
-        return False
-    ta, tb = tokens(a), tokens(b)
-    if not ta or not tb:
-        return False
-    small, big = (ta, tb) if len(ta) <= len(tb) else (tb, ta)
-    extra = big - small
-    if len(small) < 2 or len(extra) > 6:
-        return False
-    for x in extra:
-        if x in FILLER or re.fullmatch(r'[\d.,]+[\u0600-\u06FF]{0,4}', x) or re.fullmatch(r'[\d.,]+', x):
+def core(r):
+    """The words that identify the product: no filler, no size repetition.
+
+    A number in the name is dropped only when the row's own size already carries
+    it - «أطياب لانشون دجاج 250جم» against «أطياب لانشون دجاج» with size 250 جم is
+    one product. A number that is NOT in the size («اوريو … 12 قطعة» with size
+    12 قطعة is the same, but «اوريو … 48جم» against it is not) keeps its word, so
+    two real pack sizes stay two products.
+    """
+    own = set(re.findall(r'\d+(?:\.\d+)?', norm(r.get('size') or '')))
+    out = set()
+    for t in tokens(r.get('name')):
+        if t in FILLER:
             continue
+        if re.fullmatch(r'[\d.,]+', t) and t in own:
+            continue
+        out.add(t)
+    return out
+
+
+def one_edit(x, y):
+    """True when two words are one keystroke apart, or the same letters reordered.
+
+    بودلز / يودلز (one letter) and بريداوي / بريدواي (same letters, swapped) are
+    one brand read twice. احمر / اصفر and الأطيب / الأصيل are two different
+    products, so a wider edit distance is deliberately NOT allowed.
+    """
+    if x == y:
+        return True
+    if sorted(x) == sorted(y):
+        return True
+    if abs(len(x) - len(y)) > 2:
         return False
-    return True
+    if len(x) < 3:
+        return False
+    prev = list(range(len(y) + 1))
+    for i, cx in enumerate(x, 1):
+        cur = [i]
+        for j, cy in enumerate(y, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (cx != cy)))
+        prev = cur
+    return prev[-1] <= 1
+
+
+def same_product(a, b):
+    """True when the two names name the same product.
+
+    Same identifying words, ignoring filler words, counts and units; or the same
+    words with exactly one of them misread by a keystroke (بودلز / يودلز, which
+    cost a duplicate on 18 December 2026).
+    """
+    if spec_numbers(a.get('name')) != spec_numbers(b.get('name')):
+        return False
+    ca, cb = core(a), core(b)
+    if len(ca) < 2 or len(cb) < 2:
+        return False
+    if ca == cb:
+        return True
+    diff = set(t for t in (ca ^ cb) if not re.fullmatch(r'[\d.,]+', t))
+    if not diff:
+        return True
+    if len(diff) == 2:
+        x, y = sorted(diff)
+        return one_edit(x, y)
+    return False
 
 
 def span(r):
@@ -135,10 +191,16 @@ def quantity_agrees(a, b):
     """
     if not has_quantity(a) or not has_quantity(b):
         return True
+    if norm(a.get('name')) == norm(b.get('name')):
+        # the same name at the same price: a size difference is a misread size on
+        # one of the two rows, not a second offer (شير صابون ٤ كيلو against ١ كجم).
+        return True
     va, vb = a.get('sizeValue'), b.get('sizeValue')
     if va and vb:
         if a.get('sizeUnit') == b.get('sizeUnit'):
-            return abs(va - vb) <= max(va, vb) * 0.01
+            # ٣٢ جم against ٣٤ جم is the same pack read twice (main, 19 December);
+            # ٩٠ against ١٠٠ is two packs, so the window stays under 10%.
+            return abs(va - vb) <= max(va, vb) * 0.08
         return False
     return norm(a.get('size')) == norm(b.get('size'))
 
@@ -177,7 +239,7 @@ def main(path='offers.json'):
                 pair = tuple(sorted([a['id'], b['id']]))
                 if pair in pairs:
                     continue
-                if same_product(a.get('name'), b.get('name')):
+                if same_product(a, b):
                     pairs.add(pair)
                     k = '%s|%s|%s|%s  (name variant)' % (a.get('store'), norm(a.get('name')),
                                                          a.get('price'), norm(a.get('size')))
@@ -198,7 +260,7 @@ def main(path='offers.json'):
                 pair = tuple(sorted([a['id'], b['id']]))
                 if pair in pairs:
                     continue
-                if not dates_overlap(a, b) or not same_product(a.get('name'), b.get('name')):
+                if not dates_overlap(a, b) or not same_product(a, b):
                     continue
                 if not quantity_agrees(a, b) or dims(a) != dims(b):
                     continue

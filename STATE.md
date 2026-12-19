@@ -98,3 +98,11 @@ Left alone, needs a decision or a manual pass:
   image-pipeline issue on the build side, not a data one.
 - 7 are genuinely mis-boxed, all خير زمان: `1aad16a2` `7b5ab289` `d9c121e5` `e751e698` on p04 (y 92.3, the
   footer strip) and `35d4c11c` `65f279d0` `d5d76f0e` on p16 (y 98.6-100, the bottom edge).
+
+## Duplicate hunting: a near-match is a lead, not a verdict
+
+On 19 December 2026 the row detector paired `panda-p43-4` «اوريو بسكوت ٥+١ قطع ٤٨ جم» with
+`panda-p43-5` «بوريو بسكوت ٥٠ جم ١٢ قطعة»: same price, same sizeValue, one keystroke apart in the
+name. They are two different brands on two different cards (different srcBox), so both stayed. The
+one-keystroke tolerance that catches بودلز/يودلز also catches اوريو/بوريو; what separates them is the
+box on the page, so read the card before deleting either row.
