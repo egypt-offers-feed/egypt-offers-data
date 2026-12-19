@@ -254,3 +254,11 @@ unit price rather than a guess).
 
 Evidence kept with the rule: `docs/evidence/juhayna-1.5L-spinneys.jpg` (both cartons and the English caption print
 1.5 L) and `docs/evidence/elano-carton-no-count.jpg` (the carton line prints no count).
+
+## Wholesale editions re-publish the main catalogue (19 December 2026)
+
+A «عروض الجملة» catalogue is usually a re-issue of pages that already sit in the store's main
+catalogue, with a new start date. Before extracting one, search the store's other catalogues for each
+page first. On 19 December الراية `wholesale-offers-18-december` turned out to be the same five cards as
+`hello-winter-16-december` p27 - same names, sizes, prices, struck prices and the same 26 December end
+date - so it was registered with `rowsAdded: 0` and `duplicateOf` instead of adding five duplicate rows.
