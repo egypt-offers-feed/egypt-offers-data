@@ -251,3 +251,6 @@ only two leaned on other stores' prices: جهينة حليب (the card prints «
 "1.5 L" in English, so the 1 لتر row was a misread) and إيلانو (the card prints «٦٠٠ مل / ١,٥ لتر
 كرتونة» with no count at all, so both rows had invented counts; the row now says «كرتونة» with no
 unit price rather than a guess).
+
+Evidence kept with the rule: `docs/evidence/juhayna-1.5L-spinneys.jpg` (both cartons and the English caption print
+1.5 L) and `docs/evidence/elano-carton-no-count.jpg` (the carton line prints no count).
