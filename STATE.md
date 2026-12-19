@@ -388,3 +388,15 @@ scope («refusing to allow a Personal Access Token to create or update workflow 
 check-srcbox.yml) and the run was reverted. To finish it: a token with `workflow` scope from Moataz,
 or the two files uploaded through the web UI. Not asked of him today - the guards run locally before
 every commit either way.
+
+## supeco22 patch from the monitor applied (19 December 2026)
+
+Applied as a per-row field merge on top of the box repairs, not as a text patch (the file is one
+line, so a hunk patch would have thrown away the twenty-two box fixes). 61 of 61 Supeco rows now
+carry a category from the site's vocabulary. Four boxes replaced with the monitor's values measured
+on the real crop: p03-05 [44.5,47.5,29.5,23.5], p03-06 [74.2,47.5,24.8,23.5], p08-04 [50,24.5,24.4,24],
+p08-05 [74.5,25,24.5,23]. p03-06 at x=71 was my earlier fix and it was too far left - the neighbouring
+card reaches 74, so the box was still inside it. p07-02 بابيا got oldPrice 266.99 and discountCalc 33.3.
+The other three oldPrice values the monitor read (كلوركس 30, وايز 141, نيفيا 92) were already in the
+data from the earlier pass, so nothing changed there. p08-06 نيفيا lost unitPrice/unitBasis/unitType:
+50 ml is not a priced unit. gift-size went 4156 to 4155, and that one row is the whole difference.
