@@ -511,3 +511,26 @@ variants stay two values. A branch scope printed on the same line («فروع ا
 الجملة) goes into `branchNote`, never into `availabilityNote`, because it says where the offer runs,
 not how long. رويال هاوس is left empty: 572 of its rows carry `endType: until_stock` but no printed
 condition, so there is nothing to quote.
+
+## Audit: the nine live defects reported on 19 December 2026
+
+Checked one by one against the printed card before touching anything; five were confirmed and fixed,
+four were not confirmed on the page and were left alone.
+
+Fixed (5 rows, one commit): `othaim-122fcd029a` — the card prints «لذة باميه ملوكي ٣٠٠ جرام» with a
+«2 قطعة» badge, so the name was «ملوخية» instead of «ملوكي» and the size «2 × 400 جم» instead of
+«2 × 300 جم» (sizeValue 800 → 600, unitPrice 17.38 → 23.17). `othaim-63dc707264` — the card prints
+«كوكتيل», the row said «كوكيل». `othaim-96e9649b` — the pack and the caption both read «يودلز», the
+row said «بودلز»; the row is renamed and the removed twin `othaim-7be922d21c` stays removed, because
+restoring it would re-create the duplicate it was removed as. `kheir-2c7cd0a6` — the card prints
+٢٧٩٫٩٠ (struck ٤٥٠٫٠٠) for ٦ × ١ لتر, the row carried ٧٩٫٩٠ (old ١٤٥٫٠) — a dropped leading digit;
+price and unitPrice corrected (13.32 → 46.65/لتر). `kheir-48236767` — the cover prints a struck
+١٣٤٫٩٥ above ١٣٤٫٩٠, so `oldPrice` was filled with 134.95; the price itself (134.90) was already
+right.
+
+Not confirmed, nothing changed: `othaim-8bcdb92d91` ماكسي — the caption prints «٣٠٠ ملل», not ٤٠٠, so
+the row's 300 ml stands. `panda-p11-3` ملاية استك — both the caption («مقاس ١٦٠×٢٠٠ سم لونان») and the
+pack photo («FITTED SHEET 160x200x30») print 160×200, not 120×200. `othaim-837b4669` /
+`othaim-23b08336` ليبتون — the card shows one stick pack and prints no count, so there is no printed
+number to divide by and no unit price is invented. And the 301-vs-404 routing item is a site/build
+concern, not data.
