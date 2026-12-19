@@ -424,6 +424,11 @@
     "pruneReason": "catalogue expired with zero extracted offers",
     "prunedOn": "2026-12-19"
   },
+  "supeco/new-damietta-branch-opening-offers": {
+    "cover": "p01.jpg",
+    "dir": "magazines/supeco/new-damietta-branch-opening-offers",
+    "pages": 9
+  },
   "supeco/year-end-savings-16-to-31-december": {
     "cover": "p01.jpg",
     "dir": "magazines/supeco/year-end-savings-16-to-31-december",

@@ -448,3 +448,34 @@ A row whose `category` is empty falls into «عروض متنوعة» (689 rows o
 site but hidden among the miscellany. Every new catalogue states its categories before extraction, and
 a type the site does not have yet is raised with Moataz rather than invented. «ملابس» is its own
 section on the site (`isClothing` in site/js/model.js); every other category becomes a tab.
+
+## سوپيكو new-damietta-branch-opening-offers: 55 rows (19 December 2026)
+
+9 pages: a cover carrying 4 offers, then 8 grid pages of two columns. 55 rows, every one with an
+explicit category. The cover's offers are part of the catalogue, not decoration, so they are in.
+Appliances (p09: oven, kettle, TV, water filter, iron, blender, heater, floor cushion) carry no unit
+price, and the two cards that print no size (water filter, floor cushion) keep `size` empty rather
+than a guessed capacity.
+
+Three cards print an old price LOWER than the sale price, which cannot be a discount:
+
+| card | printed sale | printed struck | printed circle |
+| --- | --- | --- | --- |
+| المزاج أرز أبيض ١ ك (p03) | 32.50 | 28.99 | ٣٣٪ |
+| غلاية مياه باركر ١٫٨ لتر (p09) | 1179.00 | 216.00 | ١٦٪ |
+| لوكس صابون يد ١٦٥ جم × ٤ (p08) | 139.99 | 109.99 | ٢١٪ |
+
+Each was re-read on a magnified crop of its own badge. They are recorded with the printed sale price
+and `oldPrice: null`: the printed pair cannot be a discount, and back-solving the "right" old price
+from the printed percentage circle is exactly the invention this data does not do. Moataz decides
+whether the badge or the price is the misprint.
+
+The percentage circle is not used anywhere as a source: `discountCalc` is computed from the printed
+pair, so cards whose circle disagrees with their own prices (بليزو ٢٥٪ printed against 43% actual,
+إندومي ٢٨٪ against 50%) carry the computed value, not the printed one.
+
+## Rule: the one-product-per-page reader is not built (19 December 2026)
+
+A "one product per page" catalogue reader does not exist. When it is built, it is built because a
+large catalogue of that shape arrives - not for a handful of rows. Eight rows do not justify a second
+reader; the grid reader plus manual reading covers them.
