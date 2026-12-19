@@ -291,3 +291,21 @@ badge slot of the card itself, so it is not always a page logo sitting under a n
 A wattage that stayed unreadable at 3.4x magnification is dropped from the name instead of guessed:
 p14's نوفال بويلي, غلاية بيركس and اوشن بورسلينا rows carry no wattage. Capacity, price and struck price on
 those three are printed and clear.
+
+## A new store needs a slug in the site build, not only a stores.json row (19 December 2026)
+
+`stores.json` alone does not put a store on the site. The site build keeps its own slug list for the
+store page (`app.js`) and for the SEO pages (`build-seo.mjs`), and a store missing from it has rows in
+the data and no page to show them on. سوپيكو went in with only the `stores.json` row, and `build-sync-guard`
+failed until the build side registered the slug.
+
+From now on a new store is two edits in the same round: the `stores.json` row here, and the slug in the
+build's `STORE_SLUGS` (both files). Until both are in, the store's rows are in the data but not published,
+and the store is not counted as live.
+
+## سوپيكو p03 overlapping boxes (19 December 2026)
+
+`supeco-67e29-p03-05` (الرشيدي الميزان طحينة) and `-p03-06` (جاردينيو خل) shared 21% of their area: box 05
+ended at 71% and box 06 started at 66%. The real card divider sits at about 71%, so 06 now starts there
+and is 22 wide instead of 24, `[71, 48, 22, 22]`. Cropped and looked at both cards before the move: the
+new box holds the vinegar bottle, its وفّر badge and its 17.00 tag, and no part of the tahini price tag.
