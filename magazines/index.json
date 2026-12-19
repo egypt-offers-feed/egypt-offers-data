@@ -393,5 +393,15 @@
   "note": "فروع شرم الشيخ فقط",
   "pages": 31,
   "cover": "p01.jpg"
+ },
+ "raneen/year-end-electrical-appliance-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/year-end-electrical-appliance-offers",
+  "pages": 7
+ },
+ "kazyon/one-day-offer-white-eggs": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/one-day-offer-white-eggs",
+  "pages": 1
  }
 }
