@@ -562,5 +562,13 @@
     "end": "2026-12-23",
     "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/super-savings",
     "store": "بيم"
+  },
+  "hyper-panda/monday-one-day-deals": {
+    "dir": "magazines/hyper-panda/monday-one-day-deals",
+    "pages": 9,
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/monday-one-day-deals",
+    "store": "هايبر بنده"
   }
 }
