@@ -41,6 +41,15 @@
     "note": "فروع شرم الشيخ فقط",
     "pages": 31
   },
+  "beit-elgomla/crazy-day-20-december": {
+    "cover": "p01.jpg",
+    "dir": "magazines/beit-elgomla/crazy-day-20-december",
+    "end": "2026-12-20",
+    "pages": 14,
+    "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/crazy-day-20-december",
+    "start": "2026-12-20",
+    "store": "بيت الجملة"
+  },
   "beit-elgomla/fresh-food-offers-7-december": {
     "dir": "magazines/beit-elgomla/fresh-food-offers-7-december",
     "endDate": "2026-12-09",
@@ -388,6 +397,15 @@
     "dir": "magazines/metro/weekend-offers-17-to-19-december",
     "pages": 4
   },
+  "raneen/clothing-shoes-discounts-20-december": {
+    "cover": "p01.jpg",
+    "dir": "magazines/raneen/clothing-shoes-discounts-20-december",
+    "end": "2026-12-21",
+    "pages": 45,
+    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-shoes-discounts-20-december",
+    "start": "2026-12-20",
+    "store": "رنين"
+  },
   "raneen/furniture-rugs-mattress-discounts-20-december": {
     "cover": "p01.jpg",
     "dir": "magazines/raneen/furniture-rugs-mattress-discounts-20-december",
@@ -403,6 +421,24 @@
     "end": "2026-12-23",
     "pages": 45,
     "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-decor-discounts-20-december",
+    "start": "2026-12-20",
+    "store": "رنين"
+  },
+  "raneen/home-textiles-curtains-discounts-20-december": {
+    "cover": "p01.jpg",
+    "dir": "magazines/raneen/home-textiles-curtains-discounts-20-december",
+    "end": "2026-12-21",
+    "pages": 44,
+    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-textiles-curtains-discounts-20-december",
+    "start": "2026-12-20",
+    "store": "رنين"
+  },
+  "raneen/kitchen-products-discounts-20-december": {
+    "cover": "p01.jpg",
+    "dir": "magazines/raneen/kitchen-products-discounts-20-december",
+    "end": "2026-12-23",
+    "pages": 44,
+    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kitchen-products-discounts-20-december",
     "start": "2026-12-20",
     "store": "رنين"
   },
@@ -483,32 +519,5 @@
   "zahran-market/big-saving-3-december": {
     "dir": "magazines/zahran-market/big-saving-3-december",
     "pages": 38
-  },
-  "raneen/kitchen-products-discounts-20-december": {
-    "dir": "magazines/raneen/kitchen-products-discounts-20-december",
-    "pages": 44,
-    "cover": "p01.jpg",
-    "start": "2026-12-20",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kitchen-products-discounts-20-december",
-    "store": "رنين"
-  },
-  "raneen/clothing-shoes-discounts-20-december": {
-    "dir": "magazines/raneen/clothing-shoes-discounts-20-december",
-    "pages": 45,
-    "cover": "p01.jpg",
-    "start": "2026-12-20",
-    "end": "2026-12-21",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-shoes-discounts-20-december",
-    "store": "رنين"
-  },
-  "raneen/home-textiles-curtains-discounts-20-december": {
-    "dir": "magazines/raneen/home-textiles-curtains-discounts-20-december",
-    "pages": 44,
-    "cover": "p01.jpg",
-    "start": "2026-12-20",
-    "end": "2026-12-21",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-textiles-curtains-discounts-20-december",
-    "store": "رنين"
   }
 }
