@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""raneen/home-textiles-curtains-discounts-20-december: 39 rows over p03-p44 (44 pages); 2 rows held.
+"""raneen/home-textiles-curtains-discounts-20-december: 41 rows over p03-p44 (44 pages).
 
-Held rows (kept in the rows file, skipped here):
-  p11 «بطانية طبقة واحدة» 849/968 and p18 «دفاية مورانو قطيفة سادة» 549/723 are already published
-  from the same store's live edition winter-home-savings-17-to-23-december (raneen-28272-p02-05 and
-  raneen-28272-p02-02) at the same printed name, price, size 220×240 and weight (3000 / 1500 g).
-  check-duplicates.py flags both as new duplicates, so the two rows wait on main's call: keep the
-  older edition's rows (their window runs to 23 Dec) or move the offer here with keptAs on them.
+p11 «بطانية طبقة واحدة» 849/968 and p18 «دفاية مورانو قطيفة سادة» 549/723 were published by the
+same store's winter-home-savings-17-to-23-december edition (raneen-28272-p02-05 and
+raneen-28272-p02-02). Main's 20 Dec 11:54 call: move both offers to this edition and remove the two
+old rows with keptAs, because the new rows carry sizeValue, unitPrice and category that the old ones
+lacked. The old rows now live in removed-offers.json pointing here.
 
 Dimension text on piece-count rows is written «٥٠ سم × ٩٠ سم», the form the home-decor and
 furniture editions of this store use, so check-quantity.py does not read a towel size as a pack.
@@ -35,7 +34,7 @@ URL = 'https://www.wowdeals.me/eg/raneen/catalogs/home-textiles-curtains-discoun
 START, END = '2026-12-20', '2026-12-21'
 DATE_TEXT = 'العروض سارية من ٢٠ إلى ٢١ ديسمبر ٢٠٢٦'
 BOX = [0.5, 13.0, 99.0, 85.0]
-SKIP = {11, 18}
+SKIP = set()
 NAMES = {}
 ROWS = json.load(open('/downloads/wd/ext20/rows/raneen_htc.json', encoding='utf-8'))
 
