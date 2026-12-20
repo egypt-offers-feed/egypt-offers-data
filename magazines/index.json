@@ -483,5 +483,14 @@
   "zahran-market/big-saving-3-december": {
     "dir": "magazines/zahran-market/big-saving-3-december",
     "pages": 38
+  },
+  "raneen/kitchen-products-discounts-20-december": {
+    "dir": "magazines/raneen/kitchen-products-discounts-20-december",
+    "pages": 44,
+    "cover": "p01.jpg",
+    "start": "2026-12-20",
+    "end": "2026-12-23",
+    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-rugs-mattress-discounts-20-december",
+    "store": "رنين"
   }
 }
