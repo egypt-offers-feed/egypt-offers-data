@@ -1,34 +1,26 @@
 #!/usr/bin/env python3
-"""raneen/kitchen-products-discounts-20-december: 40 rows over p02-p44 (44 pages); 3 rows held.
+"""raneen/kitchen-products-discounts-20-december: 42 rows over p02-p44 (44 pages); 1 row held.
 
-Held rows (kept in the rows file, skipped here):
-  p30 بونبونيرة زجاج بالغطاء 150/212 — the identical offer is already live from
-      home-decor-discounts-20-december p17 (same name, price, struck price, no size).
-  p22 طقم عشاء بورسلين ٢٤ قطعة 1999/2735 — identical offer already live from
-      year-end-offers-sheikh-zayed p15, which carries branchNote «فرع الشيخ زايد فقط»;
-      the general edition prints the same product at the same price. Which copy should
-      stand is main's call.
-  p37 طقم شوب زجاج ٦ قطع 200/270 — duplicate guard reads it as the same offer as p35
-      (same printed name and price); the struck prices differ (250 vs 270) and the size
-      text differs (فيروز vs سعة ٣١٠ مللي), so these are two products. Held until main rules.
+Held row (kept in the rows file, skipped here):
+  p30 بونبونيرة زجاج بالغطاء 150/212 — main's final decision 20 Dec: the identical offer is
+  already live from home-decor-discounts-20-december p17, so this copy is not published.
 
-Mixed layout: most pages carry one printed product (full-page card), but p09, p12, p15,
-p16, p18 and p19 print TWO products side by side in two rounded cards. Those rows carry
-their own 'box' (x, y, w, h in percent) taken from the printed card edges; every other row
-uses the shared full-page BOX. p01 is the cover with no price, so it has no row.
-No branch marker is printed anywhere in this edition, so no branchNote.
-Every price, size and name is read off the tile at full resolution; nothing computed.
+Main's order of 20 Dec 10:51: p37 prints the same name and price as p35 («طقم شوب زجاج ٦ قطع»
+200) but the two tiles carry different glasses, different struck prices (250 vs 270) and a
+different printed subtitle (فيروز vs سعة ٣١٠ مللي). Main ruled it is a different product and
+asked for the printed brand to separate the name, so NAMES below writes «Pasabahce» into p37.
 """
 import json, os, sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SLUG = 'kitchen-products-discounts-20-december'
 DIR = 'magazines/raneen/' + SLUG
-URL = 'https://www.wowdeals.me/eg/raneen/catalogs/furniture-rugs-mattress-discounts-20-december'
+URL = 'https://www.wowdeals.me/eg/raneen/catalogs/kitchen-products-discounts-20-december'
 START, END = '2026-12-20', '2026-12-23'
 DATE_TEXT = 'العروض سارية من ٢٠ إلى ٢٣ ديسمبر ٢٠٢٦'
 BOX = [0.5, 13.0, 99.0, 85.0]
-SKIP = {30, 22, 37}
+SKIP = {30}
+NAMES = {37: 'طقم شوب زجاج ٦ قطع - Pasabahce'}
 ROWS = json.load(open('/downloads/wd/ext20/rows/raneen_kit.json', encoding='utf-8'))
 
 
@@ -41,7 +33,7 @@ def build():
         row = {
             'id': rid,
             'store': 'رنين',
-            'name': r['name'],
+            'name': NAMES.get(r['page'], r['name']),
             'price': float(r['price']),
             'oldPrice': float(r['old']),
             'startDate': START,
