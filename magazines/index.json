@@ -206,11 +206,11 @@
   },
   "hyper-one/christmas-savings-meat-offers-18-december": {
     "dir": "magazines/hyper-one/christmas-savings-meat-offers-18-december",
+    "pages": 4,
+    "start": "2026-12-18",
     "end": "2026-12-22",
     "issue": "358/276236",
-    "pages": 4,
     "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/christmas-savings-meat-offers-18-december",
-    "start": "2026-12-18",
     "store": "هايبر وان"
   },
   "hyper-one/golden-days-second-edition": {
@@ -236,11 +236,11 @@
   },
   "hyper-one/screens-christmas-savings-18-december": {
     "dir": "magazines/hyper-one/screens-christmas-savings-18-december",
+    "pages": 9,
+    "start": "2026-12-18",
     "end": "2026-12-25",
     "issue": "358/276235",
-    "pages": 9,
     "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/screens-christmas-savings-18-december",
-    "start": "2026-12-18",
     "store": "هايبر وان"
   },
   "hyper-panda/monday-one-day-offers-14-december": {
@@ -455,5 +455,15 @@
   "zahran-market/big-saving-3-december": {
     "dir": "magazines/zahran-market/big-saving-3-december",
     "pages": 38
+  },
+  "raneen/year-end-offers-sheikh-zayed": {
+    "dir": "magazines/raneen/year-end-offers-sheikh-zayed",
+    "pages": 45,
+    "cover": "p01.jpg",
+    "start": "2026-12-20",
+    "end": "2026-12-23",
+    "issue": "219",
+    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-offers-sheikh-zayed-20-december",
+    "store": "رنين"
   }
 }
