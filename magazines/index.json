@@ -501,5 +501,14 @@
     "end": "2026-12-21",
     "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-shoes-discounts-20-december",
     "store": "رنين"
+  },
+  "raneen/home-textiles-curtains-discounts-20-december": {
+    "dir": "magazines/raneen/home-textiles-curtains-discounts-20-december",
+    "pages": 44,
+    "cover": "p01.jpg",
+    "start": "2026-12-20",
+    "end": "2026-12-21",
+    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-textiles-curtains-discounts-20-december",
+    "store": "رنين"
   }
 }
