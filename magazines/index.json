@@ -465,5 +465,14 @@
     "issue": "219",
     "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-offers-sheikh-zayed-20-december",
     "store": "رنين"
+  },
+  "raneen/home-decor-discounts-20-december": {
+    "dir": "magazines/raneen/home-decor-discounts-20-december",
+    "pages": 45,
+    "cover": "p01.jpg",
+    "start": "2026-12-20",
+    "end": "2026-12-23",
+    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-decor-discounts-20-december",
+    "store": "رنين"
   }
 }
