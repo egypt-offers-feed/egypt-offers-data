@@ -126,13 +126,21 @@ def build():
             else:
                 row['unitPrice'] = round(price / sval * 1000.0, 2)
         row['discountCalc'] = round((old - price) * 100.0 / old, 1)
-        if rid == 'bim-ss21-p03-03':
+        # البادج المطبوع مش مطابق للحساب في ٣ صفوف: البادج بيتسجل في printedBadge
+        # والرقمين في badgeVsPrices، وprintedDiscount بيفضل فاضي (مش بنخترع نسبة).
+        BADGE_OFF = {
+            'bim-ss21-p03-03': ('خصم 14%', 'البادج المطبوع ١٤٪ والحساب ١٢٫٠٨٪ — البادج مش مستخدم، القرار لمعتز'),
+            'bim-ss21-p02-04': ('خصم 17%', 'البادج المطبوع ١٧٪ والحساب ١٣٫١٪ — البادج مش مستخدم، القرار لمعتز'),
+            'bim-ss21-p02-05': ('خصم 15%', 'البادج المطبوع ١٥٪ والحساب ١٣٫٥٦٪ — البادج مش مستخدم، القرار لمعتز'),
+        }
+        if rid in BADGE_OFF:
+            badge_txt, note = BADGE_OFF[rid]
             row['printedDiscount'] = None
-            row['printedBadge'] = 'خصم 14%'
+            row['printedBadge'] = badge_txt
             row['badgeVsPrices'] = OrderedDict([
                 ('diff', round(old - price, 2)),
                 ('pct', round((old - price) * 100.0 / old, 2)),
-                ('note', 'البادج المطبوع ١٤٪ والحساب ١٢٫٠٨٪ — البادج مش مستخدم، القرار لمعتز'),
+                ('note', note),
             ])
         out.append(row)
     return out
