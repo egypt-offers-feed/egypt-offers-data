@@ -554,5 +554,13 @@
     "end": "2026-12-21",
     "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/monday-fresh",
     "store": "لولو"
+  },
+  "bim/super-savings": {
+    "dir": "magazines/bim/super-savings",
+    "pages": 3,
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/super-savings",
+    "store": "بيم"
   }
 }
