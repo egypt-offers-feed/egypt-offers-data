@@ -1,4 +1,13 @@
 {
+ "raneen/hourly-deals-21-december": {
+  "dir": "magazines/raneen/hourly-deals-21-december",
+  "pages": 45,
+  "cover": "p01.jpg",
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/hourly-deals-21-december",
+  "store": "رنين"
+ },
  "kazyon/one-day-offer-20-december": {
   "dir": "magazines/kazyon/one-day-offer-20-december",
   "pages": 3,
