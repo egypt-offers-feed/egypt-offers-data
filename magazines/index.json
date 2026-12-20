@@ -546,5 +546,13 @@
   "zahran-market/big-saving-3-december": {
     "dir": "magazines/zahran-market/big-saving-3-december",
     "pages": 38
+  },
+  "lulu/monday-fresh-21-december": {
+    "dir": "magazines/lulu/monday-fresh-21-december",
+    "pages": 4,
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/monday-fresh",
+    "store": "لولو"
   }
 }
