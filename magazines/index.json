@@ -634,5 +634,13 @@
     "end": "2026-12-27",
     "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/fish-festival",
     "store": "سبينس"
+  },
+  "zahran-market/app-exclusive-offers": {
+    "dir": "magazines/zahran-market/app-exclusive-offers",
+    "pages": 16,
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers",
+    "store": "زهران ماركت"
   }
 }
