@@ -626,5 +626,13 @@
     "end": "2026-12-23",
     "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fresh-food-offers-4",
     "store": "كارفور"
+  },
+  "spinneys/fish-festival": {
+    "dir": "magazines/spinneys/fish-festival",
+    "pages": 2,
+    "start": "2026-12-17",
+    "end": "2026-12-27",
+    "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/fish-festival",
+    "store": "سبينس"
   }
 }
