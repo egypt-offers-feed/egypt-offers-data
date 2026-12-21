@@ -730,5 +730,14 @@
   "end": "2026-12-22",
   "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/one-day-avocado-offer",
   "store": "رويال هاوس"
+ },
+ "beit-elgomla/fresh-food-offers": {
+  "dir": "magazines/beit-elgomla/fresh-food-offers",
+  "pages": 10,
+  "cover": "p01.jpg",
+  "start": "2026-12-21",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/fresh-food-offers",
+  "store": "بيت الجملة"
  }
 }
