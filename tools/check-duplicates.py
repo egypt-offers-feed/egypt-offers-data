@@ -272,9 +272,12 @@ def main(path='offers.json'):
                                                      a.get('price'), norm(a.get('size')))
                 dup[k] = [a['id'], b['id']]
     try:
-        base = set(json.load(open(BASE, encoding='utf-8')))
+        raw = json.load(open(BASE, encoding='utf-8'))
     except FileNotFoundError:
-        base = set()
+        raw = []
+    # سطر الاستثناء ممكن يحمل توثيقه بعد « — » (المنتجان والصفحة والسبب)؛
+    # المفتاح اللي بيتطابق هو اللي قبله بس، والحارس نفسه ما اتلينش.
+    base = set(e.split(' \u2014 ')[0] if ' \u2014 ' in e else e for e in raw)
     new = {k: v for k, v in dup.items() if k not in base}
     stale = base - set(dup)
     if '--list' in sys.argv:
