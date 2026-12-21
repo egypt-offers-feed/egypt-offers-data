@@ -618,5 +618,13 @@
     "end": "2026-12-21",
     "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer",
     "store": "كازيون"
+  },
+  "carrefour/fresh-food-offers-4": {
+    "dir": "magazines/carrefour/fresh-food-offers-4",
+    "pages": 7,
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fresh-food-offers-4",
+    "store": "كارفور"
   }
 }
