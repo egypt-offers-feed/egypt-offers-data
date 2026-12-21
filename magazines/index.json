@@ -712,5 +712,14 @@
   "end": "2026-12-31",
   "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/10-days-offers-1",
   "store": "رويال هاوس"
+ },
+ "alrayah-market/midweek-offers": {
+  "dir": "magazines/alrayah-market/midweek-offers",
+  "pages": 4,
+  "cover": "p01.jpg",
+  "start": "2026-12-21",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/midweek-offers",
+  "store": "الراية ماركت"
  }
 }
