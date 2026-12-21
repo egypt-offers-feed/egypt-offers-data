@@ -594,5 +594,13 @@
     "end": "2026-12-23",
     "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-and-footwear-deals",
     "store": "رنين"
+  },
+  "raneen/furniture-rugs-and-mattress-deals": {
+    "dir": "magazines/raneen/furniture-rugs-and-mattress-deals",
+    "pages": 12,
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-rugs-and-mattress-deals",
+    "store": "رنين"
   }
 }
