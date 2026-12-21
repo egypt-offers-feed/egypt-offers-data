@@ -694,5 +694,14 @@
   "end": "2026-12-21",
   "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/fresh-one-day-offer",
   "store": "كازيون"
+ },
+ "raneen/curtains-home-furnishings": {
+  "dir": "magazines/raneen/curtains-home-furnishings",
+  "pages": 45,
+  "cover": "p01.jpg",
+  "start": "2026-12-22",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/curtains-home-furnishings",
+  "store": "رنين"
  }
 }
