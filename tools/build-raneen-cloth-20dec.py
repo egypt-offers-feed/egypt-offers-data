@@ -34,7 +34,7 @@ DATE_TEXT = 'العروض سارية من ٢٠ إلى ٢١ ديسمبر ٢٠٢٦
 BOX = [0.5, 13.0, 99.0, 85.0]
 SKIP = {13, 14, 31}
 NAMES = {}
-ROWS = json.load(open('/downloads/wd/ext20/rows/raneen_cloth.json', encoding='utf-8'))
+ROWS = json.load(open(os.path.join(HERE, 'tools/data/raneen-cloth-20dec-rows.json'), encoding='utf-8'))
 
 
 def build():
@@ -84,14 +84,37 @@ if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == '--apply':
         off_path = os.path.join(HERE, 'offers.json')
         offers = json.load(open(off_path, encoding='utf-8'))
-        offers = [o for o in offers if not str(o.get('id', '')).startswith('raneen-cloth20-')]
-        offers.extend(rows)
+        mine = set(r['id'] for r in rows)
+        # صف بقى على فلاير أحدث (srcPage مش بتاع الإصدار ده) ما يتلمسش: التوليد بيملاش
+        # الصفوف اللي لسه على الإصدار ده بس. من غير الحارس ده، إعادة التشغيل بترجّع
+        # endDate لـ٢١ ديسمبر وتضيّع التمديد لـ٢٣ (حصلت فعلاً ٢١ ديسمبر ٢٠٢٦).
+        carried = set()
+        for o in offers:
+            oid = str(o.get('id', ''))
+            if oid in mine and not str(o.get('srcPage', '')).startswith('raneen/%s/' % SLUG):
+                carried.add(oid)
+        # الصفوف بتتبدل في مكانها (نفس ترتيب المصفوفة) بدل ما تتشال وتتضاف في الآخر،
+        # عشان إعادة التشغيل ما تعملش diff في الملف كله وهو سطر واحد.
+        by_id = {r['id']: r for r in rows}
+        replaced = set()
+        out = []
+        for o in offers:
+            oid = str(o.get('id', ''))
+            if oid in by_id and oid not in carried:
+                out.append(by_id[oid])
+                replaced.add(oid)
+            else:
+                out.append(o)
+        out.extend(r for r in rows if r['id'] not in replaced and r['id'] not in carried)
+        offers = out
+        if carried:
+            print('carried-forward rows left alone: %d' % len(carried), file=sys.stderr)
         with open(off_path, 'w', encoding='utf-8') as f:
             f.write(json.dumps(offers, ensure_ascii=False, separators=(',', ':')))
 
         idx_path = os.path.join(HERE, 'magazines/index.json')
         idx = json.load(open(idx_path, encoding='utf-8'))
-        idx['raneen/' + SLUG] = {
+        entry = {
             'dir': DIR,
             'pages': 45,
             'cover': 'p01.jpg',
@@ -100,6 +123,9 @@ if __name__ == '__main__':
             'srcWeb': URL,
             'store': 'رنين',
         }
+        # الـindex في الريبو مفاتيحه مكتوبة أبجدياً جوه كل مدخل (sort_keys)،
+        # فلو كتبناه بترتيب الإدخال بيتعمل diff في المدخل من غير أي تغيير حقيقي.
+        idx['raneen/' + SLUG] = {k: entry[k] for k in sorted(entry)}
         with open(idx_path, 'w', encoding='utf-8') as f:
             f.write(json.dumps(idx, ensure_ascii=False, indent=2))
         print('applied rows', len(rows), 'total offers', len(offers), file=sys.stderr)
