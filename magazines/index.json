@@ -721,5 +721,14 @@
   "end": "2026-12-23",
   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/midweek-offers",
   "store": "الراية ماركت"
+ },
+ "royal-house-supermarket/one-day-avocado-offer": {
+  "dir": "magazines/royal-house-supermarket/one-day-avocado-offer",
+  "pages": 1,
+  "cover": "p01.jpg",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/one-day-avocado-offer",
+  "store": "رويال هاوس"
  }
 }
