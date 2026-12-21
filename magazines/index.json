@@ -703,5 +703,14 @@
   "end": "2026-12-23",
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/curtains-home-furnishings",
   "store": "رنين"
+ },
+ "royal-house-supermarket/10-days-offers-1": {
+  "dir": "magazines/royal-house-supermarket/10-days-offers-1",
+  "pages": 4,
+  "cover": "p01.jpg",
+  "start": "2026-12-21",
+  "end": "2026-12-31",
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/10-days-offers-1",
+  "store": "رويال هاوس"
  }
 }
