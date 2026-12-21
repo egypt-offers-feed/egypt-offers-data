@@ -578,5 +578,13 @@
     "end": "2026-12-23",
     "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/household-picks-at-egp-50-and-100",
     "store": "رنين"
+  },
+  "raneen/kitchenware-deals": {
+    "dir": "magazines/raneen/kitchenware-deals",
+    "pages": 12,
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kitchenware-deals",
+    "store": "رنين"
   }
 }
