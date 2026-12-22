@@ -756,5 +756,9 @@
  "raneen/flash-sale-hourly-deals-1": {
   "pages": 43,
   "dir": "magazines/raneen/flash-sale-hourly-deals-1"
+ },
+ "alrayah-market/crazy-hour": {
+  "pages": 14,
+  "dir": "magazines/alrayah-market/crazy-hour"
  }
 }
