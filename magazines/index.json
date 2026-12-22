@@ -795,5 +795,13 @@
   "start": "2026-12-24",
   "end": "2026-12-28",
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-furniture-deals"
+ },
+ "halal/one-day-luna-personal-care-offer": {
+  "pages": 1,
+  "dir": "magazines/halal/one-day-luna-personal-care-offer",
+  "cover": "p01.jpg",
+  "start": "2026-12-22",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/halal-market/catalogs/one-day-luna-personal-care-offer"
  }
 }
