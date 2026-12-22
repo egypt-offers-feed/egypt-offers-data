@@ -760,5 +760,9 @@
  "alrayah-market/crazy-hour": {
   "pages": 14,
   "dir": "magazines/alrayah-market/crazy-hour"
+ },
+ "kazyon/sweets-offers": {
+  "pages": 4,
+  "dir": "magazines/kazyon/sweets-offers"
  }
 }
