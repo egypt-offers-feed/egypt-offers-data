@@ -764,5 +764,9 @@
  "kazyon/sweets-offers": {
   "pages": 4,
   "dir": "magazines/kazyon/sweets-offers"
+ },
+ "spinneys-egypt/new-year-offers": {
+  "pages": 83,
+  "dir": "magazines/spinneys-egypt/new-year-offers"
  }
 }
