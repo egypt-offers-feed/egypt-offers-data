@@ -752,5 +752,9 @@
  "kazyon/weekly-price-surprise": {
   "pages": 30,
   "dir": "magazines/kazyon/weekly-price-surprise"
+ },
+ "raneen/flash-sale-hourly-deals-1": {
+  "pages": 43,
+  "dir": "magazines/raneen/flash-sale-hourly-deals-1"
  }
 }
