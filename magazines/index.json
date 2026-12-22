@@ -783,5 +783,9 @@
  "raneen/year-end-clothing-footwear-deals": {
   "pages": 34,
   "dir": "magazines/raneen/year-end-clothing-footwear-deals"
+ },
+ "raneen/year-end-electrical-appliance-deals": {
+  "pages": 7,
+  "dir": "magazines/raneen/year-end-electrical-appliance-deals"
  }
 }
