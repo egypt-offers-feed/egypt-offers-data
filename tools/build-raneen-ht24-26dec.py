@@ -29,6 +29,7 @@ SHIP = 'شحن مجاني - التوصيل ضمن النطاق الجغرافي 
 
 MERGES = {
     (3, 0): 'raneen-frm20-p45',
+    (5, 0): 'raneen-frm20-p43',
     (26, 0): 'raneen-furn-p38-01',
     (27, 1): 'raneen-rfu-p08-02',
     (29, 0): 'raneen-frm20-p09b',
