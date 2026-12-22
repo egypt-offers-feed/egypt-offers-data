@@ -144,7 +144,7 @@ PAGE_LAYOUT = {4: '1x1', 5: '1x1', 6: '1x1', 7: '1x1', 8: '1x1', 9: '1x1', 11: '
 #    اتسجل في reports/data-corrections.json.
 PATCH = {
     'kazyon-wps-p03-12': {'packCount': 6, 'sizeValue': 6.0, 'unitPrice': 10.83},
-    'kazyon-wps-p03-15': {'packCount': 6, 'sizeValue': 3600.0, 'unitPrice': 0.05},
+    'kazyon-wps-p03-15': {'packCount': 6, 'sizeValue': 3600.0, 'unitPrice': 0.05, 'sizeUnit': 'قطعة'},
     'kazyon-wps-p03-14': {'printedDiscount': None},
 }
 
