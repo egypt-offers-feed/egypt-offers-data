@@ -787,5 +787,13 @@
  "raneen/year-end-electrical-appliance-deals": {
   "pages": 7,
   "dir": "magazines/raneen/year-end-electrical-appliance-deals"
+ },
+ "raneen/year-end-furniture-deals": {
+  "pages": 45,
+  "dir": "magazines/raneen/year-end-furniture-deals",
+  "cover": "p01.jpg",
+  "start": "2026-12-24",
+  "end": "2026-12-28",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-furniture-deals"
  }
 }
