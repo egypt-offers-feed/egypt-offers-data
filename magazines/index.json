@@ -1,775 +1,779 @@
 {
-  "abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram": {
-    "dir": "magazines/abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram",
-    "endDate": "2026-12-10",
-    "pages": 2,
-    "pagesRemoved": 2,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december": {
-    "dir": "magazines/abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december",
-    "pages": 8
-  },
-  "alrayah-market/hello-winter-16-december": {
-    "dir": "magazines/alrayah-market/hello-winter-16-december",
-    "end": "2026-12-26",
-    "issue": "373/275095",
-    "pages": 28,
-    "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/hello-winter-16-december",
-    "start": "2026-12-16",
-    "store": "الراية ماركت"
-  },
-  "alrayah-market/wholesale-offers-18-december": {
-    "dir": "magazines/alrayah-market/wholesale-offers-18-december",
-    "duplicateOf": "alrayah-market/hello-winter-16-december",
-    "endDate": "2026-12-26",
-    "note": "re-issue of the wholesale page: the same 5 cards as hello-winter-16-december p27 (Koki hot dog carton 18, Avanti feta carton 12, Temmy's corn flakes offer 3, Closeup carton 12, almatam flour carton 10) with the same prices and the same 26 December end date, so no new rows were created",
-    "pages": 6,
-    "rowsAdded": 0,
-    "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/wholesale-offers-18-december",
-    "start": "2026-12-18",
-    "store": "الراية ماركت"
-  },
-  "awlad-ragab/merry-christmas-10-december": {
-    "dir": "magazines/awlad-ragab/merry-christmas-10-december",
-    "pages": 19
-  },
-  "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
-    "note": "فروع شرم الشيخ فقط",
-    "pages": 31
-  },
-  "beit-elgomla/crazy-day-20-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/beit-elgomla/crazy-day-20-december",
-    "end": "2026-12-20",
-    "pages": 14,
-    "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/crazy-day-20-december",
-    "start": "2026-12-20",
-    "store": "بيت الجملة"
-  },
-  "beit-elgomla/fresh-food-offers-7-december": {
-    "dir": "magazines/beit-elgomla/fresh-food-offers-7-december",
-    "endDate": "2026-12-09",
-    "pages": 13,
-    "pagesRemoved": 13,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "beit-elgomla/seafood-meals-delta-landmark": {
-    "cover": "p01.jpg",
-    "dir": "magazines/beit-elgomla/seafood-meals-delta-landmark",
-    "end": "2026-12-28",
-    "pages": 4,
-    "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/seafood-meals-delta-landmark",
-    "start": "2026-12-20",
-    "store": "بيت الجملة"
-  },
-  "beit-elgomla/weekend-offers-10-december": {
-    "dir": "magazines/beit-elgomla/weekend-offers-10-december",
-    "endDate": "2026-12-12",
-    "pages": 25,
-    "pagesRemoved": 25,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "beit-elgomla/winter-savings": {
-    "dir": "magazines/beit-elgomla/winter-savings",
-    "endDate": "2026-12-12",
-    "pages": 34,
-    "pagesRemoved": 34,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "beit-elgomla/year-end-clearance-cairo-shibin-el-kom": {
-    "dir": "magazines/beit-elgomla/year-end-clearance-cairo-shibin-el-kom",
-    "note": "فروع القاهرة وشبين الكوم فقط، من 8 إلى 31 ديسمبر 2026",
-    "pages": 16
-  },
-  "bim/home-essentials-offers-17-to-20-december": {
-    "dir": "magazines/bim/home-essentials-offers-17-to-20-december",
-    "pages": 2
-  },
-  "bim/household-cleaning-offers-10-december": {
-    "dir": "magazines/bim/household-cleaning-offers-10-december",
-    "endDate": "2026-12-13",
-    "pages": 1,
-    "pagesRemoved": 1,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "bim/one-day-fresh-produce-offers-15-december": {
-    "dir": "magazines/bim/one-day-fresh-produce-offers-15-december",
-    "endDate": "2026-12-15",
-    "pages": 4,
-    "pagesRemoved": 4,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "bim/three-day-essentials-offers-14-december": {
-    "dir": "magazines/bim/three-day-essentials-offers-14-december",
-    "endDate": "2026-12-16",
-    "pages": 3,
-    "pagesRemoved": 3,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "bim/three-day-pantry-offers-18-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/bim/three-day-pantry-offers-18-december",
-    "pages": 1
-  },
-  "bim/three-day-weekend-offers-17-to-19-december": {
-    "dir": "magazines/bim/three-day-weekend-offers-17-to-19-december",
-    "pages": 10
-  },
-  "bim/two-day-egg-offers-18-to-19-december": {
-    "dir": "magazines/bim/two-day-egg-offers-18-to-19-december",
-    "pages": 4
-  },
-  "bim/two-day-offers-18-to-19-december": {
-    "dir": "magazines/bim/two-day-offers-18-to-19-december",
-    "pages": 1
-  },
-  "bim/weekend-offers-10-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/bim/weekend-offers-10-december",
-    "endDate": "2026-12-13",
-    "pages": 3,
-    "pagesRemoved": 3,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "bim/weekly-household-essentials-7-december": {
-    "dir": "magazines/bim/weekly-household-essentials-7-december",
-    "endDate": "2026-12-13",
-    "pages": 8,
-    "pagesRemoved": 8,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "carrefour/christmas-offers-13-december": {
-    "dir": "magazines/carrefour/christmas-offers-13-december",
-    "pages": 32
-  },
-  "carrefour/christmas-weekend-home-furniture-17-december": {
-    "dir": "magazines/carrefour/christmas-weekend-home-furniture-17-december",
-    "pages": 35
-  },
-  "carrefour/fresh-food-offers-10-december": {
-    "dir": "magazines/carrefour/fresh-food-offers-10-december",
-    "endDate": "2026-12-13",
-    "pages": 7,
-    "pagesRemoved": 7,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "carrefour/fresh-food-offers-14-december": {
-    "dir": "magazines/carrefour/fresh-food-offers-14-december",
-    "endDate": "2026-12-16",
-    "pages": 7,
-    "pagesRemoved": 7,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "carrefour/fresh-food-offers-17-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/carrefour/fresh-food-offers-17-december",
-    "pages": 7
-  },
-  "carrefour/weekend-home-furniture-offers-10-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/carrefour/weekend-home-furniture-offers-10-december",
-    "endDate": "2026-12-13",
-    "pages": 37,
-    "pagesRemoved": 37,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "carrefour/weekend-offers-selected-stores-11-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/carrefour/weekend-offers-selected-stores-11-december",
-    "endDate": "2026-12-13",
-    "pages": 2,
-    "pagesRemoved": 2,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "el-fergany-market/winter-offers-10-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/el-fergany-market/winter-offers-10-december",
-    "pages": 47
-  },
-  "fathalla-market/household-grocery-offers-15-december": {
-    "dir": "magazines/fathalla-market/household-grocery-offers-15-december",
-    "pages": 58
-  },
-  "fathalla-market/year-end-appliance-offers": {
-    "dir": "magazines/fathalla-market/year-end-appliance-offers",
-    "end": "2026-12-29",
-    "pages": 17,
-    "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/year-end-appliance-offers",
-    "start": "2026-12-17",
-    "store": "فتح الله ماركت"
-  },
-  "halal/weekly-offers-18-to-21-december": {
-    "dir": "magazines/halal/weekly-offers-18-to-21-december",
-    "pages": 1
-  },
-  "hyper-eagle/christmas-offers-18-to-31-december": {
-    "dir": "magazines/hyper-eagle/christmas-offers-18-to-31-december",
-    "pages": 5
-  },
-  "hyper-one/christmas-savings-meat-offers-18-december": {
-    "dir": "magazines/hyper-one/christmas-savings-meat-offers-18-december",
-    "end": "2026-12-22",
-    "issue": "358/276236",
-    "pages": 4,
-    "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/christmas-savings-meat-offers-18-december",
-    "start": "2026-12-18",
-    "store": "هايبر وان"
-  },
-  "hyper-one/golden-days-second-edition": {
-    "dir": "magazines/hyper-one/golden-days-second-edition",
-    "endDate": "2026-12-16",
-    "pages": 28,
-    "pagesRemoved": 28,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "hyper-one/golden-days-weekend-mobile-offers-10-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/hyper-one/golden-days-weekend-mobile-offers-10-december",
-    "endDate": "2026-12-12",
-    "pages": 4,
-    "pagesRemoved": 4,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "hyper-one/mobile-christmas-savings-16-december": {
-    "dir": "magazines/hyper-one/mobile-christmas-savings-16-december",
-    "pages": 7
-  },
-  "hyper-one/screens-christmas-savings-18-december": {
-    "dir": "magazines/hyper-one/screens-christmas-savings-18-december",
-    "end": "2026-12-25",
-    "issue": "358/276235",
-    "pages": 9,
-    "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/screens-christmas-savings-18-december",
-    "start": "2026-12-18",
-    "store": "هايبر وان"
-  },
-  "hyper-panda/monday-one-day-offers-14-december": {
-    "dir": "magazines/hyper-panda/monday-one-day-offers-14-december",
-    "endDate": "2026-12-14",
-    "pages": 11,
-    "pagesRemoved": 11,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "hyper-panda/weekend-offers-17-to-19-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/hyper-panda/weekend-offers-17-to-19-december",
-    "pages": 17
-  },
-  "hyper-panda/year-end-and-new-year-savings-16-december": {
-    "dir": "magazines/hyper-panda/year-end-and-new-year-savings-16-december",
-    "pages": 64
-  },
-  "kazyon/fresh-offers-10-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/kazyon/fresh-offers-10-december",
-    "endDate": "2026-12-11",
-    "pages": 2,
-    "pagesRemoved": 2,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "kazyon/fresh-offers-14-december": {
-    "dir": "magazines/kazyon/fresh-offers-14-december",
-    "endDate": "2026-12-15",
-    "pages": 2,
-    "pagesRemoved": 2,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "kazyon/fresh-offers-17-to-19-december": {
-    "dir": "magazines/kazyon/fresh-offers-17-to-19-december",
-    "pages": 3
-  },
-  "kazyon/one-day-offer-14-december": {
-    "dir": "magazines/kazyon/one-day-offer-14-december",
-    "endDate": "2026-12-14",
-    "pages": 4,
-    "pagesRemoved": 4,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "kazyon/one-day-offer-17-december": {
-    "dir": "magazines/kazyon/one-day-offer-17-december",
-    "endDate": "2026-12-17",
-    "pages": 4,
-    "pagesRemoved": 4,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "kazyon/one-day-offer-18-december": {
-    "dir": "magazines/kazyon/one-day-offer-18-december",
-    "endDate": "2026-12-18",
-    "pages": 3,
-    "pagesRemoved": 3,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "kazyon/one-day-offer-20-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/kazyon/one-day-offer-20-december",
-    "end": "2026-12-20",
-    "pages": 3,
-    "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer-20-december",
-    "start": "2026-12-20",
-    "store": "كازيون"
-  },
-  "kazyon/one-day-offer-9-december": {
-    "dir": "magazines/kazyon/one-day-offer-9-december",
-    "endDate": "2026-12-09",
-    "pages": 3,
-    "pagesRemoved": 3,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "kazyon/one-day-offer-white-eggs": {
-    "cover": "p01.jpg",
-    "dir": "magazines/kazyon/one-day-offer-white-eggs",
-    "pages": 1
-  },
-  "kazyon/smashing-prices-17-to-21-december": {
-    "dir": "magazines/kazyon/smashing-prices-17-to-21-december",
-    "pages": 2
-  },
-  "kazyon/weekly-price-surprise-15-december": {
-    "dir": "magazines/kazyon/weekly-price-surprise-15-december",
-    "pages": 24
-  },
-  "kazyon/weekly-savings-8-december": {
-    "dir": "magazines/kazyon/weekly-savings-8-december",
-    "endDate": "2026-12-14",
-    "pages": 23,
-    "pagesRemoved": 23,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "kheir-zaman/new-year-savings-16-to-31-december": {
-    "dir": "magazines/kheir-zaman/new-year-savings-16-to-31-december",
-    "pages": 25
-  },
-  "kheir-zaman/year-end-savings-december": {
-    "dir": "magazines/kheir-zaman/year-end-savings-december",
-    "endDate": "2026-12-15",
-    "pages": 21,
-    "pagesRemoved": 21,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "lulu/exclusive-offers-park-mall-9-december": {
-    "dir": "magazines/lulu/exclusive-offers-park-mall-9-december",
-    "endDate": "2026-12-15",
-    "pages": 5,
-    "pagesRemoved": 5,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "lulu/mega-offers-16-december": {
-    "dir": "magazines/lulu/mega-offers-16-december",
-    "pages": 11
-  },
-  "lulu/monday-fresh-14-december": {
-    "dir": "magazines/lulu/monday-fresh-14-december",
-    "endDate": "2026-12-14",
-    "pages": 3,
-    "pagesRemoved": 3,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "lulu/seasonal-delights-9-december": {
-    "dir": "magazines/lulu/seasonal-delights-9-december",
-    "endDate": "2026-12-15",
-    "pages": 37,
-    "pagesRemoved": 37,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "lulu/seasonal-delights-appliances-home": {
-    "dir": "magazines/lulu/seasonal-delights-appliances-home",
-    "pages": 25
-  },
-  "metro/surprise-savings-16-to-31-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/metro/surprise-savings-16-to-31-december",
-    "pages": 61
-  },
-  "metro/weekend-offers-17-to-19-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/metro/weekend-offers-17-to-19-december",
-    "pages": 4
-  },
-  "raneen/clothing-shoes-discounts-20-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/raneen/clothing-shoes-discounts-20-december",
-    "end": "2026-12-21",
-    "pages": 45,
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-shoes-discounts-20-december",
-    "start": "2026-12-20",
-    "store": "رنين"
-  },
-  "raneen/furniture-rugs-mattress-discounts-20-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/raneen/furniture-rugs-mattress-discounts-20-december",
-    "end": "2026-12-23",
-    "pages": 45,
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-rugs-mattress-discounts-20-december",
-    "start": "2026-12-20",
-    "store": "رنين"
-  },
-  "raneen/home-decor-discounts-20-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/raneen/home-decor-discounts-20-december",
-    "end": "2026-12-23",
-    "pages": 45,
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-decor-discounts-20-december",
-    "start": "2026-12-20",
-    "store": "رنين"
-  },
-  "raneen/home-textiles-curtains-discounts-20-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/raneen/home-textiles-curtains-discounts-20-december",
-    "end": "2026-12-21",
-    "pages": 44,
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-textiles-curtains-discounts-20-december",
-    "start": "2026-12-20",
-    "store": "رنين"
-  },
-  "raneen/hourly-deals-21-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/raneen/hourly-deals-21-december",
-    "end": "2026-12-21",
-    "pages": 45,
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/hourly-deals-21-december",
-    "start": "2026-12-21",
-    "store": "رنين"
-  },
-  "raneen/kitchen-products-discounts-20-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/raneen/kitchen-products-discounts-20-december",
-    "end": "2026-12-23",
-    "pages": 44,
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kitchen-products-discounts-20-december",
-    "start": "2026-12-20",
-    "store": "رنين"
-  },
-  "raneen/mobiles-accessories-discounts-20-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/raneen/mobiles-accessories-discounts-20-december",
-    "pages": 5
-  },
-  "raneen/winter-home-savings-17-to-23-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/raneen/winter-home-savings-17-to-23-december",
-    "pages": 6
-  },
-  "raneen/year-end-electrical-appliance-offers": {
-    "cover": "p01.jpg",
-    "dir": "magazines/raneen/year-end-electrical-appliance-offers",
-    "pages": 7
-  },
-  "raneen/year-end-offers-sheikh-zayed": {
-    "cover": "p01.jpg",
-    "dir": "magazines/raneen/year-end-offers-sheikh-zayed",
-    "end": "2026-12-23",
-    "issue": "219",
-    "pages": 45,
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-offers-sheikh-zayed-20-december",
-    "start": "2026-12-20",
-    "store": "رنين"
-  },
-  "royal-house-supermarket/10-days-fresh-offers-11-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/royal-house-supermarket/10-days-fresh-offers-11-december",
-    "pages": 4
-  },
-  "royal-house-supermarket/monthly-offers": {
-    "dir": "magazines/royal-house-supermarket/monthly-offers",
-    "pages": 43
-  },
-  "samy-salama/anniversary-64-years-1-december": {
-    "dir": "magazines/samy-salama/anniversary-64-years-1-december",
-    "pages": 50
-  },
-  "saudi/daily-home-care-30-november": {
-    "cover": "p01.jpg",
-    "dir": "magazines/saudi/daily-home-care-30-november",
-    "pages": 87
-  },
-  "spinneys/dokki-opening-offers": {
-    "dir": "magazines/spinneys/dokki-opening-offers",
-    "pages": 3
-  },
-  "spinneys/dokki-opening-offers-16-december": {
-    "dir": "magazines/spinneys/dokki-opening-offers-16-december",
-    "pages": 2
-  },
-  "spinneys/extra-weekly-offers-16-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/spinneys/extra-weekly-offers-16-december",
-    "pages": 5
-  },
-  "spinneys/extra-weekly-offers-9-december": {
-    "dir": "magazines/spinneys/extra-weekly-offers-9-december",
-    "endDate": "2026-12-15",
-    "pages": 4,
-    "pagesRemoved": 4,
-    "pruneReason": "catalogue expired with zero extracted offers",
-    "prunedOn": "2026-12-19"
-  },
-  "supeco/new-damietta-branch-opening-offers": {
-    "cover": "p01.jpg",
-    "dir": "magazines/supeco/new-damietta-branch-opening-offers",
-    "pages": 9
-  },
-  "supeco/year-end-savings-16-to-31-december": {
-    "cover": "p01.jpg",
-    "dir": "magazines/supeco/year-end-savings-16-to-31-december",
-    "pages": 8
-  },
-  "zahran-market/big-saving-3-december": {
-    "dir": "magazines/zahran-market/big-saving-3-december",
-    "pages": 38
-  },
-  "lulu/monday-fresh-21-december": {
-    "dir": "magazines/lulu/monday-fresh-21-december",
-    "pages": 4,
-    "start": "2026-12-21",
-    "end": "2026-12-21",
-    "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/monday-fresh",
-    "store": "لولو"
-  },
-  "bim/super-savings": {
-    "dir": "magazines/bim/super-savings",
-    "pages": 3,
-    "start": "2026-12-21",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/super-savings",
-    "store": "بيم"
-  },
-  "hyper-panda/monday-one-day-deals": {
-    "dir": "magazines/hyper-panda/monday-one-day-deals",
-    "pages": 9,
-    "start": "2026-12-21",
-    "end": "2026-12-21",
-    "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/monday-one-day-deals",
-    "store": "هايبر بنده"
-  },
-  "raneen/household-picks-at-egp-50-and-100": {
-    "dir": "magazines/raneen/household-picks-at-egp-50-and-100",
-    "pages": 12,
-    "start": "2026-12-22",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/household-picks-at-egp-50-and-100",
-    "store": "رنين"
-  },
-  "raneen/kitchenware-deals": {
-    "dir": "magazines/raneen/kitchenware-deals",
-    "pages": 12,
-    "start": "2026-12-22",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kitchenware-deals",
-    "store": "رنين"
-  },
-  "raneen/clothing-and-footwear-deals": {
-    "dir": "magazines/raneen/clothing-and-footwear-deals",
-    "pages": 13,
-    "start": "2026-12-22",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-and-footwear-deals",
-    "store": "رنين"
-  },
-  "raneen/furniture-rugs-and-mattress-deals": {
-    "dir": "magazines/raneen/furniture-rugs-and-mattress-deals",
-    "pages": 12,
-    "start": "2026-12-22",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-rugs-and-mattress-deals",
-    "store": "رنين"
-  },
-  "abdullah-alothaim-markets/new-year-21-december-2-january": {
-    "dir": "magazines/abdullah-alothaim-markets/new-year-21-december-2-january",
-    "pages": 38,
-    "start": "2026-12-21",
-    "end": "2027-01-02",
-    "srcWeb": "https://3orood.info/%d8%b9%d8%b1%d9%88%d8%b6-%d8%a7%d9%84%d8%b9%d8%ab%d9%8a%d9%85-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d9%8a%d9%88%d9%85-21-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-2-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-2027/",
-    "store": "العثيم"
-  },
-  "kazyon/one-day-offer-21-december": {
-    "dir": "magazines/kazyon/one-day-offer-21-december",
-    "pages": 3,
-    "start": "2026-12-21",
-    "end": "2026-12-21",
-    "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer",
-    "store": "كازيون"
-  },
-  "carrefour/fresh-food-offers-4": {
-    "dir": "magazines/carrefour/fresh-food-offers-4",
-    "pages": 7,
-    "start": "2026-12-21",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fresh-food-offers-4",
-    "store": "كارفور"
-  },
-  "spinneys/fish-festival": {
-    "dir": "magazines/spinneys/fish-festival",
-    "pages": 2,
-    "start": "2026-12-17",
-    "end": "2026-12-27",
-    "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/fish-festival",
-    "store": "سبينس"
-  },
-  "zahran-market/app-exclusive-offers": {
-    "dir": "magazines/zahran-market/app-exclusive-offers",
-    "pages": 16,
-    "start": "2026-12-21",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers",
-    "store": "زهران ماركت"
-  },
-  "raneen/furniture-offers": {
-    "dir": "magazines/raneen/furniture-offers",
-    "pages": 45,
-    "start": "2026-12-22",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-offers",
-    "store": "رنين"
-  },
-  "raneen/textiles-clothing-offers": {
-    "dir": "magazines/raneen/textiles-clothing-offers",
-    "pages": 31,
-    "cover": "p01.jpg",
-    "start": "2026-12-22",
-    "end": "2026-12-22",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/textiles-clothing-offers",
-    "store": "رنين"
-  },
-  "raneen/kids-toys-bags-offers": {
-    "dir": "magazines/raneen/kids-toys-bags-offers",
-    "pages": 45,
-    "cover": "p01.jpg",
-    "start": "2026-12-22",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-bags-offers",
-    "store": "رنين"
-  },
-  "raneen/toys-offers": {
-    "dir": "magazines/raneen/toys-offers",
-    "pages": 44,
-    "cover": "p01.jpg",
-    "start": "2026-12-22",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/toys-offers",
-    "store": "رنين"
-  },
-  "kazyon/fresh-one-day-offer": {
-    "dir": "magazines/kazyon/fresh-one-day-offer",
-    "pages": 2,
-    "start": "2026-12-21",
-    "end": "2026-12-21",
-    "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/fresh-one-day-offer",
-    "store": "كازيون"
-  },
-  "raneen/curtains-home-furnishings": {
-    "dir": "magazines/raneen/curtains-home-furnishings",
-    "pages": 45,
-    "cover": "p01.jpg",
-    "start": "2026-12-22",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/curtains-home-furnishings",
-    "store": "رنين"
-  },
-  "royal-house-supermarket/10-days-offers-1": {
-    "dir": "magazines/royal-house-supermarket/10-days-offers-1",
-    "pages": 4,
-    "cover": "p01.jpg",
-    "start": "2026-12-21",
-    "end": "2026-12-31",
-    "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/10-days-offers-1",
-    "store": "رويال هاوس"
-  },
-  "alrayah-market/midweek-offers": {
-    "dir": "magazines/alrayah-market/midweek-offers",
-    "pages": 4,
-    "cover": "p01.jpg",
-    "start": "2026-12-21",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/midweek-offers",
-    "store": "الراية ماركت"
-  },
-  "royal-house-supermarket/one-day-avocado-offer": {
-    "dir": "magazines/royal-house-supermarket/one-day-avocado-offer",
-    "pages": 1,
-    "cover": "p01.jpg",
-    "start": "2026-12-22",
-    "end": "2026-12-22",
-    "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/one-day-avocado-offer",
-    "store": "رويال هاوس"
-  },
-  "beit-elgomla/fresh-food-offers": {
-    "dir": "magazines/beit-elgomla/fresh-food-offers",
-    "pages": 10,
-    "cover": "p01.jpg",
-    "start": "2026-12-21",
-    "end": "2026-12-23",
-    "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/fresh-food-offers",
-    "store": "بيت الجملة"
-  },
-  "bim-egypt/one-day-fresh-produce-offers": {
-    "dir": "magazines/bim-egypt/one-day-fresh-produce-offers",
-    "pages": 4,
-    "cover": "p01.jpg",
-    "start": "2026-12-22",
-    "end": "2026-12-22",
-    "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/one-day-fresh-produce-offers",
-    "store": "بيم"
-  },
-  "kazyon/weekly-price-surprise": {
-    "pages": 30,
-    "dir": "magazines/kazyon/weekly-price-surprise"
-  },
-  "raneen/flash-sale-hourly-deals-1": {
-    "pages": 43,
-    "dir": "magazines/raneen/flash-sale-hourly-deals-1"
-  },
-  "alrayah-market/crazy-hour": {
-    "pages": 14,
-    "dir": "magazines/alrayah-market/crazy-hour"
-  },
-  "kazyon/sweets-offers": {
-    "pages": 4,
-    "dir": "magazines/kazyon/sweets-offers"
-  },
-  "spinneys-egypt/new-year-offers": {
-    "pages": 83,
-    "dir": "magazines/spinneys-egypt/new-year-offers"
-  },
-  "kazyon/one-day-savings": {
-    "pages": 4,
-    "dir": "magazines/kazyon/one-day-savings"
-  },
-  "raneen/bags-offers-1": {
-    "pages": 45,
-    "dir": "magazines/raneen/bags-offers-1",
-    "store": "رنين",
-    "start": "2026-12-24",
-    "end": "2026-12-28",
-    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/bags-offers-1"
-  }
+ "abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram": {
+  "dir": "magazines/abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram",
+  "endDate": "2026-12-10",
+  "pages": 2,
+  "pagesRemoved": 2,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december": {
+  "dir": "magazines/abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december",
+  "pages": 8
+ },
+ "alrayah-market/hello-winter-16-december": {
+  "dir": "magazines/alrayah-market/hello-winter-16-december",
+  "end": "2026-12-26",
+  "issue": "373/275095",
+  "pages": 28,
+  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/hello-winter-16-december",
+  "start": "2026-12-16",
+  "store": "الراية ماركت"
+ },
+ "alrayah-market/wholesale-offers-18-december": {
+  "dir": "magazines/alrayah-market/wholesale-offers-18-december",
+  "duplicateOf": "alrayah-market/hello-winter-16-december",
+  "endDate": "2026-12-26",
+  "note": "re-issue of the wholesale page: the same 5 cards as hello-winter-16-december p27 (Koki hot dog carton 18, Avanti feta carton 12, Temmy's corn flakes offer 3, Closeup carton 12, almatam flour carton 10) with the same prices and the same 26 December end date, so no new rows were created",
+  "pages": 6,
+  "rowsAdded": 0,
+  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/wholesale-offers-18-december",
+  "start": "2026-12-18",
+  "store": "الراية ماركت"
+ },
+ "awlad-ragab/merry-christmas-10-december": {
+  "dir": "magazines/awlad-ragab/merry-christmas-10-december",
+  "pages": 19
+ },
+ "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
+  "note": "فروع شرم الشيخ فقط",
+  "pages": 31
+ },
+ "beit-elgomla/crazy-day-20-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/beit-elgomla/crazy-day-20-december",
+  "end": "2026-12-20",
+  "pages": 14,
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/crazy-day-20-december",
+  "start": "2026-12-20",
+  "store": "بيت الجملة"
+ },
+ "beit-elgomla/fresh-food-offers-7-december": {
+  "dir": "magazines/beit-elgomla/fresh-food-offers-7-december",
+  "endDate": "2026-12-09",
+  "pages": 13,
+  "pagesRemoved": 13,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "beit-elgomla/seafood-meals-delta-landmark": {
+  "cover": "p01.jpg",
+  "dir": "magazines/beit-elgomla/seafood-meals-delta-landmark",
+  "end": "2026-12-28",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/seafood-meals-delta-landmark",
+  "start": "2026-12-20",
+  "store": "بيت الجملة"
+ },
+ "beit-elgomla/weekend-offers-10-december": {
+  "dir": "magazines/beit-elgomla/weekend-offers-10-december",
+  "endDate": "2026-12-12",
+  "pages": 25,
+  "pagesRemoved": 25,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "beit-elgomla/winter-savings": {
+  "dir": "magazines/beit-elgomla/winter-savings",
+  "endDate": "2026-12-12",
+  "pages": 34,
+  "pagesRemoved": 34,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "beit-elgomla/year-end-clearance-cairo-shibin-el-kom": {
+  "dir": "magazines/beit-elgomla/year-end-clearance-cairo-shibin-el-kom",
+  "note": "فروع القاهرة وشبين الكوم فقط، من 8 إلى 31 ديسمبر 2026",
+  "pages": 16
+ },
+ "bim/home-essentials-offers-17-to-20-december": {
+  "dir": "magazines/bim/home-essentials-offers-17-to-20-december",
+  "pages": 2
+ },
+ "bim/household-cleaning-offers-10-december": {
+  "dir": "magazines/bim/household-cleaning-offers-10-december",
+  "endDate": "2026-12-13",
+  "pages": 1,
+  "pagesRemoved": 1,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "bim/one-day-fresh-produce-offers-15-december": {
+  "dir": "magazines/bim/one-day-fresh-produce-offers-15-december",
+  "endDate": "2026-12-15",
+  "pages": 4,
+  "pagesRemoved": 4,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "bim/three-day-essentials-offers-14-december": {
+  "dir": "magazines/bim/three-day-essentials-offers-14-december",
+  "endDate": "2026-12-16",
+  "pages": 3,
+  "pagesRemoved": 3,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "bim/three-day-pantry-offers-18-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim/three-day-pantry-offers-18-december",
+  "pages": 1
+ },
+ "bim/three-day-weekend-offers-17-to-19-december": {
+  "dir": "magazines/bim/three-day-weekend-offers-17-to-19-december",
+  "pages": 10
+ },
+ "bim/two-day-egg-offers-18-to-19-december": {
+  "dir": "magazines/bim/two-day-egg-offers-18-to-19-december",
+  "pages": 4
+ },
+ "bim/two-day-offers-18-to-19-december": {
+  "dir": "magazines/bim/two-day-offers-18-to-19-december",
+  "pages": 1
+ },
+ "bim/weekend-offers-10-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim/weekend-offers-10-december",
+  "endDate": "2026-12-13",
+  "pages": 3,
+  "pagesRemoved": 3,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "bim/weekly-household-essentials-7-december": {
+  "dir": "magazines/bim/weekly-household-essentials-7-december",
+  "endDate": "2026-12-13",
+  "pages": 8,
+  "pagesRemoved": 8,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "carrefour/christmas-offers-13-december": {
+  "dir": "magazines/carrefour/christmas-offers-13-december",
+  "pages": 32
+ },
+ "carrefour/christmas-weekend-home-furniture-17-december": {
+  "dir": "magazines/carrefour/christmas-weekend-home-furniture-17-december",
+  "pages": 35
+ },
+ "carrefour/fresh-food-offers-10-december": {
+  "dir": "magazines/carrefour/fresh-food-offers-10-december",
+  "endDate": "2026-12-13",
+  "pages": 7,
+  "pagesRemoved": 7,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "carrefour/fresh-food-offers-14-december": {
+  "dir": "magazines/carrefour/fresh-food-offers-14-december",
+  "endDate": "2026-12-16",
+  "pages": 7,
+  "pagesRemoved": 7,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "carrefour/fresh-food-offers-17-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/fresh-food-offers-17-december",
+  "pages": 7
+ },
+ "carrefour/weekend-home-furniture-offers-10-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/weekend-home-furniture-offers-10-december",
+  "endDate": "2026-12-13",
+  "pages": 37,
+  "pagesRemoved": 37,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "carrefour/weekend-offers-selected-stores-11-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/weekend-offers-selected-stores-11-december",
+  "endDate": "2026-12-13",
+  "pages": 2,
+  "pagesRemoved": 2,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "el-fergany-market/winter-offers-10-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/el-fergany-market/winter-offers-10-december",
+  "pages": 47
+ },
+ "fathalla-market/household-grocery-offers-15-december": {
+  "dir": "magazines/fathalla-market/household-grocery-offers-15-december",
+  "pages": 58
+ },
+ "fathalla-market/year-end-appliance-offers": {
+  "dir": "magazines/fathalla-market/year-end-appliance-offers",
+  "end": "2026-12-29",
+  "pages": 17,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/year-end-appliance-offers",
+  "start": "2026-12-17",
+  "store": "فتح الله ماركت"
+ },
+ "halal/weekly-offers-18-to-21-december": {
+  "dir": "magazines/halal/weekly-offers-18-to-21-december",
+  "pages": 1
+ },
+ "hyper-eagle/christmas-offers-18-to-31-december": {
+  "dir": "magazines/hyper-eagle/christmas-offers-18-to-31-december",
+  "pages": 5
+ },
+ "hyper-one/christmas-savings-meat-offers-18-december": {
+  "dir": "magazines/hyper-one/christmas-savings-meat-offers-18-december",
+  "end": "2026-12-22",
+  "issue": "358/276236",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/christmas-savings-meat-offers-18-december",
+  "start": "2026-12-18",
+  "store": "هايبر وان"
+ },
+ "hyper-one/golden-days-second-edition": {
+  "dir": "magazines/hyper-one/golden-days-second-edition",
+  "endDate": "2026-12-16",
+  "pages": 28,
+  "pagesRemoved": 28,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "hyper-one/golden-days-weekend-mobile-offers-10-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-one/golden-days-weekend-mobile-offers-10-december",
+  "endDate": "2026-12-12",
+  "pages": 4,
+  "pagesRemoved": 4,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "hyper-one/mobile-christmas-savings-16-december": {
+  "dir": "magazines/hyper-one/mobile-christmas-savings-16-december",
+  "pages": 7
+ },
+ "hyper-one/screens-christmas-savings-18-december": {
+  "dir": "magazines/hyper-one/screens-christmas-savings-18-december",
+  "end": "2026-12-25",
+  "issue": "358/276235",
+  "pages": 9,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/screens-christmas-savings-18-december",
+  "start": "2026-12-18",
+  "store": "هايبر وان"
+ },
+ "hyper-panda/monday-one-day-offers-14-december": {
+  "dir": "magazines/hyper-panda/monday-one-day-offers-14-december",
+  "endDate": "2026-12-14",
+  "pages": 11,
+  "pagesRemoved": 11,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "hyper-panda/weekend-offers-17-to-19-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-panda/weekend-offers-17-to-19-december",
+  "pages": 17
+ },
+ "hyper-panda/year-end-and-new-year-savings-16-december": {
+  "dir": "magazines/hyper-panda/year-end-and-new-year-savings-16-december",
+  "pages": 64
+ },
+ "kazyon/fresh-offers-10-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/fresh-offers-10-december",
+  "endDate": "2026-12-11",
+  "pages": 2,
+  "pagesRemoved": 2,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "kazyon/fresh-offers-14-december": {
+  "dir": "magazines/kazyon/fresh-offers-14-december",
+  "endDate": "2026-12-15",
+  "pages": 2,
+  "pagesRemoved": 2,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "kazyon/fresh-offers-17-to-19-december": {
+  "dir": "magazines/kazyon/fresh-offers-17-to-19-december",
+  "pages": 3
+ },
+ "kazyon/one-day-offer-14-december": {
+  "dir": "magazines/kazyon/one-day-offer-14-december",
+  "endDate": "2026-12-14",
+  "pages": 4,
+  "pagesRemoved": 4,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "kazyon/one-day-offer-17-december": {
+  "dir": "magazines/kazyon/one-day-offer-17-december",
+  "endDate": "2026-12-17",
+  "pages": 4,
+  "pagesRemoved": 4,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "kazyon/one-day-offer-18-december": {
+  "dir": "magazines/kazyon/one-day-offer-18-december",
+  "endDate": "2026-12-18",
+  "pages": 3,
+  "pagesRemoved": 3,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "kazyon/one-day-offer-20-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/one-day-offer-20-december",
+  "end": "2026-12-20",
+  "pages": 3,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer-20-december",
+  "start": "2026-12-20",
+  "store": "كازيون"
+ },
+ "kazyon/one-day-offer-9-december": {
+  "dir": "magazines/kazyon/one-day-offer-9-december",
+  "endDate": "2026-12-09",
+  "pages": 3,
+  "pagesRemoved": 3,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "kazyon/one-day-offer-white-eggs": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/one-day-offer-white-eggs",
+  "pages": 1
+ },
+ "kazyon/smashing-prices-17-to-21-december": {
+  "dir": "magazines/kazyon/smashing-prices-17-to-21-december",
+  "pages": 2
+ },
+ "kazyon/weekly-price-surprise-15-december": {
+  "dir": "magazines/kazyon/weekly-price-surprise-15-december",
+  "pages": 24
+ },
+ "kazyon/weekly-savings-8-december": {
+  "dir": "magazines/kazyon/weekly-savings-8-december",
+  "endDate": "2026-12-14",
+  "pages": 23,
+  "pagesRemoved": 23,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "kheir-zaman/new-year-savings-16-to-31-december": {
+  "dir": "magazines/kheir-zaman/new-year-savings-16-to-31-december",
+  "pages": 25
+ },
+ "kheir-zaman/year-end-savings-december": {
+  "dir": "magazines/kheir-zaman/year-end-savings-december",
+  "endDate": "2026-12-15",
+  "pages": 21,
+  "pagesRemoved": 21,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "lulu/exclusive-offers-park-mall-9-december": {
+  "dir": "magazines/lulu/exclusive-offers-park-mall-9-december",
+  "endDate": "2026-12-15",
+  "pages": 5,
+  "pagesRemoved": 5,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "lulu/mega-offers-16-december": {
+  "dir": "magazines/lulu/mega-offers-16-december",
+  "pages": 11
+ },
+ "lulu/monday-fresh-14-december": {
+  "dir": "magazines/lulu/monday-fresh-14-december",
+  "endDate": "2026-12-14",
+  "pages": 3,
+  "pagesRemoved": 3,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "lulu/seasonal-delights-9-december": {
+  "dir": "magazines/lulu/seasonal-delights-9-december",
+  "endDate": "2026-12-15",
+  "pages": 37,
+  "pagesRemoved": 37,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "lulu/seasonal-delights-appliances-home": {
+  "dir": "magazines/lulu/seasonal-delights-appliances-home",
+  "pages": 25
+ },
+ "metro/surprise-savings-16-to-31-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/metro/surprise-savings-16-to-31-december",
+  "pages": 61
+ },
+ "metro/weekend-offers-17-to-19-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/metro/weekend-offers-17-to-19-december",
+  "pages": 4
+ },
+ "raneen/clothing-shoes-discounts-20-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/clothing-shoes-discounts-20-december",
+  "end": "2026-12-21",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-shoes-discounts-20-december",
+  "start": "2026-12-20",
+  "store": "رنين"
+ },
+ "raneen/furniture-rugs-mattress-discounts-20-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/furniture-rugs-mattress-discounts-20-december",
+  "end": "2026-12-23",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-rugs-mattress-discounts-20-december",
+  "start": "2026-12-20",
+  "store": "رنين"
+ },
+ "raneen/home-decor-discounts-20-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/home-decor-discounts-20-december",
+  "end": "2026-12-23",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-decor-discounts-20-december",
+  "start": "2026-12-20",
+  "store": "رنين"
+ },
+ "raneen/home-textiles-curtains-discounts-20-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/home-textiles-curtains-discounts-20-december",
+  "end": "2026-12-21",
+  "pages": 44,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-textiles-curtains-discounts-20-december",
+  "start": "2026-12-20",
+  "store": "رنين"
+ },
+ "raneen/hourly-deals-21-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/hourly-deals-21-december",
+  "end": "2026-12-21",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/hourly-deals-21-december",
+  "start": "2026-12-21",
+  "store": "رنين"
+ },
+ "raneen/kitchen-products-discounts-20-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/kitchen-products-discounts-20-december",
+  "end": "2026-12-23",
+  "pages": 44,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kitchen-products-discounts-20-december",
+  "start": "2026-12-20",
+  "store": "رنين"
+ },
+ "raneen/mobiles-accessories-discounts-20-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/mobiles-accessories-discounts-20-december",
+  "pages": 5
+ },
+ "raneen/winter-home-savings-17-to-23-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/winter-home-savings-17-to-23-december",
+  "pages": 6
+ },
+ "raneen/year-end-electrical-appliance-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/year-end-electrical-appliance-offers",
+  "pages": 7
+ },
+ "raneen/year-end-offers-sheikh-zayed": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/year-end-offers-sheikh-zayed",
+  "end": "2026-12-23",
+  "issue": "219",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-offers-sheikh-zayed-20-december",
+  "start": "2026-12-20",
+  "store": "رنين"
+ },
+ "royal-house-supermarket/10-days-fresh-offers-11-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/royal-house-supermarket/10-days-fresh-offers-11-december",
+  "pages": 4
+ },
+ "royal-house-supermarket/monthly-offers": {
+  "dir": "magazines/royal-house-supermarket/monthly-offers",
+  "pages": 43
+ },
+ "samy-salama/anniversary-64-years-1-december": {
+  "dir": "magazines/samy-salama/anniversary-64-years-1-december",
+  "pages": 50
+ },
+ "saudi/daily-home-care-30-november": {
+  "cover": "p01.jpg",
+  "dir": "magazines/saudi/daily-home-care-30-november",
+  "pages": 87
+ },
+ "spinneys/dokki-opening-offers": {
+  "dir": "magazines/spinneys/dokki-opening-offers",
+  "pages": 3
+ },
+ "spinneys/dokki-opening-offers-16-december": {
+  "dir": "magazines/spinneys/dokki-opening-offers-16-december",
+  "pages": 2
+ },
+ "spinneys/extra-weekly-offers-16-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/spinneys/extra-weekly-offers-16-december",
+  "pages": 5
+ },
+ "spinneys/extra-weekly-offers-9-december": {
+  "dir": "magazines/spinneys/extra-weekly-offers-9-december",
+  "endDate": "2026-12-15",
+  "pages": 4,
+  "pagesRemoved": 4,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-19"
+ },
+ "supeco/new-damietta-branch-opening-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/supeco/new-damietta-branch-opening-offers",
+  "pages": 9
+ },
+ "supeco/year-end-savings-16-to-31-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/supeco/year-end-savings-16-to-31-december",
+  "pages": 8
+ },
+ "zahran-market/big-saving-3-december": {
+  "dir": "magazines/zahran-market/big-saving-3-december",
+  "pages": 38
+ },
+ "lulu/monday-fresh-21-december": {
+  "dir": "magazines/lulu/monday-fresh-21-december",
+  "pages": 4,
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/monday-fresh",
+  "store": "لولو"
+ },
+ "bim/super-savings": {
+  "dir": "magazines/bim/super-savings",
+  "pages": 3,
+  "start": "2026-12-21",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/super-savings",
+  "store": "بيم"
+ },
+ "hyper-panda/monday-one-day-deals": {
+  "dir": "magazines/hyper-panda/monday-one-day-deals",
+  "pages": 9,
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/monday-one-day-deals",
+  "store": "هايبر بنده"
+ },
+ "raneen/household-picks-at-egp-50-and-100": {
+  "dir": "magazines/raneen/household-picks-at-egp-50-and-100",
+  "pages": 12,
+  "start": "2026-12-22",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/household-picks-at-egp-50-and-100",
+  "store": "رنين"
+ },
+ "raneen/kitchenware-deals": {
+  "dir": "magazines/raneen/kitchenware-deals",
+  "pages": 12,
+  "start": "2026-12-22",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kitchenware-deals",
+  "store": "رنين"
+ },
+ "raneen/clothing-and-footwear-deals": {
+  "dir": "magazines/raneen/clothing-and-footwear-deals",
+  "pages": 13,
+  "start": "2026-12-22",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-and-footwear-deals",
+  "store": "رنين"
+ },
+ "raneen/furniture-rugs-and-mattress-deals": {
+  "dir": "magazines/raneen/furniture-rugs-and-mattress-deals",
+  "pages": 12,
+  "start": "2026-12-22",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-rugs-and-mattress-deals",
+  "store": "رنين"
+ },
+ "abdullah-alothaim-markets/new-year-21-december-2-january": {
+  "dir": "magazines/abdullah-alothaim-markets/new-year-21-december-2-january",
+  "pages": 38,
+  "start": "2026-12-21",
+  "end": "2027-01-02",
+  "srcWeb": "https://3orood.info/%d8%b9%d8%b1%d9%88%d8%b6-%d8%a7%d9%84%d8%b9%d8%ab%d9%8a%d9%85-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d9%8a%d9%88%d9%85-21-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-2-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-2027/",
+  "store": "العثيم"
+ },
+ "kazyon/one-day-offer-21-december": {
+  "dir": "magazines/kazyon/one-day-offer-21-december",
+  "pages": 3,
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer",
+  "store": "كازيون"
+ },
+ "carrefour/fresh-food-offers-4": {
+  "dir": "magazines/carrefour/fresh-food-offers-4",
+  "pages": 7,
+  "start": "2026-12-21",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fresh-food-offers-4",
+  "store": "كارفور"
+ },
+ "spinneys/fish-festival": {
+  "dir": "magazines/spinneys/fish-festival",
+  "pages": 2,
+  "start": "2026-12-17",
+  "end": "2026-12-27",
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/fish-festival",
+  "store": "سبينس"
+ },
+ "zahran-market/app-exclusive-offers": {
+  "dir": "magazines/zahran-market/app-exclusive-offers",
+  "pages": 16,
+  "start": "2026-12-21",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers",
+  "store": "زهران ماركت"
+ },
+ "raneen/furniture-offers": {
+  "dir": "magazines/raneen/furniture-offers",
+  "pages": 45,
+  "start": "2026-12-22",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-offers",
+  "store": "رنين"
+ },
+ "raneen/textiles-clothing-offers": {
+  "dir": "magazines/raneen/textiles-clothing-offers",
+  "pages": 31,
+  "cover": "p01.jpg",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/textiles-clothing-offers",
+  "store": "رنين"
+ },
+ "raneen/kids-toys-bags-offers": {
+  "dir": "magazines/raneen/kids-toys-bags-offers",
+  "pages": 45,
+  "cover": "p01.jpg",
+  "start": "2026-12-22",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-bags-offers",
+  "store": "رنين"
+ },
+ "raneen/toys-offers": {
+  "dir": "magazines/raneen/toys-offers",
+  "pages": 44,
+  "cover": "p01.jpg",
+  "start": "2026-12-22",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/toys-offers",
+  "store": "رنين"
+ },
+ "kazyon/fresh-one-day-offer": {
+  "dir": "magazines/kazyon/fresh-one-day-offer",
+  "pages": 2,
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/fresh-one-day-offer",
+  "store": "كازيون"
+ },
+ "raneen/curtains-home-furnishings": {
+  "dir": "magazines/raneen/curtains-home-furnishings",
+  "pages": 45,
+  "cover": "p01.jpg",
+  "start": "2026-12-22",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/curtains-home-furnishings",
+  "store": "رنين"
+ },
+ "royal-house-supermarket/10-days-offers-1": {
+  "dir": "magazines/royal-house-supermarket/10-days-offers-1",
+  "pages": 4,
+  "cover": "p01.jpg",
+  "start": "2026-12-21",
+  "end": "2026-12-31",
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/10-days-offers-1",
+  "store": "رويال هاوس"
+ },
+ "alrayah-market/midweek-offers": {
+  "dir": "magazines/alrayah-market/midweek-offers",
+  "pages": 4,
+  "cover": "p01.jpg",
+  "start": "2026-12-21",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/midweek-offers",
+  "store": "الراية ماركت"
+ },
+ "royal-house-supermarket/one-day-avocado-offer": {
+  "dir": "magazines/royal-house-supermarket/one-day-avocado-offer",
+  "pages": 1,
+  "cover": "p01.jpg",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/one-day-avocado-offer",
+  "store": "رويال هاوس"
+ },
+ "beit-elgomla/fresh-food-offers": {
+  "dir": "magazines/beit-elgomla/fresh-food-offers",
+  "pages": 10,
+  "cover": "p01.jpg",
+  "start": "2026-12-21",
+  "end": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/fresh-food-offers",
+  "store": "بيت الجملة"
+ },
+ "bim-egypt/one-day-fresh-produce-offers": {
+  "dir": "magazines/bim-egypt/one-day-fresh-produce-offers",
+  "pages": 4,
+  "cover": "p01.jpg",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/one-day-fresh-produce-offers",
+  "store": "بيم"
+ },
+ "kazyon/weekly-price-surprise": {
+  "pages": 30,
+  "dir": "magazines/kazyon/weekly-price-surprise"
+ },
+ "raneen/flash-sale-hourly-deals-1": {
+  "pages": 43,
+  "dir": "magazines/raneen/flash-sale-hourly-deals-1"
+ },
+ "alrayah-market/crazy-hour": {
+  "pages": 14,
+  "dir": "magazines/alrayah-market/crazy-hour"
+ },
+ "kazyon/sweets-offers": {
+  "pages": 4,
+  "dir": "magazines/kazyon/sweets-offers"
+ },
+ "spinneys-egypt/new-year-offers": {
+  "pages": 83,
+  "dir": "magazines/spinneys-egypt/new-year-offers"
+ },
+ "kazyon/one-day-savings": {
+  "pages": 4,
+  "dir": "magazines/kazyon/one-day-savings"
+ },
+ "raneen/bags-offers-1": {
+  "pages": 45,
+  "dir": "magazines/raneen/bags-offers-1",
+  "store": "رنين",
+  "start": "2026-12-24",
+  "end": "2026-12-28",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/bags-offers-1"
+ },
+ "kazyon/fresh-produce-dates-deals": {
+  "pages": 2,
+  "dir": "magazines/kazyon/fresh-produce-dates-deals"
+ }
 }
