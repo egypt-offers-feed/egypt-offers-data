@@ -779,5 +779,9 @@
  "raneen/year-end-kitchenware-deals": {
   "pages": 45,
   "dir": "magazines/raneen/year-end-kitchenware-deals"
+ },
+ "raneen/year-end-clothing-footwear-deals": {
+  "pages": 34,
+  "dir": "magazines/raneen/year-end-clothing-footwear-deals"
  }
 }
