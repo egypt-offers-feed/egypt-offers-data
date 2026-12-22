@@ -39,7 +39,7 @@ def build():
         sv, su = c.get('sv'), c.get('su') or ''
         ub, ut = c.get('ub') or '', c.get('ut') or ''
         up = None
-        if sv:
+        if sv and not c.get('nup'):
             up = round(pr * 1000.0 / sv, 2) if su in ('g', 'ml') else round(pr / sv, 2)
         row = {
             'id': 'spinneys-ny-p%02d-%02d' % (c['p'], c['i']),
