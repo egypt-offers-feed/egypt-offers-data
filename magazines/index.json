@@ -775,5 +775,9 @@
  "kazyon/fresh-produce-dates-deals": {
   "pages": 2,
   "dir": "magazines/kazyon/fresh-produce-dates-deals"
+ },
+ "raneen/year-end-kitchenware-deals": {
+  "pages": 45,
+  "dir": "magazines/raneen/year-end-kitchenware-deals"
  }
 }
