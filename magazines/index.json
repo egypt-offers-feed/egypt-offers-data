@@ -811,5 +811,13 @@
   "start": "2026-12-24",
   "end": "2026-12-26",
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-home-decor-deals"
+ },
+ "raneen/year-end-home-textiles-furnishings": {
+  "pages": 44,
+  "dir": "magazines/raneen/year-end-home-textiles-furnishings",
+  "cover": "p01.jpg",
+  "start": "2026-12-24",
+  "end": "2026-12-26",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-home-textiles-furnishings"
  }
 }
