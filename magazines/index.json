@@ -772,5 +772,13 @@
  "kazyon/one-day-savings": {
   "pages": 4,
   "dir": "magazines/kazyon/one-day-savings"
+ },
+ "raneen/bags-offers-1": {
+  "pages": 45,
+  "dir": "magazines/raneen/bags-offers-1",
+  "store": "رنين",
+  "start": "2026-12-24",
+  "end": "2026-12-28",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/bags-offers-1"
  }
 }
