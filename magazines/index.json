@@ -768,5 +768,9 @@
  "spinneys-egypt/new-year-offers": {
   "pages": 83,
   "dir": "magazines/spinneys-egypt/new-year-offers"
+ },
+ "kazyon/one-day-savings": {
+  "pages": 4,
+  "dir": "magazines/kazyon/one-day-savings"
  }
 }
