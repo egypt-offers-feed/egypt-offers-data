@@ -3791,5 +3791,14 @@
   "srcPage": "bim/super-savings/p03",
   "source": "brand audit 22 Dec, main order 11:15; card prints «بروتكس اكياس ساندوتش ثلاجة» + a bag count that is unreadable (٣٥٠٠ or ٣٥٠)",
   "note": "المقاس 25×30 سم مش مطبوع على الكارت فاتشال؛ العدد المطبوع مش مقروء ومحتاج زوم أعلى، متحطش"
+ },
+ {
+  "id": "kazyon-wps-p03-14",
+  "date": "2026-12-22",
+  "field": "printedDiscount",
+  "from": 7,
+  "to": null,
+  "reason": "الكرت مطبوع «-7% · وفرت 7.00» والسعرين 84.95 → 77.95؛ المطبوع 7٪ بيساوي مبلغ التوفير 7.00 جنيه بالظبط، والحساب من السعرين 8.24٪. الحارس بيقرا الـ7 كمبلغ مش كنسبة → printedDiscount اتشال، وprintedSavings 7.00 اتساب زي المطبوع.",
+  "src": "kazyon/weekly-price-surprise/p03"
  }
 ]

@@ -136,6 +136,19 @@ PAGE_LAYOUT = {4: '1x1', 5: '1x1', 6: '1x1', 7: '1x1', 8: '1x1', 9: '1x1', 11: '
                12: '3v', 13: '3v', 18: '3v', 19: '3v', 20: '3v'}
 
 
+# تصحيحات بعد وقوف quantity-guard في البيلد (٢٢ ديسمبر ٢:٠٣ م):
+#  - ص٣-١٢ «٥ + ١ ق» والعلبة مطبوع عليها ٦ رول → packCount ٦ و sizeValue ٦.
+#  - ص٣-١٥ «٦٠٠ × ٦ ق» → packCount ٦ و sizeValue ٣٦٠٠ (٦٠٠ منديل × ٦ رول).
+#  - ص٣-١٤ البادج المطبوع ٧٪ وده بيساوي مبلغ التوفير ٧٫٠٠ جنيه بالظبط، والحساب
+#    من السعرين ٨٫٢٤٪ → printedDiscount اتشال (مش بنكتب رقم مش مطبوع)، والمطبوع
+#    اتسجل في reports/data-corrections.json.
+PATCH = {
+    'kazyon-wps-p03-12': {'packCount': 6, 'sizeValue': 6.0, 'unitPrice': 10.83},
+    'kazyon-wps-p03-15': {'packCount': 6, 'sizeValue': 3600.0, 'unitPrice': 0.05},
+    'kazyon-wps-p03-14': {'printedDiscount': None},
+}
+
+
 def pkey(name, size):
     k = re.sub(r'[\s\-–—.,،:()\[\]/\\*+%]', '', name)
     return k + '|' + re.sub(r'[\s]', '', size or '')
@@ -183,6 +196,7 @@ def build():
             'availabilityNote': AVAIL,
             'productKey': pkey(name, size),
         }
+        row.update(PATCH.get(row['id'], {}))
         out.append(row)
     return out
 
