@@ -81,11 +81,9 @@ if __name__ == '__main__':
         p = os.path.join(HERE, 'offers.json')
         data = json.load(open(p, encoding='utf-8'))
         have = {r['id'] for r in data}
-        clash = [r['id'] for r in rows if r['id'] in have]
-        if clash:
-            print('CLASH', clash)
-            sys.exit(1)
-        data.extend(rows)
+        new = [r for r in rows if r['id'] not in have]
+        print('already on main:', len(rows) - len(new), 'new:', len(new))
+        data.extend(new)
         with open(p, 'w', encoding='utf-8') as f:
             f.write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
         print('applied %d rows -> total %d' % (len(rows), len(data)))
