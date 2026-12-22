@@ -748,5 +748,9 @@
   "end": "2026-12-22",
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/one-day-fresh-produce-offers",
   "store": "بيم"
+ },
+ "kazyon/weekly-price-surprise": {
+  "pages": 30,
+  "dir": "magazines/kazyon/weekly-price-surprise"
  }
 }
