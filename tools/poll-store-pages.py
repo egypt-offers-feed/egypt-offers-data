@@ -132,6 +132,26 @@ for w,slugs in sorted(pages.items()):
         new.append({'at':now,'wowStore':w,'folder':mapping.get(w),'slug':slug,
                     'url':f'https://www.wowdeals.me/eg/{w}/catalogs/{slug}'})
 
+def catalogue_ends(url):
+    """Last printed date on the catalogue page, as yyyy-mm-dd, or None.
+
+    The page prints the end in a table row ("| End Date | 16 Dec 2026 |"); that row
+    is read first because it is the printed end band. Only when the row is missing
+    does the page's newest yyyy-mm-dd stand in.
+    """
+    try:
+        h=get(url,retry=False)
+    except Exception:
+        return None
+    m=re.search(r'End Date[^|]{0,40}\|\s*(\d{1,2})\s+([A-Za-z]{3,9})\s+(20\d\d)',h)
+    if m:
+        mon=MONTHS.get(m.group(2).lower()[:3]+'' ) or MONTHS.get(m.group(2).lower())
+        if mon:
+            try: return dt.date(int(m.group(3)),mon,int(m.group(1))).isoformat()
+            except ValueError: pass
+    ds=re.findall(r'20\d\d-\d\d-\d\d',h)
+    return max(ds) if ds else None
+
 # Main, 23 Dec: a catalogue whose printed end date has passed is not proposed at all.
 # Its end is read from its own page, and the slug is marked seen so the hourly run
 # does not fetch it again.
@@ -170,26 +190,6 @@ for r in offers:
 def rows_from(slug):
     """Offers already built from this catalogue slug (0 when it never became rows)."""
     return ROWS.get(slug,0)
-
-def catalogue_ends(url):
-    """Last printed date on the catalogue page, as yyyy-mm-dd, or None.
-
-    The page prints the end in a table row ("| End Date | 16 Dec 2026 |"); that row
-    is read first because it is the printed end band. Only when the row is missing
-    does the page's newest yyyy-mm-dd stand in.
-    """
-    try:
-        h=get(url,retry=False)
-    except Exception:
-        return None
-    m=re.search(r'End Date[^|]{0,40}\|\s*(\d{1,2})\s+([A-Za-z]{3,9})\s+(20\d\d)',h)
-    if m:
-        mon=MONTHS.get(m.group(2).lower()[:3]+'' ) or MONTHS.get(m.group(2).lower())
-        if mon:
-            try: return dt.date(int(m.group(3)),mon,int(m.group(1))).isoformat()
-            except ValueError: pass
-    ds=re.findall(r'20\d\d-\d\d-\d\d',h)
-    return max(ds) if ds else None
 
 print(f'poll {now}: {len(pages)} store pages read, {sum(len(s) for s in pages.values())} catalogues listed, '
       f'{len(new)} without an index key, {len(alert)} new since last alert, {expired} skipped as expired')
