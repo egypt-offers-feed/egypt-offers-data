@@ -571,5 +571,13 @@
   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/crazy-hour-1",
   "start": "2026-12-23",
   "store": "الراية ماركت"
+ },
+ "fathalla-market/peros-laundry-pods-offers": {
+  "dir": "magazines/fathalla-market/peros-laundry-pods-offers",
+  "end": "2026-12-25",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/peros-laundry-pods-offers",
+  "start": "2026-11-16",
+  "store": "فتح الله ماركت"
  }
 }
