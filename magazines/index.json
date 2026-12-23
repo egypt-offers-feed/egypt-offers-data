@@ -835,5 +835,13 @@
   "start": "2026-12-24",
   "end": "2026-12-30",
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekly-home-essentials"
+ },
+ "carrefour/year-end-offers": {
+  "pages": 35,
+  "dir": "magazines/carrefour/year-end-offers",
+  "cover": "p01.jpg",
+  "start": "2026-12-23",
+  "end": "2026-12-31",
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/year-end-offers"
  }
 }
