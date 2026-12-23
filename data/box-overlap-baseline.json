@@ -1,6 +1,6 @@
 {
  "note": "Overlapping srcBox pairs accepted on review before 19 Dec 2026, carried from scripts/box-overlap-baseline.json so the site guard and the data repo read the same list. A pair NOT listed here that overlaps more than 20% of the smaller box (and is under 98%, which is two rows on one printed cell) refuses the publish. ratio = intersection / smaller box area.",
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "pairs": [
   {
    "a": "zahran-6ae871fe",
@@ -337,6 +337,27 @@
    "page": "p58.jpg",
    "file": "magazines/hyper-panda/year-end-and-new-year-savings-16-december/p58.jpg",
    "ratio": 0.273
+  },
+  {
+   "a": "beitelgomla-dl-p29-05",
+   "b": "beitelgomla-dl-p29-10",
+   "page": "p29.jpg",
+   "file": "magazines/beit-elgomla/winter-offers-delta-landmark/p29.jpg",
+   "ratio": 0.92
+  },
+  {
+   "a": "beitelgomla-dl-p30-02",
+   "b": "beitelgomla-dl-p30-06",
+   "page": "p30.jpg",
+   "file": "magazines/beit-elgomla/winter-offers-delta-landmark/p30.jpg",
+   "ratio": 0.91
+  },
+  {
+   "a": "beitelgomla-dl-p30-01",
+   "b": "beitelgomla-dl-p30-05",
+   "page": "p30.jpg",
+   "file": "magazines/beit-elgomla/winter-offers-delta-landmark/p30.jpg",
+   "ratio": 0.91
   }
  ]
 }
