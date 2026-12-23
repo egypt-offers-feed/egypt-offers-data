@@ -15,7 +15,7 @@ CAT = 'منزل وأجهزة'
 CAT_BED = 'مفروشات'
 CAT_ELEC = 'إلكترونيات'
 CAT_HOME = 'منزل وأجهزة'
-CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC, 16: CAT_HOME, 17: CAT_HOME, 18: CAT_HOME, 19: CAT_HOME}
+CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC, 16: CAT_HOME, 17: CAT_HOME, 18: CAT_HOME, 19: CAT_HOME, 20: CAT_HOME}
 SS = 'ستانلس ستيل 18/10'
 
 # page -> list of (box, name, price, oldPrice, extra)
@@ -292,6 +292,14 @@ PAGES = {
         ([68.0, 52.6, 30.5, 11.2], 'طقم جرانيت اوكتاجون 28 قطعة', 13999, None, {'packCount': 28}),
         ([2.5, 70.6, 46.5, 13.0], 'طقم استانلس اليت 10 قطع حلة 18.20.22.26.32', 5599, None, {'packCount': 10}),
         ([51.5, 70.6, 47.5, 13.0], 'طقم استانلس لوبو 10 قطع حلة 16.18.20.24.28', 5449, None, {'packCount': 10}),
+    ],
+    20: [
+        ([2.4, 24.3, 45.6, 22.2], 'تروفال دايموند برو طقم ٩ ق', 2759, 3249, {'packCount': 9}),
+        ([49.5, 24.3, 48.1, 22.2], 'تروفال ميلانو طقم ١٠ ق', 2439, 2849, {'packCount': 10}),
+        ([2.4, 47.8, 45.6, 20.5], 'تروفال جولد طقم ٩ ق', 3449, 4139, {'packCount': 9}),
+        ([49.5, 47.8, 48.1, 20.5], 'تروفال بريميم طقم ١٠ ق', 4099, 4799, {'packCount': 10}),
+        ([2.4, 69.3, 45.6, 18.7], 'تروفال طقم ٢٠ ق', 3999, 4799, {'packCount': 20}),
+        ([49.5, 69.3, 48.1, 18.7], 'تروفال طقم ١١ ق', 2479, 2975, {'packCount': 11}),
     ],
 }
 
