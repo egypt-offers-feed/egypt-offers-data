@@ -847,5 +847,9 @@
  "raneen/year-end-mobile-phones-accessories-deals": {
   "pages": 5,
   "dir": "magazines/raneen/year-end-mobile-phones-accessories-deals"
+ },
+ "raneen/new-year-savings": {
+  "pages": 42,
+  "dir": "magazines/raneen/new-year-savings"
  }
 }
