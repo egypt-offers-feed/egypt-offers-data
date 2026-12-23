@@ -205,12 +205,6 @@
   "start": "2026-12-23",
   "store": "كازيون"
  },
- "kazyon/one-day-offer-white-eggs": {
-  "cover": "p01.jpg",
-  "dir": "magazines/kazyon/one-day-offer-white-eggs",
-  "pages": 1,
-  "store": "كازيون"
- },
  "kazyon/one-day-savings": {
   "dir": "magazines/kazyon/one-day-savings",
   "end": "2026-12-23",
@@ -256,11 +250,6 @@
   "pages": 76,
   "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/ramadan-savers-2",
   "start": "2026-12-23",
-  "store": "لولو"
- },
- "lulu/seasonal-delights-appliances-home": {
-  "dir": "magazines/lulu/seasonal-delights-appliances-home",
-  "pages": 25,
   "store": "لولو"
  },
  "metro/surprise-savings-16-to-31-december": {
@@ -540,11 +529,6 @@
   "end": "2027-01-05",
   "pages": 83,
   "start": "2026-12-21",
-  "store": "سبينس"
- },
- "spinneys/dokki-opening-offers": {
-  "dir": "magazines/spinneys/dokki-opening-offers",
-  "pages": 3,
   "store": "سبينس"
  },
  "spinneys/dokki-opening-offers-16-december": {
