@@ -15,7 +15,7 @@ CAT = 'منزل وأجهزة'
 CAT_BED = 'مفروشات'
 CAT_ELEC = 'إلكترونيات'
 CAT_HOME = 'منزل وأجهزة'
-CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC}
+CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC, 16: CAT_HOME}
 SS = 'ستانلس ستيل 18/10'
 
 # page -> list of (box, name, price, oldPrice, extra)
@@ -224,6 +224,21 @@ PAGES = {
         ([2, 76, 31, 18], 'oraimo Smart Watch OSW-809 - Aether Black', 799, 924, {}),
         ([34, 76, 32, 18], 'oraimo Earbuds SpaceBuds2 OTW-631 Space Grey', 2099, 2638, {}),
         ([67, 76, 32, 18], 'oraimo FreePods Neo ENC Wireless Earbuds Up to 40 Hours Black - OTW-324', 699, 780, {}),
+    ],
+    16: [
+        ([2, 27, 43.5, 12], 'طقم طهي ١٦ قطعة بلو جرانيت', 12099, None, {'packCount': 16}),
+        ([45.5, 27, 53.5, 12], 'طقم طهي ١٢ قطعة مدور ديكاست', 12999, None, {'packCount': 12}),
+        ([2, 39.5, 31.5, 12], 'طقم طهي ١٤ قطعة بلو جرانيت', 10499, None, {'packCount': 14}),
+        ([34, 39.5, 31.5, 12], 'طقم طهي ٩ قطع بلو جرانيت', 6699, None, {'packCount': 9}),
+        ([66.5, 39.5, 32.5, 12], 'طقم طهي ٩ قطع مدور ديكاست', 9299, None, {'packCount': 9}),
+        ([2, 52.5, 46, 14], 'طقم طهي ١٧ قطعة ستانلس عبود', 7949, None, {'packCount': 17}),
+        ([49.5, 52.5, 49.5, 14], 'طقم طهي ٢٤ قطعة ستانلس عبود', 7999, None, {'packCount': 24}),
+        ([2, 66.5, 31.5, 13], 'طقم طهي ٤ حلة ستانلس مخطط', 4099, None, {'packCount': 4}),
+        ([34, 66.5, 31.5, 13], 'طقم طهي ٥ حلة ستانلس مخطط', 5999, None, {'packCount': 5}),
+        ([66.5, 66.5, 32.5, 13], 'طقم طهي ٥ حلة ستانلس بلاتين', 6399, None, {'packCount': 5}),
+        ([2, 79.5, 31.5, 13.5], 'طقم طهي ٥ حلة ستانلس اولندا عدل', 6399, None, {'packCount': 5}),
+        ([34, 79.5, 31.5, 13.5], 'طقم طهي ٥ حلة ستانلس ايفري داي', 5499, None, {'packCount': 5}),
+        ([66.5, 79.5, 32.5, 13.5], 'طقم طهي ٥ حلة ستانلس اولندا بومبيه', 6499, None, {'packCount': 5}),
     ],}
 
 
