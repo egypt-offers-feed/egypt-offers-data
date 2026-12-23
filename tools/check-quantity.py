@@ -5,7 +5,8 @@ The build refuses to publish when a row prints a pack and carries no packCount, 
 this gate refuses the same way, locally, before a push:
 
   A. the size prints a pack ("... × 3 قطع", "5 + 1") and packCount is empty;
-  B. packCount is filled but sizeValue is not the printed inner quantity times it;
+  B. packCount is filled but sizeValue is neither the printed inner quantity times it
+     nor, under Main's 23 Dec shape, the inner quantity of one unit;
   C. unitPrice does not match price / sizeValue for the stated unitBasis, or
      price / (sizeValue x packCount) when the row follows Main's 23 Dec shape
      (packCount = the printed count, sizeValue = the size of one unit).
@@ -63,7 +64,8 @@ def main(path='offers.json'):
             inner, count, src = pack
             if not pc:
                 errors.append((rid, 'A', 'size prints %s but packCount is empty' % src))
-            elif sv is not None and abs(float(sv) - count * (inner if inner else 1)) > 0.01:
+            elif sv is not None and abs(float(sv) - count * (inner if inner else 1)) > 0.01 \
+                    and abs(float(sv) - (inner if inner else 1)) > 0.01:
                 errors.append((rid, 'B', 'size prints %s but sizeValue is %g' % (src, float(sv))))
         up, ub, price = r.get('unitPrice'), str(r.get('unitBasis') or '').strip(), r.get('price')
         if up is not None and ub and sv and price and su in UNIT:
