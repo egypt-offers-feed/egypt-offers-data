@@ -30,17 +30,6 @@
   "start": "2026-12-21",
   "store": "الراية ماركت"
  },
- "alrayah-market/wholesale-offers-18-december": {
-  "dir": "magazines/alrayah-market/wholesale-offers-18-december",
-  "duplicateOf": "alrayah-market/hello-winter-16-december",
-  "endDate": "2026-12-26",
-  "note": "re-issue of the wholesale page: the same 5 cards as hello-winter-16-december p27 (Koki hot dog carton 18, Avanti feta carton 12, Temmy's corn flakes offer 3, Closeup carton 12, almatam flour carton 10) with the same prices and the same 26 December end date, so no new rows were created",
-  "pages": 6,
-  "rowsAdded": 0,
-  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/wholesale-offers-18-december",
-  "start": "2026-12-18",
-  "store": "الراية ماركت"
- },
  "awlad-ragab/merry-christmas-10-december": {
   "cover": "p01.jpg",
   "dir": "magazines/awlad-ragab/merry-christmas-10-december",
@@ -61,15 +50,6 @@
   "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/winter-offers-sharm-el-sheikh-10-december",
   "start": "2026-12-10",
   "store": "باسم ماركت"
- },
- "beit-elgomla/crazy-day-20-december": {
-  "cover": "p01.jpg",
-  "dir": "magazines/beit-elgomla/crazy-day-20-december",
-  "end": "2026-12-20",
-  "pages": 14,
-  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/crazy-day-20-december",
-  "start": "2026-12-20",
-  "store": "بيت الجملة"
  },
  "beit-elgomla/fresh-food-offers": {
   "cover": "p01.jpg",
@@ -96,15 +76,6 @@
   "pages": 16,
   "start": "2026-12-08",
   "store": "بيت الجملة"
- },
- "bim-egypt/one-day-fresh-produce-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/bim-egypt/one-day-fresh-produce-offers",
-  "end": "2026-12-22",
-  "pages": 4,
-  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/one-day-fresh-produce-offers",
-  "start": "2026-12-22",
-  "store": "بيم"
  },
  "bim/super-savings": {
   "dir": "magazines/bim/super-savings",
@@ -191,15 +162,6 @@
   "start": "2026-12-24",
   "store": "هايبر وان"
  },
- "hyper-one/christmas-savings-meat-offers-18-december": {
-  "dir": "magazines/hyper-one/christmas-savings-meat-offers-18-december",
-  "end": "2026-12-22",
-  "issue": "358/276236",
-  "pages": 4,
-  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/christmas-savings-meat-offers-18-december",
-  "start": "2026-12-18",
-  "store": "هايبر وان"
- },
  "hyper-one/mobile-christmas-savings-16-december": {
   "cover": "p01.jpg",
   "dir": "magazines/hyper-one/mobile-christmas-savings-16-december",
@@ -229,14 +191,6 @@
   "start": "2026-12-20",
   "store": "هايبر وان"
  },
- "hyper-panda/monday-one-day-deals": {
-  "dir": "magazines/hyper-panda/monday-one-day-deals",
-  "end": "2026-12-21",
-  "pages": 9,
-  "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/monday-one-day-deals",
-  "start": "2026-12-21",
-  "store": "هايبر بنده"
- },
  "hyper-panda/year-end-and-new-year-savings-16-december": {
   "dir": "magazines/hyper-panda/year-end-and-new-year-savings-16-december",
   "end": "2027-01-05",
@@ -244,36 +198,11 @@
   "start": "2026-12-16",
   "store": "هايبر بنده"
  },
- "kazyon/fresh-one-day-offer": {
-  "dir": "magazines/kazyon/fresh-one-day-offer",
-  "end": "2026-12-21",
-  "pages": 2,
-  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/fresh-one-day-offer",
-  "start": "2026-12-21",
-  "store": "كازيون"
- },
  "kazyon/fresh-produce-dates-deals": {
   "dir": "magazines/kazyon/fresh-produce-dates-deals",
   "end": "2026-12-25",
   "pages": 2,
   "start": "2026-12-23",
-  "store": "كازيون"
- },
- "kazyon/one-day-offer-20-december": {
-  "cover": "p01.jpg",
-  "dir": "magazines/kazyon/one-day-offer-20-december",
-  "end": "2026-12-20",
-  "pages": 3,
-  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer-20-december",
-  "start": "2026-12-20",
-  "store": "كازيون"
- },
- "kazyon/one-day-offer-21-december": {
-  "dir": "magazines/kazyon/one-day-offer-21-december",
-  "end": "2026-12-21",
-  "pages": 3,
-  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer",
-  "start": "2026-12-21",
   "store": "كازيون"
  },
  "kazyon/one-day-offer-white-eggs": {
@@ -320,14 +249,6 @@
   "start": "2026-12-23",
   "store": "لولو"
  },
- "lulu/monday-fresh-21-december": {
-  "dir": "magazines/lulu/monday-fresh-21-december",
-  "end": "2026-12-21",
-  "pages": 4,
-  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/monday-fresh",
-  "start": "2026-12-21",
-  "store": "لولو"
- },
  "lulu/ramadan-savers-2": {
   "cover": "p01.jpg",
   "dir": "magazines/lulu/ramadan-savers-2",
@@ -364,15 +285,6 @@
   "pages": 13,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-and-footwear-deals",
   "start": "2026-12-22",
-  "store": "رنين"
- },
- "raneen/clothing-shoes-discounts-20-december": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/clothing-shoes-discounts-20-december",
-  "end": "2026-12-21",
-  "pages": 45,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-shoes-discounts-20-december",
-  "start": "2026-12-20",
   "store": "رنين"
  },
  "raneen/curtains-home-furnishings": {
@@ -441,15 +353,6 @@
   "pages": 44,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-textiles-curtains-discounts-20-december",
   "start": "2026-12-20",
-  "store": "رنين"
- },
- "raneen/hourly-deals-21-december": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/hourly-deals-21-december",
-  "end": "2026-12-21",
-  "pages": 45,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/hourly-deals-21-december",
-  "start": "2026-12-21",
   "store": "رنين"
  },
  "raneen/household-picks-at-egp-50-and-100": {
@@ -526,15 +429,6 @@
   "pages": 82,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/sheikh-zayed-branch-offers",
   "start": "2026-12-24",
-  "store": "رنين"
- },
- "raneen/textiles-clothing-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/textiles-clothing-offers",
-  "end": "2026-12-22",
-  "pages": 31,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/textiles-clothing-offers",
-  "start": "2026-12-22",
   "store": "رنين"
  },
  "raneen/toys-offers": {
@@ -639,15 +533,6 @@
  "royal-house-supermarket/monthly-offers": {
   "dir": "magazines/royal-house-supermarket/monthly-offers",
   "pages": 43,
-  "store": "رويال هاوس"
- },
- "royal-house-supermarket/one-day-avocado-offer": {
-  "cover": "p01.jpg",
-  "dir": "magazines/royal-house-supermarket/one-day-avocado-offer",
-  "end": "2026-12-22",
-  "pages": 1,
-  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/one-day-avocado-offer",
-  "start": "2026-12-22",
   "store": "رويال هاوس"
  },
  "spinneys-egypt/new-year-offers": {
