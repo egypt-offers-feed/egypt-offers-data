@@ -869,5 +869,41 @@
   "end": "2026-12-28",
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-needs",
   "store": "رنين"
+ },
+ "carrefour/fish-festival": {
+  "dir": "magazines/carrefour/fish-festival",
+  "pages": 14,
+  "cover": "p01.jpg",
+  "store": "كارفور",
+  "start": "2026-12-23",
+  "end": "2026-12-26",
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fish-festival"
+ },
+ "raneen/curtains-home-textiles": {
+  "dir": "magazines/raneen/curtains-home-textiles",
+  "pages": 45,
+  "cover": "p01.jpg",
+  "store": "رنين",
+  "start": "2026-12-24",
+  "end": "2026-12-26",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/curtains-home-textiles"
+ },
+ "raneen/kids-toys-bags": {
+  "dir": "magazines/raneen/kids-toys-bags",
+  "pages": 44,
+  "cover": "p01.jpg",
+  "store": "رنين",
+  "start": "2026-12-24",
+  "end": "2026-12-26",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-bags"
+ },
+ "raneen/sheikh-zayed-branch-offers": {
+  "dir": "magazines/raneen/sheikh-zayed-branch-offers",
+  "pages": 82,
+  "cover": "p01.jpg",
+  "store": "رنين",
+  "start": "2026-12-24",
+  "end": "2026-12-26",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/sheikh-zayed-branch-offers"
  }
 }
