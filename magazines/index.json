@@ -588,5 +588,14 @@
   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/wholesale-offers-18-december",
   "start": "2026-12-18",
   "store": "الراية ماركت"
+ },
+ "beit-elgomla/winter-offers-15-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/beit-elgomla/winter-offers-15-december",
+  "end": "2026-12-26",
+  "pages": 38,
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/winter-offers-15-december",
+  "start": "2026-12-15",
+  "store": "بيت الجملة"
  }
 }
