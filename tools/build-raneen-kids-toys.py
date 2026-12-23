@@ -131,7 +131,7 @@ PAGES = {
         ([1, 15, 97, 80], 'كرسي بلاستيك أطفال سمايل ألوان', 95, 177, {}),
     ],
     40: [
-        ([1, 15, 97, 80], 'مكعبات كبيرة جامبو وزن 300 إلى 350 جرام تقريباً بقطار بيور لتكوين أشكال ألوان', 85, 142, {'size': 'وزن ٣٠٠ إلى ٣٥٠ جرام تقريباً'}),
+        ([1, 15, 97, 80], 'مكعبات كبيرة جامبو وزن 300 إلى 350 جرام تقريباً بقطار بيور لتكوين أشكال ألوان', 85, 142, {'size': 'وزن ٣٠٠ إلى ٣٥٠ جرام تقريباً', 'sizeValue': 300, 'sizeUnit': 'g'}),
     ],
     41: [
         ([1, 15, 97, 80], 'لعبة سكويشي شكل بطاطس بوجه ضاحك 51 جم سيليكون', 69, 147, {'size': 'وزن ٥١ جم'}),
@@ -170,6 +170,10 @@ def rows_for(page):
             'srcBox': box,
             'discountCalc': round((1 - price / old) * 100, 1) if old else None,
         }
+        if extra.get('sizeValue') is not None:
+            r['sizeValue'] = extra['sizeValue']
+        if extra.get('sizeUnit'):
+            r['sizeUnit'] = extra['sizeUnit']
         if extra.get('packCount'):
             r['packCount'] = extra['packCount']
         if extra.get('sizeNote'):
