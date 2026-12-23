@@ -33,6 +33,14 @@
   "start": "2026-12-21",
   "store": "الراية ماركت"
  },
+ "alrayah-market/wholesale-offers-18-december": {
+  "dir": "magazines/alrayah-market/wholesale-offers-18-december",
+  "end": "2026-12-26",
+  "pages": 6,
+  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/wholesale-offers-18-december",
+  "start": "2026-12-18",
+  "store": "الراية ماركت"
+ },
  "awlad-ragab/merry-christmas-10-december": {
   "cover": "p01.jpg",
   "dir": "magazines/awlad-ragab/merry-christmas-10-december",
@@ -70,6 +78,15 @@
   "pages": 4,
   "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/seafood-meals-delta-landmark",
   "start": "2026-12-20",
+  "store": "بيت الجملة"
+ },
+ "beit-elgomla/winter-offers-15-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/beit-elgomla/winter-offers-15-december",
+  "end": "2026-12-26",
+  "pages": 38,
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/winter-offers-15-december",
+  "start": "2026-12-15",
   "store": "بيت الجملة"
  },
  "beit-elgomla/year-end-clearance-cairo-shibin-el-kom": {
@@ -311,6 +328,13 @@
   "end": "2026-12-23",
   "pages": 43,
   "start": "2026-12-23",
+  "store": "رنين"
+ },
+ "raneen/flash-sale-hourly-deals-2": {
+  "dir": "magazines/raneen/flash-sale-hourly-deals-2",
+  "end": "2026-12-24",
+  "pages": 44,
+  "start": "2026-12-24",
   "store": "رنين"
  },
  "raneen/furniture-offers": {
@@ -580,22 +604,5 @@
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers",
   "start": "2026-12-21",
   "store": "زهران ماركت"
- },
- "alrayah-market/wholesale-offers-18-december": {
-  "dir": "magazines/alrayah-market/wholesale-offers-18-december",
-  "end": "2026-12-26",
-  "pages": 6,
-  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/wholesale-offers-18-december",
-  "start": "2026-12-18",
-  "store": "الراية ماركت"
- },
- "beit-elgomla/winter-offers-15-december": {
-  "cover": "p01.jpg",
-  "dir": "magazines/beit-elgomla/winter-offers-15-december",
-  "end": "2026-12-26",
-  "pages": 38,
-  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/winter-offers-15-december",
-  "start": "2026-12-15",
-  "store": "بيت الجملة"
  }
 }
