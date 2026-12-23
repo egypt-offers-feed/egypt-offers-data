@@ -1,0 +1,338 @@
+{
+ "asOf": "2026-12-23",
+ "note": "index entries deleted because every page had been pruned and the edition carries zero live offers (site showed them as a logo card with «غير متاح»)",
+ "removed": {
+  "abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram": {
+   "pages": 2,
+   "store": "العثيم",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december": {
+   "pages": 8,
+   "store": "العثيم",
+   "pruneReason": "undated index entry; dates from slug (10-10 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
+   "pages": 31,
+   "store": "باسم ماركت",
+   "pruneReason": "undated index entry; dates from slug (10-10 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "beit-elgomla/fresh-food-offers-7-december": {
+   "pages": 13,
+   "store": "بيت الجملة",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "beit-elgomla/weekend-offers-10-december": {
+   "pages": 25,
+   "store": "بيت الجملة",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "beit-elgomla/winter-savings": {
+   "pages": 34,
+   "store": "بيت الجملة",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "bim/home-essentials-offers-17-to-20-december": {
+   "pages": 2,
+   "store": "بيم",
+   "pruneReason": "undated index entry; dates from slug (17-20 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "bim/household-cleaning-offers-10-december": {
+   "pages": 1,
+   "store": "بيم",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "bim/one-day-fresh-produce-offers-15-december": {
+   "pages": 4,
+   "store": "بيم",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "bim/three-day-essentials-offers-14-december": {
+   "pages": 3,
+   "store": "بيم",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "bim/three-day-pantry-offers-18-december": {
+   "pages": 1,
+   "store": "بيم",
+   "pruneReason": "undated index entry; dates from slug (18-18 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "bim/three-day-weekend-offers-17-to-19-december": {
+   "pages": 10,
+   "store": "بيم",
+   "pruneReason": "undated index entry; dates from slug (17-19 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "bim/two-day-egg-offers-18-to-19-december": {
+   "pages": 4,
+   "store": "بيم",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "bim/two-day-offers-18-to-19-december": {
+   "pages": 1,
+   "store": "بيم",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "bim/weekend-offers-10-december": {
+   "pages": 3,
+   "store": "بيم",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "bim/weekly-household-essentials-7-december": {
+   "pages": 8,
+   "store": "بيم",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "carrefour/christmas-offers-13-december": {
+   "pages": 32,
+   "store": "كارفور",
+   "pruneReason": "undated index entry; dates from slug (13-13 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "carrefour/christmas-weekend-home-furniture-17-december": {
+   "pages": 35,
+   "store": "كارفور",
+   "pruneReason": "undated index entry; dates from slug (17-17 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "carrefour/fresh-food-offers-10-december": {
+   "pages": 7,
+   "store": "كارفور",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "carrefour/fresh-food-offers-14-december": {
+   "pages": 7,
+   "store": "كارفور",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "carrefour/fresh-food-offers-17-december": {
+   "pages": 7,
+   "store": "كارفور",
+   "pruneReason": "undated index entry; dates from slug (17-17 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "carrefour/weekend-home-furniture-offers-10-december": {
+   "pages": 37,
+   "store": "كارفور",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "carrefour/weekend-offers-selected-stores-11-december": {
+   "pages": 2,
+   "store": "كارفور",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "el-fergany-market/winter-offers-10-december": {
+   "pages": 47,
+   "store": "الفرجاني",
+   "pruneReason": "undated index entry; dates from slug (10-10 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "halal/weekly-offers-18-to-21-december": {
+   "pages": 1,
+   "store": "حلال ماركت",
+   "pruneReason": "undated index entry; dates from slug (18-21 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "hyper-one/golden-days-second-edition": {
+   "pages": 28,
+   "store": "هايبر وان",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "hyper-one/golden-days-weekend-mobile-offers-10-december": {
+   "pages": 4,
+   "store": "هايبر وان",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "hyper-panda/monday-one-day-offers-14-december": {
+   "pages": 11,
+   "store": "هايبر بنده",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "hyper-panda/weekend-offers-17-to-19-december": {
+   "pages": 17,
+   "store": "هايبر بنده",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "kazyon/fresh-offers-10-december": {
+   "pages": 2,
+   "store": "كازيون",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "kazyon/fresh-offers-14-december": {
+   "pages": 2,
+   "store": "كازيون",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "kazyon/fresh-offers-17-to-19-december": {
+   "pages": 3,
+   "store": "كازيون",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "kazyon/one-day-offer-14-december": {
+   "pages": 4,
+   "store": "كازيون",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "kazyon/one-day-offer-17-december": {
+   "pages": 4,
+   "store": "كازيون",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "kazyon/one-day-offer-18-december": {
+   "pages": 3,
+   "store": "كازيون",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "kazyon/one-day-offer-9-december": {
+   "pages": 3,
+   "store": "كازيون",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "kazyon/smashing-prices-17-to-21-december": {
+   "pages": 2,
+   "store": "كازيون",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "kazyon/weekly-price-surprise-15-december": {
+   "pages": 24,
+   "store": "كازيون",
+   "pruneReason": "undated index entry; dates from slug (15-15 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "kazyon/weekly-savings-8-december": {
+   "pages": 23,
+   "store": "كازيون",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "kheir-zaman/year-end-savings-december": {
+   "pages": 21,
+   "store": "خير زمان",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "lulu/exclusive-offers-park-mall-9-december": {
+   "pages": 5,
+   "store": "لولو",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "lulu/mega-offers-16-december": {
+   "pages": 11,
+   "store": "لولو",
+   "pruneReason": "undated index entry; dates from slug (16-16 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "lulu/monday-fresh-14-december": {
+   "pages": 3,
+   "store": "لولو",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "lulu/seasonal-delights-9-december": {
+   "pages": 37,
+   "store": "لولو",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "metro/weekend-offers-17-to-19-december": {
+   "pages": 4,
+   "store": "مترو ماركت",
+   "pruneReason": "undated index entry; dates from slug (17-19 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "royal-house-supermarket/10-days-fresh-offers-11-december": {
+   "pages": 4,
+   "store": "رويال هاوس",
+   "pruneReason": "undated index entry; dates from slug (11-11 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "samy-salama/anniversary-64-years-1-december": {
+   "pages": 50,
+   "store": "سامي سلامة",
+   "pruneReason": "undated index entry; dates from slug (1-1 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "saudi/daily-home-care-30-november": {
+   "pages": 87,
+   "store": "سعودي ماركت",
+   "pruneReason": "catalogue expired 30 November with zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "spinneys/extra-weekly-offers-16-december": {
+   "pages": 5,
+   "store": "سبينس",
+   "pruneReason": "undated index entry; dates from slug (16-16 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  },
+  "spinneys/extra-weekly-offers-9-december": {
+   "pages": 4,
+   "store": "سبينس",
+   "pruneReason": "catalogue expired with zero extracted offers",
+   "prunedOn": "2026-12-19"
+  },
+  "zahran-market/big-saving-3-december": {
+   "pages": 38,
+   "store": "زهران ماركت",
+   "pruneReason": "undated index entry; dates from slug (3-3 December) are past; zero extracted offers",
+   "prunedOn": "2026-12-23"
+  }
+ },
+ "heldBack": {
+  "awlad-ragab/merry-christmas-10-december": {
+   "pages": 19,
+   "store": "أولاد رجب",
+   "liveOffers": 100,
+   "pruneReason": "undated index entry; dates from slug (10-10 December) are past; zero extracted offers"
+  },
+  "fathalla-market/household-grocery-offers-15-december": {
+   "pages": 58,
+   "store": "فتح الله ماركت",
+   "liveOffers": 476,
+   "pruneReason": "undated index entry; dates from slug (15-15 December) are past; zero extracted offers"
+  },
+  "hyper-one/mobile-christmas-savings-16-december": {
+   "pages": 7,
+   "store": "هايبر وان",
+   "liveOffers": 32,
+   "pruneReason": "undated index entry; dates from slug (16-16 December) are past; zero extracted offers"
+  },
+  "spinneys/dokki-opening-offers-16-december": {
+   "pages": 2,
+   "store": "سبينس",
+   "liveOffers": 26,
+   "pruneReason": "undated index entry; dates from slug (16-16 December) are past; zero extracted offers"
+  }
+ }
+}
