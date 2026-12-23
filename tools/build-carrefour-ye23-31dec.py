@@ -27,6 +27,8 @@ AR_D = '٠١٢٣٤٥٦٧٨٩'
 SIMPLE_QTY = re.compile(r'^(\d+(?:\.\d+)?)\s*(جم|جرام|كجم|كيلو|كيلوجرام|مل|ملل|ملي|لتر)$')
 BUNDLE_QTY = re.compile(r'^(\d+)\s*[×x*]\s*(\d+(?:\.\d+)?)\s*(جم|جرام|كجم|مل|لتر)$')
 RANGE_QTY = re.compile(r'^(\d+)\s*-\s*(\d+)\s*(جم|جرام|كجم|مل|لتر)$')
+PCS_QTY = re.compile(r'^(\d+)\s*(?:قطعة|قطع)$')
+PCS_BUNDLE = re.compile(r'^(\d+)\s*[×x*]\s*(\d+)\s*(?:قطعة|قطع)$')
 
 
 def _norm(s):
@@ -38,6 +40,16 @@ def unit_fields(size, price):
     t = _norm(size or '').strip()
     if not t:
         return {}
+    mp = PCS_BUNDLE.match(t)
+    if mp:
+        v = float(mp.group(1)) * float(mp.group(2))
+        return {'sizeValue': v, 'sizeUnit': 'pcs', 'unitBasis': 'قطعة',
+                'unitPrice': round(price / v, 2)}
+    mp1 = PCS_QTY.match(t)
+    if mp1:
+        v = float(mp1.group(1))
+        return {'sizeValue': v, 'sizeUnit': 'pcs', 'unitBasis': 'قطعة',
+                'unitPrice': round(price / v, 2)}
     mr = RANGE_QTY.match(t)
     mb = BUNDLE_QTY.match(t)
     if mr:  # مدى مطبوع: الحد الأدنى هو اللي بيتحسب، زي باقي الداتا
@@ -129,7 +141,7 @@ def build():
                 'productKey': pkey(c['n']),
                 'availabilityNote': '',
                 'branchNote': None,
-                'packCount': None,
+                'packCount': c.get('pc'),
                 'printedDiscount': None,
                 'printedSavings': None,
                 'discountCalc': round((c['op'] - c['pr']) * 100.0 / c['op'], 1) if c.get('op') else None,
