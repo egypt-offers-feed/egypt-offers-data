@@ -15,7 +15,7 @@ CAT = 'منزل وأجهزة'
 CAT_BED = 'مفروشات'
 CAT_ELEC = 'إلكترونيات'
 CAT_HOME = 'منزل وأجهزة'
-CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC, 16: CAT_HOME, 17: CAT_HOME, 18: CAT_HOME, 19: CAT_HOME, 20: CAT_HOME, 21: CAT_HOME}
+CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC, 16: CAT_HOME, 17: CAT_HOME, 18: CAT_HOME, 19: CAT_HOME, 20: CAT_HOME, 21: CAT_HOME, 22: CAT_HOME}
 SS = 'ستانلس ستيل 18/10'
 
 # page -> list of (box, name, price, oldPrice, extra)
@@ -318,6 +318,15 @@ PAGES = {
         ([25.7, 71.5, 22.0, 11.5], 'تروفال مقالية كريب', 375, 439, {}),
         ([50.5, 71.5, 22.2, 11.5], 'تروفال طقم طاجن ٢ ق', 949, 1139, {'packCount': 2}),
         ([75.2, 71.5, 23.0, 11.5], 'تروفال طقم صينية بيتزا ٣ ق', 629, 739, {'packCount': 3}),
+    ],
+    22: [
+        ([2.0, 22.5, 47.0, 22.0], 'الزنوكي طقم كراون تيتانيوم', 6500, 9000, {'packCount': 9, 'sizeNote': 'Pot Size: 28-24-20 · Pan Size: 24 · Oventray: 26'}),
+        ([51.0, 22.5, 47.0, 22.0], 'الزنوكي طقم برايم ستانلس ستيل', 5800, 7800, {'packCount': 7, 'sizeNote': 'Pot Size: 30-24-16 · Pan Size: 28'}),
+        ([2.0, 46.0, 47.0, 21.0], 'الزنوكي امبرالد طقم تيتانيوم', 5500, 7349, {'packCount': 9, 'sizeNote': 'Pot Size: 28-24-20-18 · Pan Size: 26'}),
+        ([51.0, 46.0, 47.0, 21.0], 'الزنوكي الورا طقم جرانيت', 4500, 6499, {'packCount': 9, 'sizeNote': 'Pot Size: 28-24-20-18 · Pan Size: 26'}),
+        ([2.0, 70.0, 31.5, 19.0], 'الزنوكي برايم ووك', 1850, 2120, {'packCount': 1, 'sizeNote': 'Size: 28'}),
+        ([34.5, 70.0, 31.5, 19.0], 'الزنوكي برايم صحن بيض بالغطا', 1425, 1620, {'packCount': 1, 'sizeNote': 'Size: 20'}),
+        ([67.0, 70.0, 31.5, 19.0], 'الزنوكي سوتيز برايم بالغطا', 2125, 2395, {'packCount': 1, 'sizeNote': 'Size: 30'}),
     ],
 }
 
