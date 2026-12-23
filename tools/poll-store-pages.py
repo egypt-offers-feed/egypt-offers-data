@@ -112,7 +112,8 @@ if os.path.exists(seen_path):
 now_dt=dt.datetime.now(TZ)
 now=now_dt.isoformat(timespec='seconds')
 MONTHS={'january':1,'february':2,'march':3,'april':4,'may':5,'june':6,'july':7,'august':8,
-        'september':9,'october':10,'november':11,'december':12}
+        'september':9,'october':10,'november':11,'december':12,
+        'jan':1,'feb':2,'mar':3,'apr':4,'jun':6,'jul':7,'aug':8,'sep':9,'sept':9,'oct':10,'nov':11,'dec':12}
 def slug_start(slug):
     m=re.search(r'(\d{1,2})-(?:to-\d{1,2}-)?([a-z]+)',slug)
     if not m: return None
@@ -131,7 +132,19 @@ for w,slugs in sorted(pages.items()):
         new.append({'at':now,'wowStore':w,'folder':mapping.get(w),'slug':slug,
                     'url':f'https://www.wowdeals.me/eg/{w}/catalogs/{slug}'})
 
-alert=[n for n in new if show_all or n['slug'] not in seen]
+# Main, 23 Dec: a catalogue whose printed end date has passed is not proposed at all.
+# Its end is read from its own page, and the slug is marked seen so the hourly run
+# does not fetch it again.
+alert=[]; expired=0
+for n in new:
+    if not show_all and n['slug'] in seen: continue
+    ends=catalogue_ends(n['url'])
+    n['ends']=ends
+    if ends and ends < now_dt.date().isoformat():
+        seen.add(n['slug']); expired+=1; continue
+    alert.append(n)
+if expired:
+    json.dump(sorted(seen),open(seen_path,'w',encoding='utf-8'),ensure_ascii=False)
 for n in alert:
     with open(log_path,'a',encoding='utf-8') as f: f.write(json.dumps(n,ensure_ascii=False)+'\n')
 if alert:
@@ -159,20 +172,31 @@ def rows_from(slug):
     return ROWS.get(slug,0)
 
 def catalogue_ends(url):
-    """Last printed date on the catalogue page, as yyyy-mm-dd, or None."""
+    """Last printed date on the catalogue page, as yyyy-mm-dd, or None.
+
+    The page prints the end in a table row ("| End Date | 16 Dec 2026 |"); that row
+    is read first because it is the printed end band. Only when the row is missing
+    does the page's newest yyyy-mm-dd stand in.
+    """
     try:
         h=get(url,retry=False)
     except Exception:
         return None
+    m=re.search(r'End Date[^|]{0,40}\|\s*(\d{1,2})\s+([A-Za-z]{3,9})\s+(20\d\d)',h)
+    if m:
+        mon=MONTHS.get(m.group(2).lower()[:3]+'' ) or MONTHS.get(m.group(2).lower())
+        if mon:
+            try: return dt.date(int(m.group(3)),mon,int(m.group(1))).isoformat()
+            except ValueError: pass
     ds=re.findall(r'20\d\d-\d\d-\d\d',h)
     return max(ds) if ds else None
 
 print(f'poll {now}: {len(pages)} store pages read, {sum(len(s) for s in pages.values())} catalogues listed, '
-      f'{len(new)} without an index key, {len(alert)} new since last alert')
+      f'{len(new)} without an index key, {len(alert)} new since last alert, {expired} skipped as expired')
 for n in alert:
-    ends=catalogue_ends(n['url'])
+    ends=n.get('ends')
     script=build_script(n.get('folder') or n['wowStore'],n['slug'])
-    n['ends']=ends; n['buildScript']=script
+    n['buildScript']=script
     with open(log_path,'a',encoding='utf-8') as f: f.write(json.dumps(n,ensure_ascii=False)+'\n')
     n['rows']=rows_from(n['slug'])
     print(f"NEW {n['wowStore']}/{n['slug']}  ends {ends or '?'}  rows: {n['rows']}  script: {script or 'NO'}  {n['url']}")
