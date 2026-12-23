@@ -42,14 +42,15 @@
   "store": "الراية ماركت"
  },
  "awlad-ragab/merry-christmas-10-december": {
+  "cover": "p01.jpg",
   "dir": "magazines/awlad-ragab/merry-christmas-10-december",
-  "end": "2026-12-10",
-  "endDate": "2026-12-10",
+  "end": "2026-12-23",
+  "endDate": "2026-12-23",
   "pages": 19,
-  "start": "2026-12-10",
-  "store": "أولاد رجب",
+  "restoredOn": "2026-12-23",
   "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/merry-christmas-10-december",
-  "restoredOn": "2026-12-23"
+  "start": "2026-12-10",
+  "store": "أولاد رجب"
  },
  "beit-elgomla/crazy-day-20-december": {
   "cover": "p01.jpg",
@@ -137,14 +138,15 @@
   "store": "كارفور"
  },
  "fathalla-market/household-grocery-offers-15-december": {
+  "cover": "p01.jpg",
   "dir": "magazines/fathalla-market/household-grocery-offers-15-december",
-  "end": "2026-12-15",
-  "endDate": "2026-12-15",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
   "pages": 58,
-  "start": "2026-12-15",
-  "store": "فتح الله ماركت",
+  "restoredOn": "2026-12-23",
   "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/household-grocery-offers-15-december",
-  "restoredOn": "2026-12-23"
+  "start": "2026-12-15",
+  "store": "فتح الله ماركت"
  },
  "fathalla-market/year-end-appliance-offers": {
   "dir": "magazines/fathalla-market/year-end-appliance-offers",
@@ -184,14 +186,15 @@
   "store": "هايبر وان"
  },
  "hyper-one/mobile-christmas-savings-16-december": {
+  "cover": "p01.jpg",
   "dir": "magazines/hyper-one/mobile-christmas-savings-16-december",
-  "end": "2026-12-16",
-  "endDate": "2026-12-16",
+  "end": "2026-12-25",
+  "endDate": "2026-12-25",
   "pages": 7,
-  "start": "2026-12-16",
-  "store": "هايبر وان",
+  "restoredOn": "2026-12-23",
   "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/mobile-christmas-savings-16-december",
-  "restoredOn": "2026-12-23"
+  "start": "2026-12-16",
+  "store": "هايبر وان"
  },
  "hyper-one/screens-christmas-savings-18-december": {
   "dir": "magazines/hyper-one/screens-christmas-savings-18-december",
@@ -601,14 +604,15 @@
   "store": "سبينس"
  },
  "spinneys/dokki-opening-offers-16-december": {
+  "cover": "p01.jpg",
   "dir": "magazines/spinneys/dokki-opening-offers-16-december",
-  "end": "2026-12-16",
-  "endDate": "2026-12-16",
+  "end": "2026-12-25",
+  "endDate": "2026-12-25",
   "pages": 2,
-  "start": "2026-12-16",
-  "store": "سبينس",
+  "restoredOn": "2026-12-23",
   "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/dokki-opening-offers-16-december",
-  "restoredOn": "2026-12-23"
+  "start": "2026-12-16",
+  "store": "سبينس"
  },
  "spinneys/fish-festival": {
   "dir": "magazines/spinneys/fish-festival",
@@ -637,5 +641,15 @@
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers",
   "start": "2026-12-21",
   "store": "زهران ماركت"
+ },
+ "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
+  "end": "2026-12-27",
+  "pages": 31,
+  "restoredOn": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/winter-offers-sharm-el-sheikh-10-december",
+  "start": "2026-12-10",
+  "store": "باسم ماركت"
  }
 }
