@@ -15,7 +15,7 @@ CAT = 'منزل وأجهزة'
 CAT_BED = 'مفروشات'
 CAT_ELEC = 'إلكترونيات'
 CAT_HOME = 'منزل وأجهزة'
-CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC, 16: CAT_HOME}
+CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC, 16: CAT_HOME, 17: CAT_HOME}
 SS = 'ستانلس ستيل 18/10'
 
 # page -> list of (box, name, price, oldPrice, extra)
@@ -239,6 +239,12 @@ PAGES = {
         ([2, 79.5, 31.5, 13.5], 'طقم طهي ٥ حلة ستانلس اولندا عدل', 6399, None, {'packCount': 5}),
         ([34, 79.5, 31.5, 13.5], 'طقم طهي ٥ حلة ستانلس ايفري داي', 5499, None, {'packCount': 5}),
         ([66.5, 79.5, 32.5, 13.5], 'طقم طهي ٥ حلة ستانلس اولندا بومبيه', 6499, None, {'packCount': 5}),
+    ],
+    17: [
+        ([6, 76, 21.5, 12.5], 'ماستر دبل جريل جرانيت', 1999, None, {}),
+        ([27.5, 76, 22, 12.5], 'ماستر طقم مقلاة ٣ وجرانيت', 1949, None, {}),
+        ([49.5, 76, 23.5, 12.5], 'ماستر طقم طاجن ٢ وجرانيت', 2299, None, {}),
+        ([73, 76, 21, 12.5], 'ماستر طقم صينية ٣ وجرانيت', 2499, None, {}),
     ],}
 
 
