@@ -1,54 +1,78 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""فحص: صف `size` فيه «× N» لازم `unitPrice` يكون محسوب على N كمان.
+"""فحص: صف `size` فيه «× N» و`unitPrice` مش محسوب على عدد الباكت.
 
-القاعدة (main، ٢٣ ديسمبر ٢١:٤٧): سعر الوحدة = السعر ÷ (مقاس الوحدة × عدد الباكت)،
-مش السعر ÷ مقاس الوحدة بس. الرقم المخزّن من غير الباكت بيطلع × N والموقع بيعرضه غلط.
+القاعدة (main، ٢٣ ديسمبر ٢١:٤٧): لو المقاس المطبوع هو مقاس الوحدة الواحدة، سعر
+الوحدة = السعر ÷ (مقاس الوحدة × عدد الباكت). الرقم المخزّن على مقاس الوحدة بس
+بيطلع × N على الموقع.
 
-يشتغل على offers.json في الريبو الحالي. يطبع المخالفين ويخرج بكود ١ لو فيه مخالفة.
-صفوف فيها «+» أو «هدية» في المقاس بتتخطى (حساب الهدية مش × N) وبتتطبع لوحدها.
+`sizeValue` مش على عُرف واحد في الداتا: في صفوف هو مقاس الوحدة (١٠٥ جم × ٦ → 105)
+وفي صفوف تانية هو الإجمالي (١٢٠ جم × ٤ قطع → 480). الفحص بيفرّق بينهم:
+لو sizeValue = المقاس المطبوع × عدد الباكت يبقى إجمالي والمخزّن سليم → يتخطى.
+
+يشتغل على offers.json في الريبو الحالي. يخرج بكود ١ لو فيه مخالفة.
 """
 import json, os, re, sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AR = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
+TOK = re.compile(r'([0-9٠-٩]+(?:[.,][0-9٠-٩]+)?)\s*'
+                 r'(كجم|كيلو جرام|كيلو|جم|جرام|مللي|مل|لتر|قطعة|قطع|ظرف|رول|كوب|منديل|حفاضة|ق)')
 MUL = re.compile(r'×\s*([0-9٠-٩]+)')
 TOL = 0.06
 
 
-def expected(r, n):
-    sv = r.get('sizeValue') or 0
-    if not sv or not n:
-        return None
-    if r.get('sizeUnit') in ('g', 'ml'):
-        return r['price'] * 1000.0 / (sv * n)
-    return r['price'] / (sv * n)
+def cls(u):
+    if u in ('كجم', 'كيلو', 'كيلو جرام'): return 'g', 1000.0
+    if u in ('جم', 'جرام'): return 'g', 1.0
+    if u == 'لتر': return 'ml', 1000.0
+    if u in ('مل', 'مللي'): return 'ml', 1.0
+    return 'pcs', 1.0
+
+
+def toks(text, want):
+    s = (text or '').translate(AR).replace(',', '.')
+    out = []
+    for m in TOK.finditer(s):
+        try:
+            v = float(m.group(1))
+        except ValueError:
+            continue
+        c, f = cls(m.group(2))
+        if c == want:
+            out.append(v * f)
+    return out
 
 
 def main():
     p = os.path.join(HERE, 'offers.json')
     d = json.load(open(p, encoding='utf-8'))
-    bad, skipped, checked = [], [], 0
+    bad, unsure, checked = [], [], 0
     for r in d:
         size = r.get('size') or ''
         m = MUL.search(size)
-        if not m:
+        up, sv, pc, u = r.get('unitPrice'), r.get('sizeValue'), r.get('packCount'), r.get('sizeUnit')
+        if not m or not up or not sv or not pc or pc <= 1 or not u:
             continue
-        if '+' in size or 'هدية' in size:
-            skipped.append(r['id']); continue
-        if not r.get('unitPrice') or not r.get('sizeValue') or not r.get('packCount'):
-            continue
-        n = int(m.group(1).translate(AR))
-        exp = expected(r, n)
-        if exp is None:
+        if '+' in size or 'هدية' in size or '=' in size or sv == pc:
             continue
         checked += 1
-        if abs(exp - r['unitPrice']) > TOL:
-            bad.append((r['id'], size, r['price'], r['packCount'], r['unitPrice'], round(exp, 2)))
-    print('%d rows checked, %d with unitPrice not computed on packCount, %d skipped (+/gift)'
-          % (checked, len(bad), len(skipped)))
+        exp = r['price'] * 1000.0 / (sv * pc) if u in ('g', 'ml') else r['price'] / (sv * pc)
+        if abs(exp - up) <= TOL:
+            continue                                  # الحساب مظبوط
+        vals = toks(size, u)
+        if any(abs(v * pc - sv) <= max(0.51, sv * 0.01) for v in vals):
+            continue                                  # sizeValue إجمالي (الوحدة × الباكت)، المخزّن سليم
+        if any(abs(v - sv) <= max(0.51, sv * 0.01) for v in vals):
+            bad.append((r['id'], size, r['price'], pc, up, round(exp, 2)))
+        else:
+            unsure.append(r['id'])
+    print('%d rows with "× N" checked, %d unitPrice ignoring packCount, %d unclear'
+          % (checked, len(bad), len(unsure)))
     for b in bad:
-        print('  %-32s %-22s price=%-8s pack=%-3s stored=%-9s expected=%s' % b)
+        print('  %-30s %-22s price=%-8s pack=%-3s stored=%-9s expected=%s' % b)
+    if unsure:
+        print('  unclear: ' + ', '.join(unsure[:15]) + (' ...' if len(unsure) > 15 else ''))
     return 1 if bad else 0
 
 
