@@ -1,4 +1,4 @@
-import json
+import json, re
 
 SRC_WEB = "https://www.wowdeals.me/eg/hyper-one/catalogs/winter-deals"
 DIR = "magazines/hyper-one/winter-deals"
@@ -21,6 +21,7 @@ GRID = {
     9: (C2X, [(7.0, 36.0), (38.0, 68.0), (70.0, 97.0)]),
     10: (C2X, [(7.0, 36.0), (38.0, 68.0), (70.0, 97.0)]),
     11: (C2X, [(7.0, 36.0), (38.0, 68.0), (70.0, 97.0)]),
+    12: (C2X, [(7.0, 36.0), (38.0, 68.0), (70.0, 97.0)]),
 }
 
 # (page, row, col, name, price, oldPrice, category, size, sizeValue, sizeUnit,
@@ -97,6 +98,12 @@ ROWS = [
     (11, 2, 2, "صبغة شعر لوريال بروجدي", 350.0, 429.95, "العناية الشخصية", "", None, None, None, None, None, None),
     (11, 3, 1, "شاور لونا 3 لتر", 199.95, 249.95, "العناية الشخصية", "3 لتر", 3, "L", "لتر", "حجم", 66.65, None),
     (11, 3, 2, "برفان جينيس 100 مل انواع", 280.0, 493.0, "العناية الشخصية", "100 مل", 100, "ml", "لتر", "حجم", 2800.0, None),
+    (12, 1, 1, "مشروب غازي كوكاكولا 2.5 لتر انواع", 41.45, 44.5, "مشروبات", "2.5 لتر", 2.5, "L", "لتر", "حجم", 16.58, None),
+    (12, 1, 2, "مياه طبيعية ايلانو كرتونة 600 مل × 20 / 1.5 لتر × 12", 105.0, 126.95, "مشروبات", "مقاسات متعددة", None, None, None, None, None, None),
+    (12, 2, 1, "مشروب غازي شويبس تونيك / كلوب صودا 950 مل", 38.75, 41.95, "مشروبات", "950 مل", 950, "ml", "لتر", "حجم", 40.79, None),
+    (12, 2, 2, "مشروب غازي بيبسي 1.5 لتر انواع", 34.7, 39.75, "مشروبات", "1.5 لتر", 1.5, "L", "لتر", "حجم", 23.13, None),
+    (12, 3, 1, "قهوة مناحة نسكافيه نستلة 220 مل انواع", 35.95, 44.95, "مشروبات", "220 مل", 220, "ml", "لتر", "حجم", 163.41, None),
+    (12, 3, 2, "مشروب طاقة غازي مونستر كانز 500 مل انواع", 51.0, 59.95, "مشروبات", "500 مل", 500, "ml", "لتر", "حجم", 102.0, None),
 ]
 
 
@@ -133,6 +140,10 @@ def box(page, row, col):
     return [x, y0, round(x1 - x, 1), round(y1 - y0, 1)]
 
 
+def pkey(name):
+    return re.sub(r'[\s\-–—.,،:()\[\]/\\*+%×]', '', name)
+
+
 out = []
 for (page, row, col, name, price, old, cat, size, sv, su, ub, ut, up, pc) in ROWS:
     out.append({
@@ -160,6 +171,15 @@ for (page, row, col, name, price, old, cat, size, sv, su, ub, ut, up, pc) in ROW
         "srcWeb": SRC_WEB,
         "image": "",
         "alsoAt": [],
+        "qtyText": "",
+        "qtyBasis": "name",
+        "pricePerPiece": None if pc else price,
+        "productKey": pkey(name),
+        "availabilityNote": "",
+        "branchNote": "",
+        "printedDiscount": None,
+        "printedSavings": None,
+        "discountCalc": (round((old - price) / old * 100, 1) if old else None),
     })
 
 p = "offers.json"
