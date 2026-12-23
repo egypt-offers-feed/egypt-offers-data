@@ -52,6 +52,16 @@
   "start": "2026-12-10",
   "store": "أولاد رجب"
  },
+ "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
+  "end": "2026-12-27",
+  "pages": 31,
+  "restoredOn": "2026-12-23",
+  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/winter-offers-sharm-el-sheikh-10-december",
+  "start": "2026-12-10",
+  "store": "باسم ماركت"
+ },
  "beit-elgomla/crazy-day-20-december": {
   "cover": "p01.jpg",
   "dir": "magazines/beit-elgomla/crazy-day-20-december",
@@ -203,6 +213,15 @@
   "pages": 9,
   "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/screens-christmas-savings-18-december",
   "start": "2026-12-18",
+  "store": "هايبر وان"
+ },
+ "hyper-one/winter-deals": {
+  "dir": "magazines/hyper-one/winter-deals",
+  "end": "2026-12-31",
+  "issue": "358/276352",
+  "pages": 35,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/winter-deals",
+  "start": "2026-12-20",
   "store": "هايبر وان"
  },
  "hyper-panda/monday-one-day-deals": {
@@ -641,15 +660,5 @@
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers",
   "start": "2026-12-21",
   "store": "زهران ماركت"
- },
- "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
-  "cover": "p01.jpg",
-  "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
-  "end": "2026-12-27",
-  "pages": 31,
-  "restoredOn": "2026-12-23",
-  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/winter-offers-sharm-el-sheikh-10-december",
-  "start": "2026-12-10",
-  "store": "باسم ماركت"
  }
 }
