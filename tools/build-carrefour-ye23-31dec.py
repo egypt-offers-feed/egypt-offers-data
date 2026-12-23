@@ -22,12 +22,57 @@ COLS = 4
 SINGLE = {1: [[1.5, 55, 32, 97]]}
 
 
+
+AR_D = '٠١٢٣٤٥٦٧٨٩'
+SIMPLE_QTY = re.compile(r'^(\d+(?:\.\d+)?)\s*(جم|جرام|كجم|كيلو|كيلوجرام|مل|ملل|ملي|لتر)$')
+BUNDLE_QTY = re.compile(r'^(\d+)\s*[×x*]\s*(\d+(?:\.\d+)?)\s*(جم|جرام|كجم|مل|لتر)$')
+
+
+def _norm(s):
+    return ''.join(str(AR_D.index(c)) if c in AR_D else c for c in str(s))
+
+
+def unit_fields(size, price):
+    """سعر الوحدة لما المقاس بسيط (كمية واحدة، وحدة واحدة). غير كده مفيش تخمين."""
+    t = _norm(size or '').strip()
+    if not t:
+        return {}
+    mb = BUNDLE_QTY.match(t)
+    if mb:  # باكدج N × M: الإجمالي هو اللي بيتحسب
+        q = float(mb.group(1)) * float(mb.group(2))
+        u = mb.group(3)
+    elif any(h in t for h in ('×', '*', '+', 'أو', ' او ', 'مجان', 'هدية')):
+        return {}
+    else:
+        m = SIMPLE_QTY.match(t)
+        if not m:
+            return {}
+        q = float(m.group(1))
+        u = m.group(2)
+    if u in ('كجم', 'كيلو', 'كيلوجرام'):
+        v, su, basis = q * 1000.0, 'g', 'كجم'
+    elif u in ('لتر',):
+        v, su, basis = q * 1000.0, 'ml', 'لتر'
+    elif u in ('جم', 'جرام'):
+        v, su, basis = q, 'g', 'كجم'
+    else:
+        v, su, basis = q, 'ml', 'لتر'
+    if v <= 0:
+        return {}
+    return {'sizeValue': v, 'sizeUnit': su, 'unitBasis': basis,
+            'unitPrice': round(price / v * 1000.0, 2)}
+
+
 def pkey(name):
     return re.sub(r'[\s\-–—.,،:()\[\]/\\*+%×]', '', name)
 
 
 def build():
     cards = [json.loads(l) for l in open(SRC_JSONL, encoding='utf-8') if l.strip()]
+    EXPLICIT = {}
+    bp = os.path.join(HERE, 'tools/carrefour-ye-boxes.json')
+    if os.path.exists(bp):
+        EXPLICIT = json.load(open(bp, encoding='utf-8'))
     bypage = {}
     for c in cards:
         bypage.setdefault(c['p'], []).append(c)
@@ -46,7 +91,9 @@ def build():
                 rr, cc = divmod(i, COLS)
                 boxes.append([round(1.5 + cc * w, 1), round(1.5 + rr * h, 1), round(w - 0.5, 1), round(h - 0.5, 1)])
         for i, c in enumerate(cs):
-            x0, y0, w, h = boxes[i]
+            rid = 'carrefour-ye23-p%02d-%02d' % (p, i + 1)
+            x0, y0, w, h = EXPLICIT.get(rid) or boxes[i]
+            uf = unit_fields(c.get('s'), c['pr'])
             out.append({
                 'id': 'carrefour-ye23-p%02d-%02d' % (p, i + 1),
                 'store': STORE,
@@ -60,11 +107,11 @@ def build():
                 'category': c['cat'],
                 'image': '',
                 'size': c.get('s') or '',
-                'sizeValue': None,
-                'sizeUnit': '',
-                'unitBasis': '',
+                'sizeValue': uf.get('sizeValue'),
+                'sizeUnit': uf.get('sizeUnit', ''),
+                'unitBasis': uf.get('unitBasis', ''),
                 'unitType': '',
-                'unitPrice': None,
+                'unitPrice': uf.get('unitPrice'),
                 'alsoAt': [],
                 'srcPage': '%s/p%02d' % (DIR, p),
                 'pageNo': p,
