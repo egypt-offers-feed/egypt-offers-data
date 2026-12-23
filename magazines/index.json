@@ -41,6 +41,16 @@
   "start": "2026-12-18",
   "store": "الراية ماركت"
  },
+ "awlad-ragab/merry-christmas-10-december": {
+  "dir": "magazines/awlad-ragab/merry-christmas-10-december",
+  "end": "2026-12-10",
+  "endDate": "2026-12-10",
+  "pages": 19,
+  "start": "2026-12-10",
+  "store": "أولاد رجب",
+  "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/merry-christmas-10-december",
+  "restoredOn": "2026-12-23"
+ },
  "beit-elgomla/crazy-day-20-december": {
   "cover": "p01.jpg",
   "dir": "magazines/beit-elgomla/crazy-day-20-december",
@@ -126,6 +136,16 @@
   "start": "2026-12-23",
   "store": "كارفور"
  },
+ "fathalla-market/household-grocery-offers-15-december": {
+  "dir": "magazines/fathalla-market/household-grocery-offers-15-december",
+  "end": "2026-12-15",
+  "endDate": "2026-12-15",
+  "pages": 58,
+  "start": "2026-12-15",
+  "store": "فتح الله ماركت",
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/household-grocery-offers-15-december",
+  "restoredOn": "2026-12-23"
+ },
  "fathalla-market/year-end-appliance-offers": {
   "dir": "magazines/fathalla-market/year-end-appliance-offers",
   "end": "2026-12-29",
@@ -162,6 +182,16 @@
   "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/christmas-savings-meat-offers-18-december",
   "start": "2026-12-18",
   "store": "هايبر وان"
+ },
+ "hyper-one/mobile-christmas-savings-16-december": {
+  "dir": "magazines/hyper-one/mobile-christmas-savings-16-december",
+  "end": "2026-12-16",
+  "endDate": "2026-12-16",
+  "pages": 7,
+  "start": "2026-12-16",
+  "store": "هايبر وان",
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/mobile-christmas-savings-16-december",
+  "restoredOn": "2026-12-23"
  },
  "hyper-one/screens-christmas-savings-18-december": {
   "dir": "magazines/hyper-one/screens-christmas-savings-18-december",
@@ -569,6 +599,16 @@
   "dir": "magazines/spinneys/dokki-opening-offers",
   "pages": 3,
   "store": "سبينس"
+ },
+ "spinneys/dokki-opening-offers-16-december": {
+  "dir": "magazines/spinneys/dokki-opening-offers-16-december",
+  "end": "2026-12-16",
+  "endDate": "2026-12-16",
+  "pages": 2,
+  "start": "2026-12-16",
+  "store": "سبينس",
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/dokki-opening-offers-16-december",
+  "restoredOn": "2026-12-23"
  },
  "spinneys/fish-festival": {
   "dir": "magazines/spinneys/fish-festival",
