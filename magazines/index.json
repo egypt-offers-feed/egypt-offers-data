@@ -290,8 +290,11 @@
  },
  "kheir-zaman/new-year-savings-16-to-31-december": {
   "dir": "magazines/kheir-zaman/new-year-savings-16-to-31-december",
+  "end": "2026-12-31",
   "pages": 25,
-  "store": "خير زمان"
+  "start": "2026-12-16",
+  "store": "خير زمان",
+  "srcWeb": "https://www.wowdeals.me/eg/kheir-zaman/catalogs/new-year-savings-16-to-31-december"
  },
  "lulu/anniversary-offers-2": {
   "cover": "p01.jpg",
