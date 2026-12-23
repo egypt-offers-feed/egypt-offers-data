@@ -7,6 +7,14 @@
   "start": "2026-12-21",
   "store": "العثيم"
  },
+ "alrayah-market/crazy-hour-1": {
+  "dir": "magazines/alrayah-market/crazy-hour-1",
+  "end": "2026-12-23",
+  "pages": 14,
+  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/crazy-hour-1",
+  "start": "2026-12-23",
+  "store": "الراية ماركت"
+ },
  "alrayah-market/hello-winter-16-december": {
   "dir": "magazines/alrayah-market/hello-winter-16-december",
   "end": "2026-12-26",
@@ -126,6 +134,14 @@
   "start": "2026-12-15",
   "store": "فتح الله ماركت"
  },
+ "fathalla-market/peros-laundry-pods-offers": {
+  "dir": "magazines/fathalla-market/peros-laundry-pods-offers",
+  "end": "2026-12-25",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/peros-laundry-pods-offers",
+  "start": "2026-11-16",
+  "store": "فتح الله ماركت"
+ },
  "fathalla-market/year-end-appliance-offers": {
   "dir": "magazines/fathalla-market/year-end-appliance-offers",
   "end": "2026-12-29",
@@ -143,10 +159,11 @@
   "start": "2026-12-22",
   "store": "حلال ماركت"
  },
- "hyper-eagle/christmas-offers-18-to-31-december": {
-  "dir": "magazines/hyper-eagle/christmas-offers-18-to-31-december",
+ "hyper-eagle/christmas-offers": {
+  "dir": "magazines/hyper-eagle/christmas-offers",
   "end": "2026-12-31",
-  "pages": 5,
+  "pages": 21,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-eagle/catalogs/christmas-offers",
   "start": "2026-12-18",
   "store": "هايبر إيجل"
  },
@@ -563,21 +580,5 @@
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers",
   "start": "2026-12-21",
   "store": "زهران ماركت"
- },
- "alrayah-market/crazy-hour-1": {
-  "dir": "magazines/alrayah-market/crazy-hour-1",
-  "end": "2026-12-23",
-  "pages": 14,
-  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/crazy-hour-1",
-  "start": "2026-12-23",
-  "store": "الراية ماركت"
- },
- "fathalla-market/peros-laundry-pods-offers": {
-  "dir": "magazines/fathalla-market/peros-laundry-pods-offers",
-  "end": "2026-12-25",
-  "pages": 1,
-  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/peros-laundry-pods-offers",
-  "start": "2026-11-16",
-  "store": "فتح الله ماركت"
  }
 }
