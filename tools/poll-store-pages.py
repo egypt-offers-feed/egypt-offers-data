@@ -156,19 +156,25 @@ def catalogue_ends(url):
 # Its end is read from its own page, and the slug is marked seen so the hourly run
 # does not fetch it again.
 alert=[]; expired=0
+today=now_dt.date().isoformat()
 for n in new:
-    if not show_all and n['slug'] in seen: continue
     ends=catalogue_ends(n['url'])
     n['ends']=ends
-    if ends and ends < now_dt.date().isoformat():
+    if ends and ends < today:
         seen.add(n['slug']); expired+=1; continue
+    # A catalogue that is still live must be alerted on every run until it is built
+    # or indexed, even if it was alerted before: seen only silences non-live slugs.
+    if ends and ends >= today:
+        alert.append(n); continue
+    if not show_all and n['slug'] in seen: continue
     alert.append(n)
 if expired:
     json.dump(sorted(seen),open(seen_path,'w',encoding='utf-8'),ensure_ascii=False)
 for n in alert:
     with open(log_path,'a',encoding='utf-8') as f: f.write(json.dumps(n,ensure_ascii=False)+'\n')
+still_live={n['slug'] for n in alert if n.get('ends') and n['ends']>=today}
 if alert:
-    json.dump(sorted(seen|{n['slug'] for n in alert}),open(seen_path,'w',encoding='utf-8'),ensure_ascii=False)
+    json.dump(sorted(seen|{n['slug'] for n in alert}-still_live),open(seen_path,'w',encoding='utf-8'),ensure_ascii=False)
 
 BUILDS={}
 for bp in glob.glob(os.path.join(here,'tools','build-*.py')):
