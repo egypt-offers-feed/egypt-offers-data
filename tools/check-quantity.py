@@ -36,6 +36,10 @@ def printed_pack(row):
     text = norm(row.get('size'))
     if not text:
         return None
+    # «مقاس ٦٠×١٢٠ سم» is a dimension, not a pack: 60 by 120 centimetres of towel
+    # read as «60 × 120 pieces» and demanded a packCount on two 23 December rows.
+    text = re.sub(r'\d+(?:\.\d+)?\s*[×xX*]\s*\d+(?:\.\d+)?\s*سم', ' ', text)
+    text = re.sub(r'مقاس\s*\d+(?:\.\d+)?\s*[×xX*]\s*\d+(?:\.\d+)?', ' ', text)
     m = TIMES.search(text)
     if m:
         a, b = int(m.group(1)), int(m.group(2))

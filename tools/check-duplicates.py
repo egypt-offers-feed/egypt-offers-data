@@ -222,7 +222,30 @@ def main(path='offers.json'):
     groups = collections.defaultdict(list)
     for r in rows:
         groups[key(r)].append(r['id'])
-    dup = {k: v for k, v in groups.items() if len(v) > 1}
+    by_id = {r['id']: r for r in rows}
+
+    def overlaps_within(ids):
+        # same store, same name, same price, same size is one offer read twice -
+        # but only when the two rows are live on the same day. Two consecutive
+        # catalogues that repeat an item in disjoint windows (raneen htc20 p42
+        # 22-23 Dec against curtains p42 24-26 Dec) never show the customer the
+        # same offer twice, so they are not a duplicate. Flagging them date-blind
+        # made every renewed offer a false alarm.
+        for i in range(len(ids)):
+            for j in range(i + 1, len(ids)):
+                if dates_overlap(by_id[ids[i]], by_id[ids[j]]):
+                    return True
+        return False
+
+    dup = {}
+    renewed = {}
+    for k, v in groups.items():
+        if len(v) < 2:
+            continue
+        if overlaps_within(v):
+            dup[k] = v
+        else:
+            renewed[k] = v
     # a second pass: same store, same price, same size, and one name is the
     # other plus a quantity. That is how the four Othaim pairs hid on 18
     # December: «بودلز» against «يودلز», «250 جرام» appended in one name only.
@@ -239,7 +262,7 @@ def main(path='offers.json'):
                 pair = tuple(sorted([a['id'], b['id']]))
                 if pair in pairs:
                     continue
-                if same_product(a, b):
+                if same_product(a, b) and dates_overlap(a, b):
                     pairs.add(pair)
                     k = '%s|%s|%s|%s  (name variant)' % (a.get('store'), norm(a.get('name')),
                                                          a.get('price'), norm(a.get('size')))
@@ -287,6 +310,9 @@ def main(path='offers.json'):
         print('ERROR new duplicate: %s  rows %s' % (k, ','.join(v)))
     for k in sorted(stale):
         print('note: baseline entry no longer duplicated, drop it from the baseline: %s' % k)
+    for k, v in sorted(renewed.items()):
+        print('note: same offer in disjoint date windows, not a duplicate: %s  rows %s'
+              % (k, ','.join(v)))
     print('%d rows, %d duplicate groups (%d known, %d new)'
           % (len(rows), len(dup), len(dup) - len(new), len(new)))
     return 1 if new else 0
