@@ -15,7 +15,8 @@ CAT = 'منزل وأجهزة'
 CAT_BED = 'مفروشات'
 CAT_ELEC = 'إلكترونيات'
 CAT_HOME = 'منزل وأجهزة'
-CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC, 16: CAT_HOME, 17: CAT_HOME, 18: CAT_HOME, 19: CAT_HOME, 20: CAT_HOME, 21: CAT_HOME, 22: CAT_HOME, 23: CAT_HOME, 24: CAT_HOME, 25: CAT_HOME, 26: CAT_HOME, 27: CAT_HOME, 28: CAT_HOME, 29: CAT_HOME, 30: CAT_HOME, 31: CAT_HOME, 32: CAT_HOME, 33: CAT_HOME, 34: CAT_HOME, 35: CAT_HOME, 36: CAT_HOME, 37: CAT_HOME, 38: CAT_HOME, 39: CAT_HOME, 40: CAT_HOME}
+CAT_CLOTHES = 'ملابس'
+CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC, 16: CAT_HOME, 17: CAT_HOME, 18: CAT_HOME, 19: CAT_HOME, 20: CAT_HOME, 21: CAT_HOME, 22: CAT_HOME, 23: CAT_HOME, 24: CAT_HOME, 25: CAT_HOME, 26: CAT_HOME, 27: CAT_HOME, 28: CAT_HOME, 29: CAT_HOME, 30: CAT_HOME, 31: CAT_HOME, 32: CAT_HOME, 33: CAT_HOME, 34: CAT_HOME, 35: CAT_HOME, 36: CAT_HOME, 37: CAT_HOME, 38: CAT_HOME, 39: CAT_HOME, 40: CAT_HOME, 41: CAT_CLOTHES}
 SS = 'ستانلس ستيل 18/10'
 
 # page -> list of (box, name, price, oldPrice, extra)
@@ -597,6 +598,20 @@ PAGES = {
         ([3.4, 86.5, 9.1, 7.1], 'مخدة فايبر 4BED · مقاس 45*65 · 1000 جرام تقريباً', 259, 337, {}),
         ([35.7, 86.5, 9.1, 7.1], 'مخدة فايبر 4BED · مقاس 45*65 · 800 جرام تقريباً', 199, 267, {}),
         ([67.9, 86.5, 9.1, 7.1], 'مخدة فايبر 4BED · مقاس 45*65 · 650 جرام تقريباً', 179, 242, {}),
+    ],
+    41: [
+        ([3.4, 13.0, 30.0, 21.6], 'بنطلون ليجن حريمي ليكرا', 219, 240, {'size': 'ألوان - مقاس S : 2XL'}),
+        ([35.4, 13.0, 30.0, 21.6], 'شورت حريمي ليكرا', 149, 175, {'size': 'ألوان - مقاس S : 2XL'}),
+        ([67.4, 13.0, 30.0, 21.6], 'سوفت برا حريمي ليكرا', 159, 180, {'size': 'ألوان - مقاس S : 2XL'}),
+        ([3.4, 35.6, 30.0, 20.8], 'بدي كم ليكرا حريمي', 199, 230, {'size': 'ألوان - مقاس S : 2XL'}),
+        ([35.4, 35.6, 30.0, 20.8], 'هاي كول كم ليكرا حريمي', 219, 250, {'size': 'ألوان - مقاس S : 2XL'}),
+        ([67.4, 35.6, 30.0, 20.8], 'بنطلون حريمي', 249, 399, {'size': 'بنطلون - واید ليج - مقاس من XL : 3XL'}),
+        ([3.4, 56.6, 30.0, 20.8], 'شال موهير', 149, 199, {'size': 'أشكال والوان مختلفة'}),
+        ([35.4, 56.6, 30.0, 20.8], 'طرحة شيفون ديجيتال', 129, 149, {'size': 'ألوان مختلفة - مطبوعة واحدة'}),
+        ([67.4, 56.6, 30.0, 20.8], 'بنطلون بزك أطفال', 349, 449, {'size': 'قطن بأستك - مقاسات 4 : 10 - كدلي'}),
+        ([3.4, 78.0, 30.0, 17.8], 'هودي بزك أطفال', 349, 499, {'size': 'مقاس 4 : 10 سنوات - أسود'}),
+        ([35.4, 78.0, 30.0, 17.8], 'جيل باك سوبر رجالي 3 قطع', 359, 389, {'size': 'أبيض - مقاس S : 3XL'}),
+        ([67.4, 78.0, 30.0, 17.8], 'جيل باك بوكسر رجالي 3 قطع', 259, 279, {'size': 'أشكال والوان مختلفة - مقاس S : 3XL'}),
     ],
 }
 
