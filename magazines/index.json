@@ -91,8 +91,10 @@
  },
  "beit-elgomla/year-end-clearance-cairo-shibin-el-kom": {
   "dir": "magazines/beit-elgomla/year-end-clearance-cairo-shibin-el-kom",
+  "end": "2026-12-31",
   "note": "فروع القاهرة وشبين الكوم فقط، من 8 إلى 31 ديسمبر 2026",
   "pages": 16,
+  "start": "2026-12-08",
   "store": "بيت الجملة"
  },
  "bim-egypt/one-day-fresh-produce-offers": {
@@ -177,13 +179,16 @@
  },
  "hyper-eagle/christmas-offers-18-to-31-december": {
   "dir": "magazines/hyper-eagle/christmas-offers-18-to-31-december",
+  "end": "2026-12-31",
   "pages": 5,
+  "start": "2026-12-18",
   "store": "هايبر إيجل"
  },
  "hyper-one/christmas-new-year-feast": {
   "dir": "magazines/hyper-one/christmas-new-year-feast",
   "end": "2027-01-07",
   "pages": 1,
+  "start": "2026-12-24",
   "store": "هايبر وان"
  },
  "hyper-one/christmas-savings-meat-offers-18-december": {
@@ -234,7 +239,9 @@
  },
  "hyper-panda/year-end-and-new-year-savings-16-december": {
   "dir": "magazines/hyper-panda/year-end-and-new-year-savings-16-december",
+  "end": "2027-01-05",
   "pages": 64,
+  "start": "2026-12-16",
   "store": "هايبر بنده"
  },
  "kazyon/fresh-one-day-offer": {
@@ -247,7 +254,9 @@
  },
  "kazyon/fresh-produce-dates-deals": {
   "dir": "magazines/kazyon/fresh-produce-dates-deals",
+  "end": "2026-12-25",
   "pages": 2,
+  "start": "2026-12-23",
   "store": "كازيون"
  },
  "kazyon/one-day-offer-20-december": {
@@ -275,26 +284,32 @@
  },
  "kazyon/one-day-savings": {
   "dir": "magazines/kazyon/one-day-savings",
+  "end": "2026-12-23",
   "pages": 4,
+  "start": "2026-12-23",
   "store": "كازيون"
  },
  "kazyon/sweets-offers": {
   "dir": "magazines/kazyon/sweets-offers",
+  "end": "2026-12-31",
   "pages": 4,
+  "start": "2026-12-22",
   "store": "كازيون"
  },
  "kazyon/weekly-price-surprise": {
   "dir": "magazines/kazyon/weekly-price-surprise",
+  "end": "2026-12-31",
   "pages": 30,
+  "start": "2026-12-22",
   "store": "كازيون"
  },
  "kheir-zaman/new-year-savings-16-to-31-december": {
   "dir": "magazines/kheir-zaman/new-year-savings-16-to-31-december",
   "end": "2026-12-31",
   "pages": 25,
+  "srcWeb": "https://www.wowdeals.me/eg/kheir-zaman/catalogs/new-year-savings-16-to-31-december",
   "start": "2026-12-16",
-  "store": "خير زمان",
-  "srcWeb": "https://www.wowdeals.me/eg/kheir-zaman/catalogs/new-year-savings-16-to-31-december"
+  "store": "خير زمان"
  },
  "lulu/anniversary-offers-2": {
   "cover": "p01.jpg",
@@ -330,7 +345,9 @@
  "metro/surprise-savings-16-to-31-december": {
   "cover": "p01.jpg",
   "dir": "magazines/metro/surprise-savings-16-to-31-december",
+  "end": "2026-12-31",
   "pages": 61,
+  "start": "2026-12-16",
   "store": "مترو ماركت"
  },
  "raneen/bags-offers-1": {
@@ -378,7 +395,9 @@
  },
  "raneen/flash-sale-hourly-deals-1": {
   "dir": "magazines/raneen/flash-sale-hourly-deals-1",
+  "end": "2026-12-23",
   "pages": 43,
+  "start": "2026-12-23",
   "store": "رنين"
  },
  "raneen/furniture-offers": {
@@ -488,12 +507,16 @@
  "raneen/mobiles-accessories-discounts-20-december": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/mobiles-accessories-discounts-20-december",
+  "end": "2026-12-23",
   "pages": 5,
+  "start": "2026-12-20",
   "store": "رنين"
  },
  "raneen/new-year-savings": {
   "dir": "magazines/raneen/new-year-savings",
+  "end": "2026-12-31",
   "pages": 42,
+  "start": "2026-12-24",
   "store": "رنين"
  },
  "raneen/sheikh-zayed-branch-offers": {
@@ -526,23 +549,31 @@
  "raneen/winter-home-savings-17-to-23-december": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/winter-home-savings-17-to-23-december",
+  "end": "2026-12-23",
   "pages": 6,
+  "start": "2026-12-17",
   "store": "رنين"
  },
  "raneen/year-end-clothing-footwear-deals": {
   "dir": "magazines/raneen/year-end-clothing-footwear-deals",
+  "end": "2026-12-26",
   "pages": 34,
+  "start": "2026-12-24",
   "store": "رنين"
  },
  "raneen/year-end-electrical-appliance-deals": {
   "dir": "magazines/raneen/year-end-electrical-appliance-deals",
+  "end": "2026-12-26",
   "pages": 7,
+  "start": "2026-12-24",
   "store": "رنين"
  },
  "raneen/year-end-electrical-appliance-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/year-end-electrical-appliance-offers",
+  "end": "2026-12-26",
   "pages": 7,
+  "start": "2026-12-20",
   "store": "رنين"
  },
  "raneen/year-end-furniture-deals": {
@@ -574,12 +605,16 @@
  },
  "raneen/year-end-kitchenware-deals": {
   "dir": "magazines/raneen/year-end-kitchenware-deals",
+  "end": "2026-12-26",
   "pages": 45,
+  "start": "2026-12-24",
   "store": "رنين"
  },
  "raneen/year-end-mobile-phones-accessories-deals": {
   "dir": "magazines/raneen/year-end-mobile-phones-accessories-deals",
+  "end": "2026-12-26",
   "pages": 5,
+  "start": "2026-12-24",
   "store": "رنين"
  },
  "raneen/year-end-offers-sheikh-zayed": {
@@ -617,7 +652,9 @@
  },
  "spinneys-egypt/new-year-offers": {
   "dir": "magazines/spinneys-egypt/new-year-offers",
+  "end": "2027-01-05",
   "pages": 83,
+  "start": "2026-12-21",
   "store": "سبينس"
  },
  "spinneys/dokki-opening-offers": {
@@ -647,13 +684,17 @@
  "supeco/new-damietta-branch-opening-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/supeco/new-damietta-branch-opening-offers",
+  "end": "2026-12-31",
   "pages": 9,
+  "start": "2026-12-16",
   "store": "سوپيكو"
  },
  "supeco/year-end-savings-16-to-31-december": {
   "cover": "p01.jpg",
   "dir": "magazines/supeco/year-end-savings-16-to-31-december",
+  "end": "2026-12-31",
   "pages": 8,
+  "start": "2026-12-16",
   "store": "سوپيكو"
  },
  "zahran-market/app-exclusive-offers": {
