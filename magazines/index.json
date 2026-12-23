@@ -5,11 +5,19 @@
   "pages": 2,
   "pagesRemoved": 2,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "العثيم"
  },
  "abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december": {
   "dir": "magazines/abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december",
-  "pages": 8
+  "end": "2026-12-10",
+  "endDate": "2026-12-10",
+  "pages": 8,
+  "pagesRemoved": 8,
+  "pruneReason": "undated index entry; dates from slug (10-10 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-10",
+  "store": "العثيم"
  },
  "alrayah-market/hello-winter-16-december": {
   "dir": "magazines/alrayah-market/hello-winter-16-december",
@@ -33,13 +41,27 @@
  },
  "awlad-ragab/merry-christmas-10-december": {
   "dir": "magazines/awlad-ragab/merry-christmas-10-december",
-  "pages": 19
+  "end": "2026-12-10",
+  "endDate": "2026-12-10",
+  "pages": 19,
+  "pagesRemoved": 19,
+  "pruneReason": "undated index entry; dates from slug (10-10 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-10",
+  "store": "أولاد رجب"
  },
  "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
   "cover": "p01.jpg",
   "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
+  "end": "2026-12-10",
+  "endDate": "2026-12-10",
   "note": "فروع شرم الشيخ فقط",
-  "pages": 31
+  "pages": 31,
+  "pagesRemoved": 31,
+  "pruneReason": "undated index entry; dates from slug (10-10 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-10",
+  "store": "باسم ماركت"
  },
  "beit-elgomla/crazy-day-20-december": {
   "cover": "p01.jpg",
@@ -56,7 +78,8 @@
   "pages": 13,
   "pagesRemoved": 13,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "بيت الجملة"
  },
  "beit-elgomla/seafood-meals-delta-landmark": {
   "cover": "p01.jpg",
@@ -73,7 +96,8 @@
   "pages": 25,
   "pagesRemoved": 25,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "بيت الجملة"
  },
  "beit-elgomla/winter-savings": {
   "dir": "magazines/beit-elgomla/winter-savings",
@@ -81,16 +105,25 @@
   "pages": 34,
   "pagesRemoved": 34,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "بيت الجملة"
  },
  "beit-elgomla/year-end-clearance-cairo-shibin-el-kom": {
   "dir": "magazines/beit-elgomla/year-end-clearance-cairo-shibin-el-kom",
   "note": "فروع القاهرة وشبين الكوم فقط، من 8 إلى 31 ديسمبر 2026",
-  "pages": 16
+  "pages": 16,
+  "store": "بيت الجملة"
  },
  "bim/home-essentials-offers-17-to-20-december": {
   "dir": "magazines/bim/home-essentials-offers-17-to-20-december",
-  "pages": 2
+  "end": "2026-12-20",
+  "endDate": "2026-12-20",
+  "pages": 2,
+  "pagesRemoved": 2,
+  "pruneReason": "undated index entry; dates from slug (17-20 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-17",
+  "store": "بيم"
  },
  "bim/household-cleaning-offers-10-december": {
   "dir": "magazines/bim/household-cleaning-offers-10-december",
@@ -98,7 +131,8 @@
   "pages": 1,
   "pagesRemoved": 1,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "بيم"
  },
  "bim/one-day-fresh-produce-offers-15-december": {
   "dir": "magazines/bim/one-day-fresh-produce-offers-15-december",
@@ -106,7 +140,8 @@
   "pages": 4,
   "pagesRemoved": 4,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "بيم"
  },
  "bim/three-day-essentials-offers-14-december": {
   "dir": "magazines/bim/three-day-essentials-offers-14-december",
@@ -114,16 +149,31 @@
   "pages": 3,
   "pagesRemoved": 3,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "بيم"
  },
  "bim/three-day-pantry-offers-18-december": {
   "cover": "p01.jpg",
   "dir": "magazines/bim/three-day-pantry-offers-18-december",
-  "pages": 1
+  "end": "2026-12-18",
+  "endDate": "2026-12-18",
+  "pages": 1,
+  "pagesRemoved": 1,
+  "pruneReason": "undated index entry; dates from slug (18-18 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-18",
+  "store": "بيم"
  },
  "bim/three-day-weekend-offers-17-to-19-december": {
   "dir": "magazines/bim/three-day-weekend-offers-17-to-19-december",
-  "pages": 10
+  "end": "2026-12-19",
+  "endDate": "2026-12-19",
+  "pages": 10,
+  "pagesRemoved": 10,
+  "pruneReason": "undated index entry; dates from slug (17-19 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-17",
+  "store": "بيم"
  },
  "bim/two-day-egg-offers-18-to-19-december": {
   "dir": "magazines/bim/two-day-egg-offers-18-to-19-december",
@@ -133,7 +183,8 @@
   "pagesRemoved": 4,
   "pruneReason": "catalogue expired with zero extracted offers",
   "prunedOn": "2026-12-23",
-  "start": "2026-12-18"
+  "start": "2026-12-18",
+  "store": "بيم"
  },
  "bim/two-day-offers-18-to-19-december": {
   "dir": "magazines/bim/two-day-offers-18-to-19-december",
@@ -143,7 +194,8 @@
   "pagesRemoved": 1,
   "pruneReason": "catalogue expired with zero extracted offers",
   "prunedOn": "2026-12-23",
-  "start": "2026-12-18"
+  "start": "2026-12-18",
+  "store": "بيم"
  },
  "bim/weekend-offers-10-december": {
   "cover": "p01.jpg",
@@ -152,7 +204,8 @@
   "pages": 3,
   "pagesRemoved": 3,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "بيم"
  },
  "bim/weekly-household-essentials-7-december": {
   "dir": "magazines/bim/weekly-household-essentials-7-december",
@@ -160,15 +213,30 @@
   "pages": 8,
   "pagesRemoved": 8,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "بيم"
  },
  "carrefour/christmas-offers-13-december": {
   "dir": "magazines/carrefour/christmas-offers-13-december",
-  "pages": 32
+  "end": "2026-12-13",
+  "endDate": "2026-12-13",
+  "pages": 32,
+  "pagesRemoved": 32,
+  "pruneReason": "undated index entry; dates from slug (13-13 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-13",
+  "store": "كارفور"
  },
  "carrefour/christmas-weekend-home-furniture-17-december": {
   "dir": "magazines/carrefour/christmas-weekend-home-furniture-17-december",
-  "pages": 35
+  "end": "2026-12-17",
+  "endDate": "2026-12-17",
+  "pages": 35,
+  "pagesRemoved": 35,
+  "pruneReason": "undated index entry; dates from slug (17-17 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-17",
+  "store": "كارفور"
  },
  "carrefour/fresh-food-offers-10-december": {
   "dir": "magazines/carrefour/fresh-food-offers-10-december",
@@ -176,7 +244,8 @@
   "pages": 7,
   "pagesRemoved": 7,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "كارفور"
  },
  "carrefour/fresh-food-offers-14-december": {
   "dir": "magazines/carrefour/fresh-food-offers-14-december",
@@ -184,12 +253,20 @@
   "pages": 7,
   "pagesRemoved": 7,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "كارفور"
  },
  "carrefour/fresh-food-offers-17-december": {
   "cover": "p01.jpg",
   "dir": "magazines/carrefour/fresh-food-offers-17-december",
-  "pages": 7
+  "end": "2026-12-17",
+  "endDate": "2026-12-17",
+  "pages": 7,
+  "pagesRemoved": 7,
+  "pruneReason": "undated index entry; dates from slug (17-17 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-17",
+  "store": "كارفور"
  },
  "carrefour/weekend-home-furniture-offers-10-december": {
   "cover": "p01.jpg",
@@ -198,7 +275,8 @@
   "pages": 37,
   "pagesRemoved": 37,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "كارفور"
  },
  "carrefour/weekend-offers-selected-stores-11-december": {
   "cover": "p01.jpg",
@@ -207,16 +285,31 @@
   "pages": 2,
   "pagesRemoved": 2,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "كارفور"
  },
  "el-fergany-market/winter-offers-10-december": {
   "cover": "p01.jpg",
   "dir": "magazines/el-fergany-market/winter-offers-10-december",
-  "pages": 47
+  "end": "2026-12-10",
+  "endDate": "2026-12-10",
+  "pages": 47,
+  "pagesRemoved": 47,
+  "pruneReason": "undated index entry; dates from slug (10-10 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-10",
+  "store": "الفرجاني"
  },
  "fathalla-market/household-grocery-offers-15-december": {
   "dir": "magazines/fathalla-market/household-grocery-offers-15-december",
-  "pages": 58
+  "end": "2026-12-15",
+  "endDate": "2026-12-15",
+  "pages": 58,
+  "pagesRemoved": 58,
+  "pruneReason": "undated index entry; dates from slug (15-15 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-15",
+  "store": "فتح الله ماركت"
  },
  "fathalla-market/year-end-appliance-offers": {
   "dir": "magazines/fathalla-market/year-end-appliance-offers",
@@ -228,11 +321,19 @@
  },
  "halal/weekly-offers-18-to-21-december": {
   "dir": "magazines/halal/weekly-offers-18-to-21-december",
-  "pages": 1
+  "end": "2026-12-21",
+  "endDate": "2026-12-21",
+  "pages": 1,
+  "pagesRemoved": 1,
+  "pruneReason": "undated index entry; dates from slug (18-21 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-18",
+  "store": "حلال ماركت"
  },
  "hyper-eagle/christmas-offers-18-to-31-december": {
   "dir": "magazines/hyper-eagle/christmas-offers-18-to-31-december",
-  "pages": 5
+  "pages": 5,
+  "store": "هايبر إيجل"
  },
  "hyper-one/christmas-savings-meat-offers-18-december": {
   "dir": "magazines/hyper-one/christmas-savings-meat-offers-18-december",
@@ -249,7 +350,8 @@
   "pages": 28,
   "pagesRemoved": 28,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "هايبر وان"
  },
  "hyper-one/golden-days-weekend-mobile-offers-10-december": {
   "cover": "p01.jpg",
@@ -258,11 +360,19 @@
   "pages": 4,
   "pagesRemoved": 4,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "هايبر وان"
  },
  "hyper-one/mobile-christmas-savings-16-december": {
   "dir": "magazines/hyper-one/mobile-christmas-savings-16-december",
-  "pages": 7
+  "end": "2026-12-16",
+  "endDate": "2026-12-16",
+  "pages": 7,
+  "pagesRemoved": 7,
+  "pruneReason": "undated index entry; dates from slug (16-16 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-16",
+  "store": "هايبر وان"
  },
  "hyper-one/screens-christmas-savings-18-december": {
   "dir": "magazines/hyper-one/screens-christmas-savings-18-december",
@@ -279,7 +389,8 @@
   "pages": 11,
   "pagesRemoved": 11,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "هايبر بنده"
  },
  "hyper-panda/weekend-offers-17-to-19-december": {
   "dir": "magazines/hyper-panda/weekend-offers-17-to-19-december",
@@ -289,11 +400,13 @@
   "pagesRemoved": 17,
   "pruneReason": "catalogue expired with zero extracted offers",
   "prunedOn": "2026-12-23",
-  "start": "2026-12-17"
+  "start": "2026-12-17",
+  "store": "هايبر بنده"
  },
  "hyper-panda/year-end-and-new-year-savings-16-december": {
   "dir": "magazines/hyper-panda/year-end-and-new-year-savings-16-december",
-  "pages": 64
+  "pages": 64,
+  "store": "هايبر بنده"
  },
  "kazyon/fresh-offers-10-december": {
   "cover": "p01.jpg",
@@ -302,7 +415,8 @@
   "pages": 2,
   "pagesRemoved": 2,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "كازيون"
  },
  "kazyon/fresh-offers-14-december": {
   "dir": "magazines/kazyon/fresh-offers-14-december",
@@ -310,7 +424,8 @@
   "pages": 2,
   "pagesRemoved": 2,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "كازيون"
  },
  "kazyon/fresh-offers-17-to-19-december": {
   "dir": "magazines/kazyon/fresh-offers-17-to-19-december",
@@ -320,7 +435,8 @@
   "pagesRemoved": 3,
   "pruneReason": "catalogue expired with zero extracted offers",
   "prunedOn": "2026-12-23",
-  "start": "2026-12-17"
+  "start": "2026-12-17",
+  "store": "كازيون"
  },
  "kazyon/one-day-offer-14-december": {
   "dir": "magazines/kazyon/one-day-offer-14-december",
@@ -328,7 +444,8 @@
   "pages": 4,
   "pagesRemoved": 4,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "كازيون"
  },
  "kazyon/one-day-offer-17-december": {
   "dir": "magazines/kazyon/one-day-offer-17-december",
@@ -336,7 +453,8 @@
   "pages": 4,
   "pagesRemoved": 4,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "كازيون"
  },
  "kazyon/one-day-offer-18-december": {
   "dir": "magazines/kazyon/one-day-offer-18-december",
@@ -344,7 +462,8 @@
   "pages": 3,
   "pagesRemoved": 3,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "كازيون"
  },
  "kazyon/one-day-offer-20-december": {
   "cover": "p01.jpg",
@@ -361,12 +480,14 @@
   "pages": 3,
   "pagesRemoved": 3,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "كازيون"
  },
  "kazyon/one-day-offer-white-eggs": {
   "cover": "p01.jpg",
   "dir": "magazines/kazyon/one-day-offer-white-eggs",
-  "pages": 1
+  "pages": 1,
+  "store": "كازيون"
  },
  "kazyon/smashing-prices-17-to-21-december": {
   "dir": "magazines/kazyon/smashing-prices-17-to-21-december",
@@ -376,11 +497,19 @@
   "pagesRemoved": 2,
   "pruneReason": "catalogue expired with zero extracted offers",
   "prunedOn": "2026-12-23",
-  "start": "2026-12-17"
+  "start": "2026-12-17",
+  "store": "كازيون"
  },
  "kazyon/weekly-price-surprise-15-december": {
   "dir": "magazines/kazyon/weekly-price-surprise-15-december",
-  "pages": 24
+  "end": "2026-12-15",
+  "endDate": "2026-12-15",
+  "pages": 24,
+  "pagesRemoved": 24,
+  "pruneReason": "undated index entry; dates from slug (15-15 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-15",
+  "store": "كازيون"
  },
  "kazyon/weekly-savings-8-december": {
   "dir": "magazines/kazyon/weekly-savings-8-december",
@@ -388,11 +517,13 @@
   "pages": 23,
   "pagesRemoved": 23,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "كازيون"
  },
  "kheir-zaman/new-year-savings-16-to-31-december": {
   "dir": "magazines/kheir-zaman/new-year-savings-16-to-31-december",
-  "pages": 25
+  "pages": 25,
+  "store": "خير زمان"
  },
  "kheir-zaman/year-end-savings-december": {
   "dir": "magazines/kheir-zaman/year-end-savings-december",
@@ -400,7 +531,8 @@
   "pages": 21,
   "pagesRemoved": 21,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "خير زمان"
  },
  "lulu/exclusive-offers-park-mall-9-december": {
   "dir": "magazines/lulu/exclusive-offers-park-mall-9-december",
@@ -408,11 +540,19 @@
   "pages": 5,
   "pagesRemoved": 5,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "لولو"
  },
  "lulu/mega-offers-16-december": {
   "dir": "magazines/lulu/mega-offers-16-december",
-  "pages": 11
+  "end": "2026-12-16",
+  "endDate": "2026-12-16",
+  "pages": 11,
+  "pagesRemoved": 11,
+  "pruneReason": "undated index entry; dates from slug (16-16 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-16",
+  "store": "لولو"
  },
  "lulu/monday-fresh-14-december": {
   "dir": "magazines/lulu/monday-fresh-14-december",
@@ -420,7 +560,8 @@
   "pages": 3,
   "pagesRemoved": 3,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "لولو"
  },
  "lulu/seasonal-delights-9-december": {
   "dir": "magazines/lulu/seasonal-delights-9-december",
@@ -428,21 +569,31 @@
   "pages": 37,
   "pagesRemoved": 37,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "لولو"
  },
  "lulu/seasonal-delights-appliances-home": {
   "dir": "magazines/lulu/seasonal-delights-appliances-home",
-  "pages": 25
+  "pages": 25,
+  "store": "لولو"
  },
  "metro/surprise-savings-16-to-31-december": {
   "cover": "p01.jpg",
   "dir": "magazines/metro/surprise-savings-16-to-31-december",
-  "pages": 61
+  "pages": 61,
+  "store": "مترو ماركت"
  },
  "metro/weekend-offers-17-to-19-december": {
   "cover": "p01.jpg",
   "dir": "magazines/metro/weekend-offers-17-to-19-december",
-  "pages": 4
+  "end": "2026-12-19",
+  "endDate": "2026-12-19",
+  "pages": 4,
+  "pagesRemoved": 4,
+  "pruneReason": "undated index entry; dates from slug (17-19 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-17",
+  "store": "مترو ماركت"
  },
  "raneen/clothing-shoes-discounts-20-december": {
   "cover": "p01.jpg",
@@ -501,17 +652,20 @@
  "raneen/mobiles-accessories-discounts-20-december": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/mobiles-accessories-discounts-20-december",
-  "pages": 5
+  "pages": 5,
+  "store": "رنين"
  },
  "raneen/winter-home-savings-17-to-23-december": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/winter-home-savings-17-to-23-december",
-  "pages": 6
+  "pages": 6,
+  "store": "رنين"
  },
  "raneen/year-end-electrical-appliance-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/year-end-electrical-appliance-offers",
-  "pages": 7
+  "pages": 7,
+  "store": "رنين"
  },
  "raneen/year-end-offers-sheikh-zayed": {
   "cover": "p01.jpg",
@@ -526,33 +680,70 @@
  "royal-house-supermarket/10-days-fresh-offers-11-december": {
   "cover": "p01.jpg",
   "dir": "magazines/royal-house-supermarket/10-days-fresh-offers-11-december",
-  "pages": 4
+  "end": "2026-12-11",
+  "endDate": "2026-12-11",
+  "pages": 4,
+  "pagesRemoved": 4,
+  "pruneReason": "undated index entry; dates from slug (11-11 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-11",
+  "store": "رويال هاوس"
  },
  "royal-house-supermarket/monthly-offers": {
   "dir": "magazines/royal-house-supermarket/monthly-offers",
-  "pages": 43
+  "pages": 43,
+  "store": "رويال هاوس"
  },
  "samy-salama/anniversary-64-years-1-december": {
   "dir": "magazines/samy-salama/anniversary-64-years-1-december",
-  "pages": 50
+  "end": "2026-12-01",
+  "endDate": "2026-12-01",
+  "pages": 50,
+  "pagesRemoved": 50,
+  "pruneReason": "undated index entry; dates from slug (1-1 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-01",
+  "store": "سامي سلامة"
  },
  "saudi/daily-home-care-30-november": {
   "cover": "p01.jpg",
   "dir": "magazines/saudi/daily-home-care-30-november",
-  "pages": 87
+  "end": "2026-11-30",
+  "endDate": "2026-11-30",
+  "pages": 87,
+  "pagesRemoved": 87,
+  "pruneReason": "catalogue expired 30 November with zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-11-30",
+  "store": "سعودي ماركت"
  },
  "spinneys/dokki-opening-offers": {
   "dir": "magazines/spinneys/dokki-opening-offers",
-  "pages": 3
+  "pages": 3,
+  "store": "سبينس"
  },
  "spinneys/dokki-opening-offers-16-december": {
   "dir": "magazines/spinneys/dokki-opening-offers-16-december",
-  "pages": 2
+  "end": "2026-12-16",
+  "endDate": "2026-12-16",
+  "pages": 2,
+  "pagesRemoved": 2,
+  "pruneReason": "undated index entry; dates from slug (16-16 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-16",
+  "store": "سبينس"
  },
  "spinneys/extra-weekly-offers-16-december": {
   "cover": "p01.jpg",
   "dir": "magazines/spinneys/extra-weekly-offers-16-december",
-  "pages": 5
+  "end": "2026-12-16",
+  "endDate": "2026-12-16",
+  "pages": 5,
+  "pagesRemoved": 5,
+  "pruneReason": "undated index entry; dates from slug (16-16 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-16",
+  "store": "سبينس"
  },
  "spinneys/extra-weekly-offers-9-december": {
   "dir": "magazines/spinneys/extra-weekly-offers-9-december",
@@ -560,384 +751,414 @@
   "pages": 4,
   "pagesRemoved": 4,
   "pruneReason": "catalogue expired with zero extracted offers",
-  "prunedOn": "2026-12-19"
+  "prunedOn": "2026-12-19",
+  "store": "سبينس"
  },
  "supeco/new-damietta-branch-opening-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/supeco/new-damietta-branch-opening-offers",
-  "pages": 9
+  "pages": 9,
+  "store": "سوپيكو"
  },
  "supeco/year-end-savings-16-to-31-december": {
   "cover": "p01.jpg",
   "dir": "magazines/supeco/year-end-savings-16-to-31-december",
-  "pages": 8
+  "pages": 8,
+  "store": "سوپيكو"
  },
  "zahran-market/big-saving-3-december": {
   "dir": "magazines/zahran-market/big-saving-3-december",
-  "pages": 38
+  "end": "2026-12-03",
+  "endDate": "2026-12-03",
+  "pages": 38,
+  "pagesRemoved": 38,
+  "pruneReason": "undated index entry; dates from slug (3-3 December) are past; zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-03",
+  "store": "زهران ماركت"
  },
  "lulu/monday-fresh-21-december": {
   "dir": "magazines/lulu/monday-fresh-21-december",
-  "pages": 4,
-  "start": "2026-12-21",
   "end": "2026-12-21",
+  "pages": 4,
   "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/monday-fresh",
+  "start": "2026-12-21",
   "store": "لولو"
  },
  "bim/super-savings": {
   "dir": "magazines/bim/super-savings",
-  "pages": 3,
-  "start": "2026-12-21",
   "end": "2026-12-23",
+  "pages": 3,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/super-savings",
+  "start": "2026-12-21",
   "store": "بيم"
  },
  "hyper-panda/monday-one-day-deals": {
   "dir": "magazines/hyper-panda/monday-one-day-deals",
-  "pages": 9,
-  "start": "2026-12-21",
   "end": "2026-12-21",
+  "pages": 9,
   "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/monday-one-day-deals",
+  "start": "2026-12-21",
   "store": "هايبر بنده"
  },
  "raneen/household-picks-at-egp-50-and-100": {
   "dir": "magazines/raneen/household-picks-at-egp-50-and-100",
-  "pages": 12,
-  "start": "2026-12-22",
   "end": "2026-12-23",
+  "pages": 12,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/household-picks-at-egp-50-and-100",
+  "start": "2026-12-22",
   "store": "رنين"
  },
  "raneen/kitchenware-deals": {
   "dir": "magazines/raneen/kitchenware-deals",
-  "pages": 12,
-  "start": "2026-12-22",
   "end": "2026-12-23",
+  "pages": 12,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kitchenware-deals",
+  "start": "2026-12-22",
   "store": "رنين"
  },
  "raneen/clothing-and-footwear-deals": {
   "dir": "magazines/raneen/clothing-and-footwear-deals",
-  "pages": 13,
-  "start": "2026-12-22",
   "end": "2026-12-23",
+  "pages": 13,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-and-footwear-deals",
+  "start": "2026-12-22",
   "store": "رنين"
  },
  "raneen/furniture-rugs-and-mattress-deals": {
   "dir": "magazines/raneen/furniture-rugs-and-mattress-deals",
-  "pages": 12,
-  "start": "2026-12-22",
   "end": "2026-12-23",
+  "pages": 12,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-rugs-and-mattress-deals",
+  "start": "2026-12-22",
   "store": "رنين"
  },
  "abdullah-alothaim-markets/new-year-21-december-2-january": {
   "dir": "magazines/abdullah-alothaim-markets/new-year-21-december-2-january",
-  "pages": 38,
-  "start": "2026-12-21",
   "end": "2027-01-02",
+  "pages": 38,
   "srcWeb": "https://3orood.info/%d8%b9%d8%b1%d9%88%d8%b6-%d8%a7%d9%84%d8%b9%d8%ab%d9%8a%d9%85-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d9%8a%d9%88%d9%85-21-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-2-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-2027/",
+  "start": "2026-12-21",
   "store": "العثيم"
  },
  "kazyon/one-day-offer-21-december": {
   "dir": "magazines/kazyon/one-day-offer-21-december",
-  "pages": 3,
-  "start": "2026-12-21",
   "end": "2026-12-21",
+  "pages": 3,
   "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer",
+  "start": "2026-12-21",
   "store": "كازيون"
  },
  "carrefour/fresh-food-offers-4": {
   "dir": "magazines/carrefour/fresh-food-offers-4",
-  "pages": 7,
-  "start": "2026-12-21",
   "end": "2026-12-23",
+  "pages": 7,
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fresh-food-offers-4",
+  "start": "2026-12-21",
   "store": "كارفور"
  },
  "spinneys/fish-festival": {
   "dir": "magazines/spinneys/fish-festival",
-  "pages": 2,
-  "start": "2026-12-17",
   "end": "2026-12-27",
+  "pages": 2,
   "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/fish-festival",
+  "start": "2026-12-17",
   "store": "سبينس"
  },
  "zahran-market/app-exclusive-offers": {
   "dir": "magazines/zahran-market/app-exclusive-offers",
-  "pages": 16,
-  "start": "2026-12-21",
   "end": "2026-12-23",
+  "pages": 16,
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers",
+  "start": "2026-12-21",
   "store": "زهران ماركت"
  },
  "raneen/furniture-offers": {
   "dir": "magazines/raneen/furniture-offers",
-  "pages": 45,
-  "start": "2026-12-22",
   "end": "2026-12-23",
+  "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-offers",
+  "start": "2026-12-22",
   "store": "رنين"
  },
  "raneen/textiles-clothing-offers": {
-  "dir": "magazines/raneen/textiles-clothing-offers",
-  "pages": 31,
   "cover": "p01.jpg",
-  "start": "2026-12-22",
+  "dir": "magazines/raneen/textiles-clothing-offers",
   "end": "2026-12-22",
+  "pages": 31,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/textiles-clothing-offers",
+  "start": "2026-12-22",
   "store": "رنين"
  },
  "raneen/kids-toys-bags-offers": {
-  "dir": "magazines/raneen/kids-toys-bags-offers",
-  "pages": 45,
   "cover": "p01.jpg",
-  "start": "2026-12-22",
+  "dir": "magazines/raneen/kids-toys-bags-offers",
   "end": "2026-12-23",
+  "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-bags-offers",
+  "start": "2026-12-22",
   "store": "رنين"
  },
  "raneen/toys-offers": {
-  "dir": "magazines/raneen/toys-offers",
-  "pages": 44,
   "cover": "p01.jpg",
-  "start": "2026-12-22",
+  "dir": "magazines/raneen/toys-offers",
   "end": "2026-12-23",
+  "pages": 44,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/toys-offers",
+  "start": "2026-12-22",
   "store": "رنين"
  },
  "kazyon/fresh-one-day-offer": {
   "dir": "magazines/kazyon/fresh-one-day-offer",
-  "pages": 2,
-  "start": "2026-12-21",
   "end": "2026-12-21",
+  "pages": 2,
   "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/fresh-one-day-offer",
+  "start": "2026-12-21",
   "store": "كازيون"
  },
  "raneen/curtains-home-furnishings": {
-  "dir": "magazines/raneen/curtains-home-furnishings",
-  "pages": 45,
   "cover": "p01.jpg",
-  "start": "2026-12-22",
+  "dir": "magazines/raneen/curtains-home-furnishings",
   "end": "2026-12-23",
+  "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/curtains-home-furnishings",
+  "start": "2026-12-22",
   "store": "رنين"
  },
  "royal-house-supermarket/10-days-offers-1": {
-  "dir": "magazines/royal-house-supermarket/10-days-offers-1",
-  "pages": 4,
   "cover": "p01.jpg",
-  "start": "2026-12-21",
+  "dir": "magazines/royal-house-supermarket/10-days-offers-1",
   "end": "2026-12-31",
+  "pages": 4,
   "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/10-days-offers-1",
+  "start": "2026-12-21",
   "store": "رويال هاوس"
  },
  "alrayah-market/midweek-offers": {
-  "dir": "magazines/alrayah-market/midweek-offers",
-  "pages": 4,
   "cover": "p01.jpg",
-  "start": "2026-12-21",
+  "dir": "magazines/alrayah-market/midweek-offers",
   "end": "2026-12-23",
+  "pages": 4,
   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/midweek-offers",
+  "start": "2026-12-21",
   "store": "الراية ماركت"
  },
  "royal-house-supermarket/one-day-avocado-offer": {
-  "dir": "magazines/royal-house-supermarket/one-day-avocado-offer",
-  "pages": 1,
   "cover": "p01.jpg",
-  "start": "2026-12-22",
+  "dir": "magazines/royal-house-supermarket/one-day-avocado-offer",
   "end": "2026-12-22",
+  "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/one-day-avocado-offer",
+  "start": "2026-12-22",
   "store": "رويال هاوس"
  },
  "beit-elgomla/fresh-food-offers": {
-  "dir": "magazines/beit-elgomla/fresh-food-offers",
-  "pages": 10,
   "cover": "p01.jpg",
-  "start": "2026-12-21",
+  "dir": "magazines/beit-elgomla/fresh-food-offers",
   "end": "2026-12-23",
+  "pages": 10,
   "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/fresh-food-offers",
+  "start": "2026-12-21",
   "store": "بيت الجملة"
  },
  "bim-egypt/one-day-fresh-produce-offers": {
-  "dir": "magazines/bim-egypt/one-day-fresh-produce-offers",
-  "pages": 4,
   "cover": "p01.jpg",
-  "start": "2026-12-22",
+  "dir": "magazines/bim-egypt/one-day-fresh-produce-offers",
   "end": "2026-12-22",
+  "pages": 4,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/one-day-fresh-produce-offers",
+  "start": "2026-12-22",
   "store": "بيم"
  },
  "kazyon/weekly-price-surprise": {
+  "dir": "magazines/kazyon/weekly-price-surprise",
   "pages": 30,
-  "dir": "magazines/kazyon/weekly-price-surprise"
+  "store": "كازيون"
  },
  "raneen/flash-sale-hourly-deals-1": {
+  "dir": "magazines/raneen/flash-sale-hourly-deals-1",
   "pages": 43,
-  "dir": "magazines/raneen/flash-sale-hourly-deals-1"
+  "store": "رنين"
  },
  "alrayah-market/crazy-hour": {
+  "dir": "magazines/alrayah-market/crazy-hour",
   "pages": 14,
-  "dir": "magazines/alrayah-market/crazy-hour"
+  "store": "الراية ماركت"
  },
  "kazyon/sweets-offers": {
+  "dir": "magazines/kazyon/sweets-offers",
   "pages": 4,
-  "dir": "magazines/kazyon/sweets-offers"
+  "store": "كازيون"
  },
  "spinneys-egypt/new-year-offers": {
+  "dir": "magazines/spinneys-egypt/new-year-offers",
   "pages": 83,
-  "dir": "magazines/spinneys-egypt/new-year-offers"
+  "store": "سبينس"
  },
  "kazyon/one-day-savings": {
+  "dir": "magazines/kazyon/one-day-savings",
   "pages": 4,
-  "dir": "magazines/kazyon/one-day-savings"
+  "store": "كازيون"
  },
  "raneen/bags-offers-1": {
-  "pages": 45,
   "dir": "magazines/raneen/bags-offers-1",
-  "store": "رنين",
-  "start": "2026-12-24",
   "end": "2026-12-28",
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/bags-offers-1"
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/bags-offers-1",
+  "start": "2026-12-24",
+  "store": "رنين"
  },
  "kazyon/fresh-produce-dates-deals": {
+  "dir": "magazines/kazyon/fresh-produce-dates-deals",
   "pages": 2,
-  "dir": "magazines/kazyon/fresh-produce-dates-deals"
+  "store": "كازيون"
  },
  "raneen/year-end-kitchenware-deals": {
+  "dir": "magazines/raneen/year-end-kitchenware-deals",
   "pages": 45,
-  "dir": "magazines/raneen/year-end-kitchenware-deals"
+  "store": "رنين"
  },
  "raneen/year-end-clothing-footwear-deals": {
+  "dir": "magazines/raneen/year-end-clothing-footwear-deals",
   "pages": 34,
-  "dir": "magazines/raneen/year-end-clothing-footwear-deals"
+  "store": "رنين"
  },
  "raneen/year-end-electrical-appliance-deals": {
+  "dir": "magazines/raneen/year-end-electrical-appliance-deals",
   "pages": 7,
-  "dir": "magazines/raneen/year-end-electrical-appliance-deals"
+  "store": "رنين"
  },
  "raneen/year-end-furniture-deals": {
-  "pages": 45,
-  "dir": "magazines/raneen/year-end-furniture-deals",
   "cover": "p01.jpg",
-  "start": "2026-12-24",
+  "dir": "magazines/raneen/year-end-furniture-deals",
   "end": "2026-12-28",
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-furniture-deals"
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-furniture-deals",
+  "start": "2026-12-24",
+  "store": "رنين"
  },
  "halal/one-day-luna-personal-care-offer": {
-  "pages": 1,
-  "dir": "magazines/halal/one-day-luna-personal-care-offer",
   "cover": "p01.jpg",
-  "start": "2026-12-22",
+  "dir": "magazines/halal/one-day-luna-personal-care-offer",
   "end": "2026-12-23",
-  "srcWeb": "https://www.wowdeals.me/eg/halal-market/catalogs/one-day-luna-personal-care-offer"
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/halal-market/catalogs/one-day-luna-personal-care-offer",
+  "start": "2026-12-22",
+  "store": "حلال ماركت"
  },
  "raneen/year-end-home-decor-deals": {
-  "pages": 42,
-  "dir": "magazines/raneen/year-end-home-decor-deals",
   "cover": "p01.jpg",
-  "start": "2026-12-24",
+  "dir": "magazines/raneen/year-end-home-decor-deals",
   "end": "2026-12-26",
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-home-decor-deals"
+  "pages": 42,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-home-decor-deals",
+  "start": "2026-12-24",
+  "store": "رنين"
  },
  "raneen/year-end-home-textiles-furnishings": {
-  "pages": 44,
-  "dir": "magazines/raneen/year-end-home-textiles-furnishings",
   "cover": "p01.jpg",
-  "start": "2026-12-24",
+  "dir": "magazines/raneen/year-end-home-textiles-furnishings",
   "end": "2026-12-26",
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-home-textiles-furnishings"
+  "pages": 44,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-home-textiles-furnishings",
+  "start": "2026-12-24",
+  "store": "رنين"
  },
  "lulu/anniversary-offers-2": {
-  "pages": 12,
-  "dir": "magazines/lulu/anniversary-offers-2",
   "cover": "p01.jpg",
-  "start": "2026-12-23",
+  "dir": "magazines/lulu/anniversary-offers-2",
   "end": "2026-12-29",
-  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/anniversary-offers-2"
+  "pages": 12,
+  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/anniversary-offers-2",
+  "start": "2026-12-23",
+  "store": "لولو"
  },
  "bim/weekly-home-essentials": {
-  "pages": 3,
-  "dir": "magazines/bim/weekly-home-essentials",
   "cover": "p01.jpg",
-  "start": "2026-12-24",
+  "dir": "magazines/bim/weekly-home-essentials",
   "end": "2026-12-30",
-  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekly-home-essentials"
+  "pages": 3,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekly-home-essentials",
+  "start": "2026-12-24",
+  "store": "بيم"
  },
  "carrefour/year-end-offers": {
-  "pages": 35,
-  "dir": "magazines/carrefour/year-end-offers",
   "cover": "p01.jpg",
-  "start": "2026-12-23",
+  "dir": "magazines/carrefour/year-end-offers",
   "end": "2026-12-31",
-  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/year-end-offers"
+  "pages": 35,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/year-end-offers",
+  "start": "2026-12-23",
+  "store": "كارفور"
  },
  "raneen/year-end-mobile-phones-accessories-deals": {
+  "dir": "magazines/raneen/year-end-mobile-phones-accessories-deals",
   "pages": 5,
-  "dir": "magazines/raneen/year-end-mobile-phones-accessories-deals"
+  "store": "رنين"
  },
  "raneen/new-year-savings": {
+  "dir": "magazines/raneen/new-year-savings",
   "pages": 42,
-  "dir": "magazines/raneen/new-year-savings"
+  "store": "رنين"
  },
  "lulu/ramadan-savers-2": {
-  "pages": 76,
-  "dir": "magazines/lulu/ramadan-savers-2",
   "cover": "p01.jpg",
-  "start": "2026-12-23",
+  "dir": "magazines/lulu/ramadan-savers-2",
   "end": "2026-12-29",
+  "pages": 76,
   "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/ramadan-savers-2",
+  "start": "2026-12-23",
   "store": "لولو"
  },
  "raneen/kids-toys-needs": {
-  "dir": "magazines/raneen/kids-toys-needs",
-  "pages": 44,
   "cover": "p01.jpg",
-  "start": "2026-12-24",
+  "dir": "magazines/raneen/kids-toys-needs",
   "end": "2026-12-28",
+  "pages": 44,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-needs",
+  "start": "2026-12-24",
   "store": "رنين"
  },
  "carrefour/fish-festival": {
-  "dir": "magazines/carrefour/fish-festival",
-  "pages": 14,
   "cover": "p01.jpg",
-  "store": "كارفور",
-  "start": "2026-12-23",
+  "dir": "magazines/carrefour/fish-festival",
   "end": "2026-12-26",
-  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fish-festival"
+  "pages": 14,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fish-festival",
+  "start": "2026-12-23",
+  "store": "كارفور"
  },
  "raneen/curtains-home-textiles": {
-  "dir": "magazines/raneen/curtains-home-textiles",
-  "pages": 45,
   "cover": "p01.jpg",
-  "store": "رنين",
-  "start": "2026-12-24",
+  "dir": "magazines/raneen/curtains-home-textiles",
   "end": "2026-12-26",
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/curtains-home-textiles"
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/curtains-home-textiles",
+  "start": "2026-12-24",
+  "store": "رنين"
  },
  "raneen/kids-toys-bags": {
-  "dir": "magazines/raneen/kids-toys-bags",
-  "pages": 44,
   "cover": "p01.jpg",
-  "store": "رنين",
-  "start": "2026-12-24",
+  "dir": "magazines/raneen/kids-toys-bags",
   "end": "2026-12-26",
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-bags"
+  "pages": 44,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-bags",
+  "start": "2026-12-24",
+  "store": "رنين"
  },
  "raneen/sheikh-zayed-branch-offers": {
-  "dir": "magazines/raneen/sheikh-zayed-branch-offers",
-  "pages": 82,
   "cover": "p01.jpg",
-  "store": "رنين",
-  "start": "2026-12-24",
+  "dir": "magazines/raneen/sheikh-zayed-branch-offers",
   "end": "2026-12-26",
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/sheikh-zayed-branch-offers"
+  "pages": 82,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/sheikh-zayed-branch-offers",
+  "start": "2026-12-24",
+  "store": "رنين"
  },
  "hyper-one/christmas-new-year-feast": {
   "dir": "magazines/hyper-one/christmas-new-year-feast",
+  "end": "2027-01-07",
   "pages": 1,
-  "end": "2027-01-07"
+  "store": "هايبر وان"
  }
 }

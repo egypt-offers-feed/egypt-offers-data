@@ -1,0 +1,66 @@
+{
+ "asOf": "2026-12-23",
+ "note": "index entries with no dates whose validity cannot be read from the slug or the data; left in place pending a source check",
+ "entries": {
+  "beit-elgomla/year-end-clearance-cairo-shibin-el-kom": {
+   "dir": "magazines/beit-elgomla/year-end-clearance-cairo-shibin-el-kom",
+   "pages": 16,
+   "offers": 0
+  },
+  "kazyon/one-day-offer-white-eggs": {
+   "dir": "magazines/kazyon/one-day-offer-white-eggs",
+   "pages": 1,
+   "offers": 0
+  },
+  "kheir-zaman/new-year-savings-16-to-31-december": {
+   "dir": "magazines/kheir-zaman/new-year-savings-16-to-31-december",
+   "pages": 25,
+   "offers": 0
+  },
+  "lulu/seasonal-delights-appliances-home": {
+   "dir": "magazines/lulu/seasonal-delights-appliances-home",
+   "pages": 25,
+   "offers": 0
+  },
+  "metro/surprise-savings-16-to-31-december": {
+   "dir": "magazines/metro/surprise-savings-16-to-31-december",
+   "pages": 61,
+   "offers": 0
+  },
+  "royal-house-supermarket/monthly-offers": {
+   "dir": "magazines/royal-house-supermarket/monthly-offers",
+   "pages": 43,
+   "offers": 0
+  },
+  "spinneys/dokki-opening-offers": {
+   "dir": "magazines/spinneys/dokki-opening-offers",
+   "pages": 3,
+   "offers": 0
+  },
+  "alrayah-market/crazy-hour": {
+   "dir": "magazines/alrayah-market/crazy-hour",
+   "pages": 14,
+   "offers": 0
+  },
+  "kazyon/fresh-produce-dates-deals": {
+   "dir": "magazines/kazyon/fresh-produce-dates-deals",
+   "pages": 2,
+   "offers": 0
+  },
+  "raneen/year-end-kitchenware-deals": {
+   "dir": "magazines/raneen/year-end-kitchenware-deals",
+   "pages": 45,
+   "offers": 0
+  },
+  "raneen/year-end-clothing-footwear-deals": {
+   "dir": "magazines/raneen/year-end-clothing-footwear-deals",
+   "pages": 34,
+   "offers": 0
+  },
+  "raneen/year-end-electrical-appliance-deals": {
+   "dir": "magazines/raneen/year-end-electrical-appliance-deals",
+   "pages": 7,
+   "offers": 0
+  }
+ }
+}
