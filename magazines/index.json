@@ -563,5 +563,13 @@
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers",
   "start": "2026-12-21",
   "store": "زهران ماركت"
+ },
+ "alrayah-market/crazy-hour-1": {
+  "dir": "magazines/alrayah-market/crazy-hour-1",
+  "end": "2026-12-23",
+  "pages": 14,
+  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/crazy-hour-1",
+  "start": "2026-12-23",
+  "store": "الراية ماركت"
  }
 }
