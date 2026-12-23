@@ -15,7 +15,7 @@ CAT = 'منزل وأجهزة'
 CAT_BED = 'مفروشات'
 CAT_ELEC = 'إلكترونيات'
 CAT_HOME = 'منزل وأجهزة'
-CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME}
+CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC}
 SS = 'ستانلس ستيل 18/10'
 
 # page -> list of (box, name, price, oldPrice, extra)
@@ -200,7 +200,31 @@ PAGES = {
         ([34, 78.8, 32, 16.5], 'zada دفاية 4 شمعة 2000 وات 2 زر أمان', 719, 817, {}),
         ([67, 78.8, 32, 16.5], 'zada دفاية 3 شمعة 1500/1800 وات', 469, 542, {}),
     ],
-}
+    14: [
+        ([2, 12, 31, 27], 'Apple iPhone 18 Pro 256GB - Burgundy', 108999, 121574, {'size': '٢٥٦ جيجا'}),
+        ([34, 12, 32, 27], 'SAMSUNG Galaxy S26 Ultra 12GB / 256GB', 75999, 83840, {'size': '١٢/٢٥٦ جيجا'}),
+        ([67, 12, 32, 27], 'SAMSUNG Galaxy S26 FE 5G 8GB / 512GB', 53999, 60749, {'size': '٨/٥١٢ جيجا'}),
+        ([2, 39, 31, 30], 'SAMSUNG Galaxy A18 4G 8GB / 256GB', 21499, 23949, {'size': '٨/٢٥٦ جيجا'}),
+        ([34, 39, 32, 30], 'HONOR Honor 600 8GB / 256GB', 30499, 33549, {'size': '٨/٢٥٦ جيجا'}),
+        ([67, 39, 32, 30], 'HONOR Honor X6E 4GB / 128GB', 11499, 12599, {'size': '٤/١٢٨ جيجا'}),
+        ([2, 69, 31, 25], 'Infinix Infinix Smart 20 4GB / 128GB', 9490, 11079, {'size': '٤/١٢٨ جيجا'}),
+        ([34, 69, 32, 25], 'Itel A200 Plus 3GB / 128GB', 7499, 8299, {'size': '٣/١٢٨ جيجا'}),
+        ([67, 69, 32, 25], 'Itel A100c 2GB / 64GB', 5899, 6499, {'size': '٢/٦٤ جيجا'}),
+    ],
+    15: [
+        ([2, 12, 31, 21], 'MEDIATECH Subwoofer MT-5333', 4999, 5744, {'promoNote': 'عدد 3 سماعات'}),
+        ([34, 12, 32, 21], 'MEDIATECH Subwoofer MT-5619B', 3499, 4459, {'promoNote': 'عدد 2 سماعة'}),
+        ([67, 12, 32, 21], 'MEDIATECH Subwoofer MT-330', 1999, 2455, {'promoNote': 'عدد 2 سماعة'}),
+        ([2, 34, 31, 21], 'PLATINUM SUB 2+1 (AH-6060) — LED Light - 40 W - 4.1 W×2 - USB BLUETOOTH AUX - REMOTE CONTROL', 3699, 4159, {}),
+        ([34, 34, 32, 21], 'PLATINUM SUB 2+1 (AH-4006) — LED Light - 10 W - 5 W×2 - USB BLUETOOTH AUX - REMOTE CONTROL', 1699, 2219, {}),
+        ([67, 34, 32, 21], 'PLATINUM SUB 8inch (AH-825) — LED Light - 10 W - USB BLUETOOTH AUX - REMOTE CONTROL', 1199, 1417, {}),
+        ([2, 55, 31, 20], 'TIGER Subwoofer TGT1500 — 10 inch', 5999, 7874, {'promoNote': '2 ساب + 3 سماعات'}),
+        ([34, 55, 32, 20], 'TIGER Subwoofer TG8500 — 10 inch', 3699, 4534, {'promoNote': '2 ساب + 2 سماعات'}),
+        ([67, 55, 32, 20], 'connectme Smart Watch — IP67 WIRELESS CHARGING', 749, 1639, {}),
+        ([2, 76, 31, 18], 'oraimo Smart Watch OSW-809 - Aether Black', 799, 924, {}),
+        ([34, 76, 32, 18], 'oraimo Earbuds SpaceBuds2 OTW-631 Space Grey', 2099, 2638, {}),
+        ([67, 76, 32, 18], 'oraimo FreePods Neo ENC Wireless Earbuds Up to 40 Hours Black - OTW-324', 699, 780, {}),
+    ],}
 
 
 def rows_for(page):
