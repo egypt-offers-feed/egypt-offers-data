@@ -8,8 +8,11 @@ DATETEXT = "من ٢٠ إلى ٣١ ديسمبر ٢٠٢٦"
 C3 = [(3.0, 32.0), (35.0, 65.0), (68.0, 97.0)]
 C2 = [(6.0, 47.0), (52.0, 96.0)]
 
+C3B = [(8.0, 35.0), (35.0, 64.0), (64.0, 91.0)]
+
 GRID = {
     2: (C3, [(8.0, 52.0), (56.0, 98.0)]),
+    3: (C3B, [(23.0, 58.0), (58.0, 93.0)]),
 }
 
 # (page, row, col, name, price, oldPrice, category, size, sizeValue, sizeUnit,
@@ -21,6 +24,12 @@ ROWS = [
     (2, 2, 1, "MOBILE SAMSUNG A18 4G 4+ 128GB", 13399, 14240, "إلكترونيات", "", None, None, None, None, None, None),
     (2, 2, 2, "MOBILE SAMSUNG A08 (6+ 128GB)", 13499, 14760, "إلكترونيات", "", None, None, None, None, None, None),
     (2, 2, 3, "MOBILE SAMSUNG A18 4G (6+ 128GB)", 15299, 16470, "إلكترونيات", "", None, None, None, None, None, None),
+    (3, 1, 1, "EARBUDS RECCI REP-W88", 999, 1200, "إلكترونيات", "", None, None, None, None, None, None),
+    (3, 1, 2, "WIRELESS SPEAKER RECCI W40", 1999, 2200, "إلكترونيات", "", None, None, None, None, None, None),
+    (3, 1, 3, "SMART WATCH JOYROOM FC3", 2699, 2900, "إلكترونيات", "", None, None, None, None, None, None),
+    (3, 2, 1, "EARBUDS RECCI G600C PRO", 950, 1099, "إلكترونيات", "", None, None, None, None, None, None),
+    (3, 2, 2, "EARBUDS RECCI REP-W99", 766, 850, "إلكترونيات", "", None, None, None, None, None, None),
+    (3, 2, 3, "POWER BANK RECCI RPB-W38 10000MAH", 1399, 1599, "إلكترونيات", "", None, None, None, None, None, None),
 ]
 
 
