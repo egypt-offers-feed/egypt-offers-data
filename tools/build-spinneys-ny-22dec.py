@@ -14,7 +14,7 @@ import json, os, re, sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STORE = 'سبينس'
-SLUG = 'spinneys-egypt/new-year-offers'
+SLUG = 'spinneys/new-year-offers'
 DIR = 'magazines/' + SLUG
 START, END = '2026-12-21', '2027-01-05'
 DATE_TEXT = 'من ٢١ ديسمبر إلى ٥ يناير ٢٠٢٧'
