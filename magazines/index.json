@@ -7,11 +7,6 @@
   "start": "2026-12-21",
   "store": "العثيم"
  },
- "alrayah-market/crazy-hour": {
-  "dir": "magazines/alrayah-market/crazy-hour",
-  "pages": 14,
-  "store": "الراية ماركت"
- },
  "alrayah-market/hello-winter-16-december": {
   "dir": "magazines/alrayah-market/hello-winter-16-december",
   "end": "2026-12-26",
@@ -519,13 +514,6 @@
   "start": "2026-12-21",
   "store": "رويال هاوس"
  },
- "spinneys-egypt/new-year-offers": {
-  "dir": "magazines/spinneys-egypt/new-year-offers",
-  "end": "2027-01-05",
-  "pages": 83,
-  "start": "2026-12-21",
-  "store": "سبينس"
- },
  "spinneys/dokki-opening-offers-16-december": {
   "cover": "p01.jpg",
   "dir": "magazines/spinneys/dokki-opening-offers-16-december",
@@ -543,6 +531,13 @@
   "pages": 2,
   "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/fish-festival",
   "start": "2026-12-17",
+  "store": "سبينس"
+ },
+ "spinneys/new-year-offers": {
+  "dir": "magazines/spinneys/new-year-offers",
+  "end": "2027-01-05",
+  "pages": 83,
+  "start": "2026-12-21",
   "store": "سبينس"
  },
  "supeco/new-damietta-branch-opening-offers": {
