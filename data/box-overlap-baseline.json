@@ -358,6 +358,20 @@
    "page": "p30.jpg",
    "file": "magazines/beit-elgomla/winter-offers-delta-landmark/p30.jpg",
    "ratio": 0.91
+  },
+  {
+   "a": "beitelgomla-dl-p34-01",
+   "b": "beitelgomla-dl-p34-07",
+   "page": "p34.jpg",
+   "file": "magazines/beit-elgomla/winter-offers-delta-landmark/p34.jpg",
+   "ratio": 0.93
+  },
+  {
+   "a": "beitelgomla-dl-p32-04",
+   "b": "beitelgomla-dl-p32-07",
+   "page": "p32.jpg",
+   "file": "magazines/beit-elgomla/winter-offers-delta-landmark/p32.jpg",
+   "ratio": 0.92
   }
  ]
 }
