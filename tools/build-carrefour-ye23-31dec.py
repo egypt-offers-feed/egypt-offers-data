@@ -26,6 +26,7 @@ SINGLE = {1: [[1.5, 55, 32, 97]]}
 AR_D = '٠١٢٣٤٥٦٧٨٩'
 SIMPLE_QTY = re.compile(r'^(\d+(?:\.\d+)?)\s*(جم|جرام|كجم|كيلو|كيلوجرام|مل|ملل|ملي|لتر)$')
 BUNDLE_QTY = re.compile(r'^(\d+)\s*[×x*]\s*(\d+(?:\.\d+)?)\s*(جم|جرام|كجم|مل|لتر)$')
+RANGE_QTY = re.compile(r'^(\d+)\s*-\s*(\d+)\s*(جم|جرام|كجم|مل|لتر)$')
 
 
 def _norm(s):
@@ -37,8 +38,12 @@ def unit_fields(size, price):
     t = _norm(size or '').strip()
     if not t:
         return {}
+    mr = RANGE_QTY.match(t)
     mb = BUNDLE_QTY.match(t)
-    if mb:  # باكدج N × M: الإجمالي هو اللي بيتحسب
+    if mr:  # مدى مطبوع: الحد الأدنى هو اللي بيتحسب، زي باقي الداتا
+        q = float(mr.group(1))
+        u = mr.group(3)
+    elif mb:  # باكدج N × M: الإجمالي هو اللي بيتحسب
         q = float(mb.group(1)) * float(mb.group(2))
         u = mb.group(3)
     elif any(h in t for h in ('×', '*', '+', 'أو', ' او ', 'مجان', 'هدية')):
