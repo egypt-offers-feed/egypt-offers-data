@@ -6,7 +6,9 @@ this gate refuses the same way, locally, before a push:
 
   A. the size prints a pack ("... × 3 قطع", "5 + 1") and packCount is empty;
   B. packCount is filled but sizeValue is not the printed inner quantity times it;
-  C. unitPrice does not match price / sizeValue for the stated unitBasis.
+  C. unitPrice does not match price / sizeValue for the stated unitBasis, or
+     price / (sizeValue x packCount) when the row follows Main's 23 Dec shape
+     (packCount = the printed count, sizeValue = the size of one unit).
 
 Only rows whose sizeUnit is a count (pcs) are held to A and B: a weight or volume
 size like "12 × 600 مل" already carries its total in grams or millilitres, and the
@@ -68,8 +70,11 @@ def main(path='offers.json'):
             basis, factor = UNIT[su]
             if ub == basis:
                 want = float(price) / (float(sv) / factor)
+                # Main, 23 Dec: packCount = the printed count, sizeValue = one unit's
+                # size, so the total is the product. Accept that shape too.
+                alt = float(price) / (float(sv) * float(pc) / factor) if pc else None
                 tol = max(0.005, 0.02 * want)
-                if abs(float(up) - want) > tol:
+                if abs(float(up) - want) > tol and (alt is None or abs(float(up) - alt) > max(0.005, 0.02 * alt)):
                     errors.append((rid, 'C', 'unitPrice %g but price %g / sizeValue %g = %.4f %s'
                                    % (float(up), float(price), float(sv), want, ub)))
     new = [e for e in errors if e[0] not in base]
