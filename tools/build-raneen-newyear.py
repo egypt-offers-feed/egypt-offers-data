@@ -16,7 +16,7 @@ CAT_BED = 'مفروشات'
 CAT_ELEC = 'إلكترونيات'
 CAT_HOME = 'منزل وأجهزة'
 CAT_CLOTHES = 'ملابس'
-CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC, 16: CAT_HOME, 17: CAT_HOME, 18: CAT_HOME, 19: CAT_HOME, 20: CAT_HOME, 21: CAT_HOME, 22: CAT_HOME, 23: CAT_HOME, 24: CAT_HOME, 25: CAT_HOME, 26: CAT_HOME, 27: CAT_HOME, 28: CAT_HOME, 29: CAT_HOME, 30: CAT_HOME, 31: CAT_HOME, 32: CAT_HOME, 33: CAT_HOME, 34: CAT_HOME, 35: CAT_HOME, 36: CAT_HOME, 37: CAT_HOME, 38: CAT_HOME, 39: CAT_HOME, 40: CAT_HOME, 41: CAT_CLOTHES}
+CATEGORIES = {3: CAT_BED, 4: CAT_ELEC, 5: CAT_ELEC, 6: CAT_HOME, 7: CAT_HOME, 8: CAT_HOME, 9: CAT_HOME, 10: CAT_HOME, 11: CAT_HOME, 12: CAT_HOME, 13: CAT_HOME, 14: CAT_ELEC, 15: CAT_ELEC, 16: CAT_HOME, 17: CAT_HOME, 18: CAT_HOME, 19: CAT_HOME, 20: CAT_HOME, 21: CAT_HOME, 22: CAT_HOME, 23: CAT_HOME, 24: CAT_HOME, 25: CAT_HOME, 26: CAT_HOME, 27: CAT_HOME, 28: CAT_HOME, 29: CAT_HOME, 30: CAT_HOME, 31: CAT_HOME, 32: CAT_HOME, 33: CAT_HOME, 34: CAT_HOME, 35: CAT_HOME, 36: CAT_HOME, 37: CAT_HOME, 38: CAT_HOME, 39: CAT_HOME, 40: CAT_HOME, 41: CAT_CLOTHES, 42: CAT_CLOTHES}
 SS = 'ستانلس ستيل 18/10'
 
 # page -> list of (box, name, price, oldPrice, extra)
@@ -612,6 +612,20 @@ PAGES = {
         ([3.4, 78.0, 30.0, 17.8], 'هودي بزك أطفال', 349, 499, {'size': 'مقاس 4 : 10 سنوات - أسود'}),
         ([35.4, 78.0, 30.0, 17.8], 'جيل باك سوبر رجالي 3 قطع', 359, 389, {'size': 'أبيض - مقاس S : 3XL'}),
         ([67.4, 78.0, 30.0, 17.8], 'جيل باك بوكسر رجالي 3 قطع', 259, 279, {'size': 'أشكال والوان مختلفة - مقاس S : 3XL'}),
+    ],
+    42: [
+        ([3.4, 12.6, 30.0, 21.4], 'سليبر حريمي', 129, 179, {'size': 'ألوان - مقاس 37 : 41'}),
+        ([35.4, 12.6, 30.0, 21.4], 'كوتشي حريمي', 249, 399, {'size': 'ألوان - موديلات مختلفة - مقاس 37 : 41'}),
+        ([67.4, 12.6, 30.0, 21.4], 'سكتشر بنص حريمي', 299, 499, {'size': 'ألوان مختلفة - مقاس 38 : 41'}),
+        ([3.4, 35.3, 30.0, 19.2], 'سليبر رجالي', 129, 199, {'size': 'ألوان - مقاس 42 : 45'}),
+        ([35.4, 35.3, 30.0, 19.2], 'كوتشي رجالي تريكو', 249, 499, {'size': 'موديلات مختلفة - ألوان - مقاس 41 : 45'}),
+        ([67.4, 35.3, 30.0, 19.2], 'سكتشر بنص رجالي', 299, 499, {'size': 'ألوان مختلفة - مقاس 41 : 45'}),
+        ([3.4, 56.8, 30.0, 18.6], 'سليبر حريمي', 129, 199, {'size': 'ألوان - مقاس 37 : 40'}),
+        ([35.4, 56.8, 30.0, 18.6], 'كوتشي حريمي جلد', 249, 499, {'size': 'مقاس 37 : 40'}),
+        ([67.4, 56.8, 30.0, 18.6], 'كوتشي رجالي بنص', 499, 799, {'size': 'نعل إسباني - ألوان - مقاس 41 : 46'}),
+        ([3.4, 78.6, 30.0, 17.2], 'سليبر رجالي', 129, 249, {'size': 'مقاس 41 : 45'}),
+        ([35.4, 78.6, 30.0, 17.2], 'كوتشي رجالي جلد', 249, 549, {'size': 'مقاس 41 : 45'}),
+        ([67.4, 78.6, 30.0, 17.2], 'كوتشي رجالي', 499, 799, {'size': 'نعل إسباني - ألوان - مقاس 41 : 46'}),
     ],
 }
 
