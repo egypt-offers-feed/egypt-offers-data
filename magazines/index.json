@@ -519,11 +519,6 @@
   "start": "2026-12-21",
   "store": "رويال هاوس"
  },
- "royal-house-supermarket/monthly-offers": {
-  "dir": "magazines/royal-house-supermarket/monthly-offers",
-  "pages": 43,
-  "store": "رويال هاوس"
- },
  "spinneys-egypt/new-year-offers": {
   "dir": "magazines/spinneys-egypt/new-year-offers",
   "end": "2027-01-05",
