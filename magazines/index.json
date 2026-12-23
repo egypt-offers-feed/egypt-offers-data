@@ -127,11 +127,23 @@
  },
  "bim/two-day-egg-offers-18-to-19-december": {
   "dir": "magazines/bim/two-day-egg-offers-18-to-19-december",
-  "pages": 4
+  "end": "2026-12-19",
+  "endDate": "2026-12-19",
+  "pages": 4,
+  "pagesRemoved": 4,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-18"
  },
  "bim/two-day-offers-18-to-19-december": {
   "dir": "magazines/bim/two-day-offers-18-to-19-december",
-  "pages": 1
+  "end": "2026-12-19",
+  "endDate": "2026-12-19",
+  "pages": 1,
+  "pagesRemoved": 1,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-18"
  },
  "bim/weekend-offers-10-december": {
   "cover": "p01.jpg",
@@ -270,9 +282,14 @@
   "prunedOn": "2026-12-19"
  },
  "hyper-panda/weekend-offers-17-to-19-december": {
-  "cover": "p01.jpg",
   "dir": "magazines/hyper-panda/weekend-offers-17-to-19-december",
-  "pages": 17
+  "end": "2026-12-19",
+  "endDate": "2026-12-19",
+  "pages": 17,
+  "pagesRemoved": 17,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-17"
  },
  "hyper-panda/year-end-and-new-year-savings-16-december": {
   "dir": "magazines/hyper-panda/year-end-and-new-year-savings-16-december",
@@ -297,7 +314,13 @@
  },
  "kazyon/fresh-offers-17-to-19-december": {
   "dir": "magazines/kazyon/fresh-offers-17-to-19-december",
-  "pages": 3
+  "end": "2026-12-19",
+  "endDate": "2026-12-19",
+  "pages": 3,
+  "pagesRemoved": 3,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-17"
  },
  "kazyon/one-day-offer-14-december": {
   "dir": "magazines/kazyon/one-day-offer-14-december",
@@ -347,7 +370,13 @@
  },
  "kazyon/smashing-prices-17-to-21-december": {
   "dir": "magazines/kazyon/smashing-prices-17-to-21-december",
-  "pages": 2
+  "end": "2026-12-21",
+  "endDate": "2026-12-21",
+  "pages": 2,
+  "pagesRemoved": 2,
+  "pruneReason": "catalogue expired with zero extracted offers",
+  "prunedOn": "2026-12-23",
+  "start": "2026-12-17"
  },
  "kazyon/weekly-price-surprise-15-december": {
   "dir": "magazines/kazyon/weekly-price-surprise-15-december",
