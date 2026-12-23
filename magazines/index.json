@@ -860,5 +860,14 @@
   "end": "2026-12-29",
   "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/ramadan-savers-2",
   "store": "لولو"
+ },
+ "raneen/kids-toys-needs": {
+  "dir": "magazines/raneen/kids-toys-needs",
+  "pages": 44,
+  "cover": "p01.jpg",
+  "start": "2026-12-24",
+  "end": "2026-12-28",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-needs",
+  "store": "رنين"
  }
 }
