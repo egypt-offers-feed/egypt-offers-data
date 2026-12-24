@@ -42,7 +42,7 @@ def unit_bits(sizeUnit, sv, price):
     if not sizeUnit or not sv:
         return '', '', None
     if sizeUnit == 'g':
-        if sv <= 50 and cat_is_care:
+        if sv <= 50:  # check-size-ranges: no unit price on non-food at 50 g or less
             return None, None, None
         return 'كجم', 'وزن', round(price / (sv / 1000.0), 2)
     if sizeUnit == 'kg':
