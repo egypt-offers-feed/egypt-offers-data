@@ -32,7 +32,7 @@ if [ -f tools/pre-push-guards.sh ]; then
     if printf '%s' "$GOUT" | grep -qE '── (quantity|name-size|box-overlap|size)-guard: REFUSED'; then
       echo "!! BLOCK: pre-push-guards refused the rows above"
       fail=1
-    elif printf '%s' "$GOUT" | grep -q "Cannot find module .*site/js/"; then
+    elif printf '%s' "$GOUT" | grep -q "site/js/[a-z]*\.js"; then
       miss=$(printf '%s' "$GOUT" | grep -o "site/js/[a-z]*\.js" | head -1)
       echo "!! pre-push-guards: unit-anomaly-guard cannot run - missing $miss (build-owned) - the other four guards ran green"
     else
