@@ -1,0 +1,375 @@
+{
+ "note": "Rows reviewed by hand and confirmed genuinely small; the size guard skips them. A row here is still fixed by price-fixes.json when the print says otherwise.",
+ "ids": {
+  "zahran-3cd48e80": {
+   "size": "75جم",
+   "price": 280,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "zahran-e8568e9c": {
+   "size": "75جم",
+   "price": 280,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "zahran-5240398a": {
+   "size": "4جم",
+   "price": 94,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "zahran-c5845f49": {
+   "size": "75جم",
+   "price": 160,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "zahran-c3d8e1c9": {
+   "size": "1.8جم",
+   "price": 106,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "zahran-76724f3e": {
+   "size": "11جم",
+   "price": 129,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "zahran-4bb9b3c0": {
+   "size": "90جم",
+   "price": 145,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "zahran-46a9ef77": {
+   "size": "18.5جم",
+   "price": 152,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "zahran-05613da1": {
+   "size": "10جم",
+   "price": 142,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-d3cc3760": {
+   "size": "50جم",
+   "price": 115.99,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-3ef0a35b": {
+   "size": "80جم",
+   "price": 339.99,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-2d900761": {
+   "size": "18جم",
+   "price": 169.99,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-98e0e101": {
+   "size": "20جم",
+   "price": 164.99,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-17b2a27a": {
+   "size": "58جم",
+   "price": 145.99,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-d0a6ef2d": {
+   "size": "40جم",
+   "price": 149.99,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-ec19a435": {
+   "size": "40جم",
+   "price": 174.99,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-6bef83ec": {
+   "size": "27جم",
+   "price": 199.99,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-4147660c": {
+   "size": "7جم",
+   "price": 75.99,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-89e27211": {
+   "size": "8جم",
+   "price": 66.99,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-e0460dce": {
+   "size": "70جم",
+   "price": 139.99,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-82c41c56": {
+   "size": "4.8جم",
+   "price": 94.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "metro-42155450": {
+   "size": "50ملل",
+   "price": 119.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "spinneys-29466871": {
+   "size": "29ملل",
+   "price": 229.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "spinneys-94b49666": {
+   "size": "29ملل",
+   "price": 489.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "spinneys-80e53156": {
+   "size": "82جم",
+   "price": 106.25,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "spinneys-2f21c620": {
+   "size": "72جم",
+   "price": 121.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "hyper-bc98b4a565": {
+   "size": "75 مل",
+   "price": 114.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "hyper-a7034547d9": {
+   "size": "75 مل",
+   "price": 114.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "othaim-632fbdf678": {
+   "size": "عرض",
+   "price": 109.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "othaim-7105143070": {
+   "size": "90جرام",
+   "price": 214.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "othaim-2e5458c487": {
+   "size": "95جرام",
+   "price": 135.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "hyperone-c04ddbab42": {
+   "size": "90مل",
+   "price": 299.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "bassem-718-00": {
+   "size": "",
+   "price": 254.9,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "bassem-718-08": {
+   "size": "",
+   "price": 519.9,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "royalhouse-99064430": {
+   "size": "90 جم",
+   "price": 455.5,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "royalhouse-c64f6b1e": {
+   "size": "30 جم",
+   "price": 157.75,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "lulu-9e229a00a9": {
+   "size": "330مل",
+   "price": 3009,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "lulusd-753b537eca": {
+   "size": "20 مل",
+   "price": 179.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "lulusd-229b7270e7": {
+   "size": "4.3 جم",
+   "price": 86.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "lulusd-6c32d62448": {
+   "size": "57 جم × 3",
+   "price": 111.5,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "lulusd-31aeeb3fce": {
+   "size": "80 جم × 10",
+   "price": 103.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "lulusd-089f0d22eb": {
+   "size": "10 × 30 جم",
+   "price": 117.95,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "bassem-885-01": {
+   "size": "",
+   "price": 494.9,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "samy-914-02": {
+   "size": "",
+   "price": 256.75,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "samy-918-13": {
+   "size": "",
+   "price": 129.5,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "samy-933-03": {
+   "size": "",
+   "price": 252.5,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "samy-934-03": {
+   "size": "",
+   "price": 104.5,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "samy-936-03": {
+   "size": "٩٢,٤ جم",
+   "price": 121.75,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "samy-937-07": {
+   "size": "",
+   "price": 129.75,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "samy-953-09": {
+   "size": "",
+   "price": 185.5,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "samy-953-13": {
+   "size": "",
+   "price": 179.75,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "samy-953-14": {
+   "size": "",
+   "price": 179.75,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "samy-953-15": {
+   "size": "",
+   "price": 165.5,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "samy-953-16": {
+   "size": "",
+   "price": 179.75,
+   "note": "reviewed 13 Dec 2026: genuinely that small (sachet/mini/cosmetic) — per-unit price is real"
+  },
+  "beitelgomla-24c1b751": {
+   "size": "٧٥ مل",
+   "price": 114.95,
+   "note": "reviewed 15 Dec 2026 on the printed cell: genuinely that small (body mist 75 ml, printed on the cell) — per-unit price is real"
+  },
+  "beitelgomla-d83c660e": {
+   "size": "٣٠ مل",
+   "price": 114.95,
+   "note": "reviewed 15 Dec 2026 on the printed cell: genuinely that small (hair serum 30 ml, printed on the cell) — per-unit price is real"
+  },
+  "othaim-3666237f": {
+   "size": "6 جم × 12",
+   "price": 109.95,
+   "note": "reviewed 16 Dec 2026: 12 ساشيه × 6 جم — عبوة صغيرة حقيقية، الاسم والمقاس متطابقين (مش مقاس مقطوع)"
+  },
+  "othaim-fc127876": {
+   "size": "95 جم",
+   "price": 214.95,
+   "note": "reviewed 16 Dec 2026: نسكافيه جولد ريفيل 95 جم — عبوة صغيرة أصلًا، الاسم والمقاس متطابقين"
+  },
+  "othaim-3fb854dd": {
+   "size": "95 جم",
+   "price": 135.95,
+   "note": "reviewed 16 Dec 2026: نسكافيه كلاسيك كيس 95 جم — عبوة صغيرة أصلًا، الاسم والمقاس متطابقين"
+  },
+  "seoudi-07721cea4a": {
+   "size": "82 g",
+   "price": 104.95,
+   "note": "reviewed 16 Dec 2026: M&M's Peanuts 82 g — عبوة صغيرة أصلًا، المقاس مكتوب في الاسم"
+  },
+  "fergany-p40-1-1": {
+   "size": "95 مل",
+   "price": 139.99,
+   "note": "reviewed 16 Dec 2026: ريفولي سبلاش 95 مل — سبراي صغير، الاسم والمقاس متطابقين"
+  },
+  "fergany-p41-1-3": {
+   "size": "50 مل",
+   "price": 134.99,
+   "note": "reviewed 16 Dec 2026: نيفيا سبراي 50 مل — عبوة سفر صغيرة، الاسم والمقاس متطابقين"
+  },
+  "lulu-8f911081": {
+   "size": "٩٥ جم",
+   "price": 114.95,
+   "note": "reviewed 16 Dec 2026: الفلاير (lulu mega-offers-16-december p09) مطبوع «Nescafe Clasic Instant Coffee Pouch 95g» بسعر 114.95 — عبوة 95 جم حقيقية"
+  },
+  "lulu-328588ac": {
+   "size": "٨٠ جم",
+   "price": 129.95,
+   "note": "reviewed 16 Dec 2026: الفلاير (lulu mega-offers-16-december p10) مطبوع «Milk Chocolate Kunfa & Pistachio 80g» بسعر 129.95 — عبوة 80 جم حقيقية"
+  },
+  "panda-p01-5": {
+   "size": "70 مل",
+   "price": 219.95,
+   "note": "reviewed 16 Dec 2026: ماي جولد عصير فوار 70 مل — عبوة صغيرة حقيقية، الاسم والمقاس متطابقين"
+  },
+  "metro-3776e391": {
+   "size": "٨٢ جم",
+   "price": 104.99,
+   "note": "reviewed 16 Dec 2026: flyer p39 prints «m&m's treat bag 82g» at 104.99 (crossed 124.95, discount 19.95) — genuinely that small, food, per-kg price is real"
+  },
+  "fathalla-279d50e0": {
+   "size": "٩٠ جم",
+   "price": 470.0,
+   "note": "reviewed 16 Dec 2026: Fathalla flyer p16/p17 prints these as small coffee packs — دافيدوف ٩٠ جم at 470 (was 576, save 20%) and الحموي ٥٠ جم at 170 (was 209, save 19%) seen on the page itself. The per-kg figure is the row's own price ÷ size to the cent (470/0.09 = 5222.22), not a guess; premium coffee at 1.3–5.2k/kg is the product, not a defect."
+  },
+  "fathalla-29d62693": {
+   "size": "٩٠ جم",
+   "price": 170.0,
+   "note": "TEMPORARY 2026-12-16 (owner's order via main): flyer magazines/fathalla-market/household-grocery-offers-15-december p17 prints «الحموي قهوة سادة ووسط/فاتح ٩٠ جم» at 170 (was 209, 19% off) — size and price both match this row. Owner suspects the size; kept visible as a TEMPORARY entry until he decides."
+  },
+  "fathalla-29d62693-2": {
+   "size": "٩٠ جم",
+   "price": 170.0,
+   "note": "TEMPORARY 2026-12-16 (owner's order via main): same printed cell as fathalla-29d62693 (سادة ووسط/فاتح) on p17, 170 (was 209) — size and price both match this row. Owner suspects the size; kept visible as a TEMPORARY entry until he decides."
+  },
+  "fathalla-29d62693-3": {
+   "size": "٩٠ جم",
+   "price": 170.0,
+   "note": "TEMPORARY 2026-12-16 (owner's order via main): same printed cell as fathalla-29d62693 (سادة ووسط/فاتح) on p17, 170 (was 209) — size and price both match this row. Owner suspects the size; kept visible as a TEMPORARY entry until he decides."
+  },
+  "fathalla-5c1fd465": {
+   "size": "٢٥٠ جم",
+   "price": 120.0,
+   "note": "TEMPORARY 2026-12-16 (owner's order via main): flyer p17 prints «سليمان بن سادة ٢٥٠ جم» at 120 (was 145, 17% off) — the printed size is 250 جم, so this row is not a truncated small size."
+  },
+  "fathalla-af317fc7": {
+   "size": "٩٠ جم",
+   "price": 120.0,
+   "note": "TEMPORARY 2026-12-16 (owner's order via main): flyer p18 prints «توفيفيل نوتزيلا ٩٠ جم» at 120 (was 149, 19% off) — size and price both match this row. Owner suspects the size; kept visible as a TEMPORARY entry until he decides."
+  },
+  "panda-p46-3": {
+   "size": "٤٧.٥ جم",
+   "price": 137.95,
+   "note": "TEMPORARY 2026-12-16 (owner's order via main): flyer magazines/hyper-panda/year-end-and-new-year-savings-16-december p46 prints «نسكافيه جولد ٤٧.٥ جم» at 137.95 (was 152.50) — size and price both match this row. Owner suspects the size; kept visible as a TEMPORARY entry until he decides."
+  },
+  "beitelgomla-yec-p11-05": {
+   "size": "١٠ جم × ٦",
+   "price": 289.95,
+   "note": "reviewed 24 Dec 2026: حنة شعر جلورى ١٠ جم × ٦ أكياس = ٦٠ جم بـ٢٨٩٫٩٥ (٤٨٣٢٫٥/كجم) — الفلاير بيقول «١٠ جم * ٦» وسعر القطعة ٤٩٫٩٥ جنبها، فالحساب سليم · magazines/beit-elgomla/year-end-clearance-alexandria/p11.jpg"
+  }
+ }
+}

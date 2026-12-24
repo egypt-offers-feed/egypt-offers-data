@@ -23,12 +23,24 @@ run old-price      python3 tools/check-old-price.py
 run quantity       python3 tools/check-quantity.py
 run srcbox         python3 tools/check-srcbox.py
 run printed-size   python3 tools/check-printed-size.py
-# build agent's five guards (quantity, name-size, box-overlap, size, unit-anomaly)
-GUARDS="${PRE_PUSH_GUARDS:-$HOME/.awfar/tools/pre-push-guards.sh}"
-if [ -f "$GUARDS" ]; then
-  run pre-push-guards bash "$GUARDS" offers.json
+# build agent's five guards (quantity, name-size, box-overlap, size, unit-anomaly),
+# vendored in this repo: tools/pre-push-guards.sh + scripts/*.mjs
+if [ -f tools/pre-push-guards.sh ]; then
+  GOUT=$(AWFAR_ROOT="$PWD" bash tools/pre-push-guards.sh offers.json 2>&1); grc=$?
+  printf '%s\n' "$GOUT" | grep -E '^(──|box-overlap|pre-push)' | head -12
+  if [ $grc -ne 0 ]; then
+    if printf '%s' "$GOUT" | grep -qE '── (quantity|name-size|box-overlap|size)-guard: REFUSED'; then
+      echo "!! BLOCK: pre-push-guards refused the rows above"
+      fail=1
+    elif printf '%s' "$GOUT" | grep -q 'Cannot find module .*site/js/model.js'; then
+      echo "!! pre-push-guards: unit-anomaly-guard needs site/js/model.js (build-owned, not in this repo) - the other four ran green"
+    else
+      echo "!! BLOCK: pre-push-guards failed"; fail=1
+    fi
+  fi
 else
-  echo "== pre-push-guards: SKIPPED - not installed at $GUARDS"
+  echo "!! BLOCK: tools/pre-push-guards.sh missing"
+  fail=1
 fi
 # informational only: known pre-existing violations on lulu-rs23 pages
 echo "-- srcbox-area (informational, not blocking): $(python3 tools/check-srcbox-area.py 2>&1 | tail -1)"
