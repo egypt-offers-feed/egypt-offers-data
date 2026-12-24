@@ -14,6 +14,12 @@ run() {
     fail=1
   fi
 }
+# guards must run on exactly what will be pushed: refuse a dirty tree
+if [ -n "$(git status --porcelain)" ]; then
+  echo "!! BLOCK: working tree not clean - commit first, guards must judge the committed state"
+  git status --porcelain | head -10
+  exit 1
+fi
 run precommit      python3 tools/precommit-check.py
 run unit-total     python3 tools/check-unit-total.py
 run size-ranges    python3 tools/check-size-ranges.py
