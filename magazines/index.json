@@ -875,5 +875,13 @@
   "start": "2026-12-24",
   "end": "2027-01-10",
   "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/happy-new-year-offers"
+ },
+ "el-fergany-market/year-end-discounts": {
+  "store": "الفرجاني",
+  "dir": "magazines/el-fergany-market/year-end-discounts",
+  "pages": 57,
+  "start": "2026-12-24",
+  "end": "2027-01-10",
+  "srcWeb": "https://www.wowdeals.me/eg/el-fergany-market/catalogs/year-end-discounts"
  }
 }
