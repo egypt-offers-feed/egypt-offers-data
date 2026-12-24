@@ -82,9 +82,9 @@ def main(argv):
             print('  %-12s %3d  %s' % (kind, len(group), stores))
             if quiet and kind == 'A_amount':
                 continue
-            for r, a, b in group[:10]:
-                print('     %-24s price=%-9s oldPrice=%-9s printedDiscount=%-6s amount=%-8s percent=%-6s %s'
-                      % (r.get('id'), r.get('price'), r.get('oldPrice'), r.get('printedDiscount'),
+            for n, (r, a, b) in enumerate(group[:10], 1):
+                print('     %d of %d  %-24s price=%-9s oldPrice=%-9s printedDiscount=%-6s amount=%-8s percent=%-6s %s'
+                      % (n, len(group), r.get('id'), r.get('price'), r.get('oldPrice'), r.get('printedDiscount'),
                          a, b, (r.get('name') or '')[:34]))
         if baskets.get('A_amount'):
             failed = True

@@ -59,7 +59,7 @@ def main():
     n_acc=len([i for i in bad if i in accepted])
     n_leg=len([i for i in bad if i in legacy])
     print(f'{len(bad)} boxes under 60% of their page median: {n_acc} بوكس صغير مقبول, {n_leg} legacy, {len(new)} open')
-    for i,v in list(new.items())[:20]: print('  NEW',i,v)
+    for n,(i,v) in enumerate(list(new.items())[:20],1): print(f'  NEW {n} of {len(new)}',i,v)
     if stale: print(f'  {len(stale)} baseline rows no longer violate (remove them from {BASE})')
     if new: sys.exit(1)
 

@@ -72,7 +72,7 @@ def main():
     for b in bad:
         print('  %-30s %-22s price=%-8s pack=%-3s stored=%-9s expected=%s' % b)
     if unsure:
-        print('  unclear: ' + ', '.join(unsure[:15]) + (' ...' if len(unsure) > 15 else ''))
+        print('  unclear (first %d of %d): ' % (min(15, len(unsure)), len(unsure)) + ', '.join(unsure[:15]))
     return 1 if bad else 0
 
 

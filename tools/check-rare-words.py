@@ -51,6 +51,6 @@ for sig,items in index.items():
                 pairs.setdefault(key,[]).append((ra['id'],ra['name'][:50],rb['id'],rb['name'][:50]))
 for (a,b),where in sorted(pairs.items()):
     print(f'PAIR {a!r} ~ {b!r}   ({len(where)} row pair(s))')
-    for w in where[:2]: print(f'     {w[0]} | {w[1]}   <->   {w[2]} | {w[3]}')
+    for n, w in enumerate(where[:2], 1): print(f'     {n} of {len(where)}: {w[0]} | {w[1]}   <->   {w[2]} | {w[3]}')
 print(f'{len(rows)} rows, {len(pairs)} word pairs that differ by one letter between otherwise identical rows')
 if '--fail' in sys.argv and pairs: sys.exit(1)

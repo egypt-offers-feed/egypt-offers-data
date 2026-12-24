@@ -60,8 +60,8 @@ def report(bad, where):
     print("BLOCKED: an index file loses keys %s." % where, file=sys.stderr)
     for path, gone, counts in bad:
         print("  %s: %s -> %s keys" % (path, counts[0], counts[1]), file=sys.stderr)
-        for k in gone[:10]:
-            print("    - %s" % k, file=sys.stderr)
+        for n, k in enumerate(gone[:10], 1):
+            print("    - %d of %d: %s" % (n, len(gone), k), file=sys.stderr)
     print("Edit the index one key at a time (tools/index-add.py), or run with "
           "ALLOW_INDEX_SHRINK=1 if the removal is intended.", file=sys.stderr)
 
