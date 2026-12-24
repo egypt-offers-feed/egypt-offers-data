@@ -237,6 +237,15 @@
   "start": "2026-12-23",
   "store": "كارفور"
  },
+ "fathalla-market/galaxy-z-fold8-free-gifts": {
+  "cover": "p01.jpg",
+  "dir": "magazines/fathalla-market/galaxy-z-fold8-free-gifts",
+  "end": "2026-12-31",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/galaxy-z-fold8-free-gifts",
+  "start": "2026-12-19",
+  "store": "فتح الله ماركت"
+ },
  "fathalla-market/household-grocery-offers-15-december": {
   "cover": "p01.jpg",
   "dir": "magazines/fathalla-market/household-grocery-offers-15-december",
