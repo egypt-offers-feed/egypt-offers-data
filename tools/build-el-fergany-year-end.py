@@ -78,7 +78,7 @@ def rows():
             'srcPage': '%s/%s' % (DIR, p), 'pageNo': page,
             'flyerFile': '%s/%s.jpg' % (DIR, p), 'srcBox': c['box'],
             'srcWeb': SRC_WEB,
-            'printedDiscount': None, 'printedSavings': None,
+            'printedDiscount': c.get('pd'), 'printedSavings': c.get('ps'),
             'discountCalc': round((1 - price / old) * 100, 1) if old else None,
             'productKey': pkey(c['name']),
         }
