@@ -50,6 +50,14 @@
   "start": "2026-12-18",
   "store": "الراية ماركت"
  },
+ "awlad-ragab/happy-new-year-offers": {
+  "dir": "magazines/awlad-ragab/happy-new-year-offers",
+  "end": "2027-01-10",
+  "pages": 17,
+  "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/happy-new-year-offers",
+  "start": "2026-12-24",
+  "store": "أولاد رجب"
+ },
  "awlad-ragab/merry-christmas-10-december": {
   "cover": "p01.jpg",
   "dir": "magazines/awlad-ragab/merry-christmas-10-december",
@@ -60,6 +68,22 @@
   "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/merry-christmas-10-december",
   "start": "2026-12-10",
   "store": "أولاد رجب"
+ },
+ "bassem-market/bottled-water-weekend-deals-mokattam": {
+  "dir": "magazines/bassem-market/bottled-water-weekend-deals-mokattam",
+  "end": "2026-12-26",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/bottled-water-weekend-deals-mokattam",
+  "start": "2026-12-24",
+  "store": "باسم ماركت"
+ },
+ "bassem-market/new-year-offers-cairo-branches": {
+  "dir": "magazines/bassem-market/new-year-offers-cairo-branches",
+  "end": "2027-01-10",
+  "pages": 79,
+  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/new-year-offers-cairo-branches",
+  "start": "2026-12-24",
+  "store": "باسم ماركت"
  },
  "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
   "cover": "p01.jpg",
@@ -140,6 +164,15 @@
   "pages": 3,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/super-savings-on-essentials",
   "start": "2026-12-24",
+  "store": "بيم"
+ },
+ "bim-egypt/two-day-pantry-essentials": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/two-day-pantry-essentials",
+  "end": "2026-12-26",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/two-day-pantry-essentials",
+  "start": "2026-12-25",
   "store": "بيم"
  },
  "bim-egypt/weekend-cleaning-baby-care-offers": {
@@ -237,6 +270,14 @@
   "start": "2026-12-23",
   "store": "كارفور"
  },
+ "el-fergany-market/year-end-discounts": {
+  "dir": "magazines/el-fergany-market/year-end-discounts",
+  "end": "2027-01-10",
+  "pages": 57,
+  "srcWeb": "https://www.wowdeals.me/eg/el-fergany-market/catalogs/year-end-discounts",
+  "start": "2026-12-24",
+  "store": "الفرجاني"
+ },
  "fathalla-market/galaxy-z-fold8-free-gifts": {
   "cover": "p01.jpg",
   "dir": "magazines/fathalla-market/galaxy-z-fold8-free-gifts",
@@ -263,6 +304,16 @@
   "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/peros-laundry-pods-offers",
   "start": "2026-11-16",
+  "store": "فتح الله ماركت"
+ },
+ "fathalla-market/weekend-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/fathalla-market/weekend-offers",
+  "end": "2026-12-26",
+  "endDate": "2026-12-26",
+  "pages": 33,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/weekend-offers",
+  "start": "2026-12-24",
   "store": "فتح الله ماركت"
  },
  "fathalla-market/winter-needs-this": {
@@ -384,6 +435,22 @@
   "start": "2026-12-23",
   "store": "كازيون"
  },
+ "kazyon/marjana-oil-special-offer": {
+  "dir": "magazines/kazyon/marjana-oil-special-offer",
+  "end": "2026-12-31",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/marjana-oil-special-offer",
+  "start": "2026-12-24",
+  "store": "كازيون"
+ },
+ "kazyon/one-day-offer-crystal-sunflower-oil": {
+  "dir": "magazines/kazyon/one-day-offer-crystal-sunflower-oil",
+  "end": "2026-12-25",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer-crystal-sunflower-oil",
+  "start": "2026-12-25",
+  "store": "كازيون"
+ },
  "kazyon/one-day-savings": {
   "dir": "magazines/kazyon/one-day-savings",
   "end": "2026-12-23",
@@ -463,6 +530,14 @@
   "end": "2026-12-31",
   "pages": 61,
   "start": "2026-12-16",
+  "store": "مترو ماركت"
+ },
+ "metro/weekend-offers": {
+  "dir": "magazines/metro/weekend-offers",
+  "end": "2026-12-26",
+  "pages": 26,
+  "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/weekend-offers",
+  "start": "2026-12-24",
   "store": "مترو ماركت"
  },
  "raneen/bags-offers-1": {
@@ -740,6 +815,14 @@
   "start": "2026-12-21",
   "store": "رويال هاوس"
  },
+ "royal-house-supermarket/weekend-offers": {
+  "dir": "magazines/royal-house-supermarket/weekend-offers",
+  "end": "2026-12-26",
+  "pages": 12,
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/weekend-offers",
+  "start": "2026-12-24",
+  "store": "رويال هاوس"
+ },
  "spinneys/dokki-opening-offers-16-december": {
   "cover": "p01.jpg",
   "dir": "magazines/spinneys/dokki-opening-offers-16-december",
@@ -749,6 +832,16 @@
   "restoredOn": "2026-12-23",
   "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/dokki-opening-offers-16-december",
   "start": "2026-12-16",
+  "store": "سبينس"
+ },
+ "spinneys/extra-weekly-poultry-picks": {
+  "cover": "p01.jpg",
+  "dir": "magazines/spinneys/extra-weekly-poultry-picks",
+  "end": "2026-12-29",
+  "endDate": "2026-12-29",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/extra-weekly-poultry-picks",
+  "start": "2026-12-23",
   "store": "سبينس"
  },
  "spinneys/fish-festival": {
@@ -807,89 +900,5 @@
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/happy-new-year",
   "start": "2026-12-24",
   "store": "زهران ماركت"
- },
- "spinneys/extra-weekly-poultry-picks": {
-  "cover": "p01.jpg",
-  "dir": "magazines/spinneys/extra-weekly-poultry-picks",
-  "end": "2026-12-29",
-  "endDate": "2026-12-29",
-  "pages": 1,
-  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/extra-weekly-poultry-picks",
-  "start": "2026-12-23",
-  "store": "سبينس"
- },
- "fathalla-market/weekend-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/fathalla-market/weekend-offers",
-  "end": "2026-12-26",
-  "endDate": "2026-12-26",
-  "pages": 33,
-  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/weekend-offers",
-  "start": "2026-12-24",
-  "store": "فتح الله ماركت"
- },
- "kazyon/marjana-oil-special-offer": {
-  "store": "كازيون",
-  "dir": "magazines/kazyon/marjana-oil-special-offer",
-  "pages": 1,
-  "start": "2026-12-24",
-  "end": "2026-12-31",
-  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/marjana-oil-special-offer"
- },
- "metro/weekend-offers": {
-  "store": "مترو ماركت",
-  "dir": "magazines/metro/weekend-offers",
-  "pages": 26,
-  "start": "2026-12-24",
-  "end": "2026-12-26",
-  "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/weekend-offers"
- },
- "royal-house-supermarket/weekend-offers": {
-  "store": "رويال هاوس",
-  "dir": "magazines/royal-house-supermarket/weekend-offers",
-  "pages": 12,
-  "start": "2026-12-24",
-  "end": "2026-12-26",
-  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/weekend-offers"
- },
- "bassem-market/new-year-offers-cairo-branches": {
-  "store": "باسم ماركت",
-  "dir": "magazines/bassem-market/new-year-offers-cairo-branches",
-  "pages": 79,
-  "start": "2026-12-24",
-  "end": "2027-01-10",
-  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/new-year-offers-cairo-branches"
- },
- "bassem-market/bottled-water-weekend-deals-mokattam": {
-  "store": "باسم ماركت",
-  "dir": "magazines/bassem-market/bottled-water-weekend-deals-mokattam",
-  "pages": 1,
-  "start": "2026-12-24",
-  "end": "2026-12-26",
-  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/bottled-water-weekend-deals-mokattam"
- },
- "awlad-ragab/happy-new-year-offers": {
-  "store": "أولاد رجب",
-  "dir": "magazines/awlad-ragab/happy-new-year-offers",
-  "pages": 17,
-  "start": "2026-12-24",
-  "end": "2027-01-10",
-  "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/happy-new-year-offers"
- },
- "el-fergany-market/year-end-discounts": {
-  "store": "الفرجاني",
-  "dir": "magazines/el-fergany-market/year-end-discounts",
-  "pages": 57,
-  "start": "2026-12-24",
-  "end": "2027-01-10",
-  "srcWeb": "https://www.wowdeals.me/eg/el-fergany-market/catalogs/year-end-discounts"
- },
- "kazyon/one-day-offer-crystal-sunflower-oil": {
-  "store": "كازيون",
-  "dir": "magazines/kazyon/one-day-offer-crystal-sunflower-oil",
-  "pages": 1,
-  "start": "2026-12-25",
-  "end": "2026-12-25",
-  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer-crystal-sunflower-oil"
  }
 }
