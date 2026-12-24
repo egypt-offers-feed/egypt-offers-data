@@ -193,6 +193,15 @@
   "start": "2026-12-21",
   "store": "كارفور"
  },
+ "carrefour/share-member-prices-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/share-member-prices-december",
+  "end": "2026-12-31",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/share-member-prices-december",
+  "start": "2026-12-01",
+  "store": "كارفور"
+ },
  "carrefour/weekend-fresh-food-offers": {
   "dir": "magazines/carrefour/weekend-fresh-food-offers",
   "end": "2026-12-27",
