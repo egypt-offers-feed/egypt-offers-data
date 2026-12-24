@@ -696,6 +696,15 @@
   "start": "2026-12-17",
   "store": "سبينس"
  },
+ "spinneys/interest-free-instalments-december-weekends": {
+  "cover": "p01.jpg",
+  "dir": "magazines/spinneys/interest-free-instalments-december-weekends",
+  "end": "2026-12-26",
+  "pages": 3,
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/interest-free-instalments-december-weekends",
+  "start": "2026-12-18",
+  "store": "سبينس"
+ },
  "spinneys/new-year-offers": {
   "dir": "magazines/spinneys/new-year-offers",
   "end": "2027-01-05",
