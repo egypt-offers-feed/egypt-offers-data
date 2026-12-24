@@ -807,5 +807,15 @@
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/happy-new-year",
   "start": "2026-12-24",
   "store": "زهران ماركت"
+ },
+ "spinneys/extra-weekly-poultry-picks": {
+  "cover": "p01.jpg",
+  "dir": "magazines/spinneys/extra-weekly-poultry-picks",
+  "end": "2026-12-29",
+  "endDate": "2026-12-29",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/extra-weekly-poultry-picks",
+  "start": "2026-12-23",
+  "store": "سبينس"
  }
 }
