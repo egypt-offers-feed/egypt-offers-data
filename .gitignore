@@ -1,2 +1,4 @@
 build/
 reports/
+cache/*-flags.json
+cache/*-review.json
