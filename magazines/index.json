@@ -115,6 +115,15 @@
   "start": "2026-12-08",
   "store": "بيت الجملة"
  },
+ "bim-egypt/chef-meat-fresh-beef-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/chef-meat-fresh-beef-offers",
+  "end": "2026-12-26",
+  "pages": 3,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/chef-meat-fresh-beef-offers",
+  "start": "2026-12-24",
+  "store": "بيم"
+ },
  "bim/fireway-frozen-meat-offers": {
   "dir": "magazines/bim/fireway-frozen-meat-offers",
   "end": "2026-12-26",
