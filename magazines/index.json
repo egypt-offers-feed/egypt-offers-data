@@ -859,5 +859,13 @@
   "start": "2026-12-24",
   "end": "2027-01-10",
   "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/new-year-offers-cairo-branches"
+ },
+ "bassem-market/bottled-water-weekend-deals-mokattam": {
+  "store": "باسم ماركت",
+  "dir": "magazines/bassem-market/bottled-water-weekend-deals-mokattam",
+  "pages": 1,
+  "start": "2026-12-24",
+  "end": "2026-12-26",
+  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/bottled-water-weekend-deals-mokattam"
  }
 }
