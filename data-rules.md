@@ -1,0 +1,35 @@
+# Data rules
+
+Standing steps for this repo, each one added after a defect that reached the site.
+Read together with `README.md` (file formats, index files, struck prices, crops, srcBox)
+and `STATE.md` (durable notes and open build queue).
+
+## Zoom pass before a catalogue counts as finished (required)
+
+Added 24 Dec 2026, after the year-end-clearance (Alexandria) review found two rows whose
+name, size, price and old price all belonged to the other's card, and three rows whose
+printed piece count was a digit short (٥٥ / ٥٠ / ٤٨ printed as ٥٥٠ / ٥٠٠ / ٤٨٠, which made
+the unit price ten times the real one). Main, 24 Dec 2026: «اعملها خطوة قياسية مش جولة
+استثنائية ... ضيفها في data-rules.md كخطوة».
+
+Every new catalogue, after its rows are built and before it is treated as done:
+
+- Crop the card's name band from the page image at 2–4× and compare it with the stored row
+  field by field: name, size, price, oldPrice, packCount. One sheet per page or per few
+  cards is enough; the whole page at page width is too small to read a digit.
+- Not every card. Priority: any card whose name carries a number, a size, a piece count, or
+  a Latin brand word.
+- Digits first. A dropped or added digit is the most expensive class of error:
+  ٥٥↔٥٥٠, ٤٨↔٤٨٠, ٢٢↔٢٢٠, ٤٠↔٤٨, ٣↔٤. Check it against the product photo when the photo
+  prints the count too (550×3 on the pack, 3 PACKS on the box).
+- Then swapped cards: two rows on one page whose name, size and price all sit on the other
+  row's card. Compare the row id with the card it actually points at, not with its name.
+- Then Latin brand words, which the Arabic reader flattens: شامبو/سامبو، بيتى/نبتى،
+  هورس/حورس، توبا/تويا، معلم/ملمع، فريد/فريند.
+- A word that is not readable at 4× is dropped from the name, never guessed (Main: «سعر وحدة
+  غلط أسوأ من فاضي», and no invented words).
+- A correction confirmed from the print is published at once, without asking, and named in
+  the report (Main, 24 Dec 2026: «أي تصحيح إنت متأكد منه من الطباعة، اعمله على طول وقولي
+  في التقرير»).
+- The pass runs after the rows are built and before the catalogue is reported finished; it
+  is not a one-off review of a single flyer.
