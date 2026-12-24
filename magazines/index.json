@@ -835,5 +835,13 @@
   "start": "2026-12-24",
   "end": "2026-12-31",
   "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/marjana-oil-special-offer"
+ },
+ "metro/weekend-offers": {
+  "store": "مترو ماركت",
+  "dir": "magazines/metro/weekend-offers",
+  "pages": 26,
+  "start": "2026-12-24",
+  "end": "2026-12-26",
+  "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/weekend-offers"
  }
 }
