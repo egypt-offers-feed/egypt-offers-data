@@ -34,7 +34,13 @@ def page_urls(html):
             srcs = json.loads(m.group(1))
             out = {}
             for i, u in enumerate(srcs, 1):
-                n = int(re.search(r'/(\d+)\.jpg$', u).group(1))
+                # page names come in three shapes on this CDN: 1.jpg,
+                # page_01.jpg (carrefour share-member-prices, 24 Dec 2026) and
+                # <issue>-1.jpg. The first shape only was matched until
+                # 24 Dec 2026, so a catalogue whose pages are page_0N.jpg
+                # reported "no page list found" instead of its real page count.
+                mm = re.search(r'/(?:page_)?(?:\d+-)?(\d+)\.jpg$', u)
+                n = int(mm.group(1))
                 out[n] = u
             if out:
                 return out
