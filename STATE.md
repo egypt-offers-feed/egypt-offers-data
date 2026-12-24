@@ -552,3 +552,8 @@ concern, not data.
   a third price for an 18 cm plate one page after p04's 62.00: both are printed, both are kept, and
   the site shows the two as separate rows. All twelve pages are housewares, so no row carries a
   sizeValue or a unit price (the printed sizes are specs, not comparable quantities).
+- `awlad-ragab/happy-new-year-offers` (17 pages, 96 rows): p01 is the cover (dates, QR, hotlines)
+  and carries no card. Pages 2-17 are 96 product cards (4+4, 3+4, 4+4, 4+1, 4+5, 4+0, 3+3, 4+4,
+  4+3, 3+2, 2+2, 2+2, 3+2, 3+3, 3+2, 3+2). The flyer prints some zeros as dots («٤.. جم»), so 11
+  rows carry no size and no unit price rather than a guessed one; where the pack photo printed the
+  weight in Latin (MAZAGHY 400g, Lipton 100 TEA BAGS / 25) the size comes from the photo.
