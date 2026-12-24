@@ -3,7 +3,8 @@
 
 Fairy / Frida / Ditol / Tonkita / Sparx / General, 3x3 grid.
 Card 1 prints a second size after "٤ لتر" that is not readable, so only the
-readable ٤ لتر is kept. Card 2 carries "خصم ٢٥٪" as printed on its pack.
+readable ٤ لتر is kept. Card 2 prints "خصم ٢٥٪" on its pack art only; that is not the page badge and it
+contradicts 105/133 (21%), so neither the name nor sizeNote carries it (main, 24 Dec 08:33).
 """
 import json, os, sys
 
@@ -23,7 +24,7 @@ CAT = 'منظفات'
 # box = [x%, y%, w%, h%] measured on the 1650x1650 page.
 CARDS = [
     (1, 'فيري صابون سائل الترا ليمون ٤ لتر', 280.0, 336.0, '٤ لتر', 4, 'l', None, None, 17, None, [0.0, 2.4, 33.0, 31.7]),
-    (2, 'فيري صابون سائل الترا ليمون ٤٢٠ جم خصم ٢٥٪', 105.0, 133.0, '٤٢٠ جم', 420, 'g', None, None, 21, 'خصم ٢٥٪', [33.0, 2.4, 32.8, 31.7]),
+    (2, 'فيري صابون سائل الترا ليمون ٤٢٠ جم', 105.0, 133.0, '٤٢٠ جم', 420, 'g', None, None, 21, None, [33.0, 2.4, 32.8, 31.7]),
     (3, 'فريدا مزيل دهون ومعقم بالبرتقال ٥٠٠ مل', 69.0, 80.0, '٥٠٠ مل', 500, 'ml', None, None, 14, None, [65.8, 8.0, 34.2, 26.1]),
     (4, 'فريدا هوم منظف و معطر انواع ٨٤٠ مل', 57.0, 66.0, '٨٤٠ مل', 840, 'ml', None, None, 14, None, [0.0, 37.3, 33.0, 25.1]),
     (5, 'فريدا دش منظف الصحون انواع ١٠٠٠ مل', 50.0, 67.0, '١٠٠٠ مل', 1000, 'ml', None, None, 25, None, [33.0, 37.3, 32.8, 25.1]),

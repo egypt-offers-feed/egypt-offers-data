@@ -99,6 +99,11 @@ if __name__ == '__main__':
         with open(p, 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
         print('applied %d rows -> total %d' % (len(rows), len(data)))
+        import subprocess
+        rc = subprocess.call(['python3', os.path.join(HERE, 'precommit-check.py')])
+        if rc:
+            print('PRECOMMIT CHECK FAILED - do not commit')
+            sys.exit(rc)
     else:
         print('dry run: %d rows' % len(rows))
         for r in rows:
