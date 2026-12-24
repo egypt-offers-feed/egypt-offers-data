@@ -851,5 +851,13 @@
   "start": "2026-12-24",
   "end": "2026-12-26",
   "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/weekend-offers"
+ },
+ "bassem-market/new-year-offers-cairo-branches": {
+  "store": "باسم ماركت",
+  "dir": "magazines/bassem-market/new-year-offers-cairo-branches",
+  "pages": 79,
+  "start": "2026-12-24",
+  "end": "2027-01-10",
+  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/new-year-offers-cairo-branches"
  }
 }
