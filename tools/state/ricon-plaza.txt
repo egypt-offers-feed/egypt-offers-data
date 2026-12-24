@@ -1,0 +1,10 @@
+# بنده weekend-offers-ricon-plaza-mall — حالة
+catalogue: https://www.wowdeals.me/eg/hyper-panda/catalogs/weekend-offers-ricon-plaza-mall
+dir: magazines/hyper-panda/weekend-offers-ricon-plaza-mall   (15 صفحة، كلها على الريموت)
+index: مسجّل في magazines/index.json (pages 15, start 2026-12-24, end 2026-12-26, note «فروع مول ريكون بلازا فقط»)
+rows so far: 0
+row id prefix: panda-ricon-pNN-MM
+next: اقرأ ص01 (غالبًا غلاف) → ص02..ص15، 4-6 صفحات في الجولة، بوكس لكل كارت
+build template: tools/build-panda-wo3-p18.py
+after each batch: python3 tools/build-...py --apply → git commit → bash tools/push.sh (لا git push مباشر)
+expiry: 26 ديسمبر
