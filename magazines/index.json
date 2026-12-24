@@ -843,5 +843,13 @@
   "start": "2026-12-24",
   "end": "2026-12-26",
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/weekend-offers"
+ },
+ "royal-house-supermarket/weekend-offers": {
+  "store": "رويال هاوس",
+  "dir": "magazines/royal-house-supermarket/weekend-offers",
+  "pages": 12,
+  "start": "2026-12-24",
+  "end": "2026-12-26",
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/weekend-offers"
  }
 }
