@@ -3854,6 +3854,23 @@
       "sourceKind": "none",
       "sourceNote": "store details not collected yet - appears in the 18 December batch (Christmas offers 18-31 December). Add the official page and hotline when someone reads them.",
       "branchList": []
+    },
+    {
+      "store": "هايبر أسواق الشرقية",
+      "slug": "hyper-aswaq-el-sharqiya",
+      "sourceKind": "aggregator:wowdeals.me",
+      "sourceUrl": "https://www.wowdeals.me/eg/hyper-aswaq-el-sharqiya",
+      "branchList": [],
+      "branchListNote": "الكتالوج المطبوع (٢٤–٢٦ ديسمبر ٢٠٢٦) بيطبع فرع واحد: غمرة — محطة الشادر، ش بورسعيد، محافظة القاهرة. المصدر ده مش من المصادر المسموحة للفروع (الموقع الرسمي أو ملف معتز)، فالفروع مسجلة فاضية ومش مخمنة؛ العنوان المطبوع متسجل في branchNote على صفوف الكتالوج.",
+      "catalogues": [
+        {
+          "flyer": "weekend-deals-ghamra",
+          "url": "https://www.wowdeals.me/eg/hyper-aswaq-el-sharqiya/catalogs/weekend-deals-ghamra",
+          "sourceKind": "aggregator:wowdeals.me",
+          "offers": 15
+        }
+      ],
+      "lastChecked": "2026-12-24"
     }
   ],
   "reviewedAt": "2026-12-10"
