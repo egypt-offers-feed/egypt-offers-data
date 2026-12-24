@@ -909,5 +909,13 @@
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/happy-new-year",
   "start": "2026-12-24",
   "store": "زهران ماركت"
+ },
+ "fathalla-market/egp-100-housewares-offers": {
+  "dir": "magazines/fathalla-market/egp-100-housewares-offers",
+  "end": "2027-01-24",
+  "pages": 12,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/egp-100-housewares-offers",
+  "start": "2026-12-25",
+  "store": "فتح الله"
  }
 }
