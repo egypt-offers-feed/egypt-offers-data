@@ -917,5 +917,13 @@
   "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/egp-100-housewares-offers",
   "start": "2026-12-25",
   "store": "فتح الله"
+ },
+ "royal-house-supermarket/monthly-magazine-offers": {
+  "dir": "magazines/royal-house-supermarket/monthly-magazine-offers",
+  "end": "2027-01-20",
+  "pages": 64,
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/monthly-magazine-offers",
+  "start": "2026-12-25",
+  "store": "رويال هاوس"
  }
 }
