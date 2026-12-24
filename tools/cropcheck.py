@@ -43,7 +43,7 @@ for s in range(0, len(fixes), a.per_sheet):
     for i, (f, c) in enumerate(tiles):
         cx, cy = (i % cols) * cw, (i // cols) * ch
         sheet.paste(c, (cx + (cw - c.width) // 2, cy + 40))
-        d.text((cx + 4, cy + 3), f.get('label', f['id'])[:34], fill=(0, 0, 0), font=font)
+        d.text((cx + 4, cy + 3), f.get('label', f.get('id',''))[:34], fill=(0, 0, 0), font=font)
         d.text((cx + 4, cy + 21), str(f.get('name', ''))[:34], fill=(120, 0, 0), font=font)
         d.rectangle([cx, cy, cx + cw - 1, cy + ch - 1], outline=(200, 200, 200))
     out = os.path.join(a.outdir, 'cc-%s-%d.png' % (a.tag, s // a.per_sheet + 1))
