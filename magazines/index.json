@@ -246,6 +246,15 @@
   "start": "2026-12-23",
   "store": "حلال ماركت"
  },
+ "hyper-aswaq-el-sharqiya/weekend-deals-ghamra": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-aswaq-el-sharqiya/weekend-deals-ghamra",
+  "end": "2026-12-26",
+  "pages": 15,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-aswaq-el-sharqiya/catalogs/weekend-deals-ghamra",
+  "start": "2026-12-24",
+  "store": "هايبر أسواق الشرقية"
+ },
  "hyper-eagle/christmas-offers": {
   "dir": "magazines/hyper-eagle/christmas-offers",
   "end": "2026-12-31",
