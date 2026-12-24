@@ -109,6 +109,16 @@ if os.path.exists(seen_path):
     try: seen=set(json.load(open(seen_path,encoding='utf-8')))
     except Exception: seen=set()
 
+# A live catalogue Main has looked at and said to leave is not proposed again every
+# hour: declined.json holds those slugs ({"slug": "why"}). Deleting an entry puts the
+# catalogue back in the alerts.
+declined_path=os.path.join(state_dir,'declined.json')
+declined={}
+if os.path.exists(declined_path):
+    try: declined=json.load(open(declined_path,encoding='utf-8'))
+    except Exception: declined={}
+if not isinstance(declined,dict): declined={}
+
 now_dt=dt.datetime.now(TZ)
 now=now_dt.isoformat(timespec='seconds')
 MONTHS={'january':1,'february':2,'march':3,'april':4,'may':5,'june':6,'july':7,'august':8,
@@ -126,6 +136,7 @@ new=[]
 for w,slugs in sorted(pages.items()):
     for slug in slugs:
         if has_key(w,slug): continue
+        if slug in declined or f'{w}/{slug}' in declined: continue
         st=slug_start(slug)
         # a slug dated more than 3 days back is an old edition we knowingly skipped
         if st and (now_dt.date()-st).days>3: continue
