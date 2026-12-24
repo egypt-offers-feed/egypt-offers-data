@@ -622,5 +622,14 @@
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers",
   "start": "2026-12-21",
   "store": "زهران ماركت"
+ },
+ "zahran-market/happy-new-year": {
+  "cover": "p01.jpg",
+  "dir": "magazines/zahran-market/happy-new-year",
+  "end": "2027-01-09",
+  "pages": 41,
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/happy-new-year",
+  "start": "2026-12-24",
+  "store": "زهران ماركت"
  }
 }
