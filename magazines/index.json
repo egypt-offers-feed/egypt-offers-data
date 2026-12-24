@@ -391,6 +391,15 @@
   "start": "2026-12-23",
   "store": "كازيون"
  },
+ "kazyon/one-day-savings-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/one-day-savings-1",
+  "end": "2026-12-24",
+  "pages": 3,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-savings-1",
+  "start": "2026-12-24",
+  "store": "كازيون"
+ },
  "kazyon/price-smash-offers-1": {
   "dir": "magazines/kazyon/price-smash-offers-1",
   "end": "2026-12-28",
