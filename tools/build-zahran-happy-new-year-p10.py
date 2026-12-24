@@ -21,6 +21,8 @@ C = [(0.0, 34.0), (34.0, 32.7), (66.7, 33.3)]
 def sz(text, val, unit, basis, utype):
     return (text, val, unit, basis, utype)
 
+G200 = sz('٢٠٠ جم', 200, 'g', 'كجم', 'وزن')
+G400 = sz('٤٠٠ جم', 400, 'g', 'كجم', 'وزن')
 G600 = sz('٦٠٠ جم', 600, 'g', 'كجم', 'وزن')
 G850 = sz('٨٥٠ جم', 850, 'g', 'كجم', 'وزن')
 G900 = sz('٩٠٠ جم', 900, 'g', 'كجم', 'وزن')
@@ -36,6 +38,14 @@ def b(row, col):
 BATT = [66.7, 3.0, 33.3, 58.5]
 
 # (idx, name, price, old, printed discount, box, size, packCount, sizeNote)
+# one card holds two Lurpak offers: 200 g @189.95 (struck 235, 19%) and 400 g @370.95
+# (struck 450.50, 18%), both unsalted as printed on the packs; the card carries one caption
+# line «لورباك زبدة», so both rows use the whole card box (same-cell pair)
+LURPAK = [
+    (1, 'لورباك زبدة غير مملحة ٢٠٠ جم', 189.95, 235.0, 19, [0.0, 3.0, 34.0, 32.5], G200, None, None),
+    (2, 'لورباك زبدة غير مملحة ٤٠٠ جم', 370.95, 450.5, 18, [0.0, 3.0, 34.0, 32.5], G400, None, None),
+]
+
 CARDS = [
     (3, 'شهد فراخ كامل ١٠٠٠ - ١١٠٠ جم', 169.95, 195.95, 13, b(0, 1), G1000_1100, None, None),
     (4, 'إبو مسلم بط وزن ١ كجم', 129.95, 155.0, 16, BATT, KG1, None, None),
@@ -60,14 +70,15 @@ def unit_price(price, s):
 
 def build():
     out = []
-    for idx, name, price, old, pd, bx, s, pack, note in CARDS:
+    for idx, name, price, old, pd, bx, s, pack, note, cat in (
+            [c + (MEAT,) for c in CARDS] + [c + ('ألبان وأجبان',) for c in LURPAK]):
         out.append({
             'id': 'zahran-hny-p10-%02d' % idx,
             'store': STORE, 'name': name,
             'price': float(price),
             'oldPrice': float(old) if old else None,
             'startDate': START, 'endDate': END, 'dateText': DATETEXT,
-            'endType': 'until_stock', 'category': MEAT, 'image': '',
+            'endType': 'until_stock', 'category': cat, 'image': '',
             'size': s[0] if s else '', 'sizeValue': s[1] if s else None,
             'sizeUnit': s[2] if s else '', 'unitBasis': s[3] if s else '',
             'unitType': s[4] if s else '',

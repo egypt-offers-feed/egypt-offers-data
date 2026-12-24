@@ -33,3 +33,15 @@ Every new catalogue, after its rows are built and before it is treated as done:
   في التقرير»).
 - The pass runs after the rows are built and before the catalogue is reported finished; it
   is not a one-off review of a single flyer.
+
+## Two live flyers, one product (decided 24 Dec 2026)
+
+Two rows with the same product name and different prices stay as two rows when they come
+from two different live flyers with different end dates: hiding one hides a real price.
+Main, 24 Dec 2026, on the two mohair shawls: `raneen-rcf-p11` (شال موهير, 129 EGP, ends
+26 Dec) and `raneen-ny-p41-07` (شال موهير, 149 EGP, ends 31 Dec) — «سيبهم الاتنين ...
+سجلهم في البيزلاين بسبب مكتوب وخلاص».
+
+- When a guard groups such a pair, record the pair in the guard's baseline with the reason
+  written out (different flyer, different end date, both live).
+- Never merge the two rows or delete one to silence a guard.
