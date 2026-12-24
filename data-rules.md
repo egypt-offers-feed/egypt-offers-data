@@ -45,3 +45,10 @@ Main, 24 Dec 2026, on the two mohair shawls: `raneen-rcf-p11` (شال موهير
 - When a guard groups such a pair, record the pair in the guard's baseline with the reason
   written out (different flyer, different end date, both live).
 - Never merge the two rows or delete one to silence a guard.
+
+## باكدج مخلوط (mixed package) — main، ٢٥ ديسمبر ٢٠٢٦
+صف واحد فيه منتجين مختلفين بسعر واحد (مثال: `hyper1-cny-p01-01` — ١٠ كجم رومي + ٢ كجم أرز بـ٣٦٠٠).
+- `unitPrice` و`unitBasis` و`unitType` فاضيين — أي سعر وحدة على مكوّن واحد أو على مجموع الوزن رقم مش حقيقي.
+- `sizeNote` يبدأ بـ«باكدج:» وبعده مكونات الطبعة، مثال: «باكدج: ١٠ كجم رومي + ٢ كجم أرز بالخلطة والمكسرات».
+- مش باكدج مخلوط: نفس المنتج بوزن أكبر (اوكسي ٨+١ كجم)، أو هدية من نفس المنتج (٥+١ رول)، أو عبوة بعدد قطع.
+- القايمة في `tools/mixed-packages.txt` والحارس `tools/check-mixed-packages.py` داخل `tools/push.sh`.

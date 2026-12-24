@@ -29,6 +29,7 @@ run old-price      python3 tools/check-old-price.py
 run quantity       python3 tools/check-quantity.py
 run srcbox         python3 tools/check-srcbox.py
 run printed-size   python3 tools/check-printed-size.py
+run mixed-packages python3 tools/check-mixed-packages.py
 # build agent's five guards (quantity, name-size, box-overlap, size, unit-anomaly),
 # vendored in this repo: tools/pre-push-guards.sh + scripts/*.mjs
 if [ -f tools/pre-push-guards.sh ]; then

@@ -1,0 +1,41 @@
+# Mixed packages: one price for two DIFFERENT products on one card.
+# Rule (main, 25 Dec 2026): no unit price at all - sizeNote starts with "باكدج:".
+# A unit figure on one component (or on the sum) is a number the shop never charges.
+hyper1-cny-p01-01
+bassem-897-00
+kheir-13d99ebb
+kheir-294aa062
+kheir-d70f316e
+kheir-fca0e451
+fathalla-3cd631bb
+fathalla-3d699fa0
+fathalla-704e56b2
+fathalla-9b4621a4
+fathalla-a8664c85
+fathalla-bcda491a
+fathalla-cc2087a4
+metro-684a04e6
+metro-8dc76f8e
+metro-bae22cf9
+panda-p31-2
+panda-p34-8
+panda-p38-4
+panda-p39-12
+panda-p39-15
+spinneys-ny-p53-01
+lulu-rs23-p37-01
+lulu-rs23-p37-04
+lulu-rs23-p48-13
+hyperone-wd-p11-21
+hyper-eagle-5a81b-p21-06
+hyper-eagle-5a81b-p21-08
+beitelgomla-w15-p34-03
+zahran-hny-p08-01
+zahran-hny-p27-03
+el-fergany-ye-p51-0101
+el-fergany-ye-p51-0102
+el-fergany-ye-p54-0102
+el-fergany-ye-p55-0201
+el-fergany-ye-p55-0202
+el-fergany-ye-p56-0101
+el-fergany-ye-p56-0103
