@@ -827,5 +827,13 @@
   "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/weekend-offers",
   "start": "2026-12-24",
   "store": "فتح الله ماركت"
+ },
+ "kazyon/marjana-oil-special-offer": {
+  "store": "كازيون",
+  "dir": "magazines/kazyon/marjana-oil-special-offer",
+  "pages": 1,
+  "start": "2026-12-24",
+  "end": "2026-12-31",
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/marjana-oil-special-offer"
  }
 }
