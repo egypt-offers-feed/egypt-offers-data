@@ -133,6 +133,15 @@
   "start": "2026-12-24",
   "store": "بيم"
  },
+ "bim-egypt/weekend-fresh-produce-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/weekend-fresh-produce-offers",
+  "end": "2026-12-26",
+  "pages": 2,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekend-fresh-produce-offers",
+  "start": "2026-12-24",
+  "store": "بيم"
+ },
  "bim/fireway-frozen-meat-offers": {
   "dir": "magazines/bim/fireway-frozen-meat-offers",
   "end": "2026-12-26",
