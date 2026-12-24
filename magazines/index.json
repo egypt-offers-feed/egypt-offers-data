@@ -340,6 +340,15 @@
   "start": "2026-12-23",
   "store": "لولو"
  },
+ "lulu/ramadan-weekend-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/lulu/ramadan-weekend-offers",
+  "end": "2026-12-26",
+  "pages": 2,
+  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/ramadan-weekend-offers",
+  "start": "2026-12-24",
+  "store": "لولو"
+ },
  "metro/surprise-savings-16-to-31-december": {
   "cover": "p01.jpg",
   "dir": "magazines/metro/surprise-savings-16-to-31-december",
