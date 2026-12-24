@@ -465,6 +465,15 @@
   "start": "2026-12-24",
   "store": "رنين"
  },
+ "raneen/second-appliance-at-half-price": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/second-appliance-at-half-price",
+  "end": "2026-12-25",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/second-appliance-at-half-price",
+  "start": "2026-12-25",
+  "store": "رنين"
+ },
  "raneen/sheikh-zayed-branch-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/sheikh-zayed-branch-offers",
