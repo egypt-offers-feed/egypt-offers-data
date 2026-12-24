@@ -817,5 +817,15 @@
   "srcWeb": "https://www.wowdeals.me/eg/spinneys-egypt/catalogs/extra-weekly-poultry-picks",
   "start": "2026-12-23",
   "store": "سبينس"
+ },
+ "fathalla-market/weekend-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/fathalla-market/weekend-offers",
+  "end": "2026-12-26",
+  "endDate": "2026-12-26",
+  "pages": 33,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/weekend-offers",
+  "start": "2026-12-24",
+  "store": "فتح الله ماركت"
  }
 }
