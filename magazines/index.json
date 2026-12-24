@@ -867,5 +867,13 @@
   "start": "2026-12-24",
   "end": "2026-12-26",
   "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/bottled-water-weekend-deals-mokattam"
+ },
+ "awlad-ragab/happy-new-year-offers": {
+  "store": "أولاد رجب",
+  "dir": "magazines/awlad-ragab/happy-new-year-offers",
+  "pages": 17,
+  "start": "2026-12-24",
+  "end": "2027-01-10",
+  "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/happy-new-year-offers"
  }
 }
