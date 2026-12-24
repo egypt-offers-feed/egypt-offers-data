@@ -883,5 +883,13 @@
   "start": "2026-12-24",
   "end": "2027-01-10",
   "srcWeb": "https://www.wowdeals.me/eg/el-fergany-market/catalogs/year-end-discounts"
+ },
+ "kazyon/one-day-offer-crystal-sunflower-oil": {
+  "store": "كازيون",
+  "dir": "magazines/kazyon/one-day-offer-crystal-sunflower-oil",
+  "pages": 1,
+  "start": "2026-12-25",
+  "end": "2026-12-25",
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer-crystal-sunflower-oil"
  }
 }
