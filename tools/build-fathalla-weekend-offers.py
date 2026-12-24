@@ -35,6 +35,12 @@ def size_text(name, size):
         return ''
     if 'بوصة' in name:
         return ar_digits(size) + ' بوصة'
+    if 'ريشة' in name:
+        return ar_digits(size) + ' ريشة'
+    if 'مم' in name:
+        return ar_digits(size) + ' مم'
+    if 'اكواب' in name:
+        return ''
     if 'لتر' in name:
         return ar_digits(size) + ' لتر'
     if 'كيلو' in name:
