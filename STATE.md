@@ -545,3 +545,10 @@ concern, not data.
   `fathalla-market/year-end-appliance-offers` (17 pages, 132 rows): page 1 is the cover.
 - `carrefour/share-member-prices-december` (4 pages, 35 rows), `kazyon/one-day-savings-1`
   (3 pages, 3 rows): every page has rows.
+- `royal-house-supermarket/weekend-offers` (12 pages, 13 rows): every page is a product card, no
+  cover. p04 is the only page with two prices on one card — the same Luminarc plate as غويط ١٨ سم at
+  62.00/74.00 and مسطح ٢٥ سم at 65.00/76.00 — so it is two rows with the box split at the panel
+  midpoint, each holding its own price badge. p05 prints «طبق رمادي لومينارك (١٨سم)» at 63.00/76.00,
+  a third price for an 18 cm plate one page after p04's 62.00: both are printed, both are kept, and
+  the site shows the two as separate rows. All twelve pages are housewares, so no row carries a
+  sizeValue or a unit price (the printed sizes are specs, not comparable quantities).
