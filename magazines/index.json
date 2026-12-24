@@ -201,6 +201,15 @@
   "start": "2026-12-24",
   "store": "كارفور"
  },
+ "carrefour/weekend-home-furniture-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/weekend-home-furniture-offers",
+  "end": "2026-12-27",
+  "pages": 19,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/weekend-home-furniture-offers",
+  "start": "2026-12-24",
+  "store": "كارفور"
+ },
  "carrefour/year-end-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/carrefour/year-end-offers",
