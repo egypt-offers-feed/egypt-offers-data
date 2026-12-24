@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Drop printedDiscount when the printed % contradicts the two prices by >2 points.
 
-Rule (main, 24 Dec 07:34): the printed badge loses to the prices. Any row whose
-printedDiscount differs from (oldPrice-price)/oldPrice*100 by more than 2 points
+Rule (main, 24 Dec 08:19): tolerance is 1 point, since printed %s are rounded.
+Any row whose
+printedDiscount differs from (oldPrice-price)/oldPrice*100 by more than 1 point
 loses printedDiscount; both prices stay untouched. discountCalc is refreshed too.
 
 Usage:
@@ -13,7 +14,7 @@ As a module: normalize(rows) -> list of (id, printed, calc)
 import json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TOL = 2.0
+TOL = 1.0
 
 
 def normalize(rows):
