@@ -2,9 +2,9 @@
 catalogue: https://www.wowdeals.me/eg/hyper-panda/catalogs/weekend-offers-ricon-plaza-mall
 dir: magazines/hyper-panda/weekend-offers-ricon-plaza-mall   (15 صفحة، كلها على الريموت)
 index: مسجّل في magazines/index.json (pages 15, start 2026-12-24, end 2026-12-26, note «فروع مول ريكون بلازا فقط»)
-rows so far: 10 (ص02–ص06)
+rows so far: 24 (ص02–ص10)
 row id prefix: panda-ricon-pNN-MM
-next: ص07..ص15 لسه. ص01 غلاف بدون صفوف. ص02 تورنيدو محضرة طعام · ص03 LG شاشة ٥٠ · ص04 فريش سخان ٥٠ · ص05 التا شاشة ٤٣ · ص06 ست كروت (فانله/بطانية/سجادة/بوله/طقم طهي/زجاجة)
+next: ص11..ص15 لسه. ص01 غلاف بدون صفوف. ص02 تورنيدو محضرة طعام · ص03 LG شاشة ٥٠ · ص04 فريش سخان ٥٠ · ص05 التا شاشة ٤٣ · ص06 ست كروت (فانله/بطانية/سجادة/بوله/طقم طهي/زجاجة) · ص07 منظفات · ص08 مشروبات · ص09 مخبوزات · ص10 مجمدات
 open: كارت ص06-01 مطبوع فيه «متوفر أيضًا فانله حمله ٣ قطع بسعر 189.95» — متنزلش صف عشان البوكس هيبقى جوه بوكس الكارت
 build template: tools/build-panda-wo3-p18.py
 after each batch: python3 tools/build-...py --apply → git commit → bash tools/push.sh (لا git push مباشر)
