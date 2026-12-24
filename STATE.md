@@ -534,3 +534,14 @@ pack photo («FITTED SHEET 160x200x30») print 160×200, not 120×200. `othaim-8
 `othaim-23b08336` ليبتون — the card shows one stick pack and prints no count, so there is no printed
 number to divide by and no unit price is invented. And the 301-vs-404 routing item is a site/build
 concern, not data.
+
+## Catalogue coverage notes
+
+- `fathalla-market/household-grocery-offers-15-december` (58 pages, 476 rows): pages 1-4 and 15
+  carry no price cards and need no rows — p01 cover, p02 lifestyle/cover, p03/p04 are
+  Fathalla Kitchen meal ads (أرغفة سجق بلدي at 200 and 130 EGP, restaurant not grocery),
+  p15 is a brand-wide «خصم ١٠٪ على جميع منتجات شركة الدم» banner with no product or price.
+- `carrefour/weekend-home-furniture-offers` (19 pages, 18 rows) and
+  `fathalla-market/year-end-appliance-offers` (17 pages, 132 rows): page 1 is the cover.
+- `carrefour/share-member-prices-december` (4 pages, 35 rows), `kazyon/one-day-savings-1`
+  (3 pages, 3 rows): every page has rows.
