@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-24",
   "rule": "One verdict per store, written by the daily 04:00 review. Only a value the store publishes on its own site or flyer is recorded; a field nobody publishes stays empty. deadEnds lists routes already tried so the next run does not repeat them.",
   "codesAndInstallments": {
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-24",
     "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
-    "result": "Read 17 Dec through the ?q= URLs: HyperOne 12 months 0% (started 01/11/2026, valid until 31/12/2026), Fathallah Markets 6 months 0% (01/11/2026-31/12/2026), Carrefour up to 20% discount online (started 01/09/2026, valid until 31/12/2026). All three unchanged, so codes.json and bank-offers.json were left untouched.",
+    "result": "Read 24 Dec through the ?q= URLs: HyperOne 12 months 0% (01/11/2026-31/12/2026), Fathallah Markets 6 months 0% (01/11/2026-31/12/2026), Carrefour up to 20% discount online (01/09/2026-31/12/2026). The cards now read 'Expires soon on 31/12/2026' instead of 'Valid until 31/12/2026'; the dates are unchanged, so codes.json and bank-offers.json were left untouched.",
     "howToRead": "Open https://www.cibeg.com/en/personal/cib-offers/offers?q=HyperOne (and ?q=Fathalla, ?q=Carrefour) in the browser and read the page text: the offers list is paginated 12 of 74, so the plain page does not show every supermarket card, and the page's own search box is flaky in the browser (the submit button sits under the nav autocomplete). The ?q= URL is the reliable route."
   },
   "stores": [
@@ -52,13 +52,13 @@
     {
       "store": "لولو",
       "verdict": "blocked",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-24",
       "sources": [
         "https://www.luluhypermarket.com/en-eg",
         "https://www.luluhypermarket.com/en-eg/storelocator"
       ],
       "done": [
-        "Store locator retried on the weekly date: still a Cloudflare 522 origin timeout (17 Dec), the fourth failed run (8, 9, 10, 17 Dec)."
+        "Weekly retry 24 Dec: still Cloudflare 522 'Connection timed out'; fifth failed run (8, 9, 10, 17, 24 Dec)."
       ],
       "deadEnds": [
         "The store origin is down, not the page: Cloudflare 522 'Connection timed out' every attempt since 8 Dec."
@@ -66,9 +66,9 @@
       "gaps": [
         "Only 1 branch row, no addresses, no hours, delivery terms not read."
       ],
-      "nextTry": "Stay weekly: check again on or after 24 Dec; if the locator answers 200, read the branch list and go back to daily.",
+      "nextTry": "Stay weekly: check again on or after 31 Dec; if the locator answers 200, read the branch list and go back to daily.",
       "cadence": "weekly",
-      "nextCheckAfter": "2026-12-24"
+      "nextCheckAfter": "2026-12-31"
     },
     {
       "store": "كارفور",
@@ -191,7 +191,7 @@
     {
       "store": "بيت الجملة",
       "verdict": "verified",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-24",
       "sources": [
         "https://www.bgomla.com/contactus",
         "https://www.bgomla.com/branches"
@@ -208,7 +208,7 @@
     {
       "store": "فتح الله ماركت",
       "verdict": "verified",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-24",
       "sources": [
         "https://www.fathallamarket.com.eg/"
       ],
@@ -299,7 +299,7 @@
     {
       "store": "سبينس",
       "verdict": "verified",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-24",
       "sources": [
         "https://spinneys-egypt.com/ar/stores",
         "https://spinneys-egypt.com/ar/contact"
