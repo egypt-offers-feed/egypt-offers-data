@@ -584,6 +584,7 @@ const EDITION_AR = {
   "raneen/flash-sale-hourly-deals-3": { t: "عرض الساعة — ٣ نوافذ حتى ١٠ مساءً", s: "رنين" },
   "raneen/january-kitchenware-savings": { t: "خصومات قوية على منتجات المطبخ", s: "رنين" },
   "raneen/january-savings-sheikh-zayed": { t: "عروض يناير في فرع الشيخ زايد", s: "رنين" },
+  "raneen/january-curtains-home-textiles": { t: "عروض يناير — المفروشات والستائر", s: "رنين" },
   "raneen/curtains-home-furnishings": { t: "خصومات المفروشات والستائر", s: "رنين" },
   "raneen/curtains-home-textiles": { t: "خصومات المفروشات والستائر", s: "رنين" },
   "raneen/egp-200-home-essentials-offer": { t: "منتجات تكمل بيتك بـ٢٠٠ جنيه", s: "رنين" },

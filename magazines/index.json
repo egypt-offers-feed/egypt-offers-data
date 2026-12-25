@@ -156,6 +156,17 @@
   "store": "بيت الجملة",
   "title": "طعم البحر — طازة كل يوم"
  },
+ "beit-elgomla/weekend-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/beit-elgomla/weekend-offers",
+  "end": "2026-12-26",
+  "endDate": "2026-12-26",
+  "pages": 23,
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/weekend-offers",
+  "start": "2026-12-24",
+  "store": "بيت الجملة",
+  "title": "الويك إند أحلى مع عروض بيت الجملة"
+ },
  "beit-elgomla/winter-offers-15-december": {
   "cover": "p02.jpg",
   "dir": "magazines/beit-elgomla/winter-offers-15-december",
@@ -432,6 +443,17 @@
   "store": "فتح الله ماركت",
   "title": "البيت طالب إيه؟"
  },
+ "fathalla-market/new-year-fish-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/fathalla-market/new-year-fish-offers",
+  "end": "2027-01-07",
+  "endDate": "2027-01-07",
+  "pages": 22,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/new-year-fish-offers",
+  "start": "2026-12-25",
+  "store": "فتح الله ماركت",
+  "title": "عروض رأس السنة — أسماك"
+ },
  "fathalla-market/peros-laundry-pods-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/fathalla-market/peros-laundry-pods-offers",
@@ -498,6 +520,17 @@
   "store": "حلال ماركت",
   "title": "عرض اليوم — جبنة ريماس لاند"
  },
+ "halal/weekly-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/halal/weekly-offers-1",
+  "end": "2026-12-28",
+  "endDate": "2026-12-28",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/halal-market/catalogs/weekly-offers-1",
+  "start": "2026-12-25",
+  "store": "حلال ماركت",
+  "title": "عروض أسبوعية — خصم حتى ٥٠٪"
+ },
  "hyper-aswaq-el-sharqiya/weekend-deals-ghamra": {
   "cover": "p01.jpg",
   "dir": "magazines/hyper-aswaq-el-sharqiya/weekend-deals-ghamra",
@@ -519,6 +552,17 @@
   "start": "2026-12-18",
   "store": "هايبر إيجل",
   "title": "أقوى العروض من هايبر النسر"
+ },
+ "hyper-eagle/christmas-weekend-dairy-deli-deals": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-eagle/christmas-weekend-dairy-deli-deals",
+  "end": "2026-12-27",
+  "endDate": "2026-12-27",
+  "pages": 17,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-eagle/catalogs/christmas-weekend-dairy-deli-deals",
+  "start": "2026-12-25",
+  "store": "هايبر إيجل",
+  "title": "عروض كريسماس نهاية الأسبوع"
  },
  "hyper-one/christmas-new-year-feast": {
   "cover": "p01.jpg",
@@ -823,6 +867,28 @@
   "store": "رنين",
   "title": "عرض الساعة — عروض يناير وأكثر"
  },
+ "raneen/flash-sale-hourly-deals-3": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/flash-sale-hourly-deals-3",
+  "end": "2026-12-25",
+  "endDate": "2026-12-25",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-hourly-deals-3",
+  "start": "2026-12-25",
+  "store": "رنين",
+  "title": "عرض الساعة — ٣ نوافذ حتى ١٠ مساءً"
+ },
+ "raneen/friday-textile-fashion-footwear-deals": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/friday-textile-fashion-footwear-deals",
+  "end": "2026-12-25",
+  "endDate": "2026-12-25",
+  "pages": 22,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/friday-textile-fashion-footwear-deals",
+  "start": "2026-12-25",
+  "store": "رنين",
+  "title": "أقوى العروض على المنسوجات والملابس والأحذية"
+ },
  "raneen/furniture-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/furniture-offers",
@@ -888,6 +954,39 @@
   "start": "2026-12-22",
   "store": "رنين",
   "title": "حاجات البيت من ٥٠ لـ١٠٠ جنيه"
+ },
+ "raneen/january-curtains-home-textiles": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-curtains-home-textiles",
+  "end": "2026-12-28",
+  "endDate": "2026-12-28",
+  "pages": 42,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-curtains-home-textiles",
+  "start": "2026-12-27",
+  "store": "رنين",
+  "title": "عروض يناير — المفروشات والستائر"
+ },
+ "raneen/january-kitchenware-savings": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-kitchenware-savings",
+  "end": "2026-12-26",
+  "endDate": "2026-12-26",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kitchenware-savings",
+  "start": "2026-12-25",
+  "store": "رنين",
+  "title": "خصومات قوية على منتجات المطبخ"
+ },
+ "raneen/january-savings-sheikh-zayed": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-savings-sheikh-zayed",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-savings-sheikh-zayed",
+  "start": "2026-12-27",
+  "store": "رنين",
+  "title": "عروض يناير في فرع الشيخ زايد"
  },
  "raneen/kids-toys-bags": {
   "cover": "p01.jpg",
@@ -1231,93 +1330,5 @@
   "start": "2026-12-24",
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
- },
- "raneen/friday-textile-fashion-footwear-deals": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/friday-textile-fashion-footwear-deals",
-  "end": "2026-12-25",
-  "endDate": "2026-12-25",
-  "pages": 22,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/friday-textile-fashion-footwear-deals",
-  "start": "2026-12-25",
-  "store": "رنين",
-  "title": "أقوى العروض على المنسوجات والملابس والأحذية"
- },
- "raneen/flash-sale-hourly-deals-3": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/flash-sale-hourly-deals-3",
-  "end": "2026-12-25",
-  "endDate": "2026-12-25",
-  "pages": 45,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-hourly-deals-3",
-  "start": "2026-12-25",
-  "store": "رنين",
-  "title": "عرض الساعة — ٣ نوافذ حتى ١٠ مساءً"
- },
- "raneen/january-kitchenware-savings": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/january-kitchenware-savings",
-  "end": "2026-12-26",
-  "endDate": "2026-12-26",
-  "pages": 45,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kitchenware-savings",
-  "start": "2026-12-25",
-  "store": "رنين",
-  "title": "خصومات قوية على منتجات المطبخ"
- },
- "beit-elgomla/weekend-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/beit-elgomla/weekend-offers",
-  "end": "2026-12-26",
-  "endDate": "2026-12-26",
-  "pages": 23,
-  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/weekend-offers",
-  "start": "2026-12-24",
-  "store": "بيت الجملة",
-  "title": "الويك إند أحلى مع عروض بيت الجملة"
- },
- "halal/weekly-offers-1": {
-  "cover": "p01.jpg",
-  "dir": "magazines/halal/weekly-offers-1",
-  "end": "2026-12-28",
-  "endDate": "2026-12-28",
-  "pages": 1,
-  "srcWeb": "https://www.wowdeals.me/eg/halal-market/catalogs/weekly-offers-1",
-  "start": "2026-12-25",
-  "store": "حلال ماركت",
-  "title": "عروض أسبوعية — خصم حتى ٥٠٪"
- },
- "fathalla-market/new-year-fish-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/fathalla-market/new-year-fish-offers",
-  "end": "2027-01-07",
-  "endDate": "2027-01-07",
-  "pages": 22,
-  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/new-year-fish-offers",
-  "start": "2026-12-25",
-  "store": "فتح الله ماركت",
-  "title": "عروض رأس السنة — أسماك"
- },
- "raneen/january-savings-sheikh-zayed": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/january-savings-sheikh-zayed",
-  "end": "2026-12-31",
-  "endDate": "2026-12-31",
-  "pages": 45,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-savings-sheikh-zayed",
-  "start": "2026-12-27",
-  "store": "رنين",
-  "title": "عروض يناير في فرع الشيخ زايد"
- },
- "hyper-eagle/christmas-weekend-dairy-deli-deals": {
-  "cover": "p01.jpg",
-  "dir": "magazines/hyper-eagle/christmas-weekend-dairy-deli-deals",
-  "end": "2026-12-27",
-  "endDate": "2026-12-27",
-  "pages": 17,
-  "srcWeb": "https://www.wowdeals.me/eg/hyper-eagle/catalogs/christmas-weekend-dairy-deli-deals",
-  "start": "2026-12-25",
-  "store": "هايبر إيجل",
-  "title": "عروض كريسماس نهاية الأسبوع"
  }
 }
