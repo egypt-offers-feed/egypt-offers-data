@@ -262,6 +262,16 @@
   "start": "2026-12-24",
   "store": "بيم"
  },
+ "carrefour/avenue-95-branch-opening-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/avenue-95-branch-opening-offers",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/avenue-95-branch-opening-offers",
+  "start": "2026-12-28",
+  "store": "كارفور"
+ },
  "carrefour/fish-festival": {
   "cover": "p02.jpg",
   "dir": "magazines/carrefour/fish-festival",
@@ -280,6 +290,16 @@
   "pages": 7,
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fresh-food-offers-4",
   "start": "2026-12-21",
+  "store": "كارفور"
+ },
+ "carrefour/kayan-city-branch-opening-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/kayan-city-branch-opening-offers",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/kayan-city-branch-opening-offers",
+  "start": "2026-12-27",
   "store": "كارفور"
  },
  "carrefour/share-member-prices-december": {
