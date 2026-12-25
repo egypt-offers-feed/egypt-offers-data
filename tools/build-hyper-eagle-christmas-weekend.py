@@ -54,6 +54,10 @@ LB = 'لحوم باردة'
 
 WZ = ('وزن', None, '')
 
+# أكواد وحدة الحجم المقبولة في الريبو: g / kg / ml / l / pcs
+SU = {'جم': 'g', 'كجم': 'kg', 'مل': 'ml', 'لتر': 'l', 'مثلث': 'pcs', 'ظرف': 'pcs',
+      'فلته': 'pcs', 'منديل': 'pcs', 'حفاظه': 'pcs', 'فوطة': 'pcs', 'قطعة': 'pcs'}
+
 # (صفحة, صف, عمود, الاسم المطبوع, السعر, السعر القديم, (الحجم, sizeValue, الوحدة), القسم, عدد القطع)
 CARDS = [
     # ── ص١: ألبان وأجبان (كلها وزن)
@@ -317,7 +321,7 @@ def build():
             'image': '',
             'size': sizetext,
             'sizeValue': sval,
-            'sizeUnit': sunit,
+            'sizeUnit': SU.get(sunit, sunit),
             'unitBasis': '',
             'unitType': '',
             'unitPrice': None,
@@ -340,10 +344,10 @@ def build():
         })
     # عبوة واحدة بالظبط كيلو أو لتر: سعر الوحدة = السعر نفسه
     for r in out:
-        if r['sizeValue'] == 1 and r['sizeUnit'] in ('كجم', 'لتر'):
+        if r['sizeValue'] == 1 and r['sizeUnit'] in ('kg', 'l'):
             r['unitPrice'] = r['price']
-            r['unitBasis'] = r['sizeUnit']
-            r['unitType'] = 'وزن' if r['sizeUnit'] == 'كجم' else 'حجم'
+            r['unitBasis'] = 'كجم' if r['sizeUnit'] == 'kg' else 'لتر'
+            r['unitType'] = 'وزن' if r['sizeUnit'] == 'kg' else 'حجم'
     return out
 
 
