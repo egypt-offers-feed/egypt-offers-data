@@ -1352,5 +1352,16 @@
   "start": "2026-12-27",
   "store": "رنين",
   "title": "عروض يناير — أدوات المطبخ"
+ },
+ "raneen/january-home-decor-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-home-decor-offers",
+  "end": "2026-12-30",
+  "endDate": "2026-12-30",
+  "pages": 41,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-home-decor-offers",
+  "start": "2026-12-27",
+  "store": "رنين",
+  "title": "عروض يناير — ديكور المنزل"
  }
 }
