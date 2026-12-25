@@ -1,0 +1,282 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""سعودي ماركت — مزامنة كاملة مع GraphQL المتجر (main، ٢٥ ديسمبر ٢٠٢٦).
+
+المصدر: https://mcprod.seoudisupermarket.com/graphql (pull.py → /tmp/seoudi/seoudi-offers.json)
+اللي بيعمله:
+  1) يضيف كل عرض لايف (بتاريخ انتهاء) مش عندنا صف.
+  2) يصلّح السعر / السعر القديم / البداية / النهاية / dateText للصفوف اللي اتغيرت.
+  3) يشيل الصفوف اللي مش لايف عند المتجر.
+  4) صف السعر القديم = السعر الجديد (مش خصم) → oldPrice فاضي.
+  5) يحسب size / sizeValue / unitPrice من الاسم الإنجليزي بحذر: وزن أو حجم واحد
+     مطبوع → سعر وحدة؛ تعبير باك («Pack of N» / «N × حجم» / «N pieces») → الإجمالي؛
+     أدوات وأجهزة → من غير مقاس ومن غير سعر وحدة.
+  6) يحمّل صور المنتجات ويحطها في شيتات sprite جديدة (12×11 خانة، 512 بكسل).
+
+Usage:
+  python3 tools/sync-seoudi.py            # dry: الأرقام بس
+  python3 tools/sync-seoudi.py --apply    # يكتب offers.json + الشيتات الجديدة
+"""
+import io, json, os, re, sys, urllib.request, concurrent.futures as cf
+from PIL import Image
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LIVE = '/tmp/seoudi/seoudi-offers.json'
+THUMBS = '/tmp/seoudi/thumbs3'
+TODAY = '2026-12-25'
+STORE = 'سعودي ماركت'
+CAT = 'عروض متنوعة'
+COLS, ROWS, CELL = 12, 11, 512
+PER = COLS * ROWS
+
+SZ = re.compile(r'(\d+(?:\.\d+)?)\s*(kg|kgs|kilo|kilogram|g|gm|gr|grams?|ml|l|lt|liters?|litres?|liter|litre)\b', re.I)
+U = {'kg': ('kg', 'كجم', 'كجم'), 'kgs': ('kg', 'كجم', 'كجم'), 'kilo': ('kg', 'كجم', 'كجم'),
+     'kilogram': ('kg', 'كجم', 'كجم'), 'g': ('g', 'جم', 'كجم'), 'gm': ('g', 'جم', 'كجم'),
+     'gr': ('g', 'جم', 'كجم'), 'gram': ('g', 'جم', 'كجم'), 'grams': ('g', 'جم', 'كجم'),
+     'ml': ('ml', 'مل', 'لتر'), 'l': ('l', 'لتر', 'لتر'), 'lt': ('l', 'لتر', 'لتر'),
+     'liter': ('l', 'لتر', 'لتر'), 'liters': ('l', 'لتر', 'لتر'), 'litre': ('l', 'لتر', 'لتر'),
+     'litres': ('l', 'لتر', 'لتر')}
+UNIT_TYPE = {'kg': 'وزن', 'g': 'وزن', 'ml': 'حجم', 'l': 'حجم'}
+PACK_A = re.compile(r'pack\s*of\s*(\d+)\s*\+\s*(\d+)', re.I)
+PLUSP = re.compile(r'(\d+)\s*\+\s*(\d+)\s*(?:pieces|pcs|rolls|pads|sheets|diapers|tablets|capsules|bags)', re.I)
+PACK_B = re.compile(r'pack\s*of\s*(\d+)', re.I)
+TIMES_A = re.compile(r'(\d+)\s*[x×]\s*(\d+(?:\.\d+)?)\s*(kg|kgs|g|gm|gr|grams?|ml|l|lt|liters?|litres?|liter|litre)\b', re.I)
+TIMES_B = re.compile(r'(\d+(?:\.\d+)?)\s*(kg|g|gm|gr|grams?|ml|l|lt|liters?|litres?|liter|litre)\s*[x×]\s*(\d+)\b', re.I)
+COUNT = re.compile(r'(\d+)\s*(pieces|pcs|sheets|diapers|capsules|bags|rolls|pads)\b', re.I)
+# مش مستهلك: أدوات وأجهزة ومستلزمات — الحجم فيها مواصفة، مش كمية
+DURABLE = re.compile(r'watt|blender|kettle|frying pan|\bpan\b|\biron\b|toaster|mixer|vacuum|heater|'
+                     r'\bfan\b|microwave|oven|refrigerator|washer|dryer|\bpot\b|cooker|scale\b|thermos|'
+                     r'rack|squeegee|mug|plate|tray|\bset\b|cartridge|filter|holder|hanger|games?|'
+                     r'\bpark\b|\d+\s*cm|metres?|meters?|assorted colours|assorted colors|drying|'
+                     r'toy|doll|ball\b|battery|batteries|bulb|lamp|towel|sheets?\b.*bed', re.I)
+
+
+def ar(n):
+    """رقم لاتيني → أرقام عربية-هندية بلا كسور زايدة"""
+    s = ('%.2f' % n).rstrip('0').rstrip('.')
+    return s.translate(str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩'))
+
+
+def parse_size(name, price):
+    """(size, sizeValue, sizeUnit, unitBasis, unitType, unitPrice, packCount)"""
+    s = re.sub(r'\s+', ' ', name or '')
+    if DURABLE.search(s):
+        return '', None, None, None, None, None, None
+    per = count = None
+    m = TIMES_A.search(s)               # 6 x 500 ml
+    if m:
+        per, u = float(m.group(2)), U.get(m.group(3).lower())
+        count = int(m.group(1))
+    else:
+        m = TIMES_B.search(s)           # 500 ml x 6
+        if m:
+            per, u = float(m.group(1)), U.get(m.group(2).lower())
+            count = int(m.group(3))
+    if per is None:
+        m = PACK_A.search(s)            # Pack of 9+3
+        if m:
+            count = int(m.group(1)) + int(m.group(2))
+        else:
+            m = PLUSP.search(s)         # «200 ml - 2 + 1 Pieces»
+            if m:
+                count = int(m.group(1)) + int(m.group(2))
+        if m and count:
+            pass
+        else:
+            m = PACK_B.search(s)
+            if m:
+                count = int(m.group(1))
+        sz = None
+        for sz in SZ.finditer(s):
+            pass
+        if sz is None:
+            return '', None, None, None, None, None, (count if count and count > 1 else None)
+        per, u = float(sz.group(1)), U.get(sz.group(2).lower())
+        if count is None:
+            c = COUNT.search(s)         # 20 Pieces
+            if c:
+                count = int(c.group(1))
+    if per is None or u is None:
+        # عدد قطع مطبوع من غير وزن (زي «٥ + ١ رول») → packCount بس، من غير مقاس
+        return '', None, None, None, None, None, (count if count and count > 1 else None)
+    code, ar_unit, basis = u
+    factor = 1.0 if code in ('g', 'ml') else 1000.0     # → g / ml
+    total = per * factor * (count or 1)
+    if total <= 0:
+        return '', None, None, None, None, None, None
+    size = '%s %s' % (ar(per), ar_unit) + (' × %s' % ar(count) if count and count > 1 else '')
+    unit = 'g' if factor == 1.0 else ('ml' if code == 'ml' else 'g')
+    if code in ('kg',):
+        unit = 'g'
+    if code in ('l',):
+        unit = 'ml'
+    up = round(price * 1000.0 / total, 2)
+    return size, total, unit, basis, UNIT_TYPE[code], up, (count if count and count > 1 else None)
+
+
+def ar_date(ds):
+    MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس",
+              "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
+    y, m, d = [int(x) for x in ds[:10].split('-')]
+    return '%d %s %d' % (d, MONTHS[m - 1], y)
+
+
+def dtext(start, end):
+    if not start:
+        return 'حتى %s' % ar_date(end)
+    return 'من %s حتى %s' % (ar_date(start), ar_date(end))
+
+
+def start_of(o, cur=''):
+    """تاريخ البداية من المتجر بس لو في الدورة الحالية (٢٠٢٦).
+
+    المتجر بيبعت بدايات قديمة جدًا (٢٠١١ / ٢٠٢٠ / ٢٠٢٢) لعروض مستمرة من سنين،
+    ولو دخلت الداتا هتسحب «بداية النسخة» في الموقع لسنة ٢٠٢٠ (app.js: e.start).
+    """
+    st = (o.get('startDate') or '')[:10]
+    return st if st.startswith('2026') else cur
+
+
+def fetch(r):
+    os.makedirs(THUMBS, exist_ok=True)
+    p = os.path.join(THUMBS, '%s.img' % r['id'])
+    if os.path.exists(p) and os.path.getsize(p) > 500:
+        try:
+            Image.open(p).verify(); return (r['id'], 'cached', p)
+        except Exception:
+            pass
+    if not r.get('thumb'):
+        return (r['id'], 'nothumb', None)
+    try:
+        req = urllib.request.Request(r['thumb'], headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'image/*'})
+        data = urllib.request.urlopen(req, timeout=30).read()
+        open(p, 'wb').write(data)
+        Image.open(io.BytesIO(data)).verify()
+        return (r['id'], 'ok', p)
+    except Exception as e:
+        return (r['id'], 'fail:%s' % type(e).__name__, None)
+
+
+def main():
+    apply = '--apply' in sys.argv
+    live = json.load(open(LIVE, encoding='utf-8'))
+    data = json.load(open(os.path.join(HERE, 'offers.json'), encoding='utf-8'))
+    cur = [r for r in data if r['store'] == STORE]
+    by_sku = {r['sku']: r for r in cur if r.get('sku')}
+    live_by_sku = {}
+    for o in live:
+        if not o.get('sku') or not o.get('endDate'):
+            continue
+        live_by_sku[o['sku']] = o
+
+    live_today = [o for o in live_by_sku.values() if o['endDate'] >= TODAY]
+    expired = [o for o in live_by_sku.values() if o['endDate'] < TODAY]
+    future = [o for o in live_today if o.get('startDate') and o['startDate'] > TODAY]
+    new = [o for o in live_today if o['sku'] not in by_sku]
+    new = sorted(new, key=lambda x: x['name'])
+    gone = [r for s, r in by_sku.items() if s not in live_by_sku]
+    print('live dated %d | live today %d | expired at source %d | future start %d'
+          % (len(live_by_sku), len(live_today), len(expired), len(future)))
+    print('new to add %d | in data not live %d' % (len(new), len(gone)))
+
+    # ---- تغييرات الصفوف الموجودة
+    changed = []
+    for s, r in by_sku.items():
+        o = live_by_sku.get(s)
+        if not o:
+            continue
+        newp, newold = float(o['price']), (float(o['oldPrice']) if o.get('oldPrice') else None)
+        if newold is not None and newold <= newp:
+            newold = None            # مش خصم
+        st = start_of(o, r.get('startDate') or '')
+        tgt = dict(price=newp, oldPrice=newold, startDate=st, endDate=o['endDate'],
+                   dateText=dtext(st, o['endDate']))
+        diff = {k: (r.get(k), v) for k, v in tgt.items() if r.get(k) != v}
+        if not diff:
+            continue
+        r.update(tgt)
+        if r.get('sizeValue') and r.get('unitPrice') is not None:
+            mult = 1000.0 if r.get('sizeUnit') in ('g', 'ml') else 1.0
+            r['unitPrice'] = round(newp * mult / r['sizeValue'], 2)
+        changed.append((r['id'], diff))
+    print('changed rows %d' % len(changed))
+
+    # ---- صور + شيتات للصفوف الجديدة
+    need = [o for o in new]
+    nsheets, first = (len(need) + PER - 1) // PER, 0
+    if apply:
+        with cf.ThreadPoolExecutor(max_workers=10) as ex:
+            res = list(ex.map(fetch, need))
+        from collections import Counter
+        print('thumbs', Counter(x[1].split(':')[0] for x in res))
+        tmap = {x[0]: x[2] for x in res if x[2]}
+        nums = [int(re.sub(r'\D', '', f)) for f in os.listdir(os.path.join(HERE, 'sheets'))
+                if re.fullmatch(r's\d+\.webp', f)]
+        first = (max(nums) + 1) if nums else 0
+        sheets = [Image.new('RGB', (COLS * CELL, ROWS * CELL), (255, 255, 255)) for _ in range(nsheets)]
+        for idx, o in enumerate(need):
+            p = tmap.get(o['id'])
+            if not p:
+                continue
+            si, cell = divmod(idx, PER)
+            col, row = cell % COLS, cell // COLS
+            im = Image.open(p).convert('RGB')
+            im.thumbnail((CELL - 32, CELL - 32), Image.LANCZOS)
+            sheets[si].paste(im, (col * CELL + (CELL - im.width) // 2,
+                                  row * CELL + (CELL - im.height) // 2))
+        for si, sh in enumerate(sheets):
+            out = os.path.join(HERE, 'sheets', 's%d.webp' % (first + si))
+            sh.save(out, 'WEBP', quality=88, method=4)
+            print('wrote', out, sh.size)
+
+    # ---- الصفوف الجديدة
+    recs = []
+    for idx, o in enumerate(new):
+        si, cell = divmod(idx, PER)
+        col, row = cell % COLS, cell // COLS
+        size, sv, su, ub, ut, up, pc = parse_size(o['name'], o['price'])
+        old = float(o['oldPrice']) if o.get('oldPrice') else None
+        if old is not None and old <= float(o['price']):
+            old = None
+        rec = {
+            'id': o['id'], 'store': STORE, 'name': o['name'],
+            'price': float(o['price']), 'oldPrice': old,
+            'startDate': start_of(o), 'endDate': o['endDate'],
+            'dateText': dtext(start_of(o), o['endDate']),
+            'endType': 'date', 'category': CAT, 'image': '',
+            'srcWeb': o['srcWeb'], 'srcPage': '', 'alsoAt': [], 'sku': o['sku'],
+            'thumb': o.get('thumb') or '',
+            'imgSheet': 'sheets/s%d.webp' % (first + si), 'imgCol': col, 'imgRow': row,
+            'srcBox': [0, 0, 100, 100],
+        }
+        if pc:
+            rec['packCount'] = pc
+        if size:
+            rec['size'] = size
+            rec['sizeValue'] = float(sv)
+            rec['sizeUnit'] = su
+            rec['unitBasis'] = ub
+            rec['unitType'] = ut
+            rec['unitPrice'] = up
+        recs.append(rec)
+    print('new rows built %d | with size %d | with unitPrice %d'
+          % (len(recs), sum(1 for r in recs if r.get('size')), sum(1 for r in recs if r.get('unitPrice'))))
+
+    if not apply:
+        for r in recs[:12]:
+            print('  ', r['name'][:55], '|', r['price'], '|', r.get('size'), '|', r.get('unitPrice'))
+        return
+
+    out = [r for r in data if r['store'] != STORE or r['sku'] not in {g['sku'] for g in gone}]
+    last = max(i for i, x in enumerate(out) if x['store'] == STORE)
+    out = out[:last + 1] + recs + out[last + 1:]
+    open(os.path.join(HERE, 'offers.json'), 'w', encoding='utf-8').write(
+        json.dumps(out, ensure_ascii=False, separators=(',', ':')))
+    print('removed %d | added %d | total %d | seoudi now %d'
+          % (len(gone), len(recs), len(out), sum(1 for x in out if x['store'] == STORE)))
+    for g in gone:
+        print('  removed', g['id'], g['name'][:50])
+
+
+if __name__ == '__main__':
+    main()
