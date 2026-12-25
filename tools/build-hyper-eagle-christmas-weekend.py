@@ -338,6 +338,12 @@ def build():
             'printedSavings': None,
             'discountCalc': round((old - price) * 100.0 / old, 1) if old else None,
         })
+    # عبوة واحدة بالظبط كيلو أو لتر: سعر الوحدة = السعر نفسه
+    for r in out:
+        if r['sizeValue'] == 1 and r['sizeUnit'] in ('كجم', 'لتر'):
+            r['unitPrice'] = r['price']
+            r['unitBasis'] = r['sizeUnit']
+            r['unitType'] = 'وزن' if r['sizeUnit'] == 'كجم' else 'حجم'
     return out
 
 
