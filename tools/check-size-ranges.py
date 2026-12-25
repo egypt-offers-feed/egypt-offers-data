@@ -146,3 +146,43 @@ def main(path='offers.json'):
 
 if __name__ == '__main__':
     sys.exit(main(*sys.argv[1:2]))
+
+
+# ---------------------------------------------------------------------------
+# فحصان أضافهما main بعد بلوكر النشر (٢٥ ديسمبر ٢٠٢٦، الصف seoudi-5df2401317):
+#   1) `sizeUnit` لازم يطابق وحدة المقاس المطبوع: «١٥ مل» مع sizeUnit 'g' كان
+#      بيعدّي من غير ما حد يشوفه.
+#   2) سعر الوحدة المشتق لازم يبقى في نطاق معقول: ١٦٬١٩٦ ج/لتر على كريم عين
+#      ١٥ مل هو رقم مستحيل، ومعناه إن الحقول متناقضة مش إن السعر غالي.
+# ---------------------------------------------------------------------------
+PRINTED_UNIT = (('مل', 'volume'), ('ملى', 'volume'), ('مللي', 'volume'), ('ml', 'volume'),
+                ('لتر', 'volume'), ('l', 'volume'),
+                ('كجم', 'mass'), ('كيلو', 'mass'), ('kg', 'mass'),
+                ('جم', 'mass'), ('جرام', 'mass'), ('g', 'mass'))
+UNIT_FAMILY = {'ml': 'volume', 'l': 'volume', 'g': 'mass', 'kg': 'mass'}
+UNIT_CAP = {'food': 8000.0, 'other': 8000.0, 'nonfood': 10000.0}
+
+
+def printed_family(size_text):
+    """عائلة الوحدة المطبوعة. مقاس مخلوط (كيلو + لتر) مالوش عائلة واحدة -> None."""
+    t = norm(str(size_text or '')).replace(' ', '')
+    fams = {fam for token, fam in PRINTED_UNIT if token in t}
+    return fams.pop() if len(fams) == 1 else None
+
+
+def extra_checks(rows):
+    out = []
+    for r in rows:
+        fam = printed_family(r.get('size'))
+        su = r.get('sizeUnit')
+        if fam and su and UNIT_FAMILY.get(su) != fam:
+            out.append((r['id'], 'sizeUnit %r but the printed size %r is %s - the site would show the wrong unit'
+                        % (su, r.get('size'), fam)))
+        up = r.get('unitPrice')
+        ub = str(r.get('unitBasis') or '').strip()
+        if up is not None and ub in ('كجم', 'لتر'):
+            kind = 'nonfood' if is_nonfood(r.get('category')) else 'other'
+            if float(up) > UNIT_CAP[kind]:
+                out.append((r['id'], 'unitPrice %s per %s is out of range - the fields disagree with the price'
+                            % (up, ub)))
+    return out
