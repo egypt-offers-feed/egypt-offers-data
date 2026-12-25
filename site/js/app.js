@@ -588,6 +588,7 @@ const EDITION_AR = {
   "raneen/january-furniture-mattress-offers": { t: "عروض يناير — الأثاث والمراتب", s: "رنين" },
   "raneen/january-kitchenware-offers": { t: "عروض يناير — أدوات المطبخ", s: "رنين" },
   "raneen/january-home-decor-offers": { t: "عروض يناير — ديكور المنزل", s: "رنين" },
+  "hyper-one/winter-deals-savoury-grocery-offers": { t: "عروض الشتاء — بقالة وأطعمة مالحة", s: "هايبر وان" },
   "raneen/curtains-home-furnishings": { t: "خصومات المفروشات والستائر", s: "رنين" },
   "raneen/curtains-home-textiles": { t: "خصومات المفروشات والستائر", s: "رنين" },
   "raneen/egp-200-home-essentials-offer": { t: "منتجات تكمل بيتك بـ٢٠٠ جنيه", s: "رنين" },

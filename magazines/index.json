@@ -1363,5 +1363,16 @@
   "start": "2026-12-27",
   "store": "رنين",
   "title": "عروض يناير — ديكور المنزل"
+ },
+ "hyper-one/winter-deals-savoury-grocery-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-one/winter-deals-savoury-grocery-offers",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
+  "pages": 6,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/winter-deals-savoury-grocery-offers",
+  "start": "2026-12-25",
+  "store": "هايبر وان",
+  "title": "عروض الشتاء — بقالة وأطعمة مالحة"
  }
 }
