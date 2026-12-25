@@ -342,6 +342,40 @@ def build():
             'printedSavings': None,
             'discountCalc': round((old - price) * 100.0 / old, 1) if old else None,
         })
+    # ── كروت بسعرين لحجمين: صف لكل حجم (قاعدة م. ٢٥ ديسمبر)
+    def find(i):
+        for r in out:
+            if r['id'] == i:
+                return r
+        raise SystemExit('missing ' + i)
+    # نسكافيه: ٥٠ جم فوق / ١٠٠ جم تحت
+    n50 = find('hyper-eagle-cwdd-p11-01')
+    n50['srcBox'] = [4.3, 32.3, 22.5, 8.9]
+    n100 = dict(n50)
+    n100.update({'id': 'hyper-eagle-cwdd-p11-13', 'name': 'ري كافيه نسكافيه ١٠٠ جم',
+                 'price': 134.99, 'oldPrice': 145, 'size': '١٠٠ جم', 'sizeValue': 100,
+                 'sizeUnit': 'g', 'productKey': pkey('ري كافيه نسكافيه ١٠٠ جم'),
+                 'srcBox': [4.3, 41.2, 22.5, 8.9], 'discountCalc': round((145 - 134.99) * 100.0 / 145, 1)})
+    out.append(n100)
+    # سين فود: ١ كجم شمال / ٥٠٠ جم يمين
+    sf = find('hyper-eagle-cwdd-p13-01')
+    sf.update({'size': '١ كجم', 'sizeValue': 1, 'sizeUnit': 'kg', 'srcBox': [4.3, 32.3, 11.2, 17.8]})
+    sf500 = dict(sf)
+    sf500.update({'id': 'hyper-eagle-cwdd-p13-13', 'price': 54.99, 'oldPrice': 60,
+                  'size': '٥٠٠ جم', 'sizeValue': 500, 'sizeUnit': 'g',
+                  'productKey': pkey('سين فود ٥٠٠ جم'), 'srcBox': [15.5, 32.3, 11.2, 17.8],
+                  'discountCalc': round((60 - 54.99) * 100.0 / 60, 1)})
+    out.append(sf500)
+    # جمبري اماراتي: ١ كجم شمال / ١/٢ كجم يمين
+    gm = find('hyper-eagle-cwdd-p13-05')
+    gm['srcBox'] = [4.3, 51.2, 11.2, 17.8]
+    gmh = dict(gm)
+    gmh.update({'id': 'hyper-eagle-cwdd-p13-14', 'name': 'جمبري اماراتي ١/٢ كجم',
+                'price': 199.99, 'oldPrice': None, 'size': '١/٢ كجم', 'sizeValue': 0.5,
+                'sizeUnit': 'kg', 'productKey': pkey('جمبري اماراتي ١/٢ كجم'),
+                'srcBox': [15.5, 51.2, 11.2, 17.8], 'discountCalc': None})
+    out.append(gmh)
+
     # عبوة واحدة بالظبط كيلو أو لتر: سعر الوحدة = السعر نفسه
     for r in out:
         if r['sizeValue'] == 1 and r['sizeUnit'] in ('kg', 'l'):
