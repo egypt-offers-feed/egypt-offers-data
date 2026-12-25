@@ -490,7 +490,10 @@ function editionDates(e, lang) {
 const EDITION_AR = {
   "abdullah-alothaim-markets/arab-roastery-opening-al-lebini-haram": { t: "افتتاح محمصة العرب – اللبيني الهرم", s: "أسواق عبدالله العثيم" },
   "abdullah-alothaim-markets/grand-opening-offers-al-lebini-10-december": { t: "عروض الافتتاح الكبير – اللبيني", s: "أسواق عبدالله العثيم" },
+  "abdullah-alothaim-markets/new-year-21-december-2-january": { t: "عروض ٢١ ديسمبر – ٢ يناير", s: "العثيم" },
   "alrayah-market/hello-winter-16-december": { t: "هلو وينتر", s: "الراية ماركت" },
+  "bassem-market/new-year-offers-cairo-branches": { t: "عروض ٢٤ ديسمبر – ١٠ يناير", s: "باسم ماركت" },
+  "bassem-market/winter-offers-sharm-el-sheikh-10-december": { t: "عروض ١٠ ديسمبر – ٢٧ ديسمبر", s: "باسم ماركت" },
   "beit-elgomla/fresh-food-offers-7-december": { t: "عروض الفريش – ٧ ديسمبر", s: "بيت الجملة" },
   "beit-elgomla/winter-offers-15-december": { t: "عروض الشتاء — ١٥ ديسمبر", s: "بيت الجملة" },
   "beit-elgomla/winter-offers-delta-landmark": { t: "عروض الشتاء — دلتا لاند مارك", s: "بيت الجملة" },
@@ -502,22 +505,29 @@ const EDITION_AR = {
   "carrefour/weekend-offers-selected-stores-11-december": { t: "عروض نهاية الأسبوع في فروع مختارة – ١١ ديسمبر", s: "كارفور" },
   "carrefour/year-end-offers": { t: "عروض آخر السنة", s: "كارفور" },
   "el-fergany-market/winter-offers-10-december": { t: "أقوى عروض الشتاء – 10 ديسمبر", s: "الفرجاني ماركت" },
+  "el-fergany-market/year-end-discounts": { t: "تخفيضات نهاية العام في الفرجاني", s: "الفرجاني" },
   "fathalla-market/household-grocery-offers-15-december": { t: "البيت طالب إيه؟", s: "فتح الله ماركت" },
   "hyper-one/golden-days-second-edition": { t: "الأيام الذهبية – الإصدار الثاني", s: "هايبر وان" },
   "hyper-one/golden-days-weekend-mobile-offers-10-december": { t: "عروض موبايلات ويك إند الأيام الذهبية – ١٠ ديسمبر", s: "هايبر وان" },
+  "hyper-one/winter-deals": { t: "توفير الشتاء", s: "هايبر وان" },
+  "hyper-panda/year-end-and-new-year-savings-16-december": { t: "بنقفلها بأقوى العروض ونبدأها بأوفر الأسعار", s: "هايبر بنده" },
   "kazyon/fresh-offers-10-december": { t: "عروض الطازج - 10 ديسمبر", s: "كازيون" },
   "kazyon/one-day-offer-9-december": { t: "عرض اليوم الواحد – ٩ ديسمبر", s: "كازيون" },
   "kazyon/weekly-savings-8-december": { t: "توفيرات الأسبوع – ٨ ديسمبر", s: "كازيون" },
+  "kheir-zaman/new-year-savings-16-to-31-december": { t: "عروض ١٦ ديسمبر – ٣١ ديسمبر", s: "خير زمان" },
   "kheir-zaman/year-end-savings-december": { t: "عروض نهاية السنة", s: "خير زمان" },
   "lulu/exclusive-offers-park-mall-9-december": { t: "عروض حصرية – بارك مول", s: "اللولو" },
   "lulu/ramadan-savers-2": { t: "أهلًا رمضان – التوفير", s: "اللولو" },
   "lulu/seasonal-delights-9-december": { t: "عروض احتفالية – ٩ ديسمبر", s: "اللولو" },
+  "metro/surprise-savings-16-to-31-december": { t: "عروض ١٦ ديسمبر – ٣١ ديسمبر", s: "مترو ماركت" },
   "raneen/new-year-savings": { t: "عروض يناير عندنا وأكثر", s: "رنين" },
+  "royal-house-supermarket/monthly-magazine-offers": { t: "عروض ٢٥ ديسمبر – ٢٠ يناير", s: "رويال هاوس" },
   "royal-house-supermarket/monthly-offers": { t: "العروض الشهرية", s: "رويال هاوس سوبر ماركت" },
   "saudi/daily-home-care-30-november": { t: "عناية يومية للبيت", s: "سعودي سوبر ماركت" },
   "spinneys/extra-weekly-offers-9-december": { t: "عروض إكسترا الأسبوعية – ٩ ديسمبر", s: "سبينس سوبرماركت" },
   "spinneys/new-year-offers": { t: "عروض رأس السنة", s: "سبينس سوبرماركت" },
-  "zahran-market/big-saving-3-december": { t: "عروض التوفير الكبير – ٣ ديسمبر", s: "زهران ماركت" }
+  "zahran-market/big-saving-3-december": { t: "عروض التوفير الكبير – ٣ ديسمبر", s: "زهران ماركت" },
+  "zahran-market/happy-new-year": { t: "عروض ٢٤ ديسمبر – ٩ يناير", s: "زهران ماركت" }
 };
 function editionsList() {
   const rows = magazineEditions();

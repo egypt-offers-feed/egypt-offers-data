@@ -7,7 +7,8 @@
   "pages": 38,
   "srcWeb": "https://3orood.info/%d8%b9%d8%b1%d9%88%d8%b6-%d8%a7%d9%84%d8%b9%d8%ab%d9%8a%d9%85-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d9%8a%d9%88%d9%85-21-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-2-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-2027/",
   "start": "2026-12-21",
-  "store": "العثيم"
+  "store": "العثيم",
+  "title": "عروض ٢١ ديسمبر – ٢ يناير"
  },
  "alrayah-market/crazy-hour-1": {
   "cover": "p01.jpg",
@@ -92,17 +93,18 @@
   "store": "باسم ماركت"
  },
  "bassem-market/new-year-offers-cairo-branches": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/bassem-market/new-year-offers-cairo-branches",
   "end": "2027-01-10",
   "endDate": "2027-01-10",
   "pages": 79,
   "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/new-year-offers-cairo-branches",
   "start": "2026-12-24",
-  "store": "باسم ماركت"
+  "store": "باسم ماركت",
+  "title": "عروض ٢٤ ديسمبر – ١٠ يناير"
  },
  "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
   "end": "2026-12-27",
   "endDate": "2026-12-27",
@@ -110,7 +112,8 @@
   "restoredOn": "2026-12-23",
   "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/winter-offers-sharm-el-sheikh-10-december",
   "start": "2026-12-10",
-  "store": "باسم ماركت"
+  "store": "باسم ماركت",
+  "title": "عروض ١٠ ديسمبر – ٢٧ ديسمبر"
  },
  "beit-elgomla/fresh-food-offers": {
   "cover": "p01.jpg",
@@ -346,14 +349,15 @@
   "title": "عروض آخر السنة"
  },
  "el-fergany-market/year-end-discounts": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/el-fergany-market/year-end-discounts",
   "end": "2027-01-10",
   "endDate": "2027-01-10",
   "pages": 57,
   "srcWeb": "https://www.wowdeals.me/eg/el-fergany-market/catalogs/year-end-discounts",
   "start": "2026-12-24",
-  "store": "الفرجاني"
+  "store": "الفرجاني",
+  "title": "تخفيضات نهاية العام في الفرجاني"
  },
  "fathalla-market/egp-100-housewares-offers": {
   "cover": "p03.jpg",
@@ -376,7 +380,7 @@
   "store": "فتح الله ماركت"
  },
  "fathalla-market/household-grocery-offers-15-december": {
-  "cover": "p05.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/fathalla-market/household-grocery-offers-15-december",
   "end": "2026-12-31",
   "endDate": "2026-12-31",
@@ -499,7 +503,7 @@
   "store": "هايبر وان"
  },
  "hyper-one/winter-deals": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/hyper-one/winter-deals",
   "end": "2026-12-31",
   "endDate": "2026-12-31",
@@ -507,7 +511,8 @@
   "pages": 35,
   "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/winter-deals",
   "start": "2026-12-20",
-  "store": "هايبر وان"
+  "store": "هايبر وان",
+  "title": "توفير الشتاء"
  },
  "hyper-panda/weekend-offers-3": {
   "cover": "p02.jpg",
@@ -537,7 +542,8 @@
   "endDate": "2027-01-05",
   "pages": 64,
   "start": "2026-12-16",
-  "store": "هايبر بنده"
+  "store": "هايبر بنده",
+  "title": "بنقفلها بأقوى العروض ونبدأها بأوفر الأسعار"
  },
  "kazyon/fresh-produce-dates-deals": {
   "cover": "p01.jpg",
@@ -623,7 +629,8 @@
   "pages": 25,
   "srcWeb": "https://www.wowdeals.me/eg/kheir-zaman/catalogs/new-year-savings-16-to-31-december",
   "start": "2026-12-16",
-  "store": "خير زمان"
+  "store": "خير زمان",
+  "title": "عروض ١٦ ديسمبر – ٣١ ديسمبر"
  },
  "lulu/anniversary-offers-2": {
   "cover": "p02.jpg",
@@ -636,7 +643,7 @@
   "store": "لولو"
  },
  "lulu/ramadan-savers-2": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/lulu/ramadan-savers-2",
   "end": "2026-12-29",
   "endDate": "2026-12-29",
@@ -657,13 +664,14 @@
   "store": "لولو"
  },
  "metro/surprise-savings-16-to-31-december": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/metro/surprise-savings-16-to-31-december",
   "end": "2026-12-31",
   "endDate": "2026-12-31",
   "pages": 61,
   "start": "2026-12-16",
-  "store": "مترو ماركت"
+  "store": "مترو ماركت",
+  "title": "عروض ١٦ ديسمبر – ٣١ ديسمبر"
  },
  "metro/weekend-offers": {
   "cover": "p02.jpg",
@@ -853,7 +861,7 @@
   "store": "رنين"
  },
  "raneen/new-year-savings": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/new-year-savings",
   "end": "2026-12-31",
   "endDate": "2026-12-31",
@@ -998,14 +1006,15 @@
   "store": "رويال هاوس"
  },
  "royal-house-supermarket/monthly-magazine-offers": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/royal-house-supermarket/monthly-magazine-offers",
   "end": "2027-01-20",
   "endDate": "2027-01-20",
   "pages": 64,
   "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/monthly-magazine-offers",
   "start": "2026-12-25",
-  "store": "رويال هاوس"
+  "store": "رويال هاوس",
+  "title": "عروض ٢٥ ديسمبر – ٢٠ يناير"
  },
  "royal-house-supermarket/weekend-offers": {
   "cover": "p01.jpg",
@@ -1059,7 +1068,7 @@
   "store": "سبينس"
  },
  "spinneys/new-year-offers": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/spinneys/new-year-offers",
   "end": "2027-01-05",
   "endDate": "2027-01-05",
@@ -1097,13 +1106,14 @@
   "store": "زهران ماركت"
  },
  "zahran-market/happy-new-year": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/zahran-market/happy-new-year",
   "end": "2027-01-09",
   "endDate": "2027-01-09",
   "pages": 41,
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/happy-new-year",
   "start": "2026-12-24",
-  "store": "زهران ماركت"
+  "store": "زهران ماركت",
+  "title": "عروض ٢٤ ديسمبر – ٩ يناير"
  }
 }
