@@ -89,11 +89,12 @@ def main():
                 pairs.append((a['id'], a['name'], b['id'], b['name'], key[0], key[1]))
 
     pairs.sort()
-    print(f"{len(rows)} rows, {len(pairs)} name-variant pairs at the same price and size "
-          f"(ratio >= {ratio_min}, at most {max_diff} characters apart; "
-          f"{cosmetic} spelling-only pairs folded away, digit-only pairs excluded)")
     for p in pairs:
         print(f"PAIR {p[0]} «{p[1]}»  ||  {p[2]} «{p[3]}»  | {p[4]} | {p[5]}")
+    # the TOTAL prints last so a caller that keeps only the last line keeps the count
+    print(f"TOTAL {len(rows)} rows, {len(pairs)} name-variant pairs at the same price and size "
+          f"(ratio >= {ratio_min}, at most {max_diff} characters apart; "
+          f"{cosmetic} spelling-only pairs folded away, digit-only pairs excluded)")
     return 0
 
 
