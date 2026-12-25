@@ -330,7 +330,8 @@
   "pages": 7,
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/weekend-fresh-food-offers",
   "start": "2026-12-24",
-  "store": "كارفور"
+  "store": "كارفور",
+  "title": "عروض أكثر كل يوم"
  },
  "carrefour/weekend-home-furniture-offers": {
   "cover": "p01.jpg",
@@ -648,14 +649,15 @@
   "title": "عروض ١٦ ديسمبر – ٣١ ديسمبر"
  },
  "lulu/anniversary-offers-2": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/lulu/anniversary-offers-2",
   "end": "2026-12-29",
   "endDate": "2026-12-29",
   "pages": 12,
   "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/anniversary-offers-2",
   "start": "2026-12-23",
-  "store": "لولو"
+  "store": "لولو",
+  "title": "عيد ميلاد لولو اميرالد بلازا الحادي عشر"
  },
  "lulu/ramadan-savers-2": {
   "cover": "p01.jpg",
@@ -699,14 +701,15 @@
   "store": "مترو ماركت"
  },
  "raneen/bags-offers-1": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/bags-offers-1",
   "end": "2026-12-28",
   "endDate": "2026-12-28",
   "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/bags-offers-1",
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "اختار شنطتك بأوفر سعر"
  },
  "raneen/clothing-and-footwear-deals": {
   "cover": "p05.jpg",
@@ -729,14 +732,15 @@
   "store": "رنين"
  },
  "raneen/curtains-home-textiles": {
-  "cover": "p03.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/curtains-home-textiles",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/curtains-home-textiles",
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات قوية على المفروشات والستائر"
  },
  "raneen/flash-sale-hourly-deals-1": {
   "cover": "p01.jpg",
@@ -817,14 +821,15 @@
   "store": "رنين"
  },
  "raneen/kids-toys-bags": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/kids-toys-bags",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 44,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-bags",
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "أقوى العروض على الشنط وألعاب الأطفال"
  },
  "raneen/kids-toys-bags-offers": {
   "cover": "p01.jpg",
@@ -896,14 +901,15 @@
   "store": "رنين"
  },
  "raneen/sheikh-zayed-branch-offers": {
-  "cover": "p04.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/sheikh-zayed-branch-offers",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 82,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/sheikh-zayed-branch-offers",
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "عروض متتفوتش في فرع الشيخ زايد"
  },
  "raneen/toys-offers": {
   "cover": "p01.jpg",
@@ -940,7 +946,8 @@
   "endDate": "2026-12-26",
   "pages": 7,
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "أقوى العروض على الأجهزة الكهربائية"
  },
  "raneen/year-end-electrical-appliance-offers": {
   "cover": "p04.jpg",
@@ -982,13 +989,14 @@
   "store": "رنين"
  },
  "raneen/year-end-kitchenware-deals": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/year-end-kitchenware-deals",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 45,
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات قوية على منتجات المطبخ"
  },
  "raneen/year-end-mobile-phones-accessories-deals": {
   "cover": "p02.jpg",
@@ -1099,7 +1107,8 @@
   "endDate": "2026-12-31",
   "pages": 9,
   "start": "2026-12-16",
-  "store": "سوپيكو"
+  "store": "سوپيكو",
+  "title": "افتتاح فرع دمياط الجديدة"
  },
  "supeco/year-end-savings-16-to-31-december": {
   "cover": "p01.jpg",
@@ -1108,7 +1117,8 @@
   "endDate": "2026-12-31",
   "pages": 8,
   "start": "2026-12-16",
-  "store": "سوپيكو"
+  "store": "سوپيكو",
+  "title": "توفير آخر السنة مع عم السوق"
  },
  "zahran-market/app-exclusive-offers": {
   "cover": "p01.jpg",
