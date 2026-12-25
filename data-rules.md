@@ -34,6 +34,15 @@ Every new catalogue, after its rows are built and before it is treated as done:
 - The pass runs after the rows are built and before the catalogue is reported finished; it
   is not a one-off review of a single flyer.
 
+## كتالوج جديد: احسب السريان قبل ما تبدأ (main، ٢٥ ديسمبر ٢٠٢٦)
+
+قبل أي كتالوج جديد من البول، احسب عدد الأيام من `startDate` لـ `endDate` **قبل** بناء أي صف:
+
+- ساري أكتر من ٣ أيام → يتبني كامل (صور + صفوف + فهرس).
+- ٣ أيام أو أقل → يتخطى، وسطر واحد في التقرير بسبب التخطي.
+
+الحساب ده أول دقيقة في الشغل، مش بعد ما الصفوف تخلص. الدرس: كتالوج رنين egp-200-home-essentials-offer (٢٧–٢٨ ديسمبر، يومين) اتبنى كامل قبل ما حد يحسب السريان، وهايبر إيجل في نفس الليلة اتخطى — نفس القاعدة اتطبقت مرتين بشكل مختلف.
+
 ## Two live flyers, one product (decided 24 Dec 2026)
 
 Two rows with the same product name and different prices stay as two rows when they come
