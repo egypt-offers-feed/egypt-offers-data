@@ -1330,5 +1330,16 @@
   "start": "2026-12-24",
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
+ },
+ "raneen/january-furniture-mattress-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-furniture-mattress-offers",
+  "end": "2026-12-28",
+  "endDate": "2026-12-28",
+  "pages": 44,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-furniture-mattress-offers",
+  "start": "2026-12-27",
+  "store": "رنين",
+  "title": "عروض يناير — الأثاث والمراتب"
  }
 }
