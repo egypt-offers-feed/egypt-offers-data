@@ -1264,5 +1264,16 @@
   "start": "2026-12-25",
   "store": "رنين",
   "title": "خصومات قوية على منتجات المطبخ"
+ },
+ "beit-elgomla/weekend-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/beit-elgomla/weekend-offers",
+  "end": "2026-12-26",
+  "endDate": "2026-12-26",
+  "pages": 23,
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/weekend-offers",
+  "start": "2026-12-24",
+  "store": "بيت الجملة",
+  "title": "الويك إند أحلى مع عروض بيت الجملة"
  }
 }
