@@ -1,117 +1,163 @@
 {
-  "entries": [
-    {
-      "type": "code",
-      "store": "كارفور",
-      "stores": [
-        "كارفور"
-      ],
-      "source": "bank",
-      "bank": "CIB",
-      "code": "MA15",
-      "title": "خصم يصل إلى 20% بحد أقصى 150 جنيه على كارفور أونلاين (بطاقة CIB البلاتينية)",
-      "minAmount": 1000,
-      "cap": 150,
-      "appliesTo": [
-        "أونلاين فقط على carrefouregypt.com",
-        "طلب واحد في الشهر"
-      ],
-      "howToUse": "أدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
-      "validTo": "2026-12-31",
-      "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
-      "verified": true,
-      "howTo": "أدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay."
-    },
-    {
-      "type": "code",
-      "store": "كارفور",
-      "stores": [
-        "كارفور"
-      ],
-      "source": "bank",
-      "bank": "CIB",
-      "code": "MA20",
-      "title": "خصم يصل إلى 20% بحد أقصى 200 جنيه على كارفور أونلاين (بطاقة CIB World أو World Elite)",
-      "minAmount": 1000,
-      "cap": 200,
-      "appliesTo": [
-        "أونلاين فقط على carrefouregypt.com",
-        "طلب واحد في الشهر"
-      ],
-      "howToUse": "أدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
-      "validTo": "2026-12-31",
-      "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
-      "verified": true,
-      "howTo": "أدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay."
-    },
-    {
-      "type": "installment",
-      "store": "فتح الله ماركت",
-      "stores": [
-        "فتح الله ماركت"
-      ],
-      "source": "bank",
-      "bank": "CIB",
-      "title": "تقسيط 6 شهور بدون فوائد على مشتريات فتح الله ماركت ببطاقات CIB الائتمانية",
-      "months": 6,
-      "interestFree": true,
-      "minAmount": 500,
-      "appliesTo": [
-        "داخل المتجر فقط عبر CIB POS",
-        "القاهرة، الإسكندرية، مرسى مطروح، البحيرة، طنطا"
-      ],
-      "howToUse": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات.",
-      "validTo": "2026-12-31",
-      "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
-      "verified": true,
-      "howTo": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات."
-    },
-    {
-      "type": "installment",
-      "store": "هايبر وان",
-      "stores": [
-        "هايبر وان"
-      ],
-      "source": "bank",
-      "bank": "CIB",
-      "title": "تقسيط 12 شهر بدون فوائد على مشتريات هايبر وان ببطاقات CIB الائتمانية",
-      "months": 12,
-      "interestFree": true,
-      "minAmount": 500,
-      "appliesTo": [
-        "داخل المتجر فقط عبر CIB POS وبالبطاقة الفعلية",
-        "بطاقات CIB الائتمانية فقط",
-        "لا يُجمع مع أي عرض آخر",
-        "القاهرة، الجيزة، الإسكندرية"
-      ],
-      "howToUse": "ادفع ببطاقة CIB الائتمانية في هايبر وان واطلب تقسيط المشتريات على 12 شهر بدون فوائد.",
-      "validTo": "2026-12-31",
-      "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
-      "verified": true,
-      "howTo": "ادفع ببطاقة CIB الائتمانية في هايبر وان واطلب تقسيط المشتريات على 12 شهر بدون فوائد."
-    },
-    {
-      "type": "code",
-      "store": "كارفور",
-      "stores": [
-        "كارفور"
-      ],
-      "source": "bank",
-      "bank": "بنك مصر",
-      "code": "MA20",
-      "title": "خصم 20% على طلبات كارفور أونلاين (بطاقة بنك مصر بلاتينيوم ماستركارد)",
-      "minAmount": null,
-      "cap": null,
-      "appliesTo": [
-        "أونلاين على طلبات كارفور",
-        "طلب واحد في الشهر"
-      ],
-      "howToUse": "أدخل الكود MA20 عند الدفع ببطاقة بنك مصر بلاتينيوم ماستركارد. طلب واحد في الشهر. الحد الأدنى: غير مذكور. أقصى خصم: غير مذكور. تاريخ الانتهاء: غير مذكور. الاستثناءات: غير مذكور.",
-      "validTo": null,
-      "sourceUrl": "https://www.banquemisr.com/en/Home/SMEs/Retail-Banking/Pages/Cards/Credit-Cards-Pages/Platinum-Visa---Master-Credit-Card",
-      "verified": true,
-      "howTo": "أدخل الكود MA20 عند الدفع ببطاقة بنك مصر بلاتينيوم ماستركارد. طلب واحد في الشهر.",
-      "terms": "الاستثناءات غير مذكورة في المصدر."
-    }
-  ]
+ "entries": [
+  {
+   "type": "code",
+   "store": "كارفور",
+   "stores": [
+    "كارفور"
+   ],
+   "source": "bank",
+   "bank": "CIB",
+   "code": "MA15",
+   "title": "خصم يصل إلى 20% بحد أقصى 150 جنيه على كارفور أونلاين (بطاقة CIB البلاتينية)",
+   "minAmount": 1000,
+   "cap": 150,
+   "appliesTo": [
+    "أونلاين فقط على carrefouregypt.com",
+    "طلب واحد في الشهر"
+   ],
+   "howToUse": "أدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
+   "validTo": "2026-12-31",
+   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
+   "verified": true,
+   "howTo": "أدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay."
+  },
+  {
+   "type": "code",
+   "store": "كارفور",
+   "stores": [
+    "كارفور"
+   ],
+   "source": "bank",
+   "bank": "CIB",
+   "code": "MA20",
+   "title": "خصم يصل إلى 20% بحد أقصى 200 جنيه على كارفور أونلاين (بطاقة CIB World أو World Elite)",
+   "minAmount": 1000,
+   "cap": 200,
+   "appliesTo": [
+    "أونلاين فقط على carrefouregypt.com",
+    "طلب واحد في الشهر"
+   ],
+   "howToUse": "أدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
+   "validTo": "2026-12-31",
+   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
+   "verified": true,
+   "howTo": "أدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay."
+  },
+  {
+   "type": "installment",
+   "store": "فتح الله ماركت",
+   "stores": [
+    "فتح الله ماركت"
+   ],
+   "source": "bank",
+   "bank": "CIB",
+   "title": "تقسيط 6 شهور بدون فوائد على مشتريات فتح الله ماركت ببطاقات CIB الائتمانية",
+   "months": 6,
+   "interestFree": true,
+   "minAmount": 500,
+   "appliesTo": [
+    "داخل المتجر فقط عبر CIB POS",
+    "القاهرة، الإسكندرية، مرسى مطروح، البحيرة، طنطا"
+   ],
+   "howToUse": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات.",
+   "validTo": "2026-12-31",
+   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
+   "verified": true,
+   "howTo": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات."
+  },
+  {
+   "type": "installment",
+   "store": "هايبر وان",
+   "stores": [
+    "هايبر وان"
+   ],
+   "source": "bank",
+   "bank": "CIB",
+   "title": "تقسيط 12 شهر بدون فوائد على مشتريات هايبر وان ببطاقات CIB الائتمانية",
+   "months": 12,
+   "interestFree": true,
+   "minAmount": 500,
+   "appliesTo": [
+    "داخل المتجر فقط عبر CIB POS وبالبطاقة الفعلية",
+    "بطاقات CIB الائتمانية فقط",
+    "لا يُجمع مع أي عرض آخر",
+    "القاهرة، الجيزة، الإسكندرية"
+   ],
+   "howToUse": "ادفع ببطاقة CIB الائتمانية في هايبر وان واطلب تقسيط المشتريات على 12 شهر بدون فوائد.",
+   "validTo": "2026-12-31",
+   "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
+   "verified": true,
+   "howTo": "ادفع ببطاقة CIB الائتمانية في هايبر وان واطلب تقسيط المشتريات على 12 شهر بدون فوائد."
+  },
+  {
+   "type": "code",
+   "store": "كارفور",
+   "stores": [
+    "كارفور"
+   ],
+   "source": "bank",
+   "bank": "بنك مصر",
+   "code": "MA20",
+   "title": "خصم 20% على طلبات كارفور أونلاين (بطاقة بنك مصر بلاتينيوم ماستركارد)",
+   "minAmount": null,
+   "cap": null,
+   "appliesTo": [
+    "أونلاين على طلبات كارفور",
+    "طلب واحد في الشهر"
+   ],
+   "howToUse": "أدخل الكود MA20 عند الدفع ببطاقة بنك مصر بلاتينيوم ماستركارد. طلب واحد في الشهر. الحد الأدنى: غير مذكور. أقصى خصم: غير مذكور. تاريخ الانتهاء: غير مذكور. الاستثناءات: غير مذكور.",
+   "validTo": null,
+   "sourceUrl": "https://www.banquemisr.com/en/Home/SMEs/Retail-Banking/Pages/Cards/Credit-Cards-Pages/Platinum-Visa---Master-Credit-Card",
+   "verified": true,
+   "howTo": "أدخل الكود MA20 عند الدفع ببطاقة بنك مصر بلاتينيوم ماستركارد. طلب واحد في الشهر.",
+   "terms": "الاستثناءات غير مذكورة في المصدر."
+  },
+  {
+   "type": "code",
+   "store": "كارفور",
+   "stores": [
+    "كارفور"
+   ],
+   "source": "bank",
+   "bank": "بنك القاهرة",
+   "code": "MA15",
+   "title": "خصم يصل إلى 20% بحد أقصى 150 جنيه على كارفور أونلاين (بطاقة بنك القاهرة ماستركارد بلاتينوم)",
+   "minAmount": 1000,
+   "cap": 150,
+   "appliesTo": [
+    "أونلاين فقط على carrefouregypt.com أو تطبيق كارفور",
+    "طلب واحد في الشهر",
+    "بطاقات الخصم والائتمان بلاتينوم"
+   ],
+   "howToUse": "أدخل الكود MA15 عند الدفع ببطاقة بنك القاهرة ماستركارد بلاتينوم. لا يُجمع مع أي عرض أو قسيمة أو كود خصم أو نقاط ولاء، وغير ساري مع Apple Pay أو Samsung Pay.",
+   "validTo": "2027-12-31",
+   "sourceUrl": "https://www.bdc.com.eg/dam/jcr:d7e093db-2383-4117-978c-9f04fe75bdec/Mastercard-Carrefour-TC.pdf",
+   "verified": true,
+   "howTo": "أدخل الكود MA15 عند الدفع ببطاقة بنك القاهرة ماستركارد بلاتينوم. لا يُجمع مع أي عرض أو قسيمة أو كود خصم أو نقاط ولاء، وغير ساري مع Apple Pay أو Samsung Pay."
+  },
+  {
+   "type": "code",
+   "store": "كارفور",
+   "stores": [
+    "كارفور"
+   ],
+   "source": "bank",
+   "bank": "بنك القاهرة",
+   "code": "MA20",
+   "title": "خصم يصل إلى 20% بحد أقصى 200 جنيه على كارفور أونلاين (بطاقة بنك القاهرة ماستركارد World وWorld Elite)",
+   "minAmount": 1000,
+   "cap": 200,
+   "appliesTo": [
+    "أونلاين فقط على carrefouregypt.com أو تطبيق كارفور",
+    "طلب واحد في الشهر",
+    "بطاقات الخصم والائتمان World وWorld Elite"
+   ],
+   "howToUse": "أدخل الكود MA20 عند الدفع ببطاقة بنك القاهرة ماستركارد World وWorld Elite. لا يُجمع مع أي عرض أو قسيمة أو كود خصم أو نقاط ولاء، وغير ساري مع Apple Pay أو Samsung Pay.",
+   "validTo": "2027-12-31",
+   "sourceUrl": "https://www.bdc.com.eg/dam/jcr:d7e093db-2383-4117-978c-9f04fe75bdec/Mastercard-Carrefour-TC.pdf",
+   "verified": true,
+   "howTo": "أدخل الكود MA20 عند الدفع ببطاقة بنك القاهرة ماستركارد World وWorld Elite. لا يُجمع مع أي عرض أو قسيمة أو كود خصم أو نقاط ولاء، وغير ساري مع Apple Pay أو Samsung Pay."
+  }
+ ]
 }
