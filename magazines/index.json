@@ -62,14 +62,15 @@
   "store": "الراية ماركت"
  },
  "awlad-ragab/happy-new-year-offers": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/awlad-ragab/happy-new-year-offers",
   "end": "2027-01-10",
   "endDate": "2027-01-10",
   "pages": 17,
   "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/happy-new-year-offers",
   "start": "2026-12-24",
-  "store": "أولاد رجب"
+  "store": "أولاد رجب",
+  "title": "عروض ٢٤ ديسمبر – ١٠ يناير"
  },
  "awlad-ragab/merry-christmas-10-december": {
   "cover": "p01.jpg",
@@ -126,14 +127,15 @@
   "store": "بيت الجملة"
  },
  "beit-elgomla/seafood-meals-delta-landmark": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/beit-elgomla/seafood-meals-delta-landmark",
   "end": "2026-12-28",
   "endDate": "2026-12-28",
   "pages": 4,
   "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/seafood-meals-delta-landmark",
   "start": "2026-12-20",
-  "store": "بيت الجملة"
+  "store": "بيت الجملة",
+  "title": "طعم البحر — طازة كل يوم"
  },
  "beit-elgomla/winter-offers-15-december": {
   "cover": "p02.jpg",
@@ -158,24 +160,26 @@
   "title": "عروض الشتاء — دلتا لاند مارك"
  },
  "beit-elgomla/year-end-clearance-alexandria": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/beit-elgomla/year-end-clearance-alexandria",
   "end": "2026-12-31",
   "endDate": "2026-12-31",
   "pages": 24,
   "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/year-end-clearance-alexandria",
   "start": "2026-12-08",
-  "store": "بيت الجملة"
+  "store": "بيت الجملة",
+  "title": "تخفيضات نهاية العام — فروع الإسكندرية"
  },
  "beit-elgomla/year-end-clearance-cairo-shibin-el-kom": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/beit-elgomla/year-end-clearance-cairo-shibin-el-kom",
   "end": "2026-12-31",
   "endDate": "2026-12-31",
   "note": "فروع القاهرة وشبين الكوم فقط، من 8 إلى 31 ديسمبر 2026",
   "pages": 16,
   "start": "2026-12-08",
-  "store": "بيت الجملة"
+  "store": "بيت الجملة",
+  "title": "تخفيضات نهاية العام — فروع القاهرة وشبين الكوم"
  },
  "bim-egypt/chef-meat-fresh-beef-offers": {
   "cover": "p01.jpg",
@@ -278,14 +282,15 @@
   "store": "كارفور"
  },
  "carrefour/fish-festival": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/carrefour/fish-festival",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 14,
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fish-festival",
   "start": "2026-12-23",
-  "store": "كارفور"
+  "store": "كارفور",
+  "title": "مهرجان الأسماك"
  },
  "carrefour/fresh-food-offers-4": {
   "cover": "p01.jpg",
@@ -328,14 +333,15 @@
   "store": "كارفور"
  },
  "carrefour/weekend-home-furniture-offers": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/carrefour/weekend-home-furniture-offers",
   "end": "2026-12-27",
   "endDate": "2026-12-27",
   "pages": 19,
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/weekend-home-furniture-offers",
   "start": "2026-12-24",
-  "store": "كارفور"
+  "store": "كارفور",
+  "title": "عروض آخر سنة"
  },
  "carrefour/year-end-offers": {
   "cover": "p01.jpg",
@@ -360,14 +366,15 @@
   "title": "تخفيضات نهاية العام في الفرجاني"
  },
  "fathalla-market/egp-100-housewares-offers": {
-  "cover": "p03.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/fathalla-market/egp-100-housewares-offers",
   "end": "2027-01-24",
   "endDate": "2027-01-24",
   "pages": 12,
   "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/egp-100-housewares-offers",
   "start": "2026-12-25",
-  "store": "فتح الله"
+  "store": "فتح الله",
+  "title": "عروض ١٠٠ جنيه"
  },
  "fathalla-market/galaxy-z-fold8-free-gifts": {
   "cover": "p01.jpg",
@@ -412,24 +419,26 @@
   "store": "فتح الله ماركت"
  },
  "fathalla-market/winter-needs-this": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/fathalla-market/winter-needs-this",
   "end": "2026-12-31",
   "endDate": "2026-12-31",
   "pages": 18,
   "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/winter-needs-this",
   "start": "2026-12-18",
-  "store": "فتح الله ماركت"
+  "store": "فتح الله ماركت",
+  "title": "عروض ١٨ ديسمبر – ٣١ ديسمبر"
  },
  "fathalla-market/year-end-appliance-offers": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/fathalla-market/year-end-appliance-offers",
   "end": "2026-12-29",
   "endDate": "2026-12-29",
   "pages": 17,
   "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/year-end-appliance-offers",
   "start": "2026-12-17",
-  "store": "فتح الله ماركت"
+  "store": "فتح الله ماركت",
+  "title": "البيت طالب إيه؟ — عروض الأجهزة الكهربائية"
  },
  "halal/one-day-luna-personal-care-offer": {
   "cover": "p01.jpg",
@@ -462,14 +471,15 @@
   "store": "هايبر أسواق الشرقية"
  },
  "hyper-eagle/christmas-offers": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/hyper-eagle/christmas-offers",
   "end": "2026-12-31",
   "endDate": "2026-12-31",
   "pages": 21,
   "srcWeb": "https://www.wowdeals.me/eg/hyper-eagle/catalogs/christmas-offers",
   "start": "2026-12-18",
-  "store": "هايبر إيجل"
+  "store": "هايبر إيجل",
+  "title": "أقوى العروض من هايبر النسر"
  },
  "hyper-one/christmas-new-year-feast": {
   "cover": "p01.jpg",
