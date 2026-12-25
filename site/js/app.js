@@ -577,6 +577,7 @@ const EDITION_AR = {
   "raneen/clothing-and-footwear-deals": { t: "خصومات على الملابس والأحذية", s: "رنين" },
   "raneen/curtains-home-furnishings": { t: "خصومات المفروشات والستائر", s: "رنين" },
   "raneen/curtains-home-textiles": { t: "خصومات المفروشات والستائر", s: "رنين" },
+  "raneen/egp-200-home-essentials-offer": { t: "منتجات تكمل بيتك بـ٢٠٠ جنيه", s: "رنين" },
   "raneen/flash-sale-hourly-deals-1": { t: "عرض الساعة — من ٣ إلى ٤ مساءً", s: "رنين" },
   "raneen/flash-sale-hourly-deals-2": { t: "عرض الساعة — عروض يناير وأكثر", s: "رنين" },
   "raneen/furniture-offers": { t: "خصومات قوية على الأثاث", s: "رنين" },
