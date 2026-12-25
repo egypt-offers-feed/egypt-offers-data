@@ -94,7 +94,8 @@
   "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/bottled-water-weekend-deals-mokattam",
   "start": "2026-12-24",
-  "store": "باسم ماركت"
+  "store": "باسم ماركت",
+  "title": "عروض المياه — فرع المقطم"
  },
  "bassem-market/new-year-offers-cairo-branches": {
   "cover": "p01.jpg",
@@ -192,7 +193,8 @@
   "pages": 3,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/chef-meat-fresh-beef-offers",
   "start": "2026-12-24",
-  "store": "بيم"
+  "store": "بيم",
+  "title": "عرض ٣ أيام — لحوم بلدي"
  },
  "bim-egypt/super-savings-on-essentials": {
   "cover": "p01.jpg",
@@ -202,7 +204,8 @@
   "pages": 3,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/super-savings-on-essentials",
   "start": "2026-12-24",
-  "store": "بيم"
+  "store": "بيم",
+  "title": "عروض احتياجات البيت"
  },
  "bim-egypt/two-day-bili-bili-white-eggs-offer": {
   "cover": "p01.jpg",
@@ -212,7 +215,8 @@
   "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/two-day-bili-bili-white-eggs-offer",
   "start": "2026-12-25",
-  "store": "بيم"
+  "store": "بيم",
+  "title": "عرض يومين — بيض أبيض بيلي بيلي"
  },
  "bim-egypt/two-day-pantry-essentials": {
   "cover": "p01.jpg",
@@ -222,7 +226,8 @@
   "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/two-day-pantry-essentials",
   "start": "2026-12-25",
-  "store": "بيم"
+  "store": "بيم",
+  "title": "عرض يومين — احتياجات البيت"
  },
  "bim-egypt/weekend-cleaning-baby-care-offers": {
   "cover": "p01.jpg",
