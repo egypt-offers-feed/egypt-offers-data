@@ -21,7 +21,7 @@
   "store": "الراية ماركت"
  },
  "alrayah-market/hello-winter-16-december": {
-  "cover": "p03.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/alrayah-market/hello-winter-16-december",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
@@ -29,7 +29,8 @@
   "pages": 28,
   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/hello-winter-16-december",
   "start": "2026-12-16",
-  "store": "الراية ماركت"
+  "store": "الراية ماركت",
+  "title": "أهلًا بالشتا"
  },
  "alrayah-market/midweek-offers": {
   "cover": "p01.jpg",
@@ -42,24 +43,26 @@
   "store": "الراية ماركت"
  },
  "alrayah-market/weekend-offers": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/alrayah-market/weekend-offers",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 8,
   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/weekend-offers",
   "start": "2026-12-24",
-  "store": "الراية ماركت"
+  "store": "الراية ماركت",
+  "title": "عروض نهاية الأسبوع"
  },
  "alrayah-market/wholesale-offers-18-december": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/alrayah-market/wholesale-offers-18-december",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 6,
   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/wholesale-offers-18-december",
   "start": "2026-12-18",
-  "store": "الراية ماركت"
+  "store": "الراية ماركت",
+  "title": "وفّر أكتر واشتري بالكرتونة"
  },
  "awlad-ragab/happy-new-year-offers": {
   "cover": "p01.jpg",
@@ -146,7 +149,7 @@
   "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/winter-offers-15-december",
   "start": "2026-12-15",
   "store": "بيت الجملة",
-  "title": "عروض الشتاء — ١٥ ديسمبر"
+  "title": "جهزوا للشتا واستمتعوا بعروض تستاهل"
  },
  "beit-elgomla/winter-offers-delta-landmark": {
   "cover": "p02.jpg",
@@ -157,7 +160,7 @@
   "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/winter-offers-delta-landmark",
   "start": "2026-12-15",
   "store": "بيت الجملة",
-  "title": "عروض الشتاء — دلتا لاند مارك"
+  "title": "عروض الشتاء نزلت في بيت الجملة"
  },
  "beit-elgomla/year-end-clearance-alexandria": {
   "cover": "p01.jpg",
