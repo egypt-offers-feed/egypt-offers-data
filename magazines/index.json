@@ -123,6 +123,17 @@
   "store": "باسم ماركت",
   "title": "عروض ١٠ ديسمبر – ٢٧ ديسمبر"
  },
+ "beit-elgomla/chocolate-festival": {
+  "cover": "p01.jpg",
+  "dir": "magazines/beit-elgomla/chocolate-festival",
+  "end": "2027-01-07",
+  "endDate": "2027-01-07",
+  "pages": 7,
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/chocolate-festival",
+  "start": "2026-12-25",
+  "store": "بيت الجملة",
+  "title": "مهرجان الشوكولاتة"
+ },
  "beit-elgomla/fresh-food-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/beit-elgomla/fresh-food-offers",

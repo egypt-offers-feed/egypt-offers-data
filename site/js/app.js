@@ -501,6 +501,7 @@ const EDITION_AR = {
   "bassem-market/bottled-water-weekend-deals-mokattam": { t: "عروض المياه — فرع المقطم", s: "باسم ماركت" },
   "bassem-market/new-year-offers-cairo-branches": { t: "عروض ٢٤ ديسمبر – ١٠ يناير", s: "باسم ماركت" },
   "bassem-market/winter-offers-sharm-el-sheikh-10-december": { t: "عروض ١٠ ديسمبر – ٢٧ ديسمبر", s: "باسم ماركت" },
+  "beit-elgomla/chocolate-festival": { t: "مهرجان الشوكولاتة", s: "بيت الجملة" },
   "beit-elgomla/fresh-food-offers": { t: "أختيارات فريش وعروض تستاهل", s: "بيت الجملة" },
   "beit-elgomla/fresh-food-offers-7-december": { t: "عروض الفريش – ٧ ديسمبر", s: "بيت الجملة" },
   "beit-elgomla/seafood-meals-delta-landmark": { t: "طعم البحر — طازة كل يوم", s: "بيت الجملة" },
