@@ -1297,5 +1297,16 @@
   "start": "2026-12-25",
   "store": "فتح الله ماركت",
   "title": "عروض رأس السنة — أسماك"
+ },
+ "raneen/january-savings-sheikh-zayed": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-savings-sheikh-zayed",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-savings-sheikh-zayed",
+  "start": "2026-12-27",
+  "store": "رنين",
+  "title": "عروض يناير في فرع الشيخ زايد"
  }
 }
