@@ -1286,5 +1286,16 @@
   "start": "2026-12-25",
   "store": "حلال ماركت",
   "title": "عروض أسبوعية — خصم حتى ٥٠٪"
+ },
+ "fathalla-market/new-year-fish-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/fathalla-market/new-year-fish-offers",
+  "end": "2027-01-07",
+  "endDate": "2027-01-07",
+  "pages": 22,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/new-year-fish-offers",
+  "start": "2026-12-25",
+  "store": "فتح الله ماركت",
+  "title": "عروض رأس السنة — أسماك"
  }
 }

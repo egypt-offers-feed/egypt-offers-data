@@ -538,6 +538,7 @@ const EDITION_AR = {
   "fathalla-market/egp-100-housewares-offers": { t: "عروض ١٠٠ جنيه", s: "فتح الله" },
   "fathalla-market/galaxy-z-fold8-free-gifts": { t: "جالاكسي Z فولد ٨ — اشتري الآن", s: "فتح الله ماركت" },
   "fathalla-market/household-grocery-offers-15-december": { t: "البيت طالب إيه؟", s: "فتح الله ماركت" },
+  "fathalla-market/new-year-fish-offers": { t: "عروض رأس السنة — أسماك", s: "فتح الله ماركت" },
   "fathalla-market/peros-laundry-pods-offers": { t: "كبسولات بيروس لغسيل الملابس", s: "فتح الله ماركت" },
   "fathalla-market/weekend-offers": { t: "عروض الويكند", s: "فتح الله ماركت" },
   "fathalla-market/winter-needs-this": { t: "عروض ١٨ ديسمبر – ٣١ ديسمبر", s: "فتح الله ماركت" },
