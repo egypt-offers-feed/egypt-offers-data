@@ -542,6 +542,7 @@ const EDITION_AR = {
   "fathalla-market/weekend-offers": { t: "عروض الويكند", s: "فتح الله ماركت" },
   "fathalla-market/winter-needs-this": { t: "عروض ١٨ ديسمبر – ٣١ ديسمبر", s: "فتح الله ماركت" },
   "fathalla-market/year-end-appliance-offers": { t: "عروض الأجهزة الكهربائية", s: "فتح الله ماركت" },
+  "halal/weekly-offers-1": { t: "عروض أسبوعية — خصم حتى ٥٠٪", s: "حلال ماركت" },
   "halal/one-day-luna-personal-care-offer": { t: "عرض اليوم — مجموعة لونا", s: "حلال ماركت" },
   "halal/one-day-remas-land-cheese-offer": { t: "عرض اليوم — جبنة ريماس لاند", s: "حلال ماركت" },
   "hyper-aswaq-el-sharqiya/weekend-deals-ghamra": { t: "عروض غمرة", s: "هايبر أسواق الشرقية" },

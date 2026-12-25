@@ -3821,15 +3821,18 @@
     },
     {
       "store": "حلال ماركت",
-      "website": null,
+      "website": "https://www.wowdeals.me/eg/halal-market",
       "phone": null,
       "phoneKind": null,
-      "delivery": null,
+      "delivery": "دليفري — رقم 01022228464 مطبوع على الغلاف",
       "branches": null,
-      "source": null,
-      "sourceKind": "none",
-      "sourceNote": "store details not collected yet - appears in the 18 December batch (weekly offers 18-21 December); only its offers are known. Add the official page and hotline when someone reads them.",
-      "branchList": []
+      "source": "https://www.wowdeals.me/eg/halal-market",
+      "sourceKind": "aggregator:wowdeals.me",
+      "sourceNote": "٢٥ ديسمبر ٢٠٢٦: صفحة wowdeals هي الصفحة المتاحة للمتجر (مفيش موقع رسمي متأكد منه). رقم الدليفري والواتساب مطبوعين على غلاف إصدار weekly-offers-1.",
+      "branchList": [],
+      "sourceUrl": "https://wowdeals.me",
+      "hotline": "01022228464",
+      "hotlineSource": "flyer:halal/weekly-offers-1"
     },
     {
       "store": "سوپيكو",
