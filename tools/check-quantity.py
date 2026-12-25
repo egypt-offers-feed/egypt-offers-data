@@ -38,6 +38,10 @@ def printed_pack(row):
         return None
     # «مقاس ٦٠×١٢٠ سم» is a dimension, not a pack: 60 by 120 centimetres of towel
     # read as «60 × 120 pieces» and demanded a packCount on two 23 December rows.
+    # «مقاسات (22×34 + 26×38 + 18×29 سم)» و«(35+39.5+45 سم)»: قايمة مقاسات، مش باكج.
+    # لازم قبل التجريدين اللي تحت، عشان السلسلة تتشال كلها مرة واحدة.
+    text = re.sub(r'\d+(?:\.\d+)?(?:\s*[×xX*]\s*\d+(?:\.\d+)?)?'
+                  r'(?:\s*\+\s*\d+(?:\.\d+)?(?:\s*[×xX*]\s*\d+(?:\.\d+)?)?)+\s*سم', ' ', text)
     text = re.sub(r'\d+(?:\.\d+)?\s*[×xX*]\s*\d+(?:\.\d+)?\s*سم', ' ', text)
     text = re.sub(r'مقاس\s*\d+(?:\.\d+)?\s*[×xX*]\s*\d+(?:\.\d+)?', ' ', text)
     m = TIMES.search(text)
