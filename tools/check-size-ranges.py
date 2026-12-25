@@ -145,10 +145,6 @@ def main(path='offers.json'):
     return 1 if errors else 0
 
 
-if __name__ == '__main__':
-    sys.exit(main(*sys.argv[1:2]))
-
-
 # ---------------------------------------------------------------------------
 # فحصان أضافهما main بعد بلوكر النشر (٢٥ ديسمبر ٢٠٢٦، الصف seoudi-5df2401317):
 #   1) `sizeUnit` لازم يطابق وحدة المقاس المطبوع: «١٥ مل» مع sizeUnit 'g' كان
@@ -194,3 +190,9 @@ def extra_checks(rows):
                 out.append((r['id'], 'unitPrice %s per %s is out of range - the fields disagree with the price'
                             % (up, ub)))
     return out
+
+
+if __name__ == '__main__':
+    sys.exit(main(*sys.argv[1:2]))
+
+
