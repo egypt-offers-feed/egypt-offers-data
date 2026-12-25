@@ -1037,6 +1037,11 @@ def box_for(page, r, c, second=False):
 PACK = {(44,4,1): 100, (44,4,4): 3, (45,1,2): 2, (45,2,1): 2, (45,2,3): 2, (47,1,1): 4, (47,1,4): 3, (47,2,1): 2, (47,2,2): 2, (47,3,1): 3, (47,3,2): 2}
 
 
+# كروت صغيرة (٤٥ جم وأقل) في قسم مش غذائي: الحجم يتسجل لكن سعر الوحدة بيتسيب فاضي
+# (نفس قاعدة الـ47 صف التانية في الداتا) لأن سعر الكيلو على ٤٥ جم مضلل.
+NO_UNIT = {(52, 1, 3)}
+
+
 def rows():
     out = []
     seen = {}
@@ -1058,7 +1063,7 @@ def rows():
             'sizeValue': (float(sval) if sval else None),
             'sizeUnit': (unit if sval else None),
             'unitBasis': (basis if sval else None), 'unitType': (utype if sval else None),
-            'unitPrice': (round(price / sval * (1000.0 if unit in ('g','ml') else 1.0), 2) if sval else None),
+            'unitPrice': (None if (page, r, c) in NO_UNIT else (round(price / sval * (1000.0 if unit in ('g','ml') else 1.0), 2) if sval else None)),
             'packCount': PACK.get((page, r, c)), 'alsoAt': [],
             'srcPage': '%s/%s' % (DIR, p), 'pageNo': page,
             'flyerFile': '%s/%s.jpg' % (DIR, p),
