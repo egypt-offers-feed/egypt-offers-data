@@ -1231,5 +1231,16 @@
   "start": "2026-12-24",
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
+ },
+ "raneen/friday-textile-fashion-footwear-deals": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/friday-textile-fashion-footwear-deals",
+  "end": "2026-12-25",
+  "endDate": "2026-12-25",
+  "pages": 22,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/friday-textile-fashion-footwear-deals",
+  "start": "2026-12-25",
+  "store": "رنين",
+  "title": "أقوى العروض على المنسوجات والملابس والأحذية"
  }
 }
