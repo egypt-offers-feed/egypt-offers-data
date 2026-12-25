@@ -508,7 +508,7 @@ const EDITION_AR = {
   "beit-elgomla/winter-offers-delta-landmark": { t: "عروض الشتاء — دلتا لاند مارك", s: "بيت الجملة" },
   "beit-elgomla/winter-savings": { t: "عروض توفير الشتاء", s: "بيت الجملة" },
   "beit-elgomla/year-end-clearance-alexandria": { t: "نهاية العام — الإسكندرية", s: "بيت الجملة" },
-  "beit-elgomla/year-end-clearance-cairo-shibin-el-kom": { t: "نهاية العام — القاهرة وشبين", s: "بيت الجملة" },
+  "beit-elgomla/year-end-clearance-cairo-shibin-el-kom": { t: "نهاية العام — القاهرة وشبين الكوم", s: "بيت الجملة" },
   "bim-egypt/chef-meat-fresh-beef-offers": { t: "عرض ٣ أيام — لحوم بلدي", s: "بيم" },
   "bim-egypt/super-savings-on-essentials": { t: "عروض احتياجات البيت", s: "بيم" },
   "bim-egypt/two-day-bili-bili-white-eggs-offer": { t: "عرض يومين — بيض أبيض بيلي بيلي", s: "بيم" },
