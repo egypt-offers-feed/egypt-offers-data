@@ -1242,5 +1242,16 @@
   "start": "2026-12-25",
   "store": "رنين",
   "title": "أقوى العروض على المنسوجات والملابس والأحذية"
+ },
+ "raneen/flash-sale-hourly-deals-3": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/flash-sale-hourly-deals-3",
+  "end": "2026-12-25",
+  "endDate": "2026-12-25",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-hourly-deals-3",
+  "start": "2026-12-25",
+  "store": "رنين",
+  "title": "عرض الساعة — ٣ نوافذ حتى ١٠ مساءً"
  }
 }
