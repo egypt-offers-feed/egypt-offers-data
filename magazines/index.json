@@ -1308,5 +1308,16 @@
   "start": "2026-12-27",
   "store": "رنين",
   "title": "عروض يناير في فرع الشيخ زايد"
+ },
+ "hyper-eagle/christmas-weekend-dairy-deli-deals": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-eagle/christmas-weekend-dairy-deli-deals",
+  "end": "2026-12-27",
+  "endDate": "2026-12-27",
+  "pages": 17,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-eagle/catalogs/christmas-weekend-dairy-deli-deals",
+  "start": "2026-12-25",
+  "store": "هايبر إيجل",
+  "title": "عروض كريسماس نهاية الأسبوع"
  }
 }

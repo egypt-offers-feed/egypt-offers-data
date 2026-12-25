@@ -548,6 +548,7 @@ const EDITION_AR = {
   "halal/one-day-remas-land-cheese-offer": { t: "عرض اليوم — جبنة ريماس لاند", s: "حلال ماركت" },
   "hyper-aswaq-el-sharqiya/weekend-deals-ghamra": { t: "عروض غمرة", s: "هايبر أسواق الشرقية" },
   "hyper-eagle/christmas-offers": { t: "أقوى العروض من هايبر النسر", s: "هايبر إيجل" },
+  "hyper-eagle/christmas-weekend-dairy-deli-deals": { t: "عروض كريسماس نهاية الأسبوع", s: "هايبر إيجل" },
   "hyper-one/christmas-new-year-feast": { t: "عرض الكريسماس — ديك رومي", s: "هايبر وان" },
   "hyper-one/golden-days-second-edition": { t: "الأيام الذهبية – الإصدار الثاني", s: "هايبر وان" },
   "hyper-one/golden-days-weekend-mobile-offers-10-december": { t: "عروض موبايلات ويك إند الأيام الذهبية – ١٠ ديسمبر", s: "هايبر وان" },
