@@ -1374,5 +1374,27 @@
   "start": "2026-12-25",
   "store": "هايبر وان",
   "title": "عروض الشتاء — بقالة وأطعمة مالحة"
+ },
+ "raneen/january-electrical-appliance-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-electrical-appliance-offers",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
+  "pages": 7,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-electrical-appliance-offers",
+  "start": "2026-12-27",
+  "store": "رنين",
+  "title": "عروض يناير — الأجهزة الكهربائية"
+ },
+ "raneen/new-year-mobile-phones-electronics-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/new-year-mobile-phones-electronics-offers",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
+  "pages": 5,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/new-year-mobile-phones-electronics-offers",
+  "start": "2026-12-27",
+  "store": "رنين",
+  "title": "عروض يناير — الموبايلات"
  }
 }
