@@ -18,7 +18,8 @@
   "pages": 14,
   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/crazy-hour-1",
   "start": "2026-12-23",
-  "store": "الراية ماركت"
+  "store": "الراية ماركت",
+  "title": "عرض الساعة — كريزي آور"
  },
  "alrayah-market/hello-winter-16-december": {
   "cover": "p01.jpg",
@@ -40,7 +41,8 @@
   "pages": 4,
   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/midweek-offers",
   "start": "2026-12-21",
-  "store": "الراية ماركت"
+  "store": "الراية ماركت",
+  "title": "عروض منتصف الأسبوع"
  },
  "alrayah-market/weekend-offers": {
   "cover": "p01.jpg",
@@ -84,7 +86,8 @@
   "restoredOn": "2026-12-23",
   "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/merry-christmas-10-december",
   "start": "2026-12-10",
-  "store": "أولاد رجب"
+  "store": "أولاد رجب",
+  "title": "ميري كريسماس"
  },
  "bassem-market/bottled-water-weekend-deals-mokattam": {
   "cover": "p01.jpg",
@@ -128,7 +131,8 @@
   "pages": 10,
   "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/fresh-food-offers",
   "start": "2026-12-21",
-  "store": "بيت الجملة"
+  "store": "بيت الجملة",
+  "title": "أختيارات فريش وعروض تستاهل"
  },
  "beit-elgomla/seafood-meals-delta-landmark": {
   "cover": "p01.jpg",
@@ -270,7 +274,8 @@
   "pages": 3,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/super-savings",
   "start": "2026-12-21",
-  "store": "بيم"
+  "store": "بيم",
+  "title": "كل احتياجات البيت تحت البيت"
  },
  "bim/weekly-home-essentials": {
   "cover": "p01.jpg",
@@ -313,7 +318,8 @@
   "pages": 7,
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fresh-food-offers-4",
   "start": "2026-12-21",
-  "store": "كارفور"
+  "store": "كارفور",
+  "title": "عروض أكثر كل يوم"
  },
  "carrefour/kayan-city-branch-opening-offers": {
   "cover": "p01.jpg",
@@ -467,7 +473,8 @@
   "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/halal-market/catalogs/one-day-luna-personal-care-offer",
   "start": "2026-12-22",
-  "store": "حلال ماركت"
+  "store": "حلال ماركت",
+  "title": "عرض اليوم — مجموعة لونا للعناية الشخصية"
  },
  "halal/one-day-remas-land-cheese-offer": {
   "cover": "p01.jpg",
@@ -477,7 +484,8 @@
   "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/halal-market/catalogs/one-day-remas-land-cheese-offer",
   "start": "2026-12-23",
-  "store": "حلال ماركت"
+  "store": "حلال ماركت",
+  "title": "عرض اليوم — جبنة ريماس لاند"
  },
  "hyper-aswaq-el-sharqiya/weekend-deals-ghamra": {
   "cover": "p01.jpg",
@@ -619,7 +627,8 @@
   "endDate": "2026-12-23",
   "pages": 4,
   "start": "2026-12-23",
-  "store": "كازيون"
+  "store": "كازيون",
+  "title": "عرض اليوم الواحد — لبن بشاير ١ لتر"
  },
  "kazyon/one-day-savings-1": {
   "cover": "p01.jpg",
@@ -629,7 +638,8 @@
   "pages": 3,
   "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-savings-1",
   "start": "2026-12-24",
-  "store": "كازيون"
+  "store": "كازيون",
+  "title": "عرض اليوم الواحد — تونة صن شاين"
  },
  "kazyon/price-smash-offers-1": {
   "cover": "p01.jpg",
@@ -757,7 +767,8 @@
   "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/curtains-home-furnishings",
   "start": "2026-12-22",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات قوية على المفروشات والستائر"
  },
  "raneen/curtains-home-textiles": {
   "cover": "p01.jpg",
@@ -777,7 +788,8 @@
   "endDate": "2026-12-23",
   "pages": 43,
   "start": "2026-12-23",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "عرض الساعة — من ٣ إلى ٤ مساءً"
  },
  "raneen/flash-sale-hourly-deals-2": {
   "cover": "p01.jpg",
@@ -786,7 +798,8 @@
   "endDate": "2026-12-24",
   "pages": 44,
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "عرض الساعة — عروض يناير وأكثر"
  },
  "raneen/furniture-offers": {
   "cover": "p01.jpg",
@@ -840,7 +853,8 @@
   "pages": 44,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-textiles-curtains-discounts-20-december",
   "start": "2026-12-20",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات قوية على المفروشات والستائر"
  },
  "raneen/household-picks-at-egp-50-and-100": {
   "cover": "p01.jpg",
@@ -850,7 +864,8 @@
   "pages": 12,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/household-picks-at-egp-50-and-100",
   "start": "2026-12-22",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "كل اللي بيتك محتاجه من ٥٠ إلى ١٠٠ جنيه"
  },
  "raneen/kids-toys-bags": {
   "cover": "p01.jpg",
@@ -871,7 +886,8 @@
   "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-bags-offers",
   "start": "2026-12-22",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "أقوى العروض على الشنط وألعاب الأطفال"
  },
  "raneen/kids-toys-needs": {
   "cover": "p01.jpg",
@@ -892,7 +908,8 @@
   "pages": 44,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kitchen-products-discounts-20-december",
   "start": "2026-12-20",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات قوية على منتجات المطبخ"
  },
  "raneen/kitchenware-deals": {
   "cover": "p01.jpg",
@@ -902,7 +919,8 @@
   "pages": 12,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kitchenware-deals",
   "start": "2026-12-22",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات قوية على منتجات المطبخ"
  },
  "raneen/mobiles-accessories-discounts-20-december": {
   "cover": "p01.jpg",
@@ -911,7 +929,8 @@
   "endDate": "2026-12-23",
   "pages": 5,
   "start": "2026-12-20",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "استمتع بأكبر التخفيضات على الموبايلات والإكسسوارات"
  },
  "raneen/new-year-savings": {
   "cover": "p01.jpg",
@@ -953,7 +972,8 @@
   "pages": 44,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/toys-offers",
   "start": "2026-12-22",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "كل احتياجات طفلك بأسعار مميزة"
  },
  "raneen/winter-home-savings-17-to-23-december": {
   "cover": "p01.jpg",
@@ -962,7 +982,8 @@
   "endDate": "2026-12-23",
   "pages": 6,
   "start": "2026-12-17",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات تدفى بيتك"
  },
  "raneen/year-end-clothing-footwear-deals": {
   "cover": "p01.jpg",
@@ -1056,7 +1077,8 @@
   "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-offers-sheikh-zayed-20-december",
   "start": "2026-12-20",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "عروض متتفوتش في فرع الشيخ زايد"
  },
  "royal-house-supermarket/10-days-offers-1": {
   "cover": "p01.jpg",
@@ -1174,7 +1196,8 @@
   "pages": 16,
   "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers",
   "start": "2026-12-21",
-  "store": "زهران ماركت"
+  "store": "زهران ماركت",
+  "title": "عروض حصرية لعاملي تطبيق زهران ماركت"
  },
  "zahran-market/happy-new-year": {
   "cover": "p01.jpg",
