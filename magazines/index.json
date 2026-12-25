@@ -1253,5 +1253,16 @@
   "start": "2026-12-25",
   "store": "رنين",
   "title": "عرض الساعة — ٣ نوافذ حتى ١٠ مساءً"
+ },
+ "raneen/january-kitchenware-savings": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-kitchenware-savings",
+  "end": "2026-12-26",
+  "endDate": "2026-12-26",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kitchenware-savings",
+  "start": "2026-12-25",
+  "store": "رنين",
+  "title": "خصومات قوية على منتجات المطبخ"
  }
 }
