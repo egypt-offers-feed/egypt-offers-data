@@ -237,7 +237,8 @@
   "pages": 3,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekend-cleaning-baby-care-offers",
   "start": "2026-12-24",
-  "store": "بيم"
+  "store": "بيم",
+  "title": "ماتشيش هم الشتا — حفاضات أطفال"
  },
  "bim-egypt/weekend-fresh-produce-offers": {
   "cover": "p01.jpg",
@@ -247,7 +248,8 @@
   "pages": 2,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekend-fresh-produce-offers",
   "start": "2026-12-24",
-  "store": "بيم"
+  "store": "بيم",
+  "title": "عرض ٣ أيام — فاكهة طازة"
  },
  "bim/fireway-frozen-meat-offers": {
   "cover": "p01.jpg",
@@ -257,7 +259,8 @@
   "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/fireway-frozen-meat-offers",
   "start": "2026-12-24",
-  "store": "بيم"
+  "store": "بيم",
+  "title": "عرض ٣ أيام — لحوم بدون فول صويا"
  },
  "bim/super-savings": {
   "cover": "p01.jpg",
@@ -277,7 +280,8 @@
   "pages": 3,
   "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekly-home-essentials",
   "start": "2026-12-24",
-  "store": "بيم"
+  "store": "بيم",
+  "title": "عروض البيت — أجهزة تنظيف وإضاءة"
  },
  "carrefour/avenue-95-branch-opening-offers": {
   "cover": "p01.jpg",
@@ -287,7 +291,8 @@
   "pages": 4,
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/avenue-95-branch-opening-offers",
   "start": "2026-12-28",
-  "store": "كارفور"
+  "store": "كارفور",
+  "title": "افتتاح فرع أفنيو ٩٥"
  },
  "carrefour/fish-festival": {
   "cover": "p01.jpg",
@@ -318,7 +323,8 @@
   "pages": 4,
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/kayan-city-branch-opening-offers",
   "start": "2026-12-27",
-  "store": "كارفور"
+  "store": "كارفور",
+  "title": "افتتاح فرع كيان سيتي"
  },
  "carrefour/share-member-prices-december": {
   "cover": "p01.jpg",
@@ -328,7 +334,8 @@
   "pages": 4,
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/share-member-prices-december",
   "start": "2026-12-01",
-  "store": "كارفور"
+  "store": "كارفور",
+  "title": "أسعار شير — عروض ديسمبر"
  },
  "carrefour/weekend-fresh-food-offers": {
   "cover": "p01.jpg",
@@ -393,7 +400,8 @@
   "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/galaxy-z-fold8-free-gifts",
   "start": "2026-12-19",
-  "store": "فتح الله ماركت"
+  "store": "فتح الله ماركت",
+  "title": "جالاكسي Z فولد ٨ ألترا وفولد ٨ — اشتري الآن"
  },
  "fathalla-market/household-grocery-offers-15-december": {
   "cover": "p01.jpg",
@@ -415,7 +423,8 @@
   "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/peros-laundry-pods-offers",
   "start": "2026-11-16",
-  "store": "فتح الله ماركت"
+  "store": "فتح الله ماركت",
+  "title": "كبسولات بيروس لغسيل الملابس"
  },
  "fathalla-market/weekend-offers": {
   "cover": "p01.jpg",
@@ -425,7 +434,8 @@
   "pages": 33,
   "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/weekend-offers",
   "start": "2026-12-24",
-  "store": "فتح الله ماركت"
+  "store": "فتح الله ماركت",
+  "title": "عروض الويكند"
  },
  "fathalla-market/winter-needs-this": {
   "cover": "p01.jpg",
