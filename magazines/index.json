@@ -487,7 +487,8 @@
   "pages": 15,
   "srcWeb": "https://www.wowdeals.me/eg/hyper-aswaq-el-sharqiya/catalogs/weekend-deals-ghamra",
   "start": "2026-12-24",
-  "store": "هايبر أسواق الشرقية"
+  "store": "هايبر أسواق الشرقية",
+  "title": "عروض غمرة"
  },
  "hyper-eagle/christmas-offers": {
   "cover": "p01.jpg",
@@ -507,7 +508,8 @@
   "endDate": "2027-01-07",
   "pages": 1,
   "start": "2026-12-24",
-  "store": "هايبر وان"
+  "store": "هايبر وان",
+  "title": "عرض الكريسماس ورأس السنة — ديك رومي"
  },
  "hyper-one/mobile-christmas-savings-16-december": {
   "cover": "p01.jpg",
@@ -585,7 +587,8 @@
   "endDate": "2026-12-25",
   "pages": 2,
   "start": "2026-12-23",
-  "store": "كازيون"
+  "store": "كازيون",
+  "title": "فرش كازيون — خضار وفاكهة"
  },
  "kazyon/marjana-oil-special-offer": {
   "cover": "p01.jpg",
@@ -595,7 +598,8 @@
   "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/marjana-oil-special-offer",
   "start": "2026-12-24",
-  "store": "كازيون"
+  "store": "كازيون",
+  "title": "عروض رأس السنة — زيت مرجانة"
  },
  "kazyon/one-day-offer-crystal-sunflower-oil": {
   "cover": "p01.jpg",
@@ -605,7 +609,8 @@
   "pages": 1,
   "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer-crystal-sunflower-oil",
   "start": "2026-12-25",
-  "store": "كازيون"
+  "store": "كازيون",
+  "title": "عرض اليوم الواحد — زيت كريستال"
  },
  "kazyon/one-day-savings": {
   "cover": "p01.jpg",
