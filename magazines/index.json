@@ -694,14 +694,15 @@
   "title": "عروض ١٦ ديسمبر – ٣١ ديسمبر"
  },
  "metro/weekend-offers": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/metro/weekend-offers",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 26,
   "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/weekend-offers",
   "start": "2026-12-24",
-  "store": "مترو ماركت"
+  "store": "مترو ماركت",
+  "title": "عرض الويكند"
  },
  "raneen/bags-offers-1": {
   "cover": "p01.jpg",
@@ -715,14 +716,15 @@
   "title": "اختار شنطتك بأوفر سعر"
  },
  "raneen/clothing-and-footwear-deals": {
-  "cover": "p05.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/clothing-and-footwear-deals",
   "end": "2026-12-23",
   "endDate": "2026-12-23",
   "pages": 13,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/clothing-and-footwear-deals",
   "start": "2026-12-22",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات على الملابس والأحذية"
  },
  "raneen/curtains-home-furnishings": {
   "cover": "p01.jpg",
@@ -764,44 +766,48 @@
   "store": "رنين"
  },
  "raneen/furniture-offers": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/furniture-offers",
   "end": "2026-12-23",
   "endDate": "2026-12-23",
   "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-offers",
   "start": "2026-12-22",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات قوية على الأثاث"
  },
  "raneen/furniture-rugs-and-mattress-deals": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/furniture-rugs-and-mattress-deals",
   "end": "2026-12-23",
   "endDate": "2026-12-23",
   "pages": 12,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-rugs-and-mattress-deals",
   "start": "2026-12-22",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات قوية على المنسوجات والأثاث"
  },
  "raneen/furniture-rugs-mattress-discounts-20-december": {
-  "cover": "p07.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/furniture-rugs-mattress-discounts-20-december",
   "end": "2026-12-23",
   "endDate": "2026-12-23",
   "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-rugs-mattress-discounts-20-december",
   "start": "2026-12-20",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات قوية على المنسوجات والأثاث"
  },
  "raneen/home-decor-discounts-20-december": {
-  "cover": "p16.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/home-decor-discounts-20-december",
   "end": "2026-12-23",
   "endDate": "2026-12-23",
   "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/home-decor-discounts-20-december",
   "start": "2026-12-20",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "بيتك يستاهل لمسة ديكور مميزة"
  },
  "raneen/home-textiles-curtains-discounts-20-december": {
   "cover": "p01.jpg",
@@ -845,14 +851,15 @@
   "store": "رنين"
  },
  "raneen/kids-toys-needs": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/kids-toys-needs",
   "end": "2026-12-28",
   "endDate": "2026-12-28",
   "pages": 44,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/kids-toys-needs",
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "كل احتياجات طفلك بأسعار مميزة"
  },
  "raneen/kitchen-products-discounts-20-december": {
   "cover": "p01.jpg",
@@ -934,13 +941,14 @@
   "store": "رنين"
  },
  "raneen/year-end-clothing-footwear-deals": {
-  "cover": "p09.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/year-end-clothing-footwear-deals",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 34,
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات على الملابس والأحذية"
  },
  "raneen/year-end-electrical-appliance-deals": {
   "cover": "p01.jpg",
@@ -953,43 +961,47 @@
   "title": "أقوى العروض على الأجهزة الكهربائية"
  },
  "raneen/year-end-electrical-appliance-offers": {
-  "cover": "p04.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/year-end-electrical-appliance-offers",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 7,
   "start": "2026-12-20",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "أقوى العروض على الأجهزة الكهربائية"
  },
  "raneen/year-end-furniture-deals": {
-  "cover": "p03.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/year-end-furniture-deals",
   "end": "2026-12-28",
   "endDate": "2026-12-28",
   "pages": 45,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-furniture-deals",
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات قوية على الأثاث"
  },
  "raneen/year-end-home-decor-deals": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/year-end-home-decor-deals",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 42,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-home-decor-deals",
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "بيتك يستاهل لمسة ديكور مميزة"
  },
  "raneen/year-end-home-textiles-furnishings": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/year-end-home-textiles-furnishings",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 44,
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/year-end-home-textiles-furnishings",
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "خصومات قوية على المنسوجات والأثاث"
  },
  "raneen/year-end-kitchenware-deals": {
   "cover": "p01.jpg",
@@ -1002,13 +1014,14 @@
   "title": "خصومات قوية على منتجات المطبخ"
  },
  "raneen/year-end-mobile-phones-accessories-deals": {
-  "cover": "p02.jpg",
+  "cover": "p01.jpg",
   "dir": "magazines/raneen/year-end-mobile-phones-accessories-deals",
   "end": "2026-12-26",
   "endDate": "2026-12-26",
   "pages": 5,
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "استمتع بأكبر التخفيضات على الموبايلات والإكسسوارات"
  },
  "raneen/year-end-offers-sheikh-zayed": {
   "cover": "p01.jpg",
