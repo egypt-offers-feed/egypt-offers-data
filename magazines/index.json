@@ -140,7 +140,8 @@
   "pages": 38,
   "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/winter-offers-15-december",
   "start": "2026-12-15",
-  "store": "بيت الجملة"
+  "store": "بيت الجملة",
+  "title": "عروض الشتاء — ١٥ ديسمبر"
  },
  "beit-elgomla/winter-offers-delta-landmark": {
   "cover": "p02.jpg",
@@ -150,7 +151,8 @@
   "pages": 83,
   "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/winter-offers-delta-landmark",
   "start": "2026-12-15",
-  "store": "بيت الجملة"
+  "store": "بيت الجملة",
+  "title": "عروض الشتاء — دلتا لاند مارك"
  },
  "beit-elgomla/year-end-clearance-alexandria": {
   "cover": "p02.jpg",
@@ -340,7 +342,8 @@
   "pages": 35,
   "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/year-end-offers",
   "start": "2026-12-23",
-  "store": "كارفور"
+  "store": "كارفور",
+  "title": "عروض آخر السنة"
  },
  "el-fergany-market/year-end-discounts": {
   "cover": "p02.jpg",
@@ -381,7 +384,8 @@
   "restoredOn": "2026-12-23",
   "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/household-grocery-offers-15-december",
   "start": "2026-12-15",
-  "store": "فتح الله ماركت"
+  "store": "فتح الله ماركت",
+  "title": "البيت طالب إيه؟"
  },
  "fathalla-market/peros-laundry-pods-offers": {
   "cover": "p01.jpg",
@@ -639,7 +643,8 @@
   "pages": 76,
   "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/ramadan-savers-2",
   "start": "2026-12-23",
-  "store": "لولو"
+  "store": "لولو",
+  "title": "أهلًا رمضان – التوفير"
  },
  "lulu/ramadan-weekend-offers": {
   "cover": "p01.jpg",
@@ -854,7 +859,8 @@
   "endDate": "2026-12-31",
   "pages": 42,
   "start": "2026-12-24",
-  "store": "رنين"
+  "store": "رنين",
+  "title": "عروض يناير عندنا وأكثر"
  },
  "raneen/second-appliance-at-half-price": {
   "cover": "p01.jpg",
@@ -1059,7 +1065,8 @@
   "endDate": "2027-01-05",
   "pages": 83,
   "start": "2026-12-21",
-  "store": "سبينس"
+  "store": "سبينس",
+  "title": "عروض رأس السنة"
  },
  "supeco/new-damietta-branch-opening-offers": {
   "cover": "p01.jpg",
