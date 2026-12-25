@@ -376,12 +376,20 @@ def build():
                 'srcBox': [15.5, 51.2, 11.2, 17.8], 'discountCalc': None})
     out.append(gmh)
 
-    # عبوة واحدة بالظبط كيلو أو لتر: سعر الوحدة = السعر نفسه
+    # سعر الوحدة محسوب من المقاس المطبوع (كيلو/لتر)، مش تخمين
     for r in out:
-        if r['sizeValue'] == 1 and r['sizeUnit'] in ('kg', 'l'):
-            r['unitPrice'] = r['price']
-            r['unitBasis'] = 'كجم' if r['sizeUnit'] == 'kg' else 'لتر'
-            r['unitType'] = 'وزن' if r['sizeUnit'] == 'kg' else 'حجم'
+        sv, su = r['sizeValue'], r['sizeUnit']
+        if not sv or su not in ('kg', 'l', 'g', 'ml'):
+            continue
+        if su in ('kg', 'l'):
+            up = r['price'] / sv
+            basis, utype = ('كجم' if su == 'kg' else 'لتر'), ('وزن' if su == 'kg' else 'حجم')
+        else:
+            up = r['price'] / sv * 1000.0
+            basis, utype = ('كجم' if su == 'g' else 'لتر'), ('وزن' if su == 'g' else 'حجم')
+        r['unitPrice'] = round(up, 2)
+        r['unitBasis'] = basis
+        r['unitType'] = utype
     return out
 
 
