@@ -137,6 +137,7 @@ def main(path='offers.json'):
                            'the site would recompute one' % (r.get('category'), sv, su, ub)))
         else:
             small_pc += 1
+    errors.extend(extra_checks(rows))
     for e in errors:
         print('ERROR', e)
     print('%d rows, %d errors, %d rows print several sizes (no single size), %d non-food rows at 50 g/ml or less correctly without a unit price'
@@ -155,18 +156,23 @@ if __name__ == '__main__':
 #   2) سعر الوحدة المشتق لازم يبقى في نطاق معقول: ١٦٬١٩٦ ج/لتر على كريم عين
 #      ١٥ مل هو رقم مستحيل، ومعناه إن الحقول متناقضة مش إن السعر غالي.
 # ---------------------------------------------------------------------------
-PRINTED_UNIT = (('مل', 'volume'), ('ملى', 'volume'), ('مللي', 'volume'), ('ml', 'volume'),
-                ('لتر', 'volume'), ('l', 'volume'),
-                ('كجم', 'mass'), ('كيلو', 'mass'), ('kg', 'mass'),
-                ('جم', 'mass'), ('جرام', 'mass'), ('g', 'mass'))
+UNIT_TOKEN = re.compile(r'(\d+(?:[.,]\d+)?)\s*(مل|ملى|مللي|ml|لتر|l|كجم|كيلو|kg|جم|جرام|g)(?![\u0621-\u064a])', re.I)
+TOKEN_FAMILY = {'مل': 'volume', 'ملى': 'volume', 'مللي': 'volume', 'ml': 'volume',
+                'لتر': 'volume', 'l': 'volume',
+                'كجم': 'mass', 'كيلو': 'mass', 'kg': 'mass',
+                'جم': 'mass', 'جرام': 'mass', 'g': 'mass'}
 UNIT_FAMILY = {'ml': 'volume', 'l': 'volume', 'g': 'mass', 'kg': 'mass'}
 UNIT_CAP = {'food': 8000.0, 'other': 8000.0, 'nonfood': 10000.0}
 
 
 def printed_family(size_text):
-    """عائلة الوحدة المطبوعة. مقاس مخلوط (كيلو + لتر) مالوش عائلة واحدة -> None."""
-    t = norm(str(size_text or '')).replace(' ', '')
-    fams = {fam for token, fam in PRINTED_UNIT if token in t}
+    """عائلة الوحدة المطبوعة، من رقم متبوع بوحدة بس.
+
+    الرقم شرط: «٢٠ فلتر» عدد فلاتر مش ٢٠ لتر، و«كامل» مش «مل».
+    مقاس مخلوط (كيلو + لتر) مالوش عائلة واحدة -> None.
+    """
+    t = norm(str(size_text or ''))
+    fams = {TOKEN_FAMILY[tok.lower()] for _, tok in UNIT_TOKEN.findall(t)}
     return fams.pop() if len(fams) == 1 else None
 
 
@@ -175,7 +181,9 @@ def extra_checks(rows):
     for r in rows:
         fam = printed_family(r.get('size'))
         su = r.get('sizeUnit')
-        if fam and su and UNIT_FAMILY.get(su) != fam:
+        # sizeUnit 'pcs' يعني البيع بالقطعة، والمقاس المطبوع (١٥٠ مللي) مواصفة للطبق
+        # نفسه مش كمية معروضة — مش تعارض.
+        if fam and su in UNIT_FAMILY and UNIT_FAMILY[su] != fam:
             out.append((r['id'], 'sizeUnit %r but the printed size %r is %s - the site would show the wrong unit'
                         % (su, r.get('size'), fam)))
         up = r.get('unitPrice')
