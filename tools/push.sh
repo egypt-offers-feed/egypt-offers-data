@@ -21,6 +21,7 @@ if [ -n "$(git status --porcelain)" ]; then
   exit 1
 fi
 run precommit      python3 tools/precommit-check.py
+run dup-ids       python3 tools/check-duplicate-ids.py
 run unit-total     python3 tools/check-unit-total.py
 run size-ranges    python3 tools/check-size-ranges.py
 run index-keys     python3 tools/check-index-keys.py
