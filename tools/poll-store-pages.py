@@ -47,6 +47,21 @@ for r in offers:
     if m and r.get('store'): family.setdefault(r['store'],m.group(1))
 wow_slugs=sorted(set(family.values()))
 
+# Main, 26 Dec: a store that reaches zero rows drops out of the row-derived list and is
+# never checked again, so a new catalogue goes unnoticed. The polled list is the union of
+# (a) the stores the rows name and (b) the stores magazines/index.json still names, read
+# from each entry's srcWeb. No store outside those two lists is invented.
+index_only=[]
+for _k,_v in index.items():
+    _v=_v or {}
+    _m=re.match(r'https://www\.wowdeals\.me/eg/([a-z0-9-]+)/catalogs/',_v.get('srcWeb') or '')
+    if not _m: continue
+    _w=_m.group(1)
+    if _w not in wow_slugs and _w not in index_only:
+        index_only.append(_w)
+        family.setdefault(_v.get('store') or _w,_w)
+wow_slugs=sorted(set(wow_slugs)|set(index_only))
+
 # magazines folder -> wowdeals slug, learned from the slugs the two share
 by_folder={}
 for k,v in index.items():
@@ -208,7 +223,13 @@ def rows_from(slug):
     """Offers already built from this catalogue slug (0 when it never became rows)."""
     return ROWS.get(slug,0)
 
-print(f'poll {now}: {len(pages)} store pages read, {sum(len(s) for s in pages.values())} catalogues listed, '
+# one line per poll in the log, so the index-only share of the list is visible if it moves
+with open(log_path,'a',encoding='utf-8') as f:
+    f.write(json.dumps({'at':now,'kind':'poll','storesInList':len(wow_slugs),'storesPolled':len(pages),
+                        'fromIndexOnly':sorted(index_only),'cataloguesListed':sum(len(v) for v in pages.values())},
+                       ensure_ascii=False)+'\n')
+
+print(f'poll {now}: {len(pages)} store pages read ({len(index_only)} of {len(wow_slugs)} stores in the list come from the index only), {sum(len(s) for s in pages.values())} catalogues listed, '
       f'{len(new)} without an index key, {len(alert)} new since last alert, {expired} skipped as expired')
 for n in alert:
     ends=n.get('ends')
