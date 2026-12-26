@@ -20,8 +20,7 @@
    "validTo": "2026-12-31",
    "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
    "verified": true,
-   "howTo": "أدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
-   "endDate": "2026-12-31"
+   "howTo": "أدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay."
   },
   {
    "type": "code",
@@ -43,8 +42,7 @@
    "validTo": "2026-12-31",
    "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
    "verified": true,
-   "howTo": "أدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
-   "endDate": "2026-12-31"
+   "howTo": "أدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay."
   },
   {
    "type": "installment",
@@ -69,8 +67,7 @@
    "validTo": "2026-12-31",
    "sourceUrl": "https://www.qnb.com.eg/sites/qnb/qnbegypt/document/ar/arhyperone",
    "verified": true,
-   "howTo": "ادفع ببطاقة QNB الائتمانية في هايبر وان (فرع أو أونلاين)، وبعد إتمام المعاملة ابعت كلمة Hyperone في رسالة نصية إلى 1177 من نفس رقم الموبايل المسجل لدى البنك وفي نفس شهر المعاملة؛ البنك يتواصل معاك خلال 5 أيام عمل لتنفيذ التقسيط.",
-   "endDate": "2026-12-31"
+   "howTo": "ادفع ببطاقة QNB الائتمانية في هايبر وان (فرع أو أونلاين)، وبعد إتمام المعاملة ابعت كلمة Hyperone في رسالة نصية إلى 1177 من نفس رقم الموبايل المسجل لدى البنك وفي نفس شهر المعاملة؛ البنك يتواصل معاك خلال 5 أيام عمل لتنفيذ التقسيط."
   },
   {
    "type": "code",
@@ -117,8 +114,7 @@
    "validTo": "2027-12-31",
    "sourceUrl": "https://www.bdc.com.eg/dam/jcr:d7e093db-2383-4117-978c-9f04fe75bdec/Mastercard-Carrefour-TC.pdf",
    "verified": true,
-   "howTo": "أدخل الكود MA15 عند الدفع ببطاقة بنك القاهرة ماستركارد بلاتينوم. لا يُجمع مع أي عرض أو قسيمة أو كود خصم أو نقاط ولاء، وغير ساري مع Apple Pay أو Samsung Pay.",
-   "endDate": "2027-12-31"
+   "howTo": "أدخل الكود MA15 عند الدفع ببطاقة بنك القاهرة ماستركارد بلاتينوم. لا يُجمع مع أي عرض أو قسيمة أو كود خصم أو نقاط ولاء، وغير ساري مع Apple Pay أو Samsung Pay."
   },
   {
    "type": "code",
@@ -141,8 +137,7 @@
    "validTo": "2027-12-31",
    "sourceUrl": "https://www.bdc.com.eg/dam/jcr:d7e093db-2383-4117-978c-9f04fe75bdec/Mastercard-Carrefour-TC.pdf",
    "verified": true,
-   "howTo": "أدخل الكود MA20 عند الدفع ببطاقة بنك القاهرة ماستركارد World وWorld Elite. لا يُجمع مع أي عرض أو قسيمة أو كود خصم أو نقاط ولاء، وغير ساري مع Apple Pay أو Samsung Pay.",
-   "endDate": "2027-12-31"
+   "howTo": "أدخل الكود MA20 عند الدفع ببطاقة بنك القاهرة ماستركارد World وWorld Elite. لا يُجمع مع أي عرض أو قسيمة أو كود خصم أو نقاط ولاء، وغير ساري مع Apple Pay أو Samsung Pay."
   }
  ]
 }
