@@ -72,12 +72,12 @@ HAP_ROWS = {
 }
 
 def size_fields(size):
-    """Arabic size string -> (sizeValue, sizeUnit, unitBasis, unitPrice) for gram sizes."""
-    m = re.match(r'^([٠-٩0-9.]+)\s*جم$', size or '')
+    """Arabic size string -> (sizeValue, sizeUnit, unitBasis, unitPrice) for weight sizes."""
+    m = re.match(r'^([٠-٩0-9.]+)\s*(جم|كجم)$', size or '')
     if not m:
         return None, None, None, None
     digits = m.group(1).translate(str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789'))
-    g = float(digits)
+    g = float(digits) * (1000.0 if m.group(2) == 'كجم' else 1.0)
     return g, 'g', 'كجم', None
 
 def row(id_, name, price, old, size, page, srcbox, page_no, start, end, date_text, src_web, flyer, cat):
