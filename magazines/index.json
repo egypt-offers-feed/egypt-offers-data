@@ -563,6 +563,28 @@
   "store": "كازيون",
   "title": "عروض رأس السنة — زيت مرجانة"
  },
+ "kazyon/one-day-offer-basata-pasta": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/one-day-offer-basata-pasta",
+  "end": "2026-12-27",
+  "endDate": "2026-12-27",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer-basata-pasta",
+  "start": "2026-12-27",
+  "store": "كازيون",
+  "title": "عرض اليوم الواحد — بساطه مكرونة ١ ك"
+ },
+ "kazyon/one-day-offer-red-eggs": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/one-day-offer-red-eggs",
+  "end": "2026-12-26",
+  "endDate": "2026-12-26",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer-red-eggs",
+  "start": "2026-12-26",
+  "store": "كازيون",
+  "title": "عرض اليوم الواحد — بيض أحمر ٣٠ ق"
+ },
  "kazyon/price-smash-offers-1": {
   "cover": "p01.jpg",
   "dir": "magazines/kazyon/price-smash-offers-1",
