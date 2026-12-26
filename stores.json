@@ -1249,7 +1249,8 @@
    "headOfficeAddress": "Land Mark mall, Sheikh Zayed, Giza",
    "headOfficeAddressSource": "https://seoudisupermarket.com/en/contact",
    "email": "contactus@seoudisupermarket.com",
-   "lastChecked": "2026-12-10"
+   "lastChecked": "2026-12-10",
+   "check": "tools/sync-seoudi.py (weekly, Monday 09:00 Cairo) — store GraphQL at mcprod.seoudisupermarket.com"
   },
   {
    "store": "بيم",
@@ -1795,7 +1796,8 @@
    ],
    "hotline": "19279",
    "hotlineSource": "moataz_file",
-   "branchListNote": "2026-12-07: Google Maps rows removed on user instruction (Maps-sourced branch data produced wrong addresses). Old note:"
+   "branchListNote": "2026-12-07: Google Maps rows removed on user instruction (Maps-sourced branch data produced wrong addresses). Old note:",
+   "check": "tools/poll-othaim.py (daily 09:00 Cairo) — WordPress REST API category 90 «عروض العثيم مصر»"
   },
   {
    "store": "فتح الله ماركت",
