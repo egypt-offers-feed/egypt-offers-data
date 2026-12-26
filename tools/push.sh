@@ -25,6 +25,7 @@ run dup-ids       python3 tools/check-duplicate-ids.py
 run unit-total     python3 tools/check-unit-total.py
 run size-ranges    python3 tools/check-size-ranges.py
 run index-keys     python3 tools/check-index-keys.py
+run codes-count    python3 tools/check-codes-count.py
 run duplicates     python3 tools/check-duplicates.py
 run old-price      python3 tools/check-old-price.py
 run quantity       python3 tools/check-quantity.py

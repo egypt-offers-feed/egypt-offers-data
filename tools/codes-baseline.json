@@ -1,0 +1,18 @@
+{
+ "ids": [
+  "code|CIB|MA15|كارفور",
+  "code|CIB|MA20|كارفور",
+  "installment|QNB|None|هايبر وان",
+  "code|بنك مصر|MA20|كارفور",
+  "code|بنك القاهرة|MA15|كارفور",
+  "code|بنك القاهرة|MA20|كارفور",
+  "installment|CIB|None|هايبر وان",
+  "installment|CIB|None|فتح الله ماركت",
+  "code|بنك الإمارات دبي الوطني|MA15|كارفور",
+  "code|بنك الإمارات دبي الوطني|MA20|كارفور",
+  "code|HSBC|MA15|كارفور",
+  "code|HSBC|MA20|كارفور"
+ ],
+ "removals": {},
+ "note": "codes.json identities (type|bank|code|store). To remove an entry on purpose, add it under \"removals\" with the reason in the same commit — tools/check-codes-count.py refuses a silent drop."
+}
