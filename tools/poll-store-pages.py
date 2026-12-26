@@ -62,6 +62,26 @@ for _k,_v in index.items():
         family.setdefault(_v.get('store') or _w,_w)
 wow_slugs=sorted(set(wow_slugs)|set(index_only))
 
+# A store with no rows and no index entry is in neither source above, so it would stay
+# unwatched forever. stores.json is our own registry of the stores this feed covers, so a
+# store listed there that has neither rows nor an index entry is polled too (Main, 26 Dec:
+# «عشان يرجع للفحص»). Nothing outside that registry is added.
+sleeping=[]
+try:
+    _st=json.load(open(os.path.join(here,'stores.json'),encoding='utf-8'))
+    _items=_st['stores'] if isinstance(_st,dict) and 'stores' in _st else _st
+except Exception:
+    _items=[]
+for _s in _items:
+    if not isinstance(_s,dict): continue
+    _slug=_s.get('slug'); _name=_s.get('store')
+    if not _slug or _slug in wow_slugs: continue
+    if _name in family: continue
+    if any(_name==(v or {}).get('store') for v in index.values()): continue
+    sleeping.append(_slug)
+    family.setdefault(_name or _slug,_slug)
+wow_slugs=sorted(set(wow_slugs)|set(sleeping))
+
 # magazines folder -> wowdeals slug, learned from the slugs the two share
 by_folder={}
 for k,v in index.items():
@@ -226,10 +246,10 @@ def rows_from(slug):
 # one line per poll in the log, so the index-only share of the list is visible if it moves
 with open(log_path,'a',encoding='utf-8') as f:
     f.write(json.dumps({'at':now,'kind':'poll','storesInList':len(wow_slugs),'storesPolled':len(pages),
-                        'fromIndexOnly':sorted(index_only),'cataloguesListed':sum(len(v) for v in pages.values())},
+                        'fromIndexOnly':sorted(index_only),'fromStoresJsonOnly':sorted(sleeping),'cataloguesListed':sum(len(v) for v in pages.values())},
                        ensure_ascii=False)+'\n')
 
-print(f'poll {now}: {len(pages)} store pages read ({len(index_only)} of {len(wow_slugs)} stores in the list come from the index only), {sum(len(s) for s in pages.values())} catalogues listed, '
+print(f'poll {now}: {len(pages)} store pages read ({len(index_only)} from the index only, {len(sleeping)} from stores.json only), {sum(len(s) for s in pages.values())} catalogues listed, '
       f'{len(new)} without an index key, {len(alert)} new since last alert, {expired} skipped as expired')
 for n in alert:
     ends=n.get('ends')
