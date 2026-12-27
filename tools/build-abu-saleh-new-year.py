@@ -364,6 +364,10 @@ def norm(s):
     return re.sub(r'\s+', ' ', s).strip().lower()
 
 
+# rows whose print states a piece count the guard must see (e.g. "90+70")
+PACK = {'abu-saleh-ny-p27-01': 160}
+
+
 def main():
     out = []
     for p, n, name, pr, op, size, cat in CARDS:
@@ -378,7 +382,8 @@ def main():
             'flyerFile': '%s/p%02d.jpg' % (DIR, p), 'srcBox': list(b), 'srcWeb': SRC_WEB,
             'qtyText': '', 'qtyBasis': 'name', 'pricePerPiece': pr,
             'productKey': norm(name) + '|' + norm(size),
-            'availabilityNote': NOTE, 'branchNote': '', 'packCount': None,
+            'availabilityNote': NOTE, 'branchNote': '',
+            'packCount': PACK.get('abu-saleh-ny-p%02d-%02d' % (p, n)),
             'printedDiscount': None, 'printedSavings': None,
             'discountCalc': round((op - pr) * 100.0 / op, 1) if op else None,
         })
