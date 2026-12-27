@@ -133,7 +133,9 @@ def units(size, price):
         return v, 'g', 'كجم', 'وزن', round(price * 1000.0 / v, 2)
     if u in ('كجم', 'كيلو', 'كيلوجرام'):
         return v * 1000.0, 'g', 'كجم', 'وزن', round(price / v, 2)
-    return v, 'ml', 'لتر', 'حجم', round(price * 1000.0 / v, 2)
+    if u == 'مل':
+        return v, 'ml', 'لتر', 'حجم', round(price * 1000.0 / v, 2)
+    return v * 1000.0, 'ml', 'لتر', 'حجم', round(price / v, 2)
 
 
 def norm(s):
