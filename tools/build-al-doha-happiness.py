@@ -227,6 +227,9 @@ def main():
     for p, n, name, pr, op, size, cat in CARDS:
         b = BOX[p][n - 1]
         sv, su, ub, ut, up = units(size, pr)
+        # non-food at 50 ml/g or less carries no unit price (size-ranges rule)
+        if cat in ('تجميل', 'عناية شخصية') and sv is not None and su in ('ml', 'g') and sv <= 50:
+            up = None
         out.append({
             'id': 'doha-hb-p%02d-%02d' % (p, n), 'store': STORE, 'name': name,
             'price': pr, 'oldPrice': (op if op else None), 'startDate': START, 'endDate': END,
