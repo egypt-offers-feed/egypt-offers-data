@@ -21,8 +21,8 @@
    "validFrom": "2026-11-01",
    "validTo": "2026-12-31",
    "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
-   "sourceNote": "CIB displays this offer in place on its own offers page, under Supermarkets & Hypermarkets, as \"0% Installments - Fathallah Markets\". CIB publishes no separate URL for a single offer, so the source is the bank's offers page itself. The page states the offer started on 01/11/2026.",
-   "readAt": "2026-12-07"
+   "sourceNote": "CIB displays this offer in place on its own offers page, under Supermarkets & Hypermarkets, as \"0% Installments Fathallah Markets\" with 6 months 0% interest, started 01/11/2026 and expiring 31/12/2026. The offer list is paginated; on 27 Dec 2026 it appeared on ?pageno=5 of https://www.cibeg.com/en/personal/cib-offers/offers, not on the first page. CIB publishes no separate URL for a single offer.",
+   "readAt": "2026-12-27"
   },
   {
    "id": "scb-carrefour-0pct-6-12m",
