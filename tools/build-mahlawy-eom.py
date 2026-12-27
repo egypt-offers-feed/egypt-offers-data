@@ -28,7 +28,8 @@ BOX = {
     12: [(5, 32, 10, 14.5), (5, 46.5, 10, 3), (21, 32, 10, 14.5), (21, 46.5, 10, 3), (37, 32, 10, 14.5), (37, 46.5, 10, 3), (52, 32, 10, 14.5), (52, 46.5, 10, 3), (68, 32, 10, 14.5), (68, 46.5, 10, 3), (83, 32, 10, 14.5), (83, 46.5, 10, 3), (50, 52, 31, 16), (12, 72, 30, 26), (53, 72, 30, 26)],
 }
 
-FIX = {(14, 10): 'nounit', (14, 12): 'pack', (14, 13): 'pack', (14, 15): 'nosize', (14, 16): 'nosize'}
+FIX = {(14, 10): 'nounit', (14, 12): 'pack', (14, 13): 'pack', (14, 15): 'nosize', (14, 16): 'nosize', (18, 2): 'pack'}
+PACKCNT = {(14, 12): 10, (14, 13): 10, (18, 2): 3}
 
 CARDS = [
     (3, 1, 'ريفولي صابون سائل للاستحمام ٣ لتر (أنواع)', 216.99, '٣ لتر', 'العناية الشخصية'),
@@ -205,7 +206,7 @@ def main():
             'qtyText': '', 'qtyBasis': 'name', 'pricePerPiece': pr,
             'productKey': norm(name) + '|' + norm(size),
             'availabilityNote': '', 'branchNote': '',
-            'packCount': 10 if FIX.get((p, n)) == 'pack' else None,
+            'packCount': PACKCNT.get((p, n)) if FIX.get((p, n)) == 'pack' else None,
             'printedDiscount': None, 'printedSavings': None, 'discountCalc': None,
         })
     offers = json.load(open('offers.json', encoding='utf-8'))
