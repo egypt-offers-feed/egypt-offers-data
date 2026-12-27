@@ -10,6 +10,28 @@
   "store": "العثيم",
   "title": "عروض ٢١ ديسمبر – ٢ يناير"
  },
+ "abu-saleh-market/happy-new-year-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/abu-saleh-market/happy-new-year-offers",
+  "end": "2027-01-07",
+  "endDate": "2027-01-07",
+  "pages": 29,
+  "srcWeb": "https://www.wowdeals.me/eg/abu-saleh-market/catalogs/happy-new-year-offers",
+  "start": "2026-12-24",
+  "store": "أبو صالح ماركت",
+  "title": "عروض رأس السنة"
+ },
+ "al-doha-market/happiness-in-a-basket": {
+  "cover": "p01.jpg",
+  "dir": "magazines/al-doha-market/happiness-in-a-basket",
+  "end": "2027-01-09",
+  "endDate": "2027-01-09",
+  "pages": 8,
+  "srcWeb": "https://www.wowdeals.me/eg/al-doha-market/catalogs/happiness-in-a-basket",
+  "start": "2026-12-25",
+  "store": "الضحى ماركت",
+  "title": "سعادة في سلة"
+ },
  "alrayah-market/happy-new-year-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/alrayah-market/happy-new-year-offers",
@@ -353,6 +375,17 @@
   "store": "الفرجاني",
   "title": "نهاية العام في الفرجاني"
  },
+ "el-mahlawy-stores/new-year-electrical-appliance-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/el-mahlawy-stores/new-year-electrical-appliance-offers",
+  "end": "2026-12-28",
+  "endDate": "2026-12-28",
+  "pages": 17,
+  "srcWeb": "https://www.wowdeals.me/eg/el-mahlawy-stores/catalogs/new-year-electrical-appliance-offers",
+  "start": "2026-12-22",
+  "store": "الملاوي ستورز",
+  "title": "عروض الأجهزة الكهربائية — رأس السنة"
+ },
  "fathalla-market/egp-100-housewares-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/fathalla-market/egp-100-housewares-offers",
@@ -463,6 +496,17 @@
   "start": "2026-12-25",
   "store": "حلال ماركت",
   "title": "عروض أسبوعية — خصم حتى ٥٠٪"
+ },
+ "hassan-sons-markets/new-year-offers-el-hawamidiya": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hassan-sons-markets/new-year-offers-el-hawamidiya",
+  "end": "2027-01-06",
+  "endDate": "2027-01-06",
+  "pages": 9,
+  "srcWeb": "https://www.wowdeals.me/eg/hassan-sons-markets/catalogs/new-year-offers-el-hawamidiya",
+  "start": "2026-12-25",
+  "store": "حسن وأولاده",
+  "title": "عروض رأس السنة — الحوامدية"
  },
  "hyper-aswaq-el-sharqiya/weekend-deals-ghamra": {
   "cover": "p01.jpg",
@@ -681,6 +725,17 @@
   "start": "2026-12-24",
   "store": "لولو",
   "title": "أهلًا رمضان — نهاية الأسبوع"
+ },
+ "mekawy-market/happy-new-year-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/mekawy-market/happy-new-year-offers",
+  "end": "2027-01-10",
+  "endDate": "2027-01-10",
+  "pages": 44,
+  "srcWeb": "https://www.wowdeals.me/eg/mekawy-market/catalogs/happy-new-year-offers",
+  "start": "2026-12-25",
+  "store": "مكاوي ماركت",
+  "title": "عروض رأس السنة"
  },
  "metro/surprise-savings-16-to-31-december": {
   "cover": "p01.jpg",
