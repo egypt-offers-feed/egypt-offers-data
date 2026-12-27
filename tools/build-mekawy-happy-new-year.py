@@ -87,7 +87,7 @@ CARDS = [
     (6, 2, 'ديري جبنة موزاريلا ٩٠٠ جم', 189.95, 199.95, '٩٠٠ جم', 'ألبان وأجبان'),
     (6, 3, 'ضيافة شرائح برجر ٥٠٠ جم', 104.95, 114.95, '٥٠٠ جم', 'ألبان وأجبان'),
     (6, 4, 'المراعي جبنة كريمي انواع ٥٠٠ جم', 229.95, 240.95, '٥٠٠ جم', 'ألبان وأجبان'),
-    (6, 5, 'جهينة زيادي طبيعي ١٠٥ جم عرض ٣+٩ مجانا', 89.95, 94.95, '١٠٥ جم', 'ألبان وأجبان'),
+    (6, 5, 'جهينة زيادي طبيعي ١٠٥ جم', 89.95, 94.95, '١٠٥ جم', 'ألبان وأجبان'),
     (6, 6, 'روچس جبنة انواع ٢٥٠ جم', 28.95, 31.95, '٢٥٠ جم', 'ألبان وأجبان'),
     (6, 7, 'مزارع دينا جبنة انواع ٤٥٠ جم', 113.95, 116.95, '٤٥٠ جم', 'ألبان وأجبان'),
     (6, 8, 'قتيبو جبنة دمياطي بالحليب طبيعي ٢٫٣٠٠ كجم', 449.95, 466.95, '٢٫٣٠٠ كجم', 'ألبان وأجبان'),
@@ -136,6 +136,10 @@ PACK = {'doha-hb-p04-11': 30, 'doha-hb-p04-14': 2, 'doha-hb-p04-15': 20,
         'mekawy-hny-p06-05': 12, 'mekawy-hny-p06-09': 6}
 
 
+# rows whose print names a gift: sizeNote carries the gift wording
+SIZENOTE = {'mekawy-hny-p06-05': '٣+٩ هدية'}
+
+
 def main():
     out = []
     for p, n, name, pr, op, size, cat in CARDS:
@@ -155,6 +159,7 @@ def main():
             'productKey': norm(name) + '|' + norm(size),
             'availabilityNote': NOTE, 'branchNote': '',
             'packCount': PACK.get('mekawy-hny-p%02d-%02d' % (p, n)),
+            'sizeNote': SIZENOTE.get('mekawy-hny-p%02d-%02d' % (p, n)),
             'printedDiscount': None, 'printedSavings': None,
             'discountCalc': round((op - pr) * 100.0 / op, 1) if op else None,
         })
