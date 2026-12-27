@@ -120,7 +120,7 @@ def main():
         sv, su, ub, ut, up = units(size, pr)
         out.append({
             'id': 'abu-saleh-ny-p%02d-%02d' % (p, n), 'store': STORE, 'name': name,
-            'price': pr, 'oldPrice': op, 'startDate': START, 'endDate': END,
+            'price': pr, 'oldPrice': (op if op else None), 'startDate': START, 'endDate': END,
             'dateText': DATE_TEXT, 'endType': 'date', 'category': cat, 'image': '',
             'size': size, 'sizeValue': sv, 'sizeUnit': su, 'unitBasis': ub, 'unitType': ut,
             'unitPrice': up, 'alsoAt': [], 'srcPage': '%s/p%02d' % (DIR, p), 'pageNo': p,
