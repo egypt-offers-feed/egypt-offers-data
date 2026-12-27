@@ -375,6 +375,17 @@
   "store": "الفرجاني",
   "title": "نهاية العام في الفرجاني"
  },
+ "el-mahlawy-stores/end-of-month-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/el-mahlawy-stores/end-of-month-offers",
+  "end": "2026-12-30",
+  "endDate": "2026-12-30",
+  "pages": 63,
+  "srcWeb": "https://www.wowdeals.me/eg/el-mahlawy-stores/catalogs/end-of-month-offers",
+  "start": "2026-12-24",
+  "store": "الملاوي ستورز",
+  "title": "عروض آخر الشهر"
+ },
  "el-mahlawy-stores/new-year-electrical-appliance-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/el-mahlawy-stores/new-year-electrical-appliance-offers",
@@ -385,6 +396,17 @@
   "start": "2026-12-22",
   "store": "الملاوي ستورز",
   "title": "عروض الأجهزة الكهربائية — رأس السنة"
+ },
+ "el-mahlawy-stores/sky-products-prize-draw": {
+  "cover": "p01.jpg",
+  "dir": "magazines/el-mahlawy-stores/sky-products-prize-draw",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/el-mahlawy-stores/catalogs/sky-products-prize-draw",
+  "start": "2026-12-11",
+  "store": "الملاوي ستورز",
+  "title": "سحب جوائز منتجات سكاي"
  },
  "fathalla-market/egp-100-housewares-offers": {
   "cover": "p01.jpg",
