@@ -247,3 +247,6 @@ Main, 24 Dec 2026, on the two mohair shawls: `raneen-rcf-p11` (شال موهير
 - سريان الكتالوج في عنوان البوست («٢١ ديسمبر – ٢ يناير ٢٠٢٧»)، والسنة بتتأخد من تاريخ البوست
   لو ناقصة.
 - مش بنزّل ولا بنبني صفوف من العثيم إلا بأمر main؛ الفحص بيرصد ويبلّغ بس.
+
+## srcBox cropping rule (27 Dec 2026)
+Flyer pages are not a fixed grid. Never assign a page a shared box template (`1x1`, `2x2`, `3v`, …) and never derive a card's box from a page type. Measure each card's box from its own page image with a percentage ruler: the box must contain the card's printed caption (name + size) and its own price badge, and must not reach into a neighbouring card's badge. Caption height varies per page, so a template that fits one page cuts the badge on the next (Kazyon WPS p21, p03, p10, p14, and every single-card page were all cut this way). After re-boxing, render every crop on the page into one contact sheet and look at it before pushing.
