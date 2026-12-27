@@ -34,6 +34,30 @@ Every new catalogue, after its rows are built and before it is treated as done:
 - The pass runs after the rows are built and before the catalogue is reported finished; it
   is not a one-off review of a single flyer.
 
+### Proof sheet: `tools/size-proof.py` (required since 27 Dec 2026)
+
+Added after the Kazyon Price Smash audit (24–28 Dec edition): four of the 23 sizes were
+wrong, all of them hand-typed into the build script's `CARDS` table, none of them a price
+error. Every one was the **last line of a multi-line Arabic name block** at the smallest
+print size on the card, and three of the four had a second reason on top:
+
+- ٧٠ جم → ٦٠ جم (Eva hand cream): ٦ read as ٧.
+- ١٠٠ مل → ١٥٠ مل (Eva face wash): ٥ read as ٠ (this font's ٥ is a closed circle).
+- ١٢٠ مل → ١٥٠ مل (Fogg Real Man): the ١٢٠ مل belonged to the **neighbouring card** on the
+  same page (Fogg men's spray), carried over by eye.
+- ١٠ فوطة → ١٦ فوطة ٢ ق أو ١٤ فوطة ٢ ق (Molped): the standard pack size was assumed instead
+  of reading the printed two-variant line.
+
+So: **no catalogue is committed before its proof sheet is read.** One command renders every
+card of the catalogue at 900 px with the size the data claims printed above it, so the claim
+and the printed line sit side by side and a mismatch has nowhere to hide:
+
+    python3 tools/size-proof.py kazyon/price-smash-offers-1 --out /downloads/sp-all.png
+
+A row with no numeric size prints `NO UNIT SIZE` — check those against the print by hand
+(two-variant packs keep `unitPrice` empty; see rule 7 of the unit-anomaly guard).
+Sizes and prices only: names still need the word-level pass above.
+
 ## كتالوج جديد: احسب السريان قبل ما تبدأ (main، ٢٥ ديسمبر ٢٠٢٦ — **اتعدلت ٢٦ ديسمبر ٢٠٢٦، ٧:٤٦ م**)
 
 قبل أي كتالوج جديد من البول، احسب الأيام الباقية له من تاريخ اليوم **قبل** بناء أي صف:
