@@ -250,7 +250,7 @@ PACK = {'doha-hb-p04-11': 30, 'doha-hb-p04-14': 2, 'doha-hb-p04-15': 20,
         'doha-hb-p06-5': 12, 'doha-hb-p06-6': 4, 'doha-hb-p06-8': 12,
         'doha-hb-p06-10': 12, 'doha-hb-p06-12': 6, 'doha-hb-p06-13': 3, 'doha-hb-p06-18': 20,
         'doha-hb-p07-5': 4, 'doha-hb-p07-6': 4, 'doha-hb-p07-13': 2,
-        'doha-hb-p08-3': 2, 'doha-hb-p08-4': 6, 'doha-hb-p08-7': 6, 'doha-hb-p08-10': 6, 'doha-hb-p08-8': 58,
+        'doha-hb-p08-3': 2, 'doha-hb-p08-4': 6, 'doha-hb-p08-07': 6, 'doha-hb-p08-10': 6, 'doha-hb-p08-8': 58,
         'doha-hb-p08-13': 3, 'doha-hb-p08-14': 3, 'doha-hb-p08-16': 3, 'doha-hb-p08-21': 2}
 
 
