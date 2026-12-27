@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""رنين — Top Deals on Textiles, Clothing & Footwear (٢٦ صفحة، آخر يوم ٢٧ ديسمبر ٢٠٢٦).
+
+الصفحات كلها كارت منتج واحد (أو صفحة عرض ترويجي مش منتج). كل صف مقروء من صورة الصفحة.
+الصفحات الترويجية (٦، ٧ …) مش منتجات ومش بتتحول لصفوف — بتتسجل في PROMO.
+"""
+import json, os, re, sys
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SLUG = 'raneen/top-deals-on-textiles-clothing-footwear'
+DIR = 'magazines/raneen/top-deals-on-textiles-clothing-footwear'
+SRC = 'https://www.wowdeals.me/eg/raneen/catalogs/top-deals-on-textiles-clothing-footwear'
+STORE = 'رنين'
+START = '2026-12-27'
+END = '2026-12-27'
+DATE_TEXT = 'عرض يوم ٢٧ ديسمبر ٢٠٢٦'
+
+# صفحات عرض ترويجي (مش منتجات)
+PROMO = {
+    6: 'اشتري بقيمة 5000 جنيه من المفروشات والستائر والملابس واحصل على قسيمة مشتريات بقيمة 1250 جنيه',
+    7: 'قسيمة مشتريات هدية: 1000 جنيه مع شراء من المارات 5000–9999، و2500 جنيه مع شراء 10000 وأكثر',
+}
+
+# (page, name, size, price, old, category)
+CARDS = [
+    (2,  'مرتبة سرير سامبا', 'مقاس ١٢٠ × ١٩٥ سم - ارتفاع ٢٣ سم', 3499.0, 3990.0, 'منزل وأجهزة'),
+    (3,  'خدادية فايبر سوفت', 'مقاس ٥٠ × ٧٠ سم - وزن ١١٠٠ جرام تقريبًا', 99.0, 167.0, 'منزل وأجهزة'),
+    (4,  'ستارة قطيفة سادة مقلم حلقات', 'مقاس ١٣٥ × ٢٥٠ سم', 149.0, 282.0, 'منزل وأجهزة'),
+    (5,  'سويت شيرت أطفال شرايط ليكرا', 'ألوان - مقاسات ٤ : ١٢', 59.0, 149.0, 'ملابس'),
+    (8,  'مرتبة انجلندر فيكتوريا', 'مقاس ١٢٠ × ١٩٥ سم - ارتفاع ٢٥ سم', 8299.0, 9935.0, 'منزل وأجهزة'),
+]
+
+
+def pkey(name, size):
+    k = re.sub(r'[\s\-–—.,،:()\[\]/\\*+%]', '', name)
+    return k + '|' + re.sub(r'[\s]', '', size or '')
+
+
+def build():
+    out = []
+    for page, name, size, price, old, cat in CARDS:
+        row = {
+            'id': 'raneen-tdt-p%02d' % page,
+            'store': STORE,
+            'name': name,
+            'price': price,
+            'oldPrice': old,
+            'startDate': START,
+            'endDate': END,
+            'dateText': DATE_TEXT,
+            'endType': 'date',
+            'category': cat,
+            'size': size,
+            'sizeValue': None,
+            'sizeUnit': None,
+            'unitBasis': None,
+            'unitType': None,
+            'unitPrice': None,
+            'packCount': None,
+            'srcPage': '%s/p%02d' % (SLUG, page),
+            'flyerFile': '%s/p%02d.jpg' % (DIR, page),
+            'pageNo': page,
+            'srcBox': [0.5, 13.0, 99.0, 85.0],
+            'srcWeb': SRC,
+            'image': '',
+            'alsoAt': [],
+            'spec': size,
+            'discountCalc': round((old - price) * 100.0 / old, 1) if old else None,
+            'productKey': pkey(name, size),
+        }
+        out.append(row)
+    return out
+
+
+if __name__ == '__main__':
+    rows = build()
+    if len(sys.argv) > 1 and sys.argv[1] == '--apply':
+        p = os.path.join(HERE, 'offers.json')
+        data = json.load(open(p, encoding='utf-8'))
+        have = {r['id'] for r in data}
+        clash = [r['id'] for r in rows if r['id'] in have]
+        if clash:
+            print('CLASH', clash); sys.exit(1)
+        data.extend(rows)
+        with open(p, 'w', encoding='utf-8') as f:
+            f.write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+        print('applied %d rows -> total %d' % (len(rows), len(data)))
+    else:
+        print('dry run: %d rows' % len(rows))
