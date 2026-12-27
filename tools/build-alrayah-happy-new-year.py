@@ -429,6 +429,7 @@ def build():
         sv, su, ub, ut, up = units(size, pr, pack)
         if cat in ('العناية الشخصية', 'منظفات', 'حاجات الأطفال') and su in ('g', 'ml') and sv <= 50:
             up = None          # مقاس صغير جدًا لغير الغذاء: مفيش سعر وحدة
+            ub = ''
         out.append({
             'id': 'alrayah-hny-p%02d-%02d' % (p, n),
             'store': STORE,
