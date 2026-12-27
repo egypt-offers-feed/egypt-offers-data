@@ -14,7 +14,11 @@ scope, not an availability condition, so it stays out of availabilityNote).
 Royal House is excluded on purpose: its 572 rows carry endType=until_stock but the
 printed text is not on their dateText, so there is no evidence to write.
 
-Usage: python3 tools/add-availability-note.py STORE [STORE ...] [--dry-run]
+Usage: python3 tools/add-availability-note.py STORE [STORE ...] [--dry-run] [--force]
+
+A branchNote already on the row is kept unless --force: a hand-written wording that
+names the branch scope («فروع شرم الشيخ فقط») must not be replaced by the shorter
+phrase derived from dateText («فروع شرم الشيخ»).
 """
 import json
 import os
@@ -30,13 +34,20 @@ KEEP = ('price', 'oldPrice', 'size', 'sizeValue', 'sizeUnit', 'unitPrice',
 
 
 def note_for(row):
-    """(availabilityNote, branchNote) from the printed dateText, or (None, None)."""
+    """(availabilityNote, branchNote) from the printed dateText, or (None, None).
+
+    Branch scope and the stock condition are independent printed facts, so each is
+    read on its own. Reading the branch only when «نفاد» appeared was a bug: it left
+    all 237 rows of a Sharm-El-Sheikh-only catalogue and all 486 rows of a
+    Cairo-only one with no branchNote, though their covers print the branch scope
+    (fixed 27 Dec 2026).
+    """
     text = row.get('dateText') or ''
-    if 'نفاد' not in text:
-        return None, None
-    note = PHRASE
-    if 'الكمية محدودة' in text:
-        note = PHRASE + ' (الكمية محدودة)'
+    note = None
+    if 'نفاد' in text:
+        note = PHRASE
+        if 'الكمية محدودة' in text:
+            note = PHRASE + ' (الكمية محدودة)'
     branch = None
     i = text.find('فروع')
     if i >= 0:
@@ -47,6 +58,7 @@ def note_for(row):
 
 def main(argv):
     dry = '--dry-run' in argv
+    force = '--force' in argv
     stores = [a for a in argv if not a.startswith('--')]
     rows = json.load(open(PATH, encoding='utf-8'))
     done, skipped = [], []
@@ -57,16 +69,19 @@ def main(argv):
             skipped.append((r['id'], 'excluded store'))
             continue
         note, branch = note_for(r)
-        if not note:
+        if not note and not branch:
             skipped.append((r['id'], 'no printed phrase'))
             continue
         before = tuple(r.get(k) for k in KEEP)
-        r['availabilityNote'] = note
-        if branch:
+        if note:
+            r['availabilityNote'] = note
+        wrote = None
+        if branch and (force or not r.get('branchNote')):
             r['branchNote'] = branch
+            wrote = branch
         after = tuple(r.get(k) for k in KEEP)
         assert before == after, r['id']
-        done.append((r['id'], note, branch))
+        done.append((r['id'], note, wrote))
     if not dry:
         open(PATH, 'w', encoding='utf-8').write(
             json.dumps(rows, ensure_ascii=False, separators=(',', ':')))
