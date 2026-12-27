@@ -172,12 +172,21 @@ def main():
     live_today = [o for o in live_by_sku.values() if o['endDate'] >= TODAY]
     expired = [o for o in live_by_sku.values() if o['endDate'] < TODAY]
     future = [o for o in live_today if o.get('startDate') and o['startDate'] > TODAY]
-    new = [o for o in live_today if o['sku'] not in by_sku]
+    # main (27 Dec): the store sometimes gives the same product a new sku (and a new
+    # URL) while the old sku stays live - the sync then added a duplicate row. Match on
+    # the product itself too: same normalised name and same price = already carried.
+    def nname(x):
+        return re.sub(r'[^0-9a-z\u0600-\u06ff]+', '', str(x).lower())
+    carried = {(nname(r['name']), round(float(r['price']), 2)) for r in cur}
+    alias = [o for o in live_today if o['sku'] not in by_sku and (nname(o['name']), round(float(o['price']), 2)) in carried]
+    alias_sku = {o['sku'] for o in alias}
+    new = [o for o in live_today if o['sku'] not in by_sku and o['sku'] not in alias_sku]
     new = sorted(new, key=lambda x: x['name'])
     gone = [r for s, r in by_sku.items() if s not in live_by_sku]
     print('live dated %d | live today %d | expired at source %d | future start %d'
           % (len(live_by_sku), len(live_today), len(expired), len(future)))
-    print('new to add %d | in data not live %d' % (len(new), len(gone)))
+    print('new to add %d | in data not live %d | same name+price already carried %d'
+          % (len(new), len(gone), len(alias)))
 
     # ---- تغييرات الصفوف الموجودة
     changed = []
