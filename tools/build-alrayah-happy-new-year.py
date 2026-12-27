@@ -146,6 +146,28 @@ CARDS = [
 ]
 
 
+AR2LAT = str.maketrans('٠١٢٣٤٥٦٧٨٩٫', '0123456789.')
+
+
+def units(size, price, pack):
+    """(sizeValue, sizeUnit, unitBasis, unitType, unitPrice) من المقاس المطبوع."""
+    t = size.translate(AR2LAT).strip()
+    if pack:                       # سعر الكرتونة: مفيش سعر وحدة على مقاس القطعة الواحدة
+        return None, '', '', '', None
+    m = re.match(r'^([0-9]+(?:[.,][0-9]+)?)\s*(جم|جرام|كجم|كيلو|كيلوجرام|مل|ملل|لتر|ل)$', t)
+    if not m:
+        return None, '', '', '', None
+    v = float(m.group(1).replace(',', '.'))
+    u = m.group(2)
+    if u in ('جم', 'جرام'):
+        return v, 'g', 'كجم', 'وزن', round(price * 1000.0 / v, 2)
+    if u in ('كجم', 'كيلو', 'كيلوجرام'):
+        return v * 1000.0, 'g', 'كجم', 'وزن', round(price / v, 2)
+    if u in ('مل', 'ملل'):
+        return v, 'ml', 'لتر', 'حجم', round(price * 1000.0 / v, 2)
+    return v * 1000.0, 'ml', 'لتر', 'حجم', round(price / v, 2)
+
+
 def pkey(name):
     return re.sub(r'[\s\-–—.,،:()\[\]/\\*+%×]', '', name)
 
@@ -156,6 +178,7 @@ def build():
         seen[p] = seen.get(p, 0) + 1
         assert seen[p] == n, (p, n)
         b = BOX[p][n - 1]
+        sv, su, ub, ut, up = units(size, pr, pack)
         out.append({
             'id': 'alrayah-hny-p%02d-%02d' % (p, n),
             'store': STORE,
@@ -169,11 +192,11 @@ def build():
             'category': cat,
             'image': '',
             'size': size,
-            'sizeValue': None,
-            'sizeUnit': '',
-            'unitBasis': '',
-            'unitType': '',
-            'unitPrice': None,
+            'sizeValue': sv,
+            'sizeUnit': su,
+            'unitBasis': ub,
+            'unitType': ut,
+            'unitPrice': up,
             'alsoAt': [],
             'srcPage': '%s/p%02d' % (DIR, p),
             'pageNo': p,
@@ -182,7 +205,7 @@ def build():
             'srcWeb': SRC_WEB,
             'qtyText': '',
             'qtyBasis': 'name',
-            'pricePerPiece': pr,
+            'pricePerPiece': round(pr / pack, 2) if pack else pr,
             'productKey': pkey(name),
             'availabilityNote': 'حتى نفاد الكمية',
             'branchNote': '',
@@ -197,7 +220,20 @@ def build():
 if __name__ == '__main__':
     rows = build()
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
-    if cmd == '--apply':
+    if cmd == '--sync':
+        p = os.path.join(HERE, 'offers.json')
+        data = json.load(open(p, encoding='utf-8'))
+        byid = {r['id']: r for r in rows}
+        n = 0
+        for i, r in enumerate(data):
+            if r['id'] in byid:
+                data[i] = byid.pop(r['id'])
+                n += 1
+        data.extend(byid.values())
+        with open(p, 'w', encoding='utf-8') as f:
+            f.write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+        print('synced %d + added %d -> total %d' % (n, len(byid), len(data)))
+    elif cmd == '--apply':
         p = os.path.join(HERE, 'offers.json')
         data = json.load(open(p, encoding='utf-8'))
         have = {r['id'] for r in data}
