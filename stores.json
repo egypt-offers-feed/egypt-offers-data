@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11",
+ "asOf": "2026-12-27",
  "note": "Branch rows come from one of two allowed sources: the store own official page (branchSource: official_site) or Moataz branches file of 7 Dec 2026 (branchSource: moataz_file; its map links are address searches and its hotlines are store-level). Google Maps rows were removed on the user instruction on 7 Dec 2026 because Maps-sourced branch data produced wrong addresses. null = not verified, do not guess; no coordinates are stored for file-sourced branches. mapsUrl marked official_address_search is an address search built from the address the store prints, not a Maps-sourced place. Reviewed daily; per-store verdicts and dead ends are in reports/store-directory-verdicts.json.",
  "stores": [
   {
@@ -3876,6 +3876,161 @@
     }
    ],
    "lastChecked": "2026-12-24"
+  },
+  {
+   "store": "مكاوي ماركت",
+   "nameEn": "Mekawy Market",
+   "slug": "mekawy-market",
+   "website": null,
+   "phone": null,
+   "delivery": null,
+   "branches": null,
+   "source": null,
+   "officialSite": null,
+   "officialOffersPage": null,
+   "sourceKind": "wowdeals",
+   "sourceUrl": "https://www.wowdeals.me/eg/mekawy-market/catalogs",
+   "check": "feed + store page, daily",
+   "catalogues": [
+    "https://www.wowdeals.me/eg/mekawy-market/catalogs/happy-new-year-offers"
+   ],
+   "branchList": null,
+   "branchListNote": "لسه متجمعش — بيانات الفروع مطبوعة على صفحة الكتالوج، هتتجمع قبل بناء الصفوف",
+   "lastChecked": "2026-12-27",
+   "note": "عروض رأس السنة ٢٥ ديسمبر – ١٠ يناير، فرعين (ترسا الهرم + عز الدين عمر)"
+  },
+  {
+   "store": "الفراعنة سنتر",
+   "nameEn": "El Faraana Center",
+   "slug": "el-faraana-center",
+   "website": null,
+   "phone": null,
+   "delivery": null,
+   "branches": null,
+   "source": null,
+   "officialSite": null,
+   "officialOffersPage": null,
+   "sourceKind": "wowdeals",
+   "sourceUrl": "https://www.wowdeals.me/eg/el-faraana-center/catalogs",
+   "check": "feed + store page, daily",
+   "catalogues": [
+    "https://www.wowdeals.me/eg/el-faraana-center/catalogs/porcelain-festival-shubra",
+    "https://www.wowdeals.me/eg/el-faraana-center/catalogs/one-day-homeware-deal-shubra"
+   ],
+   "branchList": null,
+   "branchListNote": "لسه متجمعش — بيانات الفروع مطبوعة على صفحة الكتالوج، هتتجمع قبل بناء الصفوف",
+   "lastChecked": "2026-12-27",
+   "note": "فرع شبرا — الخلوصي؛ الكتالوجان خلصوا ٢٧ ديسمبر"
+  },
+  {
+   "store": "أبو صالح ماركت",
+   "nameEn": "Abu Saleh Market",
+   "slug": "abu-saleh-market",
+   "website": null,
+   "phone": null,
+   "delivery": null,
+   "branches": null,
+   "source": null,
+   "officialSite": null,
+   "officialOffersPage": null,
+   "sourceKind": "wowdeals",
+   "sourceUrl": "https://www.wowdeals.me/eg/abu-saleh-market/catalogs",
+   "check": "feed + store page, daily",
+   "catalogues": [
+    "https://www.wowdeals.me/eg/abu-saleh-market/catalogs/happy-new-year-offers"
+   ],
+   "branchList": null,
+   "branchListNote": "لسه متجمعش — بيانات الفروع مطبوعة على صفحة الكتالوج، هتتجمع قبل بناء الصفوف",
+   "lastChecked": "2026-12-27",
+   "note": "عروض رأس السنة ٢٤ ديسمبر – ٧ يناير، فرعين"
+  },
+  {
+   "store": "حسن وأولاده",
+   "nameEn": "Hassan Sons Markets",
+   "slug": "hassan-sons-markets",
+   "website": null,
+   "phone": null,
+   "delivery": null,
+   "branches": null,
+   "source": null,
+   "officialSite": null,
+   "officialOffersPage": null,
+   "sourceKind": "wowdeals",
+   "sourceUrl": "https://www.wowdeals.me/eg/hassan-sons-markets/catalogs",
+   "check": "feed + store page, daily",
+   "catalogues": [
+    "https://www.wowdeals.me/eg/hassan-sons-markets/catalogs/new-year-offers-el-hawamidiya"
+   ],
+   "branchList": null,
+   "branchListNote": "لسه متجمعش — بيانات الفروع مطبوعة على صفحة الكتالوج، هتتجمع قبل بناء الصفوف",
+   "lastChecked": "2026-12-27",
+   "note": "عروض رأس السنة ٢٥ ديسمبر – ٦ يناير، فرع الحوامدية"
+  },
+  {
+   "store": "الضحى ماركت",
+   "nameEn": "Al Doha Market",
+   "slug": "al-doha-market",
+   "website": null,
+   "phone": null,
+   "delivery": null,
+   "branches": null,
+   "source": null,
+   "officialSite": null,
+   "officialOffersPage": null,
+   "sourceKind": "wowdeals",
+   "sourceUrl": "https://www.wowdeals.me/eg/al-doha-market/catalogs",
+   "check": "feed + store page, daily",
+   "catalogues": [
+    "https://www.wowdeals.me/eg/al-doha-market/catalogs/happiness-in-a-basket"
+   ],
+   "branchList": null,
+   "branchListNote": "لسه متجمعش — بيانات الفروع مطبوعة على صفحة الكتالوج، هتتجمع قبل بناء الصفوف",
+   "lastChecked": "2026-12-27",
+   "note": "عروض رأس السنة ٢٥ ديسمبر – ٩ يناير، فرع واحد"
+  },
+  {
+   "store": "أوسكار جراند",
+   "nameEn": "Oscar Grand Stores",
+   "slug": "oscar-grand-stores",
+   "website": null,
+   "phone": null,
+   "delivery": null,
+   "branches": null,
+   "source": null,
+   "officialSite": null,
+   "officialOffersPage": null,
+   "sourceKind": "wowdeals",
+   "sourceUrl": "https://www.wowdeals.me/eg/oscar-grand-stores/catalogs",
+   "check": "feed + store page, daily",
+   "catalogues": [
+    "https://www.wowdeals.me/eg/oscar-grand-stores/catalogs/christmas-cashback-offers-nasr-city-etapa-mall"
+   ],
+   "branchList": null,
+   "branchListNote": "لسه متجمعش — بيانات الفروع مطبوعة على صفحة الكتالوج، هتتجمع قبل بناء الصفوف",
+   "lastChecked": "2026-12-27",
+   "note": "كاش باك الكريسماس ٢٦–٢٩ ديسمبر، فرعين (مدينة نصر + إيتابا مول)"
+  },
+  {
+   "store": "الملاوي ستورز",
+   "nameEn": "El Mahlawy Stores",
+   "slug": "el-mahlawy-stores",
+   "website": null,
+   "phone": null,
+   "delivery": null,
+   "branches": null,
+   "source": null,
+   "officialSite": null,
+   "officialOffersPage": null,
+   "sourceKind": "wowdeals",
+   "sourceUrl": "https://www.wowdeals.me/eg/el-mahlawy-stores/catalogs",
+   "check": "feed + store page, daily",
+   "catalogues": [
+    "https://www.wowdeals.me/eg/el-mahlawy-stores/catalogs/new-year-electrical-appliance-offers"
+   ],
+   "branchList": null,
+   "branchListNote": "لسه متجمعش — بيانات الفروع مطبوعة على صفحة الكتالوج، هتتجمع قبل بناء الصفوف",
+   "lastChecked": "2026-12-27",
+   "note": "عروض أجهزة كهربائية ٢٢–٢٨ ديسمبر، ٥ فروع"
   }
  ],
  "reviewedAt": "2026-12-10"
