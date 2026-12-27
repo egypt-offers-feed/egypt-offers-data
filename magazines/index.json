@@ -736,6 +736,17 @@
   "store": "رنين",
   "title": "منتجات تكمل بيتك بـ٢٠٠ جنيه"
  },
+ "raneen/flash-sale-sunday-hourly-deals": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/flash-sale-sunday-hourly-deals",
+  "end": "2026-12-27",
+  "endDate": "2026-12-27",
+  "pages": 44,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-sunday-hourly-deals",
+  "start": "2026-12-27",
+  "store": "رنين",
+  "title": "Flash Sale — عروض الساعة يوم الأحد"
+ },
  "raneen/furniture-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/furniture-offers",
@@ -910,6 +921,17 @@
   "start": "2026-12-24",
   "store": "رنين",
   "title": "عروض متتفوتش في فرع الشيخ زايد — ٢٤–٢٦ ديسمبر"
+ },
+ "raneen/top-deals-on-textiles-clothing-footwear": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/top-deals-on-textiles-clothing-footwear",
+  "end": "2026-12-27",
+  "endDate": "2026-12-27",
+  "pages": 26,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/top-deals-on-textiles-clothing-footwear",
+  "start": "2026-12-27",
+  "store": "رنين",
+  "title": "عروض يناير — أقوى العروض على المنسوجات والملابس والأحذية"
  },
  "raneen/year-end-clothing-footwear-deals": {
   "cover": "p01.jpg",
