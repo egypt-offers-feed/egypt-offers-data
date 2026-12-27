@@ -758,6 +758,17 @@
   "store": "مترو ماركت",
   "title": "عرض الويكند"
  },
+ "oscar-grand-stores/christmas-cashback-offers-nasr-city-etapa-mall": {
+  "cover": "p01.jpg",
+  "dir": "magazines/oscar-grand-stores/christmas-cashback-offers-nasr-city-etapa-mall",
+  "end": "2026-12-29",
+  "endDate": "2026-12-29",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/oscar-grand-stores/catalogs/christmas-cashback-offers-nasr-city-etapa-mall",
+  "start": "2026-12-26",
+  "store": "أوسكار جراند",
+  "title": "عروض كاش باك الكريسماس — مدينة نصر وإيتابا مول"
+ },
  "raneen/bags-offers-1": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/bags-offers-1",
