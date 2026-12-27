@@ -229,7 +229,7 @@ def main():
         sv, su, ub, ut, up = units(size, pr)
         # non-food at 50 ml/g or less carries no unit price (size-ranges rule)
         if cat in ('تجميل', 'عناية شخصية') and sv is not None and su in ('ml', 'g') and sv <= 50:
-            up = None
+            up, ub, ut = None, '', ''
         out.append({
             'id': 'doha-hb-p%02d-%02d' % (p, n), 'store': STORE, 'name': name,
             'price': pr, 'oldPrice': (op if op else None), 'startDate': START, 'endDate': END,
