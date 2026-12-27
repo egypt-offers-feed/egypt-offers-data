@@ -250,3 +250,22 @@ Main, 24 Dec 2026, on the two mohair shawls: `raneen-rcf-p11` (شال موهير
 
 ## srcBox cropping rule (27 Dec 2026)
 Flyer pages are not a fixed grid. Never assign a page a shared box template (`1x1`, `2x2`, `3v`, …) and never derive a card's box from a page type. Measure each card's box from its own page image with a percentage ruler: the box must contain the card's printed caption (name + size) and its own price badge, and must not reach into a neighbouring card's badge. Caption height varies per page, so a template that fits one page cuts the badge on the next (Kazyon WPS p21, p03, p10, p14, and every single-card page were all cut this way). After re-boxing, render every crop on the page into one contact sheet and look at it before pushing.
+
+## Discovery source: the feed, read with a cache-buster (27 Dec 2026, main's order)
+
+**المصدر الأساسي للاكتشاف هو الفيد `https://www.wowdeals.me/eg/feedCatalogs` — مش صفحة المتجر لوحدها.**
+صفحة المتجر على wowdeals بتعرض جزء من الكتالوجات بس، والفيد هو اللي بيغطي كل المتاجر.
+
+**قاعدة الكاش (مهمة):** الفيد من غير باراميتر بيرجّع نسخة كاش قديمة — اتشافت ٢٧ ديسمبر بترجّع
+آخر بناء ١١ ديسمبر (أسبوعين قديمة). لازم يتقرا بـcache-buster:
+
+    https://www.wowdeals.me/eg/feedCatalogs?v=<أي رقم متغير>
+
+اتأكد دايمًا من `lastBuildDate` في الرد إنه تاريخ النهاردة قبل ما تعتمد على المحتوى.
+
+**المقارنة اليومية:** كل فحص يومي يقارن مفاتيح الفيد (`<store>/<slug>`) بمفاتيح
+`magazines/index.json`، ويبلّغ main بالفرق: كتالوجات في الفيد مش مسجلين، ومتاجر في الفيد
+عندنا صفر كتالوجات منها. المقارنة الأولى (٢٧ ديسمبر): ٢٠ كتالوج في ١٤ متجر، ١٢ مسجلين،
+٨ ناقصين من ٧ متاجر (مكاوي · الفراعنة ×٢ · أبو صالح · حسن وأولاده · الضحى · أوسكار جراند · الملاوي).
+
+**حدود المصدر:** الفيد بياخد أول ٢٠ كتالوج بس (صفحة واحدة)، فهو «آخر الإصدارات» مش أرشيف كامل.
