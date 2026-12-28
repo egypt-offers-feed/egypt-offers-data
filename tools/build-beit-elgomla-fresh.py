@@ -37,6 +37,14 @@ def wide(x, w, y, h):
     return [x, y, w, h]
 
 PAGES = {
+ 2: ('لحوم ودواجن وأسماك', [
+   ("كفتة بقري", 410.00, 445.95, "", None, None, None, None, None, box('l', 21.5)),
+   ("سجق شرقي", 410.00, 449.95, "", None, None, None, None, None, box('r', 21.5)),
+   ("مكعبات لحم رقبة بقري", 510.00, 541.95, "", None, None, None, None, None, box('l', 45.0)),
+   ("برجر بقري", 410.00, 479.95, "", None, None, None, None, None, box('r', 45.0)),
+   ("مكعبات سن بقري", 475.00, 552.95, "", None, None, None, None, None, box('l', 67.5)),
+   ("شاورما لحم بقري متبلة", 410.00, 500.95, "", None, None, None, None, None, box('r', 67.5)),
+ ]),
  3: ('جزارة بلدي', [
    ("مفروم بقري", 470.00, 540.95, "", None, None, None, None, None, [6.0, 21.5, 43.0, 21.5]),
    ("اسكالوب بقري", 555.00, 590.95, "", None, None, None, None, None, [51.0, 21.5, 43.0, 21.5]),
@@ -118,8 +126,8 @@ def build(pages=None):
                 'category': rowcat, 'image': '', 'size': size,
                 'sizeValue': sv, 'sizeUnit': su, 'unitBasis': ub, 'unitType': ut,
                 'unitPrice': None, 'alsoAt': [],
-                'srcPage': f'{SLUG}/p{p:02d}', 'pageNo': p,
-                'flyerFile': f'{SLUG}/p{p:02d}.jpg', 'srcBox': bx, 'srcWeb': SRCWEB,
+                'srcPage': f'magazines/{SLUG}/p{p:02d}', 'pageNo': p,
+                'flyerFile': f'magazines/{SLUG}/p{p:02d}.jpg', 'srcBox': bx, 'srcWeb': SRCWEB,
                 'qtyText': '', 'qtyBasis': 'name', 'pricePerPiece': price,
                 'productKey': pkey(name, size), 'availabilityNote': '', 'branchNote': PAGE_BRANCH.get(p, BRANCH),
                 'packCount': pc, 'printedDiscount': None, 'printedSavings': None,
