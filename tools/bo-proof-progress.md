@@ -3,8 +3,8 @@
 Build script: tools/build-beit-elgomla-big-offers.py — FIXES dict holds every correction.
 Pages reviewed from /tmp/sp-pNN.png (per-page size-proof sheet) + /tmp/bands.py zoom strips.
 
-VERIFIED (name + price + old price + size): p02-p33
-NEXT: p34 ... p51
+VERIFIED (name + price + old price + size): p02-p37
+NEXT: p38 ... p51
 
 Corrections applied (13):
  p02-04 name تيست صدور رومي مدخن (was حذور لومي)
@@ -22,3 +22,4 @@ Pages 2-9 carry NO printed sizes (all NO UNIT SIZE) — only name/price to check
  p26-01 size ٧٠٠ جم (الباكدج 700G — كان ١ كجم) · p28-02/03/04 promoNote تاجات ١ ك · p29-01 tag old 144.00
  p29-02 size ٩٠٠-١٠٠٠ جم (unitPrice اتشال) · p29-05 old 590.00 · p29-06 old 141.00
  p30-03 old 308.00 · p31-03 old 31.00 · p31-04 old 59.75 · p31-05 old 120.00 · p32-01/03/04 تاجات الظرف (مش ١٠ ظرف)
+ p34-04 old 59.00 · p34-06 tag old 55.00 · p35-03 tag old 420.00 · p35-06 old 96.00
