@@ -26,7 +26,7 @@ START = END = '2026-12-29'
 SRC_WEB = 'https://www.wowdeals.me/eg/alrayah-market/catalogs/crazy-hour-2'
 DT = {'s1': 'عرض الساعة ٣ - ٤ مساءً — الثلاثاء ٢٩ ديسمبر ٢٠٢٦',
       's2': 'عرض الساعة ٨ - ٩ مساءً — الثلاثاء ٢٩ ديسمبر ٢٠٢٦'}
-BOX = [2.0, 8.0, 96.0, 99.0]
+BOX = [2.0, 8.0, 96.0, 91.0]
 
 # page, name, size, price, old, category, section, (sizeValue, sizeUnit, unitBasis, unitType, packCount)
 CARDS = [
