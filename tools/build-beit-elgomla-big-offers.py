@@ -288,6 +288,13 @@ FIXES = {
     'beitelgomla-bo-p10-01': {'oldPrice': 305.0},
     'beitelgomla-bo-p11-03': {'name': 'رقاب حلقات رومي فريش'},
     'beitelgomla-bo-p12-03': {'oldPrice': 280.0},
+    'beitelgomla-bo-p20-01': {'promoNote': 'كرانشي ١٢ ق + بطاطس مجانا'},
+    'beitelgomla-bo-p20-02': {'size': '١ كجم', 'spec': '١ كجم', 'sizeValue': 1, 'sizeUnit': 'kg',
+                              'unitBasis': 'كجم', 'unitType': 'وزن', 'unitPrice': 260.0},
+    'beitelgomla-bo-p21-03': {'size': '١١٠٠ - ١٢٠٠ جم', 'spec': '١١٠٠ - ١٢٠٠ جم', 'sizeValue': 1100, 'sizeUnit': 'g',
+                              'unitBasis': 'كجم', 'unitType': 'وزن', 'unitPrice': 163.64},
+    'beitelgomla-bo-p21-05': {'size': '١ كجم', 'spec': '١ كجم', 'sizeValue': 1, 'sizeUnit': 'kg',
+                              'unitBasis': 'كجم', 'unitType': 'وزن', 'unitPrice': 290.0},
 }
 
 NO_UNIT = {

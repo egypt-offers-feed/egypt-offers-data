@@ -3,8 +3,8 @@
 Build script: tools/build-beit-elgomla-big-offers.py — FIXES dict holds every correction.
 Pages reviewed from /tmp/sp-pNN.png (per-page size-proof sheet) + /tmp/bands.py zoom strips.
 
-VERIFIED (name + price + old price + size): p02-p17
-NEXT: p18 ... p51
+VERIFIED (name + price + old price + size): p02-p21
+NEXT: p22 ... p51
 
 Corrections applied (13):
  p02-04 name تيست صدور رومي مدخن (was حذور لومي)
@@ -17,3 +17,4 @@ Corrections applied (13):
 Pushed: 59cf342 (252 rows) then ccffcd7 (first 10 fixes).
 Pages 2-9 carry NO printed sizes (all NO UNIT SIZE) — only name/price to check there.
  p10-01 oldPrice 305.00 · p11-03 name رقاب حلقات رومي فريش (was طلقات) · p12-03 oldPrice 280.00
+ p20-01 promoNote كرانشي ١٢ ق (was ١٦) · p20-02 size ١ كجم + unitPrice · p21-03 size ١١٠٠-١٢٠٠ جم + unitPrice · p21-05 size ١ كجم + unitPrice
