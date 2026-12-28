@@ -134,6 +134,20 @@ PAGES = {
    ("بيت الجملة هوت دوج بقري", 129.95, 210.00, "", None, None, None, None, None, g('l', 56.8, 31.4)),
    ("نورى / يونى فود استربس دجاج بارد - حار", 199.95, 260.00, "", None, None, None, None, None, g('r', 56.8, 31.4)),
  ]),
+ 17: ('مجمدات', [
+   ("كوكى دجاج مجمد ١١٠٠ جم", 180.00, 194.75, "١١٠٠ جم", 1100, "g", "كجم", "وزن", None, g('l', 22.0, 22.5)),
+   ("نورى استربس - فيليه دجاج مقرمش بارد - حار", 260.00, 320.00, "", None, None, None, None, None, g('r', 22.0, 22.5)),
+   ("كوكى استربس سوبر تويز بارد - حار ١ ك", 290.00, 395.00, "١ ك", 1000, "g", "كجم", "وزن", None, g('l', 45.1, 22.4)),
+   ("كوكى وجبه دجاج بارد - حار ٣٨٥ جم + بطاطس مجانا", 255.00, 320.00, "٣٨٥ جم", 385, "g", "كجم", "وزن", None, g('r', 45.1, 22.4)),
+   ("نورى فرخه بانيه دجاج بارد - حار ٩٠٠ جم", 105.00, 150.00, "٩٠٠ جم", 900, "g", "كجم", "وزن", None, wide(14.4, 69.7, 68.3, 20.9)),
+ ]),
+ 18: ('مجمدات', [
+   ("العابد بط مجمد", 125.00, 135.00, "", None, None, None, None, None, g('l', 22.0, 22.5)),
+   ("العابد صدور بط مجمد بالعظم", 125.00, 134.00, "", None, None, None, None, None, g('r', 22.0, 22.5)),
+   ("عبد ربه ديك رومى مجمد", 265.00, 305.00, "", None, None, None, None, None, g('l', 45.1, 22.4)),
+   ("ابو مسلم بط مجمد", 119.95, 120.00, "", None, None, None, None, None, g('r', 45.1, 22.4)),
+   ("شهر زاد ملوخيه ٤٠٠ جم", 12.50, 19.50, "٤٠٠ جم", 400, "g", "كجم", "وزن", None, wide(14.4, 69.7, 68.3, 20.9)),
+ ]),
 }
 
 
@@ -153,7 +167,7 @@ def build(pages=None):
                 'startDate': START, 'endDate': END, 'dateText': DATETEXT, 'endType': 'date',
                 'category': rowcat, 'image': '', 'size': size,
                 'sizeValue': sv, 'sizeUnit': su, 'unitBasis': ub, 'unitType': ut,
-                'unitPrice': None, 'alsoAt': [],
+                'unitPrice': (round(price / (sv / 1000.0), 2) if su in ('g', 'ml') else (round(price / sv, 2) if su in ('kg', 'l') and sv else None)), 'alsoAt': [],
                 'srcPage': f'magazines/{SLUG}/p{p:02d}', 'pageNo': p,
                 'flyerFile': f'magazines/{SLUG}/p{p:02d}.jpg', 'srcBox': bx, 'srcWeb': SRCWEB,
                 'qtyText': '', 'qtyBasis': 'name', 'pricePerPiece': price,
