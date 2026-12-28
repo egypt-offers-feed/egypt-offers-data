@@ -310,6 +310,13 @@ FIXES = {
                               'unitBasis': None, 'unitType': None, 'unitPrice': None},
     'beitelgomla-bo-p29-05': {'oldPrice': 590.0},
     'beitelgomla-bo-p29-06': {'oldPrice': 141.0},
+    'beitelgomla-bo-p30-03': {'oldPrice': 308.0},
+    'beitelgomla-bo-p31-03': {'oldPrice': 31.0},
+    'beitelgomla-bo-p31-04': {'oldPrice': 59.75},
+    'beitelgomla-bo-p31-05': {'oldPrice': 120.0},
+    'beitelgomla-bo-p32-01': {'promoNote': 'تاج الظرف بـ١٣.٠٠ (بدل ١٩.٠٠)'},
+    'beitelgomla-bo-p32-03': {'promoNote': 'تاج الظرف بـ٦.٥٠ (بدل ٧.٥٠)'},
+    'beitelgomla-bo-p32-04': {'promoNote': 'تاج الظرف بـ٧.٥٠ (بدل ٩.٠٠)'},
 }
 
 NO_UNIT = {
