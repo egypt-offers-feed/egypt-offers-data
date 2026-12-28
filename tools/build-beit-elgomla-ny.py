@@ -22,7 +22,7 @@ NOTE = {'beit-elgomla-ny-p04-05': 'ربع كيلو زيتون هدية'}
 NOTE['beit-elgomla-ny-p31-02'] = 'المقاس مش مقروء — الطباعة «ك» وكارت الركن «١ ك 34.50 / 38.00»'
 NOTE['beit-elgomla-ny-p31-04'] = 'المقاس مش مقروء — الطباعة «ك» وكارت الركن «١ ك 37.00 / 40.00»'
 NOTE['beit-elgomla-ny-p32-03'] = 'الطباعة «٤٦٠ ق» — الوحدة مش واضحة، اتقريت جم'
-NOUNIT = {'beit-elgomla-ny-p38-01', 'beit-elgomla-ny-p38-02', 'beit-elgomla-ny-p38-03', 'beit-elgomla-ny-p38-05'}
+NOUNIT = {'beit-elgomla-ny-p37-01', 'beit-elgomla-ny-p38-01', 'beit-elgomla-ny-p38-02', 'beit-elgomla-ny-p38-03', 'beit-elgomla-ny-p38-05'}
 NOOLD = {'beit-elgomla-ny-p04-03', 'beit-elgomla-ny-p04-05', 'beit-elgomla-ny-p07-01', 'beit-elgomla-ny-p14-04', 'beit-elgomla-ny-p22-05'}
 
 # p02 = 939x1173: 2×2 + كارت عريض تحت
