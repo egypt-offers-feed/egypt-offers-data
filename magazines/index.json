@@ -1261,5 +1261,13 @@
     "end": "2026-12-30",
     "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/new-year-samsung-mobile-offers",
     "store": "رنين"
+  },
+  "carrefour/fresh-food-offers-5": {
+    "dir": "magazines/carrefour/fresh-food-offers-5",
+    "pages": 7,
+    "start": "2026-12-28",
+    "end": "2026-12-31",
+    "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/fresh-food-offers-5",
+    "store": "كارفور"
   }
 }
