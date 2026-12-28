@@ -26,6 +26,14 @@ def page_urls(store, slug):
     seen = {}
     for a, b, ts, n in hits:
         seen[int(n)] = '%sissues/%s/%s/pages/%s-%d.jpg' % (CDN, a, b, ts, int(n))
+    if not seen:
+        # 28 Dec 2026: newer issues publish a `catalog-sources` JSON list of
+        # issues/<a>/<b>/1800x1800/<NN>.jpg instead of inline page paths.
+        import json as _json
+        m = re.search(r'<script[^>]*id="catalog-sources"[^>]*>(.*?)</script>', html, re.S)
+        if m:
+            for i, u in enumerate(_json.loads(m.group(1)), 1):
+                seen[i] = u
     return [seen[k] for k in sorted(seen)]
 
 
