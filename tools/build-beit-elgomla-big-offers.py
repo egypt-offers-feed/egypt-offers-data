@@ -321,6 +321,8 @@ FIXES = {
     'beitelgomla-bo-p34-06': {'promoNote': 'تاج مشمش بـ٤٥.٥٠ (بدل ٥٥.٠٠)'},
     'beitelgomla-bo-p35-03': {'promoNote': 'تاج ٧٠٠ جم بـ٣٨٩.٠٠ (بدل ٤٢٠.٠٠)'},
     'beitelgomla-bo-p35-06': {'oldPrice': 96.0},
+    'beitelgomla-bo-p38-05': {'oldPrice': 155.0},
+    'beitelgomla-bo-p40-05': {'oldPrice': 195.0},
 }
 
 NO_UNIT = {
