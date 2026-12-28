@@ -141,6 +141,10 @@ def pkey(name):
     return re.sub(r'[\s\-–—.,،:()\[\]/\\*+%×]', '', name)
 
 
+# عدد القطع المطبوع بشكل قاطع (الحرّاس بترفض الصف لو مطبوع ومش مسجّل)
+PACK = {'kazyon-ps-p03-02': 5, 'kazyon-ps-p04-02': 6, 'kazyon-ps-p04-07': 6}
+
+
 def build():
     out = []
     for p, n, name, size, pr, op, pd, ps, cat, box, avail in CARDS:
@@ -177,7 +181,7 @@ def build():
             'productKey': pkey(name),
             'availabilityNote': note,
             'branchNote': '',
-            'packCount': None,
+            'packCount': PACK.get('kazyon-ps-p%02d-%02d' % (p, n)),
             'printedDiscount': pd,
             'printedSavings': ps,
             'discountCalc': round((op - pr) * 100.0 / op, 1) if op else None,
