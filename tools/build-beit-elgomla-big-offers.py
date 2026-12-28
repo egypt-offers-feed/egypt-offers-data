@@ -285,6 +285,9 @@ FIXES = {
     'beitelgomla-bo-p08-05': {'oldPrice': 479.95},
     'beitelgomla-bo-p09-02': {'oldPrice': 680.0},
     'beitelgomla-bo-p09-03': {'oldPrice': 519.95},
+    'beitelgomla-bo-p10-01': {'oldPrice': 305.0},
+    'beitelgomla-bo-p11-03': {'name': 'رقاب حلقات رومي فريش'},
+    'beitelgomla-bo-p12-03': {'oldPrice': 280.0},
 }
 
 NO_UNIT = {

@@ -1,0 +1,19 @@
+# بيت الجملة Big Offers — size/price proof pass
+
+Build script: tools/build-beit-elgomla-big-offers.py — FIXES dict holds every correction.
+Pages reviewed from /tmp/sp-pNN.png (per-page size-proof sheet) + /tmp/bands.py zoom strips.
+
+VERIFIED (name + price + old price + size): p02-p17
+NEXT: p18 ... p51
+
+Corrections applied (13):
+ p02-04 name تيست صدور رومي مدخن (was حذور لومي)
+ p02-06 name جبنه كيري - بالقشطة (was قريش) + oldPrice 23.50
+ p03-01 oldPrice 32.75 · p03-05 oldPrice 115.00 · p03-06 oldPrice 148.75
+ p04-02 oldPrice 137.50
+ p08-02 oldPrice 500.95 · p08-05 oldPrice 479.95
+ p09-02 oldPrice 680.00 · p09-03 oldPrice 519.95
+
+Pushed: 59cf342 (252 rows) then ccffcd7 (first 10 fixes).
+Pages 2-9 carry NO printed sizes (all NO UNIT SIZE) — only name/price to check there.
+ p10-01 oldPrice 305.00 · p11-03 name رقاب حلقات رومي فريش (was طلقات) · p12-03 oldPrice 280.00
