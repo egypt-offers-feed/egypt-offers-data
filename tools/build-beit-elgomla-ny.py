@@ -16,9 +16,9 @@ SRCWEB = 'https://www.wowdeals.me/eg/beit-elgomla/catalogs/new-year-offers'
 BRANCH = 'جميع فروعنا عدا هايبر دلتا لاند مارك'
 BR_CAI = 'جميع فروع القاهرة وشبين الكوم عدا هايبر دلتا لاند مارك'
 BR_A2 = 'جميع فروع القاهرة وهايبر العبور وشبين الكوم عدا هايبر دلتا لاند مارك'
-PAGE_BRANCH = {3: BR_CAI, 6: BR_CAI, 7: BR_CAI, 9: BR_A2, 10: BR_A2, 11: BR_A2, 12: BR_A2}
+PAGE_BRANCH = {3: BR_CAI, 6: BR_CAI, 7: BR_CAI, 9: BR_A2, 10: BR_A2, 11: BR_A2, 12: BR_A2, 13: BR_A2}
 NOTE = {'beit-elgomla-ny-p04-05': 'ربع كيلو زيتون هدية'}
-NOOLD = {'beit-elgomla-ny-p04-03', 'beit-elgomla-ny-p04-05', 'beit-elgomla-ny-p07-01'}
+NOOLD = {'beit-elgomla-ny-p04-03', 'beit-elgomla-ny-p04-05', 'beit-elgomla-ny-p07-01', 'beit-elgomla-ny-p14-04'}
 
 # p02 = 939x1173: 2×2 + كارت عريض تحت
 _L, _R = [8.0, 0, 39.5, 0], [49.6, 0, 38.8, 0]
@@ -104,6 +104,21 @@ PAGES = {
    ("رقاب حلقات رومى فريش", 109.95, 125.00, "", None, None, None, None, None, g('l', 45.1, 22.4)),
    ("وراك رومى فريش", 146.95, 229.00, "", None, None, None, None, None, g('r', 45.1, 22.4)),
    ("دبوس حدر رومك فريش", 177.95, 200.00, "", None, None, None, None, None, wide(14.4, 69.7, 68.3, 20.9)),
+ ]),
+ 13: ('دواجن', [
+   ("دجاج ابيض بتتبيله شرقى", 119.95, 150.00, "", None, None, None, None, None, g('l', 22.0, 22.5)),
+   ("فيليه دجاج بتتبيله امستردام - زيادي بالروزماري", 224.95, 275.00, "", None, None, None, None, None, g('r', 22.0, 22.5)),
+   ("شيش طاووق بتتبيله شرقى - كارى", 184.95, 240.00, "", None, None, None, None, None, g('l', 45.1, 22.4)),
+   ("وراك دجاج تندورى", 106.95, 145.00, "", None, None, None, None, None, g('r', 45.1, 22.4)),
+   ("شاورما دجاج متبل فريش", 189.95, 240.00, "", None, None, None, None, None, wide(14.4, 69.7, 68.3, 20.9)),
+ ]),
+ 14: ('عطارة', [
+   ("ذره فشار", 50.00, 60.00, "", None, None, None, None, None, g('l', 22.5, 21.9)),
+   ("كاكاو خام", 57.50, 77.50, "", None, None, None, None, None, g('r', 22.5, 21.9)),
+   ("سحلب بودرة البندق", 24.75, 37.50, "", None, None, None, None, None, g('l', 45.0, 21.2)),
+   ("مشروب شيكولاته", 58.75, None, "", None, None, None, None, None, g('r', 45.0, 21.2)),
+   ("لبن بودره مجفف", 72.50, 77.50, "", None, None, None, None, None, g('l', 67.4, 22.5)),
+   ("شوفان", 14.50, 17.50, "", None, None, None, None, None, g('r', 67.4, 22.5)),
  ]),
 }
 
