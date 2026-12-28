@@ -273,6 +273,20 @@ BASIS = {'g': 'كجم', 'kg': 'كجم', 'ml': 'لتر', 'l': 'لتر', 'pcs': '�
 UTYPE = {'g': 'وزن', 'kg': 'وزن', 'ml': 'حجم', 'l': 'حجم', 'pcs': 'عدد'}
 
 
+# corrections made from the zoomed print during the size/price proof pass
+FIXES = {
+    'beitelgomla-bo-p02-04': {'name': 'تيست صدور رومي مدخن'},
+    'beitelgomla-bo-p02-06': {'name': 'جبنه كيري - بالقشطة', 'oldPrice': 23.5},
+    'beitelgomla-bo-p03-01': {'oldPrice': 32.75},
+    'beitelgomla-bo-p03-05': {'oldPrice': 115.0},
+    'beitelgomla-bo-p03-06': {'oldPrice': 148.75},
+    'beitelgomla-bo-p04-02': {'oldPrice': 137.5},
+    'beitelgomla-bo-p08-02': {'oldPrice': 500.95},
+    'beitelgomla-bo-p08-05': {'oldPrice': 479.95},
+    'beitelgomla-bo-p09-02': {'oldPrice': 680.0},
+    'beitelgomla-bo-p09-03': {'oldPrice': 519.95},
+}
+
 NO_UNIT = {
     'beitelgomla-bo-p42-03',   # هيد اند شولدرز ٥٠٠ - ٦٠٠ مل
     'beitelgomla-bo-p40-06',   # بوبانا غسول وجه ٥٠ مل
@@ -334,6 +348,11 @@ def build():
         }
         if note:
             row['promoNote'] = note
+        if rid in FIXES:
+            row.update(FIXES[rid])
+            row['productKey'] = pkey(row['name'], row['size'])
+            if row.get('oldPrice'):
+                row['discountCalc'] = round((row['oldPrice'] - row['price']) * 100.0 / row['oldPrice'], 1)
         out.append(row)
     return out
 
