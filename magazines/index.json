@@ -1398,5 +1398,16 @@
   "start": "2026-12-27",
   "store": "بيت الجملة",
   "title": "عروض السنة الجديدة"
+ },
+ "zahran-market/app-exclusive-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/zahran-market/app-exclusive-offers-1",
+  "end": "2026-12-30",
+  "endDate": "2026-12-30",
+  "pages": 16,
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers-1",
+  "start": "2026-12-28",
+  "store": "زهران",
+  "title": "عروض التطبيق"
  }
 }
