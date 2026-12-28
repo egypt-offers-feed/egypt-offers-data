@@ -1304,5 +1304,14 @@
     "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kids-toys-bags-offers",
     "store": "رنين",
     "title": "عروض يناير على الشنط وألعاب الأطفال — حتى ٣٠ ديسمبر ٢٠٢٦"
+  },
+  "raneen/january-kids-toys-needs-offers": {
+    "dir": "magazines/raneen/january-kids-toys-needs-offers",
+    "pages": 44,
+    "start": "2026-12-29",
+    "end": "2026-12-30",
+    "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kids-toys-needs-offers",
+    "store": "رنين",
+    "title": "عروض يناير على احتياجات الأطفال — حتى ٣٠ ديسمبر ٢٠٢٦"
   }
 }
