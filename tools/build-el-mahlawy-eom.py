@@ -119,7 +119,23 @@ PAGES = {
  ]),
 }
 
-BASE_PER = {'لتر': 1000.0, 'كجم': 1.0}
+BASE_PER = {'لتر': 1000.0, 'كجم': 1.0, 'قطعة': 1.0}
+
+
+# ---- صفحة ١٢: العبد قهوة تركي + بسكويت ----
+_p12 = []
+for _fl, _x in [('محوج وسط', 5.5), ('محوج فاتح', 21.0), ('محوج غامق', 36.6),
+                ('سادة وسط', 51.9), ('سادة غامق', 67.2), ('سادة فاتح', 82.6)]:
+    _p100, _p200 = (119.99, 219.99) if _fl.startswith('محوج') else (94.99, 174.99)
+    for _sz, _sv, _pr in (('١٠٠ جم', 0.1, _p100), ('٢٠٠ جم', 0.2, _p200)):
+        _p12.append((f'العبد قهوة تركي {_fl} {_sz}', _pr, None, _sz, _sv, 'kg', 'كجم', 'وزن', None,
+                     [_x, 30.5, 14.8, 17.8], 'مشروبات'))
+_p12 += [
+    ('العبد بسكويت زبدة ١٨ قطعة', 59.99, None, '١٨ قطعة', 18, 'pcs', 'قطعة', 'عدد', None, [19.9, 50.0, 54.5, 13.3], 'سكر وحلويات'),
+    ('العبد بسكويت جوز هند ١٨ قطعة', 59.99, None, '١٨ قطعة', 18, 'pcs', 'قطعة', 'عدد', None, [15.5, 71.7, 26.5, 25.0], 'سكر وحلويات'),
+    ('العبد بسكويت برتقال ١٨ قطعة', 59.99, None, '١٨ قطعة', 18, 'pcs', 'قطعة', 'عدد', None, [55.4, 71.7, 27.5, 25.0], 'سكر وحلويات'),
+]
+PAGES[12] = ('مشروبات', _p12)
 
 def build(pages=None):
     rows = []
@@ -127,7 +143,9 @@ def build(pages=None):
         if pages and p not in pages:
             continue
         cat, cards = PAGES[p]
-        for i, (name, price, old, size, sv, su, ub, ut, pc, box) in enumerate(cards, 1):
+        for i, t in enumerate(cards, 1):
+            name, price, old, size, sv, su, ub, ut, pc, box = t[:10]
+            rowcat = t[10] if len(t) == 11 else cat
             up = None
             if sv and ub:
                 up = round(price / (sv * (pc or 1)) * BASE_PER[ub], 2)
@@ -138,7 +156,7 @@ def build(pages=None):
                 'id': f'el-mahlawy-eom-p{p:02d}-{i:02d}',
                 'store': STORE, 'name': name, 'price': price, 'oldPrice': old,
                 'startDate': START, 'endDate': END, 'dateText': DATETEXT, 'endType': 'date',
-                'category': cat, 'image': '', 'size': size,
+                'category': rowcat, 'image': '', 'size': size,
                 'sizeValue': sv, 'sizeUnit': su, 'unitBasis': ub, 'unitType': ut, 'unitPrice': up,
                 'alsoAt': [], 'srcPage': f'{SLUG}/p{p:02d}', 'pageNo': p,
                 'flyerFile': f'{SLUG}/p{p:02d}.jpg', 'srcBox': box, 'srcWeb': SRCWEB,
