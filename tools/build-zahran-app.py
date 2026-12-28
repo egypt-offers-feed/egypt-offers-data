@@ -9,6 +9,8 @@ pkey = SourceFileLoader('m', os.path.join(os.path.dirname(os.path.abspath(__file
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STORE = 'زهران ماركت'
+# ملاحظات المقاس اللي المستخدم طلبها (المقاس نفسه يتساب فاضي)
+SIZE_NOTES = {'zahran-app-p12-02': 'الطباعة ٤ × ١٠٠ جم — الصورة ١٦٥ جم'}
 SLUG = 'zahran-market/app-exclusive-offers-1'
 START, END = '2026-12-28', '2026-12-30'
 DATETEXT = '٢٨–٣٠ ديسمبر ٢٠٢٦'
@@ -111,7 +113,7 @@ PAGES = {
  ]),
  12: ('عناية شخصية', [
    ("دوف صابون وجة ابيض - رومان - لافندر ١٠٠ جم خصم ٣ جنية", 43.50, 51.00, "١٠٠ جم", 100, "g", "كجم", "وزن", None, _TL, 15, 7.50),
-   ("ديتول صابون انواع ١٠٠ جم ٤ خصم ١ جنية", 138.00, 162.00, "٤ قطع ١٠٠ جم", 400, "g", "كجم", "وزن", 4, _TR, 15, 24.00),
+   ("ديتول صابون انواع ١٠٠ جم ٤ خصم ١ جنية", 138.00, 162.00, "", None, None, None, None, None, _TR, 15, 24.00),
    ("سيجنال معجون اسنان - نعناع - مكافح التسوس ١٢٠ مل خصم ١٠", 40.00, 51.00, "١٢٠ مل", 120, "ml", "لتر", "حجم", None, _BL, 22, 11.00),
    ("سيجنال فرشاة اسنان ابيض اللمع - تنظيف عميق - ناعمة متوسط", 90.00, 106.00, "", None, None, None, None, None, _BR, 15, 16.00),
  ]),
@@ -166,6 +168,7 @@ def build(pages=None):
                 'productKey': pkey(name, size), 'availabilityNote': '', 'branchNote': BRANCH,
                 'packCount': pc, 'printedDiscount': pdisc, 'printedSavings': psav,
                 'discountCalc': round((old - price) / old * 100) if old and old > price else None,
+                'sizeNote': SIZE_NOTES.get(f'zahran-app-p{p:02d}-{i:02d}', ''),
             })
     return rows
 
