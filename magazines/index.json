@@ -1313,5 +1313,14 @@
     "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kids-toys-needs-offers",
     "store": "رنين",
     "title": "عروض يناير على احتياجات الأطفال — حتى ٣٠ ديسمبر ٢٠٢٦"
+  },
+  "hyper-eagle/year-end-final-offers": {
+    "dir": "magazines/hyper-eagle/year-end-final-offers",
+    "pages": 32,
+    "start": "2026-12-28",
+    "end": "2026-12-31",
+    "srcWeb": "https://www.wowdeals.me/eg/hyper-eagle/catalogs/year-end-final-offers",
+    "store": "هايبر إيجل",
+    "title": "عروض الضربة الأخيرة — حتى ٣١ ديسمبر ٢٠٢٦"
   }
 }
