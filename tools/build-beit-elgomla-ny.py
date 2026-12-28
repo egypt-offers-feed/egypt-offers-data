@@ -16,7 +16,7 @@ SRCWEB = 'https://www.wowdeals.me/eg/beit-elgomla/catalogs/new-year-offers'
 BRANCH = 'جميع فروعنا عدا هايبر دلتا لاند مارك'
 BR_CAI = 'جميع فروع القاهرة وشبين الكوم عدا هايبر دلتا لاند مارك'
 BR_A2 = 'جميع فروع القاهرة وهايبر العبور وشبين الكوم عدا هايبر دلتا لاند مارك'
-PAGE_BRANCH = {3: BR_CAI, 6: BR_CAI, 7: BR_CAI, 9: BR_A2, 10: BR_A2}
+PAGE_BRANCH = {3: BR_CAI, 6: BR_CAI, 7: BR_CAI, 9: BR_A2, 10: BR_A2, 11: BR_A2, 12: BR_A2}
 NOTE = {'beit-elgomla-ny-p04-05': 'ربع كيلو زيتون هدية'}
 NOOLD = {'beit-elgomla-ny-p04-03', 'beit-elgomla-ny-p04-05', 'beit-elgomla-ny-p07-01'}
 
@@ -91,6 +91,19 @@ PAGES = {
    ("سجق شرقى", 410.00, 449.95, "", None, None, None, None, None, g('l', 45.1, 22.4)),
    ("فولدو بقرى", 540.00, 579.95, "", None, None, None, None, None, g('r', 45.1, 22.4)),
    ("برجر بقرى", 410.00, 479.95, "", None, None, None, None, None, wide(14.4, 69.7, 68.3, 20.9)),
+ ]),
+ 11: ('دواجن', [
+   ("ستيك نعام فريش", 250.00, 265.00, "", None, None, None, None, None, g('l', 22.5, 31.4)),
+   ("بفتيك نعام فريش", 250.00, 265.00, "", None, None, None, None, None, g('r', 22.5, 31.4)),
+   ("كباب حله نعام فريش", 250.00, 260.00, "", None, None, None, None, None, g('l', 56.8, 31.4)),
+   ("موزه نعام فريش", 250.00, 260.00, "", None, None, None, None, None, g('r', 56.8, 31.4)),
+ ]),
+ 12: ('دواجن', [
+   ("بط كامل فريش", 129.95, 165.00, "", None, None, None, None, None, g('l', 22.0, 22.5)),
+   ("ديك رومى فريش", 259.95, 275.00, "", None, None, None, None, None, g('r', 22.0, 22.5)),
+   ("رقاب حلقات رومى فريش", 109.95, 125.00, "", None, None, None, None, None, g('l', 45.1, 22.4)),
+   ("وراك رومى فريش", 146.95, 229.00, "", None, None, None, None, None, g('r', 45.1, 22.4)),
+   ("دبوس حدر رومك فريش", 177.95, 200.00, "", None, None, None, None, None, wide(14.4, 69.7, 68.3, 20.9)),
  ]),
 }
 
