@@ -293,6 +293,17 @@
   "store": "بيم",
   "title": "عرض ٣ أيام — فاكهة طازة"
  },
+ "bim-egypt/weekly-household-essentials": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/weekly-household-essentials",
+  "end": "2026-12-28",
+  "endDate": "2026-12-28",
+  "pages": 10,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekly-household-essentials",
+  "start": "2026-12-28",
+  "store": "بيم",
+  "title": "عروض احتياجات البيت — عرض الاسبوع"
+ },
  "bim/fireway-frozen-meat-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/bim/fireway-frozen-meat-offers",
