@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""زهران ماركت — عروض التطبيق ٢٨–٣٠ ديسمبر ٢٠٢٦ (١٦ صفحة)."""
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from importlib.machinery import SourceFileLoader
+pkey = SourceFileLoader('m', os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                          'build-el-mahlawy-eom.py')).load_module().pkey
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STORE = 'زهران'
+SLUG = 'zahran-market/app-exclusive-offers-1'
+START, END = '2026-12-28', '2026-12-30'
+DATETEXT = '٢٨–٣٠ ديسمبر ٢٠٢٦'
+SRCWEB = 'https://www.wowdeals.me/eg/zahran-market/catalogs/app-exclusive-offers-1'
+BRANCH = ''
+
+# كارت كبير شمال + كارتين فوق بعض يمين (صفحة 1475x1475)
+_L = [11.0, 19.1, 39.0, 74.2]
+_RT = [50.4, 19.6, 38.7, 34.2]
+_RB = [50.8, 56.0, 38.3, 30.8]
+
+PAGES = {
+ 2: ('أجبان ولحوم باردة', [
+   ("ماينز شيدر طبيعي", 100.00, 118.75, "٢٥٠ جرام", 250, "g", "كجم", "وزن", None, _L, 16, 18.75),
+   ("حلواني لانشون بقري - دجاج اطعم", 75.00, 107.50, "٢٥٠ جرام", 250, "g", "كجم", "وزن", None, _RT, 30, 32.50),
+   ("فريكو جبنة ايدام هولندي سادة", 150.00, 181.25, "٢٥٠ جرام", 250, "g", "كجم", "وزن", None, _RB, 17, 31.25),
+ ]),
+}
+
+
+def build(pages=None):
+    rows = []
+    for p in sorted(PAGES):
+        if pages and p not in pages:
+            continue
+        cat, cards = PAGES[p]
+        for i, t in enumerate(cards, 1):
+            (name, price, old, size, sv, su, ub, ut, pc, bx, pdisc, psav) = t[:12]
+            rowcat = t[12] if len(t) == 13 else cat
+            up = None
+            if sv and su in ('g', 'ml'):
+                up = round(price / (sv / 1000.0), 2)
+            elif sv and su in ('kg', 'l', 'pcs'):
+                up = round(price / sv, 2)
+            rows.append({
+                'id': f'zahran-app-p{p:02d}-{i:02d}', 'store': STORE, 'name': name,
+                'price': price, 'oldPrice': old,
+                'startDate': START, 'endDate': END, 'dateText': DATETEXT, 'endType': 'date',
+                'category': rowcat, 'image': '', 'size': size,
+                'sizeValue': sv, 'sizeUnit': su, 'unitBasis': ub, 'unitType': ut,
+                'unitPrice': up, 'alsoAt': [],
+                'srcPage': f'magazines/{SLUG}/p{p:02d}', 'pageNo': p,
+                'flyerFile': f'magazines/{SLUG}/p{p:02d}.jpg', 'srcBox': list(bx), 'srcWeb': SRCWEB,
+                'qtyText': '', 'qtyBasis': 'name', 'pricePerPiece': price,
+                'productKey': pkey(name, size), 'availabilityNote': '', 'branchNote': BRANCH,
+                'packCount': pc, 'printedDiscount': pdisc, 'printedSavings': psav,
+                'discountCalc': round((old - price) / old * 100) if old and old > price else None,
+            })
+    return rows
+
+
+def main():
+    pages = None
+    if '--pages' in sys.argv:
+        pages = {int(x) for x in sys.argv[sys.argv.index('--pages') + 1].split(',')}
+    rows = build(pages)
+    for r in rows:
+        print(f"{r['id']:22s} {r['price']:>8.2f} old={str(r['oldPrice']):>8s} up={str(r['unitPrice']):>8s} {r['name'][:38]}")
+    print('total', len(rows))
+    if '--apply' in sys.argv:
+        path = os.path.join(ROOT, 'offers.json')
+        data = json.load(open(path, encoding='utf-8'))
+        ids = {r['id'] for r in rows}
+        data = [r for r in data if r['id'] not in ids] + rows
+        json.dump(data, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        print('applied ->', len(data))
+
+
+if __name__ == '__main__':
+    main()
