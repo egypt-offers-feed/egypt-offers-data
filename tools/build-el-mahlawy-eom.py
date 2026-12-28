@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Rebuild el-mahlawy-stores / end-of-month-offers pages from the printed flyer.
+Usage: python3 tools/build-el-mahlawy-eom.py [--apply] [--pages 3,4,7,10]
+"""
+import json, sys, os, re, unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SLUG = 'magazines/el-mahlawy-stores/end-of-month-offers'
+STORE = 'الملاوي ستورز'
+SRCWEB = 'https://www.wowdeals.me/eg/el-mahlawy-stores/catalogs/end-of-month-offers'
+START, END = '2026-12-24', '2026-12-30'
+DATETEXT = '٢٤ ديسمبر ٢٠٢٦ إلى ٣٠ ديسمبر ٢٠٢٦'
+
+def norm(s):
+    s = unicodedata.normalize('NFKD', s)
+    s = ''.join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r'[^\w\u0600-\u06FF]+', '', s)
+
+def pkey(name, size):
+    return norm(name) + '|' + norm(size)
+
+# page -> (category, [ (name, price, oldPrice, size, sizeValue, sizeUnit, unitBasis, unitType, packCount, box) ])
+PAGES = {
+ 3: ('العناية الشخصية', [
+  ('ريفولي صابون سائل تنظيف اليدين ٤٥٠ مل', 51.99, None, '٤٥٠ مل', 450.0, 'ml', 'لتر', 'حجم', None, [3,49,31,16]),
+  ('ريفولي بادي سبلاش ٩٥ مل (أنواع)', 66.99, None, '٩٥ مل', 95.0, 'ml', 'لتر', 'حجم', None, [34,49,31,16]),
+  ('ريفولي بادي سبلاش ٢٦٠ مل (أنواع)', 149.99, None, '٢٦٠ مل', 260.0, 'ml', 'لتر', 'حجم', None, [67,49,31,16]),
+  ('ريفولي صابون سائل للاستحمام ٣ لتر (أنواع)', 216.99, None, '٣ لتر', 3000.0, 'ml', 'لتر', 'حجم', None, [2,72,31,20]),
+  ('ريفولي صابون سائل للاستحمام ٢ لتر (أنواع)', 164.99, None, '٢ لتر', 2000.0, 'ml', 'لتر', 'حجم', None, [34,72,31,20]),
+  ('ريفولي صابون سائل للاستحمام ١ لتر (أنواع)', 91.99, None, '١ لتر', 1000.0, 'ml', 'لتر', 'حجم', None, [67,72,31,20]),
+ ]),
+ 4: ('منظفات', [
+  ('باهي أوتوماتيك ٨ كيلو + ١ كيلو', 436.99, None, '٩ كجم', 9.0, 'kg', 'كجم', 'وزن', None, [1,50,31,17]),
+  ('باهي أوتوماتيك ٤ كيلو + ٥٠٠ جم', 239.99, None, '٤٫٥ كجم', 4.5, 'kg', 'كجم', 'وزن', None, [34,50,31,17]),
+  ('باهي أوتوماتيك ٢٫٥ كيلو + ٢٠٠ جم', 154.99, None, '٢٫٧ كجم', 2.7, 'kg', 'كجم', 'وزن', None, [67,50,31,17]),
+  ('باهي مسحوق يدوي ٢ كيلو + ٢٠٠ جم', 139.99, None, '٢٫٢ كجم', 2.2, 'kg', 'كجم', 'وزن', None, [1,75,31,16]),
+  ('باهي مسحوق يدوي ١٫٥ كيلو + ٢٠٠ جم', 106.99, None, '١٫٧ كجم', 1.7, 'kg', 'كجم', 'وزن', None, [34,75,31,16]),
+  ('باهي مسحوق يدوي ١ كيلو + ١١٥ جم', 71.99, None, '١٫١١٥ كجم', 1.115, 'kg', 'كجم', 'وزن', None, [67,75,31,16]),
+ ]),
+ 7: ('منظفات', [
+  ('كلوروكس منظف ومطهر ٣ × ٧٠٠ مل بالروائح المختلفة', 134.99, None, '٣ × ٧٠٠ مل', 700.0, 'ml', 'لتر', 'حجم', 3, [1,29,46,21]),
+  ('منظف للمطابخ بخاخ ٥٠٠ مل + منظف للحمام بخاخ ٥٠٠ مل', 189.99, None, '٢ × ٥٠٠ مل', 500.0, 'ml', 'لتر', 'حجم', 2, [50,29,46,21]),
+  ('كلوروكس مبيض كيس التوفير ١ كجم (٢ قطعة)', 41.99, None, '٢ × ١ كجم', 1.0, 'kg', 'كجم', 'وزن', 2, [1,50,46,23]),
+  ('كلوروكس مبيض ٩٥٠ مل + كلوروكس ألوان ٩٥٠ مل', 81.99, None, '٢ × ٩٥٠ مل', 950.0, 'ml', 'لتر', 'حجم', 2, [50,50,46,23]),
+  ('كلوروكس باودر ٤٥٠ جم + ٥ كلوروكس باودر ٣٠ جم (٦٠٠ جم)', 111.99, None, '٦٠٠ جم', 0.6, 'kg', 'كجم', 'وزن', None, [1,74,98,21]),
+ ]),
+ 10: ('سكر وحلويات', [
+  ('كيكو اكليير', 149.99, None, '', None, '', None, None, None, [1,17,31,22]),
+  ('كامارا طوفي', 114.99, None, '', None, '', None, None, None, [34,17,31,22]),
+  ('ميمو جيلي', 149.99, None, '', None, '', None, None, None, [67,17,31,22]),
+  ('باي لاك ويفر', 199.99, None, '', None, '', None, None, None, [1,40,31,17]),
+  ('كيكو كراميل', 159.99, None, '', None, '', None, None, None, [34,40,31,17]),
+  ('تاوتاو سنجل تويست', 214.99, None, '', None, '', None, None, None, [67,40,31,17]),
+  ('كامارا شيكولاتة', 159.99, None, '', None, '', None, None, None, [18,72,30,19]),
+  ('لارش كراميل', 159.99, None, '', None, '', None, None, None, [52,72,29,19]),
+ ]),
+}
+
+BASE_PER = {'لتر': 1000.0, 'كجم': 1.0}
+
+def build(pages=None):
+    rows = []
+    for p in sorted(PAGES):
+        if pages and p not in pages:
+            continue
+        cat, cards = PAGES[p]
+        for i, (name, price, old, size, sv, su, ub, ut, pc, box) in enumerate(cards, 1):
+            up = None
+            if sv and ub:
+                up = round(price / (sv * (pc or 1)) * BASE_PER[ub], 2)
+            disc = None
+            if old and old > price:
+                disc = round((old - price) / old * 100)
+            rows.append({
+                'id': f'el-mahlawy-eom-p{p:02d}-{i:02d}',
+                'store': STORE, 'name': name, 'price': price, 'oldPrice': old,
+                'startDate': START, 'endDate': END, 'dateText': DATETEXT, 'endType': 'date',
+                'category': cat, 'image': '', 'size': size,
+                'sizeValue': sv, 'sizeUnit': su, 'unitBasis': ub, 'unitType': ut, 'unitPrice': up,
+                'alsoAt': [], 'srcPage': f'{SLUG}/p{p:02d}', 'pageNo': p,
+                'flyerFile': f'{SLUG}/p{p:02d}.jpg', 'srcBox': box, 'srcWeb': SRCWEB,
+                'qtyText': '', 'qtyBasis': 'name', 'pricePerPiece': price,
+                'productKey': pkey(name, size), 'availabilityNote': '', 'branchNote': '',
+                'packCount': pc, 'printedDiscount': None, 'printedSavings': None,
+                'discountCalc': disc,
+            })
+    return rows
+
+def main():
+    pages = None
+    if '--pages' in sys.argv:
+        pages = {int(x) for x in sys.argv[sys.argv.index('--pages') + 1].split(',')}
+    rows = build(pages)
+    for r in rows:
+        print(f"{r['id']} {r['name'][:44]:46s} {r['price']:8.2f} old={str(r['oldPrice']):>8s} up={str(r['unitPrice']):>8s} box={r['srcBox']}")
+    print('total', len(rows))
+    if '--apply' in sys.argv:
+        path = os.path.join(ROOT, 'offers.json')
+        data = json.load(open(path, encoding='utf-8'))
+        ids = {r['id'] for r in rows}
+        data = [r for r in data if r['id'] not in ids] + rows
+        json.dump(data, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        print('applied ->', len(data))
+
+if __name__ == '__main__':
+    main()
