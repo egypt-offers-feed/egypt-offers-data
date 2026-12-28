@@ -8,7 +8,7 @@ pkey = SourceFileLoader('m', os.path.join(os.path.dirname(os.path.abspath(__file
                                           'build-el-mahlawy-eom.py')).load_module().pkey
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STORE = 'زهران'
+STORE = 'زهران ماركت'
 SLUG = 'zahran-market/app-exclusive-offers-1'
 START, END = '2026-12-28', '2026-12-30'
 DATETEXT = '٢٨–٣٠ ديسمبر ٢٠٢٦'
