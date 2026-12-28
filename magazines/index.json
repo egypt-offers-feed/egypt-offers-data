@@ -1387,5 +1387,16 @@
   "start": "2026-12-24",
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
+ },
+ "beit-elgomla/new-year-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/beit-elgomla/new-year-offers",
+  "end": "2027-01-07",
+  "endDate": "2027-01-07",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/new-year-offers",
+  "start": "2026-12-27",
+  "store": "بيت الجملة",
+  "title": "عروض السنة الجديدة"
  }
 }
