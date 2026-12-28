@@ -15,6 +15,7 @@ DATETEXT = '٢٩ ديسمبر ٢٠٢٦'
 SRCWEB = 'https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-tuesday-hourly-deals'
 BOX = [3, 3, 94, 94]
 
+BRANCH = '٤٩ فرع من رنين (مش مسمّيهم على الصفحات)'
 W = {'a': 'عرض الساعة ٣–٤ مساءً — الثلاثاء ٢٩ ديسمبر',
      'b': 'عرض الساعة ٦–٧ مساءً — الثلاثاء ٢٩ ديسمبر',
      'c': 'عرض الساعة ٩–١٠ مساءً — الثلاثاء ٢٩ ديسمبر'}
@@ -50,7 +51,7 @@ def build():
             'srcPage': f'{SLUG}/p{page:02d}', 'pageNo': page,
             'flyerFile': f'{SLUG}/p{page:02d}.jpg', 'srcBox': BOX, 'srcWeb': SRCWEB,
             'qtyText': '', 'qtyBasis': 'name', 'pricePerPiece': price,
-            'productKey': pkey(name, ''), 'availabilityNote': W[w], 'branchNote': '',
+            'productKey': pkey(name, ''), 'availabilityNote': W[w], 'branchNote': BRANCH,
             'packCount': None, 'printedDiscount': None, 'printedSavings': None,
             'discountCalc': disc,
         })
