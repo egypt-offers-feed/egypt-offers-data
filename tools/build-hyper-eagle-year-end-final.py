@@ -79,7 +79,7 @@ def build():
             'sizeUnit': sunit,
             'unitBasis': {'g': 'كجم', 'kg': 'كجم', 'ml': 'لتر', 'l': 'لتر', 'pcs': 'قطعة'}.get(sunit) if (sval and sunit) else None,
             'unitType': {'g': 'وزن', 'kg': 'وزن', 'ml': 'حجم', 'l': 'حجم', 'pcs': 'عدد'}.get(sunit) if (sval and sunit) else None,
-            'unitPrice': (round(price / sval, 2) if (sval and sunit and sval > 0) else None),
+            'unitPrice': (round(price / ({'g': sval / 1000.0, 'kg': sval, 'ml': sval / 1000.0, 'l': sval}.get(sunit, sval)), 2) if (sval and sunit and sval > 0) else None),
             'packCount': pack,
             'srcPage': '%s/p%02d' % (SLUG, page),
             'flyerFile': '%s/p%02d.jpg' % (DIR, page),
