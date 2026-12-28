@@ -332,6 +332,8 @@ FIXES = {
     'beitelgomla-bo-p44-05': {'promoNote': 'تاج ٨ ك بـ٢٥٤.٩٥ (بدل ٣٠٩.٠٠)'},
     'beitelgomla-bo-p44-06': {'promoNote': 'تاج ٨ ك بـ٤٣٩.٩٥ (بدل ٥٨٥.٠٠)'},
     'beitelgomla-bo-p45-03': {'oldPrice': 218.0},
+    'beitelgomla-bo-p46-02': {'name': 'بامبرز مناديل مبلله حساسه ٥٦ ق - فريش ٦٤ ق', 'oldPrice': 116.0},
+    'beitelgomla-bo-p46-04': {'oldPrice': 79.0},
 }
 
 NO_UNIT = {
