@@ -1493,5 +1493,16 @@
   "start": "2026-12-24",
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
+ },
+ "alrayah-market/crazy-hour-2": {
+  "cover": "p01.jpg",
+  "dir": "magazines/alrayah-market/crazy-hour-2",
+  "end": "2026-12-29",
+  "endDate": "2026-12-29",
+  "pages": 13,
+  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/crazy-hour-2",
+  "start": "2026-12-29",
+  "store": "الراية ماركت",
+  "title": "عرض الساعة — ٢٩ ديسمبر"
  }
 }
