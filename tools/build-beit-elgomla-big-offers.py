@@ -295,6 +295,11 @@ FIXES = {
                               'unitBasis': 'كجم', 'unitType': 'وزن', 'unitPrice': 163.64},
     'beitelgomla-bo-p21-05': {'size': '١ كجم', 'spec': '١ كجم', 'sizeValue': 1, 'sizeUnit': 'kg',
                               'unitBasis': 'كجم', 'unitType': 'وزن', 'unitPrice': 290.0},
+    'beitelgomla-bo-p23-01': {'oldPrice': 16.5},
+    'beitelgomla-bo-p23-03': {'oldPrice': 670.0, 'promoNote': None},
+    'beitelgomla-bo-p23-04': {'oldPrice': 180.0},
+    'beitelgomla-bo-p23-05': {'promoNote': 'تاج ١٠٠ جم بـ٢١٥.٠٠ (بدل ٢٤٤.٠٠)'},
+    'beitelgomla-bo-p25-04': {'oldPrice': 365.0},
 }
 
 NO_UNIT = {
