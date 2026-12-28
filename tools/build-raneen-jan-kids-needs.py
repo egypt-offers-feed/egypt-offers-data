@@ -68,6 +68,9 @@ CARDS = [
 ]
 
 
+SIZEVAL = {35: (450.0, 'جم'), 39: (300.0, 'جم')}
+
+
 def pkey(name, size):
     k = re.sub(r'[\s\-–—.,،:()\[\]/\\*+%]', '', name)
     return k + '|' + re.sub(r'[\s]', '', size or '')
@@ -88,8 +91,8 @@ def build():
             'endType': 'date',
             'category': CAT,
             'size': size,
-            'sizeValue': None,
-            'sizeUnit': None,
+            'sizeValue': SIZEVAL.get(page, (None, None))[0],
+            'sizeUnit': SIZEVAL.get(page, (None, None))[1],
             'unitBasis': None,
             'unitType': None,
             'unitPrice': None,
