@@ -14,6 +14,10 @@ START, END = '2026-12-27', '2027-01-07'
 DATETEXT = '٢٧ ديسمبر ٢٠٢٦ – ٧ يناير ٢٠٢٧'
 SRCWEB = 'https://www.wowdeals.me/eg/beit-elgomla/catalogs/new-year-offers'
 BRANCH = 'جميع فروعنا عدا هايبر دلتا لاند مارك'
+BR_CAI = 'جميع فروع القاهرة وشبين الكوم عدا هايبر دلتا لاند مارك'
+PAGE_BRANCH = {3: BR_CAI, 6: BR_CAI}
+NOTE = {'beit-elgomla-ny-p04-05': 'ربع كيلو زيتون هدية'}
+NOOLD = {'beit-elgomla-ny-p04-03', 'beit-elgomla-ny-p04-05'}
 
 # p02 = 939x1173: 2×2 + كارت عريض تحت
 _L, _R = [8.0, 0, 39.5, 0], [49.6, 0, 38.8, 0]
@@ -29,6 +33,34 @@ PAGES = {
    ("المراعي لانشون بقري ساده - زيتون - بهار", 52.00, 60.75, "", None, None, None, None, None, g('l', 45.1, 22.4)),
    ("اللحيمي لانشون بقري ساده - زيتون - بسطار", 60.00, 70.00, "", None, None, None, None, None, g('r', 45.1, 22.4)),
    ("المراعي صدور رومي جاهز مدخن", 92.00, 107.50, "", None, None, None, None, None, wide(14.4, 69.7, 68.3, 20.9)),
+ ]),
+ 3: ('أجبان و لحوم باردة', [
+   ("جبنه ريكفورد دنماركى", 137.50, 148.75, "", None, None, None, None, None, g('l', 22.0, 22.5)),
+   ("رويال جبنه جوده هولندى", 112.50, 127.5, "", None, None, None, None, None, g('r', 22.0, 22.5)),
+   ("امتثال جبنه فرنساوى", 199.75, 225.0, "", None, None, None, None, None, g('l', 45.1, 22.4)),
+   ("شيدر ليون بالاندى", 100.00, 115.0, "", None, None, None, None, None, g('r', 45.1, 22.4)),
+   ("رويال جبنة فلمنك هولندى", 137.50, 147.5, "", None, None, None, None, None, wide(14.4, 69.7, 68.3, 20.9)),
+ ]),
+ 4: ('أجبان و لحوم باردة', [
+   ("جبنه قشطه بالزيتون", 28.75, 35.0, "", None, None, None, None, None, g('l', 22.0, 22.5)),
+   ("كيرى شرائح بسطرمه", 47.50, 62.5, "", None, None, None, None, None, g('r', 22.0, 22.5)),
+   ("جبنه فيتا دنماركى", 28.75, None, "", None, None, None, None, None, g('l', 45.1, 22.4)),
+   ("سجق بلدى فاخر", 52.50, 65.0, "", None, None, None, None, None, g('r', 45.1, 22.4)),
+   ("زيتون دولسى وسط", 70.00, None, "", None, None, None, None, None, wide(14.4, 69.7, 68.3, 20.9)),
+ ]),
+ 5: ('أجبان و لحوم باردة', [
+   ("جبنه قريش", 22.50, 26.25, "", None, None, None, None, None, g('l', 22.0, 22.5)),
+   ("قنبولو جبنه ملح خفيف", 53.50, 65.0, "", None, None, None, None, None, g('r', 22.0, 22.5)),
+   ("ميلكى جبنة بيضاء بالقشطة كامل الدسم", 46.25, 49.75, "", None, None, None, None, None, g('l', 45.1, 22.4)),
+   ("ميلكى كيرى طبيعى بالرومى", 46.25, 49.75, "", None, None, None, None, None, g('r', 45.1, 22.4)),
+   ("روز جاردن جبنة فلمنك هولندى", 125.00, 139.5, "", None, None, None, None, None, wide(14.4, 69.7, 68.3, 20.9)),
+ ]),
+ 6: ('أجبان و لحوم باردة', [
+   ("شيدر احمر طبيعى", 100.00, 125.0, "", None, None, None, None, None, g('l', 22.0, 22.5)),
+   ("سالوتى ميلد جبنه شيدر ابيض", 125.00, 137.5, "", None, None, None, None, None, g('r', 22.0, 22.5)),
+   ("سالوتى جوده ساده بلوك", 112.50, 122.5, "", None, None, None, None, None, g('l', 45.1, 22.4)),
+   ("سالوتى جبنه بارميزان", 249.75, None, "", None, None, None, None, None, g('r', 45.1, 22.4)),
+   ("سالوتى ايدام بلوك", 112.50, 122.5, "", None, None, None, None, None, wide(14.4, 69.7, 68.3, 20.9)),
  ]),
 }
 
@@ -53,7 +85,9 @@ def build(pages=None):
                 'srcPage': f'magazines/{SLUG}/p{p:02d}', 'pageNo': p,
                 'flyerFile': f'magazines/{SLUG}/p{p:02d}.jpg', 'srcBox': bx, 'srcWeb': SRCWEB,
                 'qtyText': '', 'qtyBasis': 'name', 'pricePerPiece': price,
-                'productKey': pkey(name, size), 'availabilityNote': '', 'branchNote': BRANCH,
+                'productKey': pkey(name, size), 'availabilityNote': '', 'branchNote': PAGE_BRANCH.get(p, BRANCH),
+                'sizeNote': NOTE.get(f'beit-elgomla-ny-p{p:02d}-{i:02d}', ''),
+                'noOldPrice': True if f'beit-elgomla-ny-p{p:02d}-{i:02d}' in NOOLD else False,
                 'packCount': pc, 'printedDiscount': None, 'printedSavings': None,
                 'discountCalc': disc,
             })
