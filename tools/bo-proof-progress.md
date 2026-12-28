@@ -3,8 +3,8 @@
 Build script: tools/build-beit-elgomla-big-offers.py — FIXES dict holds every correction.
 Pages reviewed from /tmp/sp-pNN.png (per-page size-proof sheet) + /tmp/bands.py zoom strips.
 
-VERIFIED (name + price + old price + size): p02-p48
-NEXT: p49 ... p51
+VERIFIED (name + price + old price + size): p02-p51
+NEXT: خلص الكتالوج — 53 صف اتصلح فيهم 5 مقاسات
 
 Corrections applied (13):
  p02-04 name تيست صدور رومي مدخن (was حذور لومي)
@@ -26,3 +26,9 @@ Pages 2-9 carry NO printed sizes (all NO UNIT SIZE) — only name/price to check
  p38-05 old 155.00 · p40-05 old 195.00
  p42-03 tag ٣٠٠-٤٠٠ مل · p42-05 اسم (سوفت مش بموقت) + تاج اورال بى old 280.00 · p44-01 old 67.00 · p44-03..06 تاجات · p45-03 old 218.00
  p43 كله سليم · p46-02 اسم (فريش ٦٤ ق) + old 116.00 · p46-04 old 79.00
+ p49-p51 اتقالوا تاكدوا: مفيش أي تصحيح (أسعار قديمة وأسماء ومقاسات مطابقة)
+
+## الخلاصة
+- صفوف اتصححت: 53 (من 252)
+- مقاسات: 5 · أسعار قديمة: 29 · أسماء: 5 · ملاحظات تاجات: 18
+- مقاس مش مقروء: لا شيء (كل المقاسات اتقرت من الطباعة)
