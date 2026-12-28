@@ -1237,5 +1237,13 @@
     "end": "2026-12-28",
     "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/monday-fresh-1",
     "store": "لولو"
+  },
+  "hyper-panda/monday-one-day-deals-1": {
+    "dir": "magazines/hyper-panda/monday-one-day-deals-1",
+    "pages": 10,
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/monday-one-day-deals-1",
+    "store": "هايبر بنده"
   }
 }
