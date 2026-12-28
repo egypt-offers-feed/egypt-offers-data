@@ -300,6 +300,16 @@ FIXES = {
     'beitelgomla-bo-p23-04': {'oldPrice': 180.0},
     'beitelgomla-bo-p23-05': {'promoNote': 'تاج ١٠٠ جم بـ٢١٥.٠٠ (بدل ٢٤٤.٠٠)'},
     'beitelgomla-bo-p25-04': {'oldPrice': 365.0},
+    'beitelgomla-bo-p26-01': {'size': '٧٠٠ جم', 'spec': '٧٠٠ جم', 'sizeValue': 700, 'sizeUnit': 'g',
+                              'unitBasis': 'كجم', 'unitType': 'وزن', 'unitPrice': 152.86},
+    'beitelgomla-bo-p28-02': {'promoNote': 'تاج ١ ك بـ٣٣.٠٠ (بدل ٣٦.٠٠)'},
+    'beitelgomla-bo-p28-03': {'promoNote': 'تاج ١ ك بـ٣٦.٠٠ (بدل ٤٠.٠٠)'},
+    'beitelgomla-bo-p28-04': {'promoNote': 'تاج ١ ك بـ٣٤.٠٠ (بدل ٣٨.٠٠)'},
+    'beitelgomla-bo-p29-01': {'promoNote': 'تاج ميلد شيدر ابيض ٢٠٠ جم بـ١٣٥.٠٠ (بدل ١٤٤.٠٠)'},
+    'beitelgomla-bo-p29-02': {'size': '٩٠٠ - ١٠٠٠ جم', 'spec': '٩٠٠ - ١٠٠٠ جم', 'sizeValue': 900, 'sizeUnit': 'g',
+                              'unitBasis': None, 'unitType': None, 'unitPrice': None},
+    'beitelgomla-bo-p29-05': {'oldPrice': 590.0},
+    'beitelgomla-bo-p29-06': {'oldPrice': 141.0},
 }
 
 NO_UNIT = {
