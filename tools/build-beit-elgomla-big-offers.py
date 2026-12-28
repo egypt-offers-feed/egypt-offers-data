@@ -323,6 +323,15 @@ FIXES = {
     'beitelgomla-bo-p35-06': {'oldPrice': 96.0},
     'beitelgomla-bo-p38-05': {'oldPrice': 155.0},
     'beitelgomla-bo-p40-05': {'oldPrice': 195.0},
+    'beitelgomla-bo-p42-03': {'promoNote': 'تاج ٣٠٠ - ٤٠٠ مل بـ٢١٤.٩٥ (بدل ٢٢٨.٠٠)'},
+    'beitelgomla-bo-p42-05': {'name': 'فرشاة اسنان فحم عنايه مبيضه ٣ ق سوفت عرضى ٢ ق',
+                              'promoNote': 'تاج اورال بى ١ ق بـ٢٢٤.٩٥ (بدل ٢٨٠.٠٠)'},
+    'beitelgomla-bo-p44-01': {'oldPrice': 67.0},
+    'beitelgomla-bo-p44-03': {'promoNote': 'تاج ٣ لتر بـ٢٨٤.٩٥ (بدل ٣٤٠.٠٠)'},
+    'beitelgomla-bo-p44-04': {'promoNote': 'تاج ٣ لتر بـ٢٥٩.٩٥ (بدل ٢٩٠.٠٠)'},
+    'beitelgomla-bo-p44-05': {'promoNote': 'تاج ٨ ك بـ٢٥٤.٩٥ (بدل ٣٠٩.٠٠)'},
+    'beitelgomla-bo-p44-06': {'promoNote': 'تاج ٨ ك بـ٤٣٩.٩٥ (بدل ٥٨٥.٠٠)'},
+    'beitelgomla-bo-p45-03': {'oldPrice': 218.0},
 }
 
 NO_UNIT = {
