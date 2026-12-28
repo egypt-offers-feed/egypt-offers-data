@@ -206,10 +206,17 @@ PACK = {'kazyon-ps-p15-01': 48, 'kazyon-ps-p18-04': 12, 'kazyon-ps-p03-02': 5, '
         'kazyon-ps-p05-01': 6, 'kazyon-ps-p05-02': 3}
 
 
+# مقاسات مطبوعة كمدى (٦٠-٧٥ جم): sizeValue = الطرف الأدنى، زي باقي الداتا
+SIZE_OVERRIDE = {'kazyon-ps-p20-03': (60.0, 'g')}
+
+
 def build():
     out = []
     for p, n, name, size, pr, op, pd, ps, cat, box, avail in CARDS:
         sv, su = parse_size(size)
+        ov = SIZE_OVERRIDE.get('kazyon-ps-p%02d-%02d' % (p, n))
+        if ov:
+            sv, su = ov
         basis, utype, uprice = unit_bits(su, sv, pr, cat)
         note = AVAIL + (' — ' + avail if avail else '')
         out.append({
