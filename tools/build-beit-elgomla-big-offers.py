@@ -146,7 +146,7 @@ CARDS = [
     (29, 5, 'نور سالمون نرويجي مدخن فريش ٢٠٠ جم', '٢٠٠ جم', 520.0, 599.0, None, 200, 'g', 'أسماك', 'تاج ١٠٠ جم بـ٢٦٥.٠٠ (بدل ٣٠٠.٠٠)', [6.9, 67.8, 41.5, 21.5]),
     (29, 6, 'افانتي جبن طبيعي تاباتس أنواع ٤٥٠ جم', '٤٥٠ جم', 120.0, 144.0, None, 450, 'g', 'ألبان وأجبان', None, [51.6, 67.8, 41.4, 21.5]),
     (30, 1, 'عبور لاند جبنه جودا ٥٠٠ جم', '٥٠٠ جم', 79.95, 94.0, None, 500, 'g', 'ألبان وأجبان', 'تاج ٢٠٠ جم بـ٤٢.٩٥ (بدل ٤٩.٠٠)', [7.0, 22.4, 41.3, 21.5]),
-    (30, 2, 'لينيتا زيادي طبيعي - فراوله ١٠٥ جم (١+٠)', '١٠٥ جم', 42.95, 60.0, None, 105, 'g', 'ألبان وأجبان', 'الطباعة (١+٠) والعلب مكتوب عليها 5+1 FREE', [51.6, 22.4, 41.4, 21.5]),
+    (30, 2, 'لينيتا زيادي طبيعي - فراوله ١٠٥ جم', '١٠٥ جم', 42.95, 60.0, None, 105, 'g', 'ألبان وأجبان', 'الطباعة (١+٠) والعلب مكتوب عليها 5+1 FREE', [51.6, 22.4, 41.4, 21.5]),
     (30, 3, 'لينيتا جبنه مثلثات ٨ ق', '٨ ق', 275.0, 309.0, 8, None, None, 'ألبان وأجبان', None, [7.0, 45.1, 41.3, 21.4]),
     (30, 4, 'اسكندريه سمنه بقري طبيعي ٧٠٠ جم', '٧٠٠ جم', 440.0, 465.0, None, 700, 'g', 'زيوت وسمن', 'تاج ٤٠٠ جم بـ٢٨٥.٠٠ (بدل ٣١٥.٠٠)', [51.6, 45.1, 41.4, 21.5]),
     (30, 5, 'باندنا جبنه كوب أنواع ٤٠٠ جم', '٤٠٠ جم', 115.0, 125.0, None, 400, 'g', 'ألبان وأجبان', None, [7.0, 67.8, 41.3, 21.5]),
@@ -273,6 +273,14 @@ BASIS = {'g': 'كجم', 'kg': 'كجم', 'ml': 'لتر', 'l': 'لتر', 'pcs': '�
 UTYPE = {'g': 'وزن', 'kg': 'وزن', 'ml': 'حجم', 'l': 'حجم', 'pcs': 'عدد'}
 
 
+NO_UNIT = {
+    'beitelgomla-bo-p42-03',   # هيد اند شولدرز ٥٠٠ - ٦٠٠ مل
+    'beitelgomla-bo-p40-06',   # بوبانا غسول وجه ٥٠ مل
+    'beitelgomla-bo-p41-03',   # نيفيا رول اون ٥٠ مل
+    'beitelgomla-bo-p41-05',   # باليت سيمى كيت ٥٠ مل
+}
+
+
 def pkey(name, size):
     k = re.sub(r'[\s\-–—.,،:()\[\]/\\*+%]', '', name)
     return k + '|' + re.sub(r'[\s]', '', size or '')
@@ -286,8 +294,13 @@ def build():
             qty = float(sval) * (float(pack) if pack else 1.0) / FACTOR[sunit]
             if qty > 0:
                 up = round(price / qty, 2)
+        rid = 'beitelgomla-bo-p%02d-%02d' % (page, idx)
+        # no unit price: 500-600 مل range (spread 20%), and non-food at 50 مل where a
+        # per-litre figure is absurd (size-ranges.py rules)
+        if rid in NO_UNIT:
+            up = None
         row = {
-            'id': 'beitelgomla-bo-p%02d-%02d' % (page, idx),
+            'id': rid,
             'store': STORE,
             'name': name,
             'price': price,
@@ -300,8 +313,8 @@ def build():
             'size': size,
             'sizeValue': sval,
             'sizeUnit': sunit,
-            'unitBasis': BASIS[sunit] if (sval and sunit) else None,
-            'unitType': UTYPE[sunit] if (sval and sunit) else None,
+            'unitBasis': BASIS[sunit] if (sval and sunit and rid not in NO_UNIT) else None,
+            'unitType': UTYPE[sunit] if (sval and sunit and rid not in NO_UNIT) else None,
             'unitPrice': up,
             'packCount': pack,
             'spec': size,
