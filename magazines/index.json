@@ -270,6 +270,17 @@
   "store": "بيم",
   "title": "شيف ميت — عرض لمدة يوم واحد ٢٩ ديسمبر"
  },
+ "bim-egypt/one-day-fruits-vegetables-offer": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/one-day-fruits-vegetables-offer",
+  "end": "2026-12-29",
+  "endDate": "2026-12-29",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/one-day-fruits-vegetables-offer",
+  "start": "2026-12-29",
+  "store": "بيم",
+  "title": "عرض يوم واحد خضار وفاكهة ٢٩ ديسمبر"
+ },
  "bim-egypt/super-savings-1": {
   "cover": "p01.jpg",
   "dir": "magazines/bim-egypt/super-savings-1",
@@ -1364,6 +1375,17 @@
   "start": "2026-12-25",
   "store": "رويال هاوس",
   "title": "عروض ٢٥ ديسمبر – ٢٠ يناير"
+ },
+ "royal-house-supermarket/one-day-strawberry-cashew-offer": {
+  "cover": "p01.jpg",
+  "dir": "magazines/royal-house-supermarket/one-day-strawberry-cashew-offer",
+  "end": "2026-12-29",
+  "endDate": "2026-12-29",
+  "pages": 2,
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/one-day-strawberry-cashew-offer",
+  "start": "2026-12-29",
+  "store": "رويال هاوس",
+  "title": "عرض يوم واحد فراولة وكاجو ٢٩ ديسمبر"
  },
  "royal-house-supermarket/weekend-offers": {
   "cover": "p01.jpg",
