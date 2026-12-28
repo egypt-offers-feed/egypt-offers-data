@@ -1322,5 +1322,14 @@
     "srcWeb": "https://www.wowdeals.me/eg/hyper-eagle/catalogs/year-end-final-offers",
     "store": "هايبر إيجل",
     "title": "عروض الضربة الأخيرة — حتى ٣١ ديسمبر ٢٠٢٦"
+  },
+  "beit-elgomla/big-offers-prizes-delta-landmark": {
+    "dir": "magazines/beit-elgomla/big-offers-prizes-delta-landmark",
+    "pages": 51,
+    "start": "2026-12-27",
+    "end": "2027-01-07",
+    "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/big-offers-prizes-delta-landmark",
+    "store": "بيت الجملة",
+    "title": "Big Offers & Prizes — دلتا لاند مارك (حتى ٧ يناير ٢٠٢٧)"
   }
 }
