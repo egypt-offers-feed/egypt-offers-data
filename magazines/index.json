@@ -150,6 +150,17 @@
   "store": "بيت الجملة",
   "title": "مهرجان الشوكولاتة"
  },
+ "beit-elgomla/fresh-food-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/beit-elgomla/fresh-food-offers-1",
+  "end": "2026-12-30",
+  "endDate": "2026-12-30",
+  "pages": 10,
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/fresh-food-offers-1",
+  "start": "2026-12-28",
+  "store": "بيت الجملة",
+  "title": "عروض الأكل الطازج ٢٨–٣٠ ديسمبر"
+ },
  "beit-elgomla/seafood-meals-delta-landmark": {
   "cover": "p01.jpg",
   "dir": "magazines/beit-elgomla/seafood-meals-delta-landmark",
@@ -937,6 +948,17 @@
   "start": "2026-12-27",
   "store": "رنين",
   "title": "Flash Sale — عروض الساعة يوم الأحد"
+ },
+ "raneen/flash-sale-tuesday-hourly-deals": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/flash-sale-tuesday-hourly-deals",
+  "end": "2026-12-29",
+  "endDate": "2026-12-29",
+  "pages": 44,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-tuesday-hourly-deals",
+  "start": "2026-12-29",
+  "store": "رنين",
+  "title": "Flash Sale — عروض الساعة يوم الثلاثاء"
  },
  "raneen/furniture-offers": {
   "cover": "p01.jpg",
