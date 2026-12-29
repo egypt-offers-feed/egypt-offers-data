@@ -1504,5 +1504,16 @@
   "start": "2026-12-29",
   "store": "الراية ماركت",
   "title": "عرض الساعة — ٢٩ ديسمبر"
+ },
+ "raneen/furniture-mattresses-carpets-discounts": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/furniture-mattresses-carpets-discounts",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-mattresses-carpets-discounts",
+  "start": "2026-12-31",
+  "store": "رنين",
+  "title": "عروض الأثاث والمراتب والسجاد — ٣١ ديسمبر–٢ يناير"
  }
 }
