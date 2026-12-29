@@ -4040,5 +4040,65 @@
   "srcPage": "",
   "source": "printed size text: ٣ قطع",
   "note": "العدد المطبوع على الكارت 3 والمخزّن كان 1.0؛ سعر الوحدة كان محسوب صح (86.33 = 259.0 ÷ 3) فمش اتغيّر"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "sync",
+  "id": "seoudi-f5ec3d0618",
+  "store": "سعودي ماركت",
+  "field": "endDate",
+  "old": "2027-01-10",
+  "new": "2027-01-11",
+  "srcPage": "",
+  "source": "Seoudi GraphQL (mcprod.seoudisupermarket.com/graphql)",
+  "note": "سعر/تاريخ اتغير عند المتجر — Pico Baladi Banana - 1 kg"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "sync",
+  "id": "seoudi-37d3062e61",
+  "store": "سعودي ماركت",
+  "field": "endDate",
+  "old": "2027-01-02",
+  "new": "2027-01-10",
+  "srcPage": "",
+  "source": "Seoudi GraphQL (mcprod.seoudisupermarket.com/graphql)",
+  "note": "سعر/تاريخ اتغير عند المتجر — Shahd Shish Tawook - 1 kg"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "sync",
+  "id": "seoudi-c45ef5378e",
+  "store": "سعودي ماركت",
+  "field": "endDate",
+  "old": "2027-01-02",
+  "new": "2027-01-10",
+  "srcPage": "",
+  "source": "Seoudi GraphQL (mcprod.seoudisupermarket.com/graphql)",
+  "note": "سعر/تاريخ اتغير عند المتجر — Shahd Whole Chicken - 1000 - 1100 g"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "sync",
+  "id": "seoudi-a342881e38",
+  "store": "سعودي ماركت",
+  "field": "endDate",
+  "old": "2027-01-02",
+  "new": "2027-01-10",
+  "srcPage": "",
+  "source": "Seoudi GraphQL (mcprod.seoudisupermarket.com/graphql)",
+  "note": "سعر/تاريخ اتغير عند المتجر — Shahd Whole Chicken - 1200 - 1300 g"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "sync",
+  "id": "seoudi-f673bfcb9a",
+  "store": "سعودي ماركت",
+  "field": "price",
+  "old": "425.0",
+  "new": "399.0",
+  "srcPage": "",
+  "source": "Seoudi GraphQL (mcprod.seoudisupermarket.com/graphql)",
+  "note": "سعر/تاريخ اتغير عند المتجر — Lock and Lock Food Containers - 2 Pieces"
  }
 ]
