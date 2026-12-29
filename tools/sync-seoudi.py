@@ -17,13 +17,13 @@ Usage:
   python3 tools/sync-seoudi.py            # dry: الأرقام بس
   python3 tools/sync-seoudi.py --apply    # يكتب offers.json + الشيتات الجديدة
 """
-import io, json, os, re, sys, urllib.request, concurrent.futures as cf
+import io, json, os, re, sys, datetime, urllib.request, concurrent.futures as cf
 from PIL import Image
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIVE = '/tmp/seoudi/seoudi-offers.json'
 THUMBS = '/tmp/seoudi/thumbs3'
-TODAY = '2026-12-25'
+TODAY = datetime.date.today().isoformat()
 STORE = 'سعودي ماركت'
 CAT = 'عروض متنوعة'
 COLS, ROWS, CELL = 12, 11, 512
