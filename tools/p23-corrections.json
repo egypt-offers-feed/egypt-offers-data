@@ -1,0 +1,486 @@
+[
+ {
+  "id": "alrayah-hny-p23-01",
+  "fields": {
+   "name": "بافاريا مشروب شعير انواع ٢٥٠ مل",
+   "productKey": "بافاريامشروبشعيرانواع٢٥٠مل",
+   "price": 16.95,
+   "oldPrice": 18.95,
+   "size": "٢٥٠ مل",
+   "sizeValue": 250.0,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم",
+   "unitPrice": 67.8,
+   "discountCalc": 10.6,
+   "srcBox": [
+    1.5,
+    19.0,
+    23,
+    14.7
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-02",
+  "fields": {
+   "name": "المراعي نكتار انواع ٢٣٥ مل",
+   "productKey": "المراعينكتارانواع٢٣٥مل",
+   "price": 14.95,
+   "oldPrice": 16.25,
+   "size": "٢٣٥ مل",
+   "sizeValue": 235.0,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم",
+   "unitPrice": 63.62,
+   "discountCalc": 8.0,
+   "srcBox": [
+    25.9,
+    19.0,
+    12.5,
+    14.7
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-03",
+  "fields": {
+   "name": "المراعي نكتار مانجو / اناناس ٢٣٥ مل",
+   "productKey": "المراعينكتارمانجواناناس٢٣٥مل",
+   "price": 15.95,
+   "oldPrice": 17.25,
+   "size": "٢٣٥ مل",
+   "sizeValue": 235.0,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم",
+   "unitPrice": 67.87,
+   "discountCalc": 7.5,
+   "srcBox": [
+    38.5,
+    19.0,
+    11.0,
+    14.7
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-04",
+  "fields": {
+   "name": "المراعي نكتار انواع ١ لتر",
+   "productKey": "المراعينكتارانواع١لتر",
+   "price": 44.95,
+   "oldPrice": 48.0,
+   "size": "١ لتر",
+   "sizeValue": 1000.0,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم",
+   "unitPrice": 44.95,
+   "discountCalc": 6.4,
+   "srcBox": [
+    50.5,
+    19.0,
+    11.8,
+    14.7
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-05",
+  "fields": {
+   "name": "المراعي نكتار مانجو / اناناس ١ لتر",
+   "productKey": "المراعينكتارمانجواناناس١لتر",
+   "price": 46.95,
+   "oldPrice": 50.0,
+   "size": "١ لتر",
+   "sizeValue": 1000.0,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم",
+   "unitPrice": 46.95,
+   "discountCalc": 6.1,
+   "srcBox": [
+    62.4,
+    19.0,
+    11.6,
+    14.7
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-06",
+  "fields": {
+   "name": "تانج عصير برتقال / مانجو برطمان ٤٥٠ جم",
+   "productKey": "تانجعصيربرتقالمانجوبرطمان٤٥٠جم",
+   "price": 89.95,
+   "oldPrice": 101.0,
+   "size": "٤٥٠ جم",
+   "sizeValue": 450.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 199.89,
+   "discountCalc": 10.9,
+   "srcBox": [
+    74.5,
+    19.0,
+    23.5,
+    14.7
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-07",
+  "fields": {
+   "name": "كادبورى بسكويت فنجرز شيكولاتة / شيكولاتة وكراميل ١٢٠ جم",
+   "productKey": "كادبورىبسكويتفنجرزشيكولاتةشيكولاتةوكراميل١٢٠جم",
+   "price": 89.95,
+   "oldPrice": 101.75,
+   "size": "١٢٠ جم",
+   "sizeValue": 120.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 749.58,
+   "discountCalc": 11.6,
+   "srcBox": [
+    1.5,
+    34.6,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-08",
+  "fields": {
+   "name": "كادبورى شيكولاتة مينياتير علبة ٢٠٠ جم",
+   "productKey": "كادبورىشيكولاتةمينياتيرعلبة٢٠٠جم",
+   "price": 279.95,
+   "oldPrice": 353.5,
+   "size": "٢٠٠ جم",
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 1399.75,
+   "discountCalc": 20.8,
+   "srcBox": [
+    26,
+    34.6,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-09",
+  "fields": {
+   "name": "ماكسى مشروب غازي انواع ٣٠٠ مل",
+   "productKey": "ماكسىمشروبغازيانواع٣٠٠مل",
+   "price": 8.95,
+   "oldPrice": 10.95,
+   "size": "٣٠٠ مل",
+   "sizeValue": 300.0,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم",
+   "unitPrice": 29.83,
+   "discountCalc": 18.3,
+   "srcBox": [
+    50.5,
+    34.6,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-10",
+  "fields": {
+   "name": "بووم بووم مشروب طاقة ٢٥٠ مل",
+   "productKey": "بوومبووممشروبطاقة٢٥٠مل",
+   "price": 28.95,
+   "oldPrice": 35.95,
+   "size": "٢٥٠ مل",
+   "sizeValue": 250.0,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم",
+   "unitPrice": 115.8,
+   "discountCalc": 19.5,
+   "srcBox": [
+    75,
+    34.6,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-11",
+  "fields": {
+   "name": "سليبريشنز ميكس مينى تشكيلة شيكولاتة ٥٥٠ جم",
+   "productKey": "سليبريشنزميكسمينىتشكيلةشيكولاتة٥٥٠جم",
+   "price": 769.95,
+   "oldPrice": 858.5,
+   "size": "٥٥٠ جم",
+   "sizeValue": 550.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 1399.91,
+   "discountCalc": 10.3,
+   "srcBox": [
+    1.5,
+    50.4,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-12",
+  "fields": {
+   "name": "سليبريشنز ميكس مينى تشكيلة شيكولاتة ٤٠٠ جم",
+   "productKey": "سليبريشنزميكسمينىتشكيلةشيكولاتة٤٠٠جم",
+   "price": 329.95,
+   "oldPrice": 454.5,
+   "size": "٤٠٠ جم",
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 824.88,
+   "discountCalc": 27.4,
+   "srcBox": [
+    26,
+    50.4,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-13",
+  "fields": {
+   "name": "روشية شيكولاتة ٣٠٠ جم",
+   "productKey": "روشيةشيكولاتة٣٠٠جم",
+   "price": 604.95,
+   "oldPrice": 710.75,
+   "size": "٣٠٠ جم",
+   "sizeValue": 300.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 2016.5,
+   "discountCalc": 14.9,
+   "srcBox": [
+    50.5,
+    50.4,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-14",
+  "fields": {
+   "name": "روشية شيكولاتة ٢٠٠ جم",
+   "productKey": "روشيةشيكولاتة٢٠٠جم",
+   "price": 357.45,
+   "oldPrice": 426.5,
+   "size": "٢٠٠ جم",
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 1787.25,
+   "discountCalc": 16.2,
+   "srcBox": [
+    75,
+    50.4,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-15",
+  "fields": {
+   "name": "مورو شيكولاتة مالتى باك ١٧٥ جم",
+   "productKey": "موروشيكولاتةمالتىباك١٧٥جم",
+   "price": 74.95,
+   "oldPrice": 81.5,
+   "size": "١٧٥ جم",
+   "sizeValue": 175.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 428.29,
+   "discountCalc": 8.0,
+   "srcBox": [
+    1.5,
+    66.0,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-16",
+  "fields": {
+   "name": "كادبورى شيكولاتة بابلى مالتى باك ١٢٠ جم",
+   "productKey": "كادبورىشيكولاتةبابلىمالتىباك١٢٠جم",
+   "price": 109.95,
+   "oldPrice": 121.25,
+   "size": "١٢٠ جم",
+   "sizeValue": 120.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 916.25,
+   "discountCalc": 9.3,
+   "srcBox": [
+    26,
+    66.0,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-17",
+  "fields": {
+   "name": "كادبورى شيكولاتة بالحليب / بالبندق ٣٠ جم مالتى باك ٤+١",
+   "productKey": "كادبورىشيكولاتةبالحليببالبندق٣٠جممالتىباك٤١",
+   "price": 149.95,
+   "oldPrice": 164.75,
+   "size": "٣٠ جم",
+   "sizeValue": 30.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": null,
+   "discountCalc": 9.0,
+   "srcBox": [
+    50.5,
+    66.0,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-18",
+  "fields": {
+   "name": "ام اند امز شوكو / سوداني ٨٢ جم",
+   "productKey": "اماندامزشوكوسوداني٨٢جم",
+   "price": 104.95,
+   "oldPrice": 126.25,
+   "size": "٨٢ جم",
+   "sizeValue": 82.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 1279.88,
+   "discountCalc": 16.9,
+   "srcBox": [
+    75,
+    66.0,
+    23,
+    15.2
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-19",
+  "fields": {
+   "name": "اوريو بسكويت كريمة / شيكولاتة / شيكولاتة وبندق ٤٨ جم ٣ قطعة",
+   "productKey": "اوريوبسكويتكريمةشيكولاتةشيكولاتةوبندق٤٨جم٣قطعة",
+   "price": 27.0,
+   "oldPrice": 30.0,
+   "size": "٤٨ جم",
+   "sizeValue": 48.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": null,
+   "discountCalc": 10.0,
+   "srcBox": [
+    1.5,
+    81.6,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-20",
+  "fields": {
+   "name": "فريسكا شوكو ستكس فانوس ٤+١ مجانا",
+   "productKey": "فريسكاشوكوستكسفانوس٤١مجانا",
+   "price": 40.0,
+   "oldPrice": 50.0,
+   "size": "",
+   "sizeValue": null,
+   "sizeUnit": "",
+   "unitBasis": "",
+   "unitType": "",
+   "unitPrice": null,
+   "discountCalc": 20.0,
+   "srcBox": [
+    26,
+    81.6,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-21",
+  "fields": {
+   "name": "فريسكا شوكو بار فانوس ٥+١ مجانا",
+   "productKey": "فريسكاشوكوبارفانوس٥١مجانا",
+   "price": 25.0,
+   "oldPrice": 30.0,
+   "size": "",
+   "sizeValue": null,
+   "sizeUnit": "",
+   "unitBasis": "",
+   "unitType": "",
+   "unitPrice": null,
+   "discountCalc": 16.7,
+   "srcBox": [
+    50.5,
+    81.6,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p23-22",
+  "fields": {
+   "name": "ميمكس فانوس متنوع مضيء",
+   "productKey": "ميمكسفانوسمتنوعمضيء",
+   "price": 50.0,
+   "oldPrice": 60.0,
+   "size": "",
+   "sizeValue": null,
+   "sizeUnit": "",
+   "unitBasis": "",
+   "unitType": "",
+   "unitPrice": null,
+   "discountCalc": 16.7,
+   "srcBox": [
+    75,
+    81.6,
+    23,
+    16.6
+   ]
+  }
+ }
+]
