@@ -4100,5 +4100,41 @@
   "srcPage": "",
   "source": "Seoudi GraphQL (mcprod.seoudisupermarket.com/graphql)",
   "note": "سعر/تاريخ اتغير عند المتجر — Lock and Lock Food Containers - 2 Pieces"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "seoudi-37d3062e61",
+  "store": "سعودي ماركت",
+  "field": "startDate,dateText",
+  "old": "2026-12-23 / من 23 ديسمبر 2026 حتى 10 يناير 2027",
+  "new": "2026-12-29 / من 29 ديسمبر 2026 حتى 10 يناير 2027",
+  "srcPage": "",
+  "source": "Seoudi GraphQL (mcprod.seoudisupermarket.com/graphql)",
+  "note": "تاريخ بداية العرض اتغير عند المتجر من ٢٣ ديسمبر لـ٢٩ ديسمبر؛ نفس السعر ونفس النهاية ١٠ يناير"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "seoudi-c45ef5378e",
+  "store": "سعودي ماركت",
+  "field": "startDate,dateText",
+  "old": "2026-12-23 / من 23 ديسمبر 2026 حتى 10 يناير 2027",
+  "new": "2026-12-29 / من 29 ديسمبر 2026 حتى 10 يناير 2027",
+  "srcPage": "",
+  "source": "Seoudi GraphQL (mcprod.seoudisupermarket.com/graphql)",
+  "note": "تاريخ بداية العرض اتغير عند المتجر من ٢٣ ديسمبر لـ٢٩ ديسمبر؛ نفس السعر ونفس النهاية ١٠ يناير"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "seoudi-a342881e38",
+  "store": "سعودي ماركت",
+  "field": "startDate,dateText",
+  "old": "2026-12-23 / من 23 ديسمبر 2026 حتى 10 يناير 2027",
+  "new": "2026-12-29 / من 29 ديسمبر 2026 حتى 10 يناير 2027",
+  "srcPage": "",
+  "source": "Seoudi GraphQL (mcprod.seoudisupermarket.com/graphql)",
+  "note": "تاريخ بداية العرض اتغير عند المتجر من ٢٣ ديسمبر لـ٢٩ ديسمبر؛ نفس السعر ونفس النهاية ١٠ يناير"
  }
 ]
