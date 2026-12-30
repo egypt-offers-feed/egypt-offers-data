@@ -1,0 +1,161 @@
+[
+ {
+  "id": "alrayah-hny-p09-01",
+  "fields": {
+   "name": "جبنة ملح خفيف طبيعي ٥٠٠ جم",
+   "productKey": "جبنةملحخفيفطبيعي٥٠٠جم",
+   "oldPrice": 36.6,
+   "discountCalc": 4.5
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-02",
+  "fields": {
+   "name": "جبنة براميلي سادة / فلفل ٥٠٠ جم",
+   "productKey": "جبنةبراميليسادةفلفل٥٠٠جم",
+   "oldPrice": 41.99,
+   "discountCalc": 4.9
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-03",
+  "fields": {
+   "oldPrice": 59.99,
+   "discountCalc": 8.4
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-04",
+  "fields": {
+   "name": "جبنة رومي فاكيوم ٥٠٠ جم",
+   "productKey": "جبنةروميفاكيوم٥٠٠جم",
+   "oldPrice": 85.99,
+   "discountCalc": 9.3
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-05",
+  "fields": {
+   "name": "بطريق جبنة ملح خفيف / فيتا / اسطنبولي ٥٠٠ جم",
+   "productKey": "بطريقجبنةملحخفيففيتااسطنبولي٥٠٠جم",
+   "oldPrice": 36.6,
+   "discountCalc": 18.2
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-06",
+  "fields": {
+   "name": "افانتي جبنة براميلي سادة / فلفل / فيتا كريمه / اسطنبولي ٥٠٠ جم",
+   "productKey": "افانتيجبنةبراميليسادةفلفلفيتاكريمهاسطنبولي٥٠٠جم",
+   "oldPrice": 51.5,
+   "discountCalc": 3.0
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-07",
+  "fields": {
+   "name": "جبنة كيري بالقشطة ٥٠٠ جم",
+   "productKey": "جبنةكيريبالقشطة٥٠٠جم",
+   "oldPrice": 20.99,
+   "discountCalc": 5.0
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-08",
+  "fields": {
+   "oldPrice": 23.99,
+   "discountCalc": 8.5
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-09",
+  "fields": {
+   "name": "رويال جبنة جودة مستورد قرص كبير ٥٠٠ جم",
+   "productKey": "رويالجبنةجودةمستوردقرصكبير٥٠٠جم",
+   "oldPrice": 104.99,
+   "discountCalc": 4.8
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-10",
+  "fields": {
+   "name": "رويال جبنة فلمنك دام ٥٠٠ جم",
+   "productKey": "رويالجبنةفلمنكدام٥٠٠جم",
+   "oldPrice": 130.65,
+   "discountCalc": 12.0
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-11",
+  "fields": {
+   "oldPrice": 101.99,
+   "discountCalc": 11.8
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-12",
+  "fields": {
+   "name": "افانتي جبنة شيدر انواع ٥٠٠ جم",
+   "productKey": "افانتيجبنةشيدرانواع٥٠٠جم",
+   "oldPrice": 78.59,
+   "discountCalc": 11.0
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-13",
+  "fields": {
+   "name": "علام بسطرمة بلدي بالثوم ٥٠٠ جم",
+   "productKey": "علامبسطرمةبلديبالثوم٥٠٠جم",
+   "discountCalc": 11.6
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-14",
+  "fields": {
+   "name": "تست بيور اللشون بقري / بالزيتون / بالفلفل ٥٠٠ جم",
+   "productKey": "تستبيوراللشونبقريبالزيتونبالفلفل٥٠٠جم",
+   "oldPrice": 53.99,
+   "discountCalc": 1.9
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-15",
+  "fields": {
+   "name": "الفتح حلاوة سادة / شيكولاتة ٥٠٠ جم",
+   "productKey": "الفتححلاوةسادةشيكولاتة٥٠٠جم",
+   "oldPrice": 22.99,
+   "discountCalc": 13.2
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-17",
+  "fields": {
+   "name": "أبو السيد رنجة هولاندي تصدير ١ كجم",
+   "productKey": "أبوالسيدرنجةهولانديتصدير١كجم",
+   "discountCalc": 7.0
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-18",
+  "fields": {
+   "oldPrice": 47.49,
+   "discountCalc": 15.9
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-19",
+  "fields": {
+   "name": "زيتون اسباني جامبو ٥٠٠ جم",
+   "productKey": "زيتوناسبانيجامبو٥٠٠جم",
+   "oldPrice": 57.49,
+   "discountCalc": 13.1
+  }
+ },
+ {
+  "id": "alrayah-hny-p09-20",
+  "fields": {
+   "oldPrice": 22.48,
+   "discountCalc": 33.5
+  }
+ }
+]
