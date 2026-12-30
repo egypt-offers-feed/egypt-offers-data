@@ -1,0 +1,120 @@
+[
+ {
+  "id": "alrayah-hny-p10-01",
+  "fields": {
+   "oldPrice": 75.25,
+   "discountCalc": 20.3,
+   "srcBox": [
+    6,
+    27.4,
+    26,
+    20.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p10-02",
+  "fields": {
+   "discountCalc": 20.3,
+   "srcBox": [
+    36,
+    27.4,
+    26,
+    20.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p10-03",
+  "fields": {
+   "name": "إمنتال هولندي 125 جم",
+   "productKey": "إمنتالهولندي125جم",
+   "oldPrice": 97.72,
+   "discountCalc": 8.0,
+   "srcBox": [
+    68,
+    27.4,
+    26,
+    20.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p10-04",
+  "fields": {
+   "oldPrice": 87.49,
+   "discountCalc": 20.0,
+   "srcBox": [
+    6,
+    48.2,
+    26,
+    18.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p10-05",
+  "fields": {
+   "oldPrice": 106.59,
+   "discountCalc": 6.2,
+   "srcBox": [
+    36,
+    48.2,
+    26,
+    18.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p10-06",
+  "fields": {
+   "oldPrice": 101.53,
+   "discountCalc": 6.5,
+   "srcBox": [
+    68,
+    48.2,
+    26,
+    18.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p10-07",
+  "fields": {
+   "oldPrice": 46.97,
+   "discountCalc": 14.9,
+   "srcBox": [
+    6,
+    68.8,
+    26,
+    17.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p10-08",
+  "fields": {
+   "oldPrice": 61.24,
+   "discountCalc": 18.4,
+   "srcBox": [
+    36,
+    68.8,
+    26,
+    17.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p10-09",
+  "fields": {
+   "oldPrice": 46.97,
+   "discountCalc": 14.9,
+   "srcBox": [
+    68,
+    68.8,
+    26,
+    17.6
+   ]
+  }
+ }
+]
