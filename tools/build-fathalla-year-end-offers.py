@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""فتح الله ماركت — Year-End Offers (9 pages, 9 Dec 2026 -> 7 Jan 2027).
+
+Rows are read page by page from the printed flyer. A card whose size is not
+clearly readable ships with an empty size and no unit price (never inferred).
+A card that prints more than one alternative becomes one row per alternative.
+"""
+import json, re, sys
+
+DIR = 'magazines/fathalla-market/year-end-offers-9-december'
+SRC = 'https://www.wowdeals.me/eg/fathalla-market/catalogs/year-end-offers-9-december'
+START, END = '2026-12-09', '2027-01-07'
+DATE_TEXT = 'سارية حتى ٧ يناير ٢٠٢٧'
+STORE = 'فتح الله ماركت'
+
+# page -> (columns [(x, w)], rows [(y, h)], cards [(name, size, price, oldPrice, category)])
+PAGES = {
+    3: (
+        [(0.02, 0.48), (0.51, 0.47)],
+        [(0.115, 0.275), (0.395, 0.26), (0.66, 0.27)],
+        [
+            ('شجرة تركيب عمود', '', 3570.0, 4500.0, 'مستلزمات المنزل'),
+            ('شجرة ١٥٠ سم ابيض & اخضر', '١٥٠ سم', 708.0, 958.0, 'مستلزمات المنزل'),
+            ('شجرة كبيرة اخضر، ابيض', '', 216.0, 293.0, 'مستلزمات المنزل'),
+            ('شجرة كبيرة', '', 184.0, 250.0, 'مستلزمات المنزل'),
+            ('شجرة زينة ٣٠ سم', '٣٠ سم', 124.0, 150.0, 'مستلزمات المنزل'),
+            ('شجرة زينة ٦٠ سم', '٦٠ سم', 42.0, 51.0, 'مستلزمات المنزل'),
+        ],
+    ),
+}
+
+def pkey(name, size):
+    return re.sub(r'[\s\-–—.,،:()\[\]/\\*+%×&]', '', name) + '|' + re.sub(r'\s+', '', size or '')
+
+def build():
+    out = []
+    for page, (cols, rows, cards) in sorted(PAGES.items()):
+        for i, (name, size, price, old, cat) in enumerate(cards, 1):
+            r, c = divmod(i - 1, len(cols))
+            y, h = rows[r]
+            x, w = cols[c]
+            out.append({
+                'id': 'fathalla-yeo-p%02d-%02d' % (page, i),
+                'store': STORE,
+                'name': name,
+                'price': price,
+                'oldPrice': old,
+                'startDate': START,
+                'endDate': END,
+                'dateText': DATE_TEXT,
+                'endType': 'date',
+                'category': cat,
+                'image': '',
+                'size': size,
+                'alsoAt': [],
+                'unitPrice': None,
+                'unitBasis': None,
+                'sizeValue': None,
+                'sizeUnit': None,
+                'srcPage': '%s/p%02d' % (DIR, page),
+                'srcBox': [x, y, w, h],
+                'pageNo': page,
+                'srcWeb': SRC,
+                'flyerFile': '%s/p%02d.jpg' % (DIR, page),
+                'printedDiscount': None,
+                'printedSavings': None,
+                'productKey': pkey(name, size),
+            })
+    return out
+
+if __name__ == '__main__':
+    rows = build()
+    if '--apply' in sys.argv:
+        path = 'offers.json'
+        d = json.load(open(path, encoding='utf-8'))
+        have = {r['id'] for r in d}
+        add = [r for r in rows if r['id'] not in have]
+        d.extend(add)
+        json.dump(d, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        print('added %d, total %d' % (len(add), len(d)))
+    else:
+        print(json.dumps(rows, ensure_ascii=False, indent=1))
