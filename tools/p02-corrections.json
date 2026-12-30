@@ -1,0 +1,98 @@
+[
+ {
+  "id": "alrayah-hny-p02-01",
+  "fields": {
+   "name": "ماينز جبنة فلمنك مستوردة ٢٥٠ جم",
+   "size": "٢٥٠ جم",
+   "price": 114.95,
+   "oldPrice": 132.0,
+   "packCount": null,
+   "sizeValue": 250.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 459.8,
+   "pricePerPiece": 114.95,
+   "productKey": "ماينزجبنةفلمنكمستوردة٢٥٠جم",
+   "discountCalc": 12.9,
+   "srcBox": [
+    1.5,
+    28,
+    32,
+    24
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p02-04",
+  "fields": {
+   "name": "لاتريا سحلب سادة / بالقرفة / بالشيكولاتة علبة ٢٥٠ جم",
+   "size": "٢٥٠ جم",
+   "price": 29.95,
+   "oldPrice": 35.75,
+   "packCount": null,
+   "sizeValue": 250.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 119.8,
+   "pricePerPiece": 29.95,
+   "productKey": "لاترياسحلبسادةبالقرفةبالشيكولاتةعلبة٢٥٠جم",
+   "discountCalc": 16.2,
+   "srcBox": [
+    1.5,
+    53,
+    32,
+    24
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p02-05",
+  "fields": {
+   "name": "اللحيمي برجر بقري ٢٠ قطعة",
+   "size": "٢٠ قطعة",
+   "price": 174.95,
+   "oldPrice": 219.95,
+   "packCount": 20,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "unitPrice": null,
+   "pricePerPiece": 8.75,
+   "productKey": "اللحيميبرجربقري٢٠قطعة",
+   "discountCalc": 20.5,
+   "srcBox": [
+    34,
+    53,
+    32,
+    24
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p02-09",
+  "fields": {
+   "name": "فايف منتس مشروب كاكاو ٦٠ جم",
+   "size": "٦٠ جم",
+   "price": 24.95,
+   "oldPrice": 36.5,
+   "packCount": null,
+   "sizeValue": 60.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 415.83,
+   "pricePerPiece": 24.95,
+   "productKey": "فايفمنتسمشروبكاكاو٦٠جم",
+   "discountCalc": 31.6,
+   "srcBox": [
+    66.5,
+    78,
+    32,
+    20
+   ]
+  }
+ }
+]
