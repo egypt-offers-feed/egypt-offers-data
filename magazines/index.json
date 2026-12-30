@@ -620,6 +620,17 @@
   "store": "فتح الله ماركت",
   "title": "عروض الأجهزة الكهربائية"
  },
+ "fathalla-market/year-end-offers-9-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/fathalla-market/year-end-offers-9-december",
+  "end": "2027-01-07",
+  "endDate": "2027-01-07",
+  "pages": 9,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/year-end-offers-9-december",
+  "start": "2026-12-09",
+  "store": "فتح الله ماركت",
+  "title": "عروض نهاية العام"
+ },
  "halal/weekly-offers-1": {
   "cover": "p01.jpg",
   "dir": "magazines/halal/weekly-offers-1",
