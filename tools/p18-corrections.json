@@ -1,0 +1,168 @@
+[
+ {
+  "id": "alrayah-hny-p18-01",
+  "fields": {
+   "name": "الوطنية ستريبس الدجاج سادة ١٠٠٠ جم",
+   "productKey": "الوطنيةستريبسالدجاجسادة١٠٠٠جم",
+   "size": "١٠٠٠ جم",
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 239.95,
+   "discountCalc": 12.7,
+   "srcBox": [
+    4.3,
+    26.6,
+    29.8,
+    24.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p18-02",
+  "fields": {
+   "name": "الوطنية ناجتس الدجاج ١٠٠٠ جم",
+   "productKey": "الوطنيةناجتسالدجاج١٠٠٠جم",
+   "size": "١٠٠٠ جم",
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 162.95,
+   "discountCalc": 18.5,
+   "srcBox": [
+    36.2,
+    26.6,
+    29.8,
+    24.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p18-03",
+  "fields": {
+   "name": "الوطنية بانية الدجاج سادة / حار ١٠٠٠ جم",
+   "productKey": "الوطنيةبانيةالدجاجسادةحار١٠٠٠جم",
+   "size": "١٠٠٠ جم",
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 174.95,
+   "discountCalc": 12.5,
+   "srcBox": [
+    68.0,
+    26.6,
+    29.8,
+    24.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p18-04",
+  "fields": {
+   "name": "الوطنية ميكس ١٠٠٠ جم",
+   "productKey": "الوطنيةميكس١٠٠٠جم",
+   "size": "١٠٠٠ جم",
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 169.95,
+   "discountCalc": 12.8,
+   "srcBox": [
+    4.3,
+    51.3,
+    29.8,
+    24.1
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p18-05",
+  "fields": {
+   "name": "الوطنية دبوس الدجاج ٧٥٠ جم",
+   "productKey": "الوطنيةدبوسالدجاج٧٥٠جم",
+   "size": "٧٥٠ جم",
+   "sizeValue": 750.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 179.93,
+   "discountCalc": 17.2,
+   "srcBox": [
+    36.2,
+    51.3,
+    29.8,
+    24.1
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p18-06",
+  "fields": {
+   "name": "الوطنية كوكتيل الدجاج ٤٠٠ جم",
+   "productKey": "الوطنيةكوكتيلالدجاج٤٠٠جم",
+   "size": "٤٠٠ جم",
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 237.38,
+   "discountCalc": 12.0,
+   "srcBox": [
+    68.0,
+    51.3,
+    29.8,
+    24.1
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p18-07",
+  "fields": {
+   "discountCalc": 14.2,
+   "srcBox": [
+    4.3,
+    75.7,
+    29.8,
+    21.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p18-08",
+  "fields": {
+   "name": "الوطنية كفتة الدجاج ٥٠٠ جم",
+   "productKey": "الوطنيةكفتةالدجاج٥٠٠جم",
+   "size": "٥٠٠ جم",
+   "sizeValue": 500.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 145.9,
+   "discountCalc": 8.8,
+   "srcBox": [
+    36.2,
+    75.7,
+    29.8,
+    21.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p18-09",
+  "fields": {
+   "name": "الوطنية برجر دجاج بالقسماط ٦ قطعة",
+   "productKey": "الوطنيةبرجردجاجبالقسماط٦قطعة",
+   "discountCalc": 15.0,
+   "srcBox": [
+    68.0,
+    75.7,
+    29.8,
+    21.5
+   ]
+  }
+ }
+]
