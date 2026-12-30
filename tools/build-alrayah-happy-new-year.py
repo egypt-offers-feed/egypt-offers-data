@@ -498,9 +498,11 @@ def build():
         })
 
     # --- تصحيحات تدقيق ص٢٠ (٣٠ ديسمبر ٢٠٢٦) من الطباعة: tools/p20-corrections.json ---
-    cpath = os.path.join(HERE, 'tools', 'p20-corrections.json')
-    if os.path.exists(cpath):
-        corr = json.load(open(cpath, encoding='utf-8'))
+    import glob as _glob
+    corr = []
+    for cpath in sorted(_glob.glob(os.path.join(HERE, 'tools', 'p*-corrections.json'))):
+        corr.extend(json.load(open(cpath, encoding='utf-8')))
+    if corr:
         idx = {r['id']: r for r in out}
         for c in corr:
             if c.get('new_row'):

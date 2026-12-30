@@ -1,0 +1,506 @@
+[
+ {
+  "id": "alrayah-hny-p28-01",
+  "fields": {
+   "name": "الرشيدي الميزان حلاوة سادة ٧٠٠ جم",
+   "size": "٧٠٠ جم",
+   "price": 130.0,
+   "oldPrice": 154.5,
+   "packCount": null,
+   "sizeValue": 700.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 185.71,
+   "pricePerPiece": 130.0,
+   "productKey": "الرشيديالميزانحلاوةسادة٧٠٠جم",
+   "discountCalc": 15.9,
+   "srcBox": [
+    1.5,
+    17,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-02",
+  "fields": {
+   "name": "الرشيدي الميزان حلاوة اسبريد ٣٠٠ جم",
+   "size": "٣٠٠ جم",
+   "price": 58.95,
+   "oldPrice": 65.0,
+   "packCount": null,
+   "sizeValue": 300.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 196.5,
+   "pricePerPiece": 58.95,
+   "productKey": "الرشيديالميزانحلاوةاسبريد٣٠٠جم",
+   "discountCalc": 9.3,
+   "srcBox": [
+    26,
+    17,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-03",
+  "fields": {
+   "name": "هيرو زبدة الفول السوداني / كرانشي / بدون سكر ٣٠٠ جم",
+   "size": "٣٠٠ جم",
+   "price": 99.95,
+   "oldPrice": 125.0,
+   "packCount": null,
+   "sizeValue": 300.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 333.17,
+   "pricePerPiece": 99.95,
+   "productKey": "هيروزبدةالفولالسودانيكرانشيبدونسكر٣٠٠جم",
+   "discountCalc": 20.0,
+   "srcBox": [
+    50.5,
+    17,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-04",
+  "fields": {
+   "name": "فيتراك مربى لابيت توت الغابة / فراولة + توت ٢٢٠ جم",
+   "size": "٢٢٠ جم",
+   "price": 49.95,
+   "oldPrice": 59.95,
+   "packCount": null,
+   "sizeValue": 220.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 227.05,
+   "pricePerPiece": 49.95,
+   "productKey": "فيتراكمربىلابيتتوتالغابةفراولةتوت٢٢٠جم",
+   "discountCalc": 16.7,
+   "srcBox": [
+    75,
+    17,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-05",
+  "fields": {
+   "name": "هارفست فول مدمس مصفى سادة ٤٠٠ جم ٢ قطعة",
+   "size": "٤٠٠ جم",
+   "price": 45.95,
+   "oldPrice": 50.0,
+   "packCount": 2,
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 114.88,
+   "pricePerPiece": 22.98,
+   "productKey": "هارفستفولمدمسمصفىسادة٤٠٠جم٢قطعة",
+   "discountCalc": 8.1,
+   "srcBox": [
+    1.5,
+    32,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-06",
+  "fields": {
+   "name": "هارفست فول ٤٠٠ جم ٢ قطعة",
+   "size": "٤٠٠ جم",
+   "price": 35.95,
+   "oldPrice": 36.95,
+   "packCount": 2,
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 89.88,
+   "pricePerPiece": 17.98,
+   "productKey": "هارفستفول٤٠٠جم٢قطعة",
+   "discountCalc": 2.7,
+   "srcBox": [
+    26,
+    32,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-07",
+  "fields": {
+   "name": "الرشيدي الميزان فول سادة ٤٠٠ جم",
+   "size": "٤٠٠ جم",
+   "price": 17.95,
+   "oldPrice": 24.0,
+   "packCount": null,
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 44.88,
+   "pricePerPiece": 17.95,
+   "productKey": "الرشيديالميزانفولسادة٤٠٠جم",
+   "discountCalc": 25.2,
+   "srcBox": [
+    50.5,
+    32,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-08",
+  "fields": {
+   "name": "الرشيدي الميزان طحينة ٤٥٠ جم",
+   "size": "٤٥٠ جم",
+   "price": 115.95,
+   "oldPrice": 127.0,
+   "packCount": null,
+   "sizeValue": 450.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 257.67,
+   "pricePerPiece": 115.95,
+   "productKey": "الرشيديالميزانطحينة٤٥٠جم",
+   "discountCalc": 8.7,
+   "srcBox": [
+    75,
+    32,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-09",
+  "fields": {
+   "name": "هاينز كاتشب ٢٨٥ جم + مايونيز ٢٨٥ جم",
+   "size": "٢٨٥ جم",
+   "price": 85.95,
+   "oldPrice": 96.5,
+   "packCount": null,
+   "sizeValue": 285.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 301.58,
+   "pricePerPiece": 85.95,
+   "productKey": "هاينزكاتشب٢٨٥جممايونيز٢٨٥جم",
+   "discountCalc": 10.9,
+   "srcBox": [
+    1.5,
+    47,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-10",
+  "fields": {
+   "name": "هاينز صلصة ٣٦٠ جم ٢ قطعة",
+   "size": "٣٦٠ جم",
+   "price": 78.95,
+   "oldPrice": 81.0,
+   "packCount": 2,
+   "sizeValue": 360.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 219.31,
+   "pricePerPiece": 39.48,
+   "productKey": "هاينزصلصة٣٦٠جم٢قطعة",
+   "discountCalc": 2.5,
+   "srcBox": [
+    26,
+    47,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-11",
+  "fields": {
+   "name": "وادي فود صلصة ٣٦٠ جم تركيز ١٨٪",
+   "size": "٣٦٠ جم",
+   "price": 29.95,
+   "oldPrice": 34.95,
+   "packCount": null,
+   "sizeValue": 360.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 83.19,
+   "pricePerPiece": 29.95,
+   "productKey": "واديفودصلصة٣٦٠جمتركيز١٨٪",
+   "discountCalc": 14.3,
+   "srcBox": [
+    50.5,
+    47,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-12",
+  "fields": {
+   "name": "هارفست فول انواع ٤٠٠ جم",
+   "size": "٤٠٠ جم",
+   "price": 22.95,
+   "oldPrice": 25.95,
+   "packCount": null,
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 57.38,
+   "pricePerPiece": 22.95,
+   "productKey": "هارفستفولانواع٤٠٠جم",
+   "discountCalc": 11.6,
+   "srcBox": [
+    75,
+    47,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-13",
+  "fields": {
+   "name": "فرصة / الفنان دقيق ١ كجم",
+   "size": "١ كجم",
+   "price": 26.95,
+   "oldPrice": 29.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 26.95,
+   "pricePerPiece": 26.95,
+   "productKey": "فرصةالفناندقيق١كجم",
+   "discountCalc": 10.0,
+   "srcBox": [
+    1.5,
+    62,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-14",
+  "fields": {
+   "name": "وادي فود خل طبيعي ١ لتر",
+   "size": "١ لتر",
+   "price": 17.5,
+   "oldPrice": 19.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم",
+   "unitPrice": 17.5,
+   "pricePerPiece": 17.5,
+   "productKey": "واديفودخلطبيعي١لتر",
+   "discountCalc": 12.3,
+   "srcBox": [
+    26,
+    62,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-15",
+  "fields": {
+   "name": "كوكس ملح ٧٠٠ جم",
+   "size": "٧٠٠ جم",
+   "price": 16.95,
+   "oldPrice": 18.5,
+   "packCount": null,
+   "sizeValue": 700.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 24.21,
+   "pricePerPiece": 16.95,
+   "productKey": "كوكسملح٧٠٠جم",
+   "discountCalc": 8.4,
+   "srcBox": [
+    50.5,
+    62,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-16",
+  "fields": {
+   "name": "هاينز مايونيز دوي باك ٢٨٥ جم ٢ قطعة",
+   "size": "٢٨٥ جم",
+   "price": 87.95,
+   "oldPrice": 95.0,
+   "packCount": 2,
+   "sizeValue": 285.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 308.6,
+   "pricePerPiece": 43.98,
+   "productKey": "هاينزمايونيزدويباك٢٨٥جم٢قطعة",
+   "discountCalc": 7.4,
+   "srcBox": [
+    75,
+    62,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-17",
+  "fields": {
+   "name": "الضحى مكرونة بصوص الترفيل ١٦٠ جم",
+   "size": "١٦٠ جم",
+   "price": 35.95,
+   "oldPrice": 41.0,
+   "packCount": null,
+   "sizeValue": 160.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 224.69,
+   "pricePerPiece": 35.95,
+   "productKey": "الضحىمكرونةبصوصالترفيل١٦٠جم",
+   "discountCalc": 12.3,
+   "srcBox": [
+    1.5,
+    77,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-18",
+  "fields": {
+   "name": "الضحى مكرونة بصوص البيستو ١٨٠ جم",
+   "size": "١٨٠ جم",
+   "price": 21.95,
+   "oldPrice": 25.95,
+   "packCount": null,
+   "sizeValue": 180.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 121.94,
+   "pricePerPiece": 21.95,
+   "productKey": "الضحىمكرونةبصوصالبيستو١٨٠جم",
+   "discountCalc": 15.4,
+   "srcBox": [
+    26,
+    77,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-19",
+  "fields": {
+   "name": "الضحى مكرونة المشوية ١٨٠ جم",
+   "size": "١٨٠ جم",
+   "price": 24.95,
+   "oldPrice": 29.25,
+   "packCount": null,
+   "sizeValue": 180.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 138.61,
+   "pricePerPiece": 24.95,
+   "productKey": "الضحىمكرونةالمشوية١٨٠جم",
+   "discountCalc": 14.7,
+   "srcBox": [
+    50.5,
+    77,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-20",
+  "fields": {
+   "name": "الضحى مكرونة الطماطم الإيطالي ١٨٠ جم",
+   "size": "١٨٠ جم",
+   "price": 27.95,
+   "oldPrice": 34.5,
+   "packCount": null,
+   "sizeValue": 180.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 155.28,
+   "pricePerPiece": 27.95,
+   "productKey": "الضحىمكرونةالطماطمالإيطالي١٨٠جم",
+   "discountCalc": 19.0,
+   "srcBox": [
+    75,
+    77,
+    23,
+    12
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p28-21",
+  "fields": {
+   "name": "الجومس نودلز نكهة الدجاج / خضار / لحم ٧٠ جم",
+   "size": "٧٠ جم",
+   "price": 6.5,
+   "oldPrice": 7.25,
+   "packCount": null,
+   "sizeValue": 70.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 92.86,
+   "pricePerPiece": 6.5,
+   "productKey": "الجومسنودلزنكهةالدجاجخضارلحم٧٠جم",
+   "discountCalc": 10.3,
+   "srcBox": [
+    75,
+    89,
+    23,
+    9
+   ]
+  }
+ }
+]
