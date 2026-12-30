@@ -1,0 +1,230 @@
+[
+ {
+  "id": "alrayah-hny-p05-02",
+  "fields": {
+   "name": "اسكالوب كندوز بلدي صافي ١ كجم",
+   "oldPrice": 555.5,
+   "size": "١ كجم",
+   "price": 509.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 509.95,
+   "pricePerPiece": 509.95,
+   "productKey": "اسكالوبكندوزبلديصافي١كجم",
+   "discountCalc": 8.2
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-04",
+  "fields": {
+   "oldPrice": 533.25,
+   "size": "١ كجم",
+   "price": 459.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 459.95,
+   "pricePerPiece": 459.95,
+   "productKey": "رقبةضاني١كجم",
+   "discountCalc": 13.7
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-05",
+  "fields": {
+   "oldPrice": 533.25,
+   "size": "١ كجم",
+   "price": 479.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 479.95,
+   "pricePerPiece": 479.95,
+   "productKey": "كتفضانيبلدي١كجم",
+   "discountCalc": 10.0
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-06",
+  "fields": {
+   "name": "كفتة سيج / برجر مخصوص ١ كجم",
+   "oldPrice": 353.5,
+   "size": "١ كجم",
+   "price": 324.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 324.95,
+   "pricePerPiece": 324.95,
+   "productKey": "كفتةسيجبرجرمخصوص١كجم",
+   "discountCalc": 8.1
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-08",
+  "fields": {
+   "name": "كبدة امريكي ١ كجم",
+   "oldPrice": 222.25,
+   "size": "١ كجم",
+   "price": 199.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 199.95,
+   "pricePerPiece": 199.95,
+   "productKey": "كبدةامريكي١كجم",
+   "discountCalc": 10.0
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-10",
+  "fields": {
+   "oldPrice": 299.95,
+   "size": "١ كجم",
+   "price": 269.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 269.95,
+   "pricePerPiece": 269.95,
+   "productKey": "لحممفروممستورد١كجم",
+   "discountCalc": 10.0
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-11",
+  "fields": {
+   "oldPrice": 543.25,
+   "size": "١ كجم",
+   "price": 459.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 459.95,
+   "pricePerPiece": 459.95,
+   "productKey": "كبدةضانيبلدي١كجم",
+   "discountCalc": 15.3
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-14",
+  "fields": {
+   "name": "وراك رومي فريش ١ كجم",
+   "size": "١ كجم",
+   "price": 154.95,
+   "oldPrice": 197.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 154.95,
+   "pricePerPiece": 154.95,
+   "productKey": "وراكروميفريش١كجم",
+   "discountCalc": 21.7
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-15",
+  "fields": {
+   "name": "كبدة ضاني مستوردة ١ كجم",
+   "oldPrice": 257.5,
+   "size": "١ كجم",
+   "price": 239.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 239.95,
+   "pricePerPiece": 239.95,
+   "productKey": "كبدةضانيمستوردة١كجم",
+   "discountCalc": 6.8
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-16",
+  "fields": {
+   "name": "ممبار بلدي جاهز للحشو ٥٠٠ جم ٣ متر تقريبا",
+   "oldPrice": 80.0,
+   "size": "٥٠٠ جم",
+   "price": 74.95,
+   "packCount": null,
+   "sizeValue": 500.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 149.9,
+   "pricePerPiece": 74.95,
+   "productKey": "ممباربلديجاهزللحشو٥٠٠جم٣مترتقريبا",
+   "discountCalc": 6.3
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-17",
+  "fields": {
+   "name": "سنايل كفتة ارز / ممبار محشي ٧٠٠ جم",
+   "size": "٧٠٠ جم",
+   "oldPrice": 154.95,
+   "price": 129.95,
+   "packCount": null,
+   "sizeValue": 700.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 185.64,
+   "pricePerPiece": 129.95,
+   "productKey": "سنايلكفتةارزممبارمحشي٧٠٠جم",
+   "discountCalc": 16.1
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-18",
+  "fields": {
+   "oldPrice": 259.95,
+   "size": "١ كجم",
+   "price": 234.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 234.95,
+   "pricePerPiece": 234.95,
+   "productKey": "سجقدجاج١كجم",
+   "discountCalc": 9.6
+  }
+ },
+ {
+  "id": "alrayah-hny-p05-19",
+  "fields": {
+   "oldPrice": 199.95,
+   "size": "١ كجم",
+   "price": 184.95,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 184.95,
+   "pricePerPiece": 184.95,
+   "productKey": "شيشدجاجرومي١كجم",
+   "discountCalc": 7.5
+  }
+ }
+]
