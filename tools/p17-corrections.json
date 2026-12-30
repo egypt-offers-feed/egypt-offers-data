@@ -1,0 +1,218 @@
+[
+ {
+  "id": "alrayah-hny-p17-01",
+  "fields": {
+   "name": "ديك رومي مجمد ١ كجم",
+   "productKey": "ديكروميمجمد١كجم",
+   "price": 279.95,
+   "discountCalc": 3.4,
+   "srcBox": [
+    1.5,
+    19,
+    23,
+    18.4
+   ],
+   "unitPrice": 279.95
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-02",
+  "fields": {
+   "discountCalc": 10.3,
+   "srcBox": [
+    26,
+    19,
+    23,
+    18.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-03",
+  "fields": {
+   "discountCalc": 16.7,
+   "srcBox": [
+    50.5,
+    19,
+    23,
+    18.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-04",
+  "fields": {
+   "oldPrice": 49.95,
+   "discountCalc": 30.0,
+   "srcBox": [
+    75,
+    19,
+    23,
+    18.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-05",
+  "fields": {
+   "oldPrice": 54.95,
+   "discountCalc": 9.1,
+   "srcBox": [
+    1.5,
+    38.2,
+    23,
+    18.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-06",
+  "fields": {
+   "discountCalc": 29.5,
+   "srcBox": [
+    26,
+    38.2,
+    23,
+    18.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-07",
+  "fields": {
+   "name": "بدوي جلاش ٣٥٠ جم",
+   "productKey": "بدويجلاش٣٥٠جم",
+   "size": "٣٥٠ جم",
+   "sizeValue": 350.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 42.71,
+   "discountCalc": 21.1,
+   "srcBox": [
+    50.5,
+    38.2,
+    23,
+    18.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-08",
+  "fields": {
+   "name": "شهر زاد ملوخية ٤٠٠ جم",
+   "productKey": "شهرزادملوخية٤٠٠جم",
+   "discountCalc": 31.7,
+   "srcBox": [
+    75,
+    38.2,
+    23,
+    18.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-09",
+  "fields": {
+   "name": "أشهي بانيه سادة ٤٠٠ جم",
+   "productKey": "أشهيبانيهسادة٤٠٠جم",
+   "discountCalc": 18.0,
+   "srcBox": [
+    1.5,
+    57,
+    23,
+    18.8
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-10",
+  "fields": {
+   "name": "عشرة على عشرة كلمارى ٤٠٠ جم",
+   "productKey": "عشرةعلىعشرةكلمارى٤٠٠جم",
+   "discountCalc": 9.3,
+   "srcBox": [
+    26,
+    57,
+    23,
+    18.8
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-11",
+  "fields": {
+   "discountCalc": 19.4,
+   "srcBox": [
+    50.5,
+    57,
+    23,
+    18.8
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-12",
+  "fields": {
+   "discountCalc": 16.2,
+   "srcBox": [
+    75,
+    57,
+    23,
+    18.8
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-13",
+  "fields": {
+   "name": "ميتكو برجر بقري ١ كجم",
+   "productKey": "ميتكوبرجربقري١كجم",
+   "discountCalc": 11.6,
+   "srcBox": [
+    1.5,
+    76,
+    23,
+    19.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-14",
+  "fields": {
+   "name": "ميتكو كفتة بقري ٤٠٠ جم",
+   "productKey": "ميتكوكفتةبقري٤٠٠جم",
+   "discountCalc": 20.0,
+   "srcBox": [
+    26,
+    76,
+    23,
+    19.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-15",
+  "fields": {
+   "discountCalc": 10.6,
+   "srcBox": [
+    50.5,
+    76,
+    23,
+    19.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p17-16",
+  "fields": {
+   "discountCalc": 24.6,
+   "srcBox": [
+    75,
+    76,
+    23,
+    19.4
+   ]
+  }
+ }
+]
