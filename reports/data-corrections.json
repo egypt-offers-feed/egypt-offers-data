@@ -6152,5 +6152,101 @@
   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p14",
   "source": "الطباعة — إعادة بناء الراية ص١٤ (٣٠ ديسمبر)",
   "note": "٩ صفوف ظاهرة: الأسعار والأسماء والمقاسات طابقت الطباعة كلها، التصحيح الوحيد هو الصناديق (كانت مزحلقة فوق الكارت ومبتشملش الاسم)."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p16-01",
+  "store": "الراية ماركت",
+  "field": "name",
+  "old": "كوكي تشانكن ناجتس ٦٠ قطعة",
+  "new": "كوكي تشانكن ناجتس ٦٠ قطعة مع بطاطس",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p16",
+  "source": "الطباعة — إعادة بناء الراية ص١٦ (٣٠ ديسمبر)",
+  "note": "ص١٦: الاسم من الطباعة."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p16-03",
+  "store": "الراية ماركت",
+  "field": "name",
+  "old": "كوكي تشانكن ستريبس عادي أو حار اكسترا",
+  "new": "كوكي تشانكن ستريبس عادي أو حار ١ كيلو",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p16",
+  "source": "الطباعة — إعادة بناء الراية ص١٦ (٣٠ ديسمبر)",
+  "note": "ص١٦: الاسم من الطباعة."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p16-03",
+  "store": "الراية ماركت",
+  "field": "size/sizeValue/unitPrice",
+  "old": "(فاضي)",
+  "new": "١ كيلو / 299.95",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p16",
+  "source": "الطباعة — إعادة بناء الراية ص١٦ (٣٠ ديسمبر)",
+  "note": "ص١٦: «اكسترا» اللي كانت في الاسم هي «١ كيلو» — المقاس اتقرأ من الطباعة."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p16-04",
+  "store": "الراية ماركت",
+  "field": "name",
+  "old": "كوكي وجبة الدجاج ١٢ قطعة عادي ومقرمش",
+  "new": "كوكي وجبة الدجاج ١٢ قطعة عادي مع بطاطس",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p16",
+  "source": "الطباعة — إعادة بناء الراية ص١٦ (٣٠ ديسمبر)",
+  "note": "ص١٦: الاسم من الطباعة."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p16-04",
+  "store": "الراية ماركت",
+  "field": "oldPrice",
+  "old": "275.95",
+  "new": "275.50",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p16",
+  "source": "الطباعة — إعادة بناء الراية ص١٦ (٣٠ ديسمبر)",
+  "note": "ص١٦: السعر القديم 275.50 من الطباعة."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p16-06",
+  "store": "الراية ماركت",
+  "field": "name",
+  "old": "كوكي كريسب ستريبس بالزيت ٤٠٠ جم",
+  "new": "كوكي كريسبي ستريبس باردة ٤٠٠ جم",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p16",
+  "source": "الطباعة — إعادة بناء الراية ص١٦ (٣٠ ديسمبر)",
+  "note": "ص١٦: الاسم من الطباعة."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p16-07",
+  "store": "الراية ماركت",
+  "field": "name",
+  "old": "كوكي دجوس الدجاج ٧٠٠ جرام عادي أو حار",
+  "new": "كوكي ديبوس الدجاج ٧٠٠ جرام عادي أو حار",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p16",
+  "source": "الطباعة — إعادة بناء الراية ص١٦ (٣٠ ديسمبر)",
+  "note": "ص١٦: الاسم من الطباعة."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "unhide",
+  "id": "alrayah-hny p16",
+  "store": "الراية ماركت",
+  "field": "display",
+  "old": "مخفي",
+  "new": "ظاهر",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p16",
+  "source": "الطباعة — إعادة بناء الراية ص١٦ (٣٠ ديسمبر)",
+  "note": "٩ صفوف ظاهرة + صناديق موسّعة تشمل الاسم والسعر."
  }
 ]

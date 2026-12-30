@@ -1,0 +1,124 @@
+[
+ {
+  "id": "alrayah-hny-p16-01",
+  "fields": {
+   "name": "كوكي تشانكن ناجتس ٦٠ قطعة مع بطاطس",
+   "productKey": "كوكيتشانكنناجتس٦٠قطعةمعبطاطس",
+   "discountCalc": 9.9,
+   "srcBox": [
+    1,
+    23.5,
+    23,
+    24.9
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p16-02",
+  "fields": {
+   "discountCalc": 6.4,
+   "srcBox": [
+    26,
+    23.5,
+    23,
+    24.9
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p16-03",
+  "fields": {
+   "name": "كوكي تشانكن ستريبس عادي أو حار ١ كيلو",
+   "productKey": "كوكيتشانكنستريبسعاديأوحار١كيلو",
+   "size": "١ كيلو",
+   "sizeValue": 1000.0,
+   "unitPrice": 299.95,
+   "discountCalc": 7.7,
+   "srcBox": [
+    51,
+    23.5,
+    23,
+    24.9
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p16-04",
+  "fields": {
+   "name": "كوكي وجبة الدجاج ١٢ قطعة عادي مع بطاطس",
+   "productKey": "كوكيوجبةالدجاج١٢قطعةعاديمعبطاطس",
+   "oldPrice": 275.5,
+   "discountCalc": 7.5,
+   "srcBox": [
+    76,
+    23.5,
+    23,
+    24.9
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p16-05",
+  "fields": {
+   "discountCalc": 2.0,
+   "srcBox": [
+    7,
+    48.4,
+    28,
+    23.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p16-06",
+  "fields": {
+   "name": "كوكي كريسبي ستريبس باردة ٤٠٠ جم",
+   "productKey": "كوكيكريسبيستريبسباردة٤٠٠جم",
+   "discountCalc": 7.5,
+   "srcBox": [
+    39,
+    48.4,
+    28,
+    23.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p16-07",
+  "fields": {
+   "name": "كوكي ديبوس الدجاج ٧٠٠ جرام عادي أو حار",
+   "productKey": "كوكيديبوسالدجاج٧٠٠جرامعاديأوحار",
+   "discountCalc": 2.6,
+   "srcBox": [
+    69,
+    48.4,
+    28,
+    23.4
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p16-08",
+  "fields": {
+   "discountCalc": 5.9,
+   "srcBox": [
+    24,
+    72.0,
+    27,
+    24.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p16-09",
+  "fields": {
+   "discountCalc": 5.2,
+   "srcBox": [
+    52,
+    72.0,
+    27,
+    24.5
+   ]
+  }
+ }
+]
