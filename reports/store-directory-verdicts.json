@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-30",
   "rule": "One verdict per store, written by the daily 04:00 review. Only a value the store publishes on its own site or flyer is recorded; a field nobody publishes stays empty. deadEnds lists routes already tried so the next run does not repeat them.",
   "codesAndInstallments": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-30",
     "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
-    "result": "Read 24 Dec through the ?q= URLs: HyperOne 12 months 0% (01/11/2026-31/12/2026), Fathallah Markets 6 months 0% (01/11/2026-31/12/2026), Carrefour up to 20% discount online (01/09/2026-31/12/2026). The cards now read 'Expires soon on 31/12/2026' instead of 'Valid until 31/12/2026'; the dates are unchanged, so codes.json and bank-offers.json were left untouched.",
-    "howToRead": "Open https://www.cibeg.com/en/personal/cib-offers/offers?q=HyperOne (and ?q=Fathalla, ?q=Carrefour) in the browser and read the page text: the offers list is paginated 12 of 74, so the plain page does not show every supermarket card, and the page's own search box is flaky in the browser (the submit button sits under the nav autocomplete). The ?q= URL is the reliable route."
+    "result": "Read 30 Dec on config-b: HyperOne 12 months 0% (01/11/2026-31/12/2026), Fathallah Markets 6 months 0% (01/11/2026-31/12/2026), Carrefour up to 20% discount online (01/09/2026-31/12/2026), all still flagged 'Expires soon on 31/12/2026'. Unchanged, so codes.json and bank-offers.json were left untouched.",
+    "howToRead": "Open https://www.cibeg.com/en/personal/cib-offers/offers?q=HyperOne (and ?q=Fathalla, ?q=Carrefour) in the browser and read the page text. The list is paginated 12 of 74, so the plain page does not show every supermarket card. On 30 Dec the Imperva front end started answering config-h with 'Access denied - Error 16' (incident 102400250642485090-288334877068101223); config-b loaded the same URLs normally, so use config-b for cibeg.com and keep the request count low."
   },
   "stores": [
     {
@@ -191,7 +191,7 @@
     {
       "store": "بيت الجملة",
       "verdict": "verified",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://www.bgomla.com/contactus",
         "https://www.bgomla.com/branches"
@@ -208,7 +208,7 @@
     {
       "store": "فتح الله ماركت",
       "verdict": "verified",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://www.fathallamarket.com.eg/"
       ],
@@ -299,7 +299,7 @@
     {
       "store": "سبينس",
       "verdict": "verified",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-30",
       "sources": [
         "https://spinneys-egypt.com/ar/stores",
         "https://spinneys-egypt.com/ar/contact"
