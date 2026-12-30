@@ -496,6 +496,21 @@ def build():
             'printedSavings': None,
             'discountCalc': round((op - pr) * 100.0 / op, 1) if op else None,
         })
+
+    # --- تصحيحات تدقيق ص٢٠ (٣٠ ديسمبر ٢٠٢٦) من الطباعة: tools/p20-corrections.json ---
+    cpath = os.path.join(HERE, 'tools', 'p20-corrections.json')
+    if os.path.exists(cpath):
+        corr = json.load(open(cpath, encoding='utf-8'))
+        idx = {r['id']: r for r in out}
+        for c in corr:
+            if c.get('new_row'):
+                out.append(c['row'])
+            elif c['id'] in idx:
+                for k, v in c['fields'].items():
+                    if v is None:
+                        idx[c['id']].pop(k, None)
+                    else:
+                        idx[c['id']][k] = v
     return out
 
 

@@ -1,0 +1,716 @@
+[
+ {
+  "id": "alrayah-hny-p20-01",
+  "fields": {
+   "name": "كادبوري شيكولاتة ساخنة مشروب بودرة ٣٠ جم ٣ قطع",
+   "size": "٣٠ جم",
+   "price": 36.0,
+   "oldPrice": 41.85,
+   "packCount": 3,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "unitPrice": null,
+   "pricePerPiece": 12.0,
+   "productKey": "كادبوريشيكولاتةساخنةمشروببودرة٣٠جم٣قطع",
+   "discountCalc": 14.0,
+   "srcBox": [
+    1,
+    18,
+    18,
+    17
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-02",
+  "fields": {
+   "name": "كادبوري شيكولاتة ساخنة مشروب بودرة ٣٠ جم برطمان",
+   "size": "٣٠ جم",
+   "price": 99.95,
+   "oldPrice": 120.75,
+   "packCount": null,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "unitPrice": null,
+   "pricePerPiece": 99.95,
+   "productKey": "كادبوريشيكولاتةساخنةمشروببودرة٣٠جمبرطمان",
+   "discountCalc": 17.2,
+   "srcBox": [
+    20,
+    18,
+    18,
+    17
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-03",
+  "fields": {
+   "name": "لاتريا لبن بودر كامل الدسم ٤٠٠ جم كيس",
+   "size": "٤٠٠ جم",
+   "price": 79.95,
+   "oldPrice": 91.5,
+   "packCount": null,
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 199.88,
+   "pricePerPiece": 79.95,
+   "productKey": "لاتريالبنبودركاملالدسم٤٠٠جمكيس",
+   "discountCalc": 12.6,
+   "srcBox": [
+    39,
+    18,
+    18,
+    17
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-04",
+  "fields": {
+   "name": "ميرو لبن مجفف كامل الدسم ٢٥٠٠ جم",
+   "size": "٢٥٠٠ جم",
+   "price": 524.95,
+   "oldPrice": 588.0,
+   "packCount": null,
+   "sizeValue": 2500.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 209.98,
+   "pricePerPiece": 524.95,
+   "productKey": "ميرولبنمجففكاملالدسم٢٥٠٠جم",
+   "discountCalc": 10.7,
+   "srcBox": [
+    58,
+    18,
+    20,
+    17
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-05",
+  "fields": {
+   "name": "لبن لينيتا تتراباك كامل الدسم / خالي الدسم ١ كجم",
+   "size": "١ كجم",
+   "price": 53.95,
+   "oldPrice": 58.5,
+   "packCount": null,
+   "sizeValue": 1000.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 53.95,
+   "pricePerPiece": 53.95,
+   "productKey": "لبنلينيتاتتراباككاملالدسمخاليالدسم١كجم",
+   "discountCalc": 7.8,
+   "srcBox": [
+    79,
+    18,
+    20,
+    17
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-06",
+  "fields": {
+   "name": "ابو عوف نسكافيه ٣×١ ظرف علبة ١٢ ظرف",
+   "size": "١٢ ظرف",
+   "price": 109.95,
+   "oldPrice": 122.0,
+   "packCount": 12,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "unitPrice": null,
+   "pricePerPiece": 9.16,
+   "productKey": "ابوعوفنسكافيه٣١ظرفعلبة١٢ظرف",
+   "discountCalc": 9.9,
+   "srcBox": [
+    1,
+    34,
+    23,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-07",
+  "fields": {
+   "name": "امتنان كاكاو خام RAW CACAO ١٠٠ جم",
+   "size": "١٠٠ جم",
+   "price": 120.0,
+   "oldPrice": 151.5,
+   "packCount": null,
+   "sizeValue": 100.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 1200.0,
+   "pricePerPiece": 120.0,
+   "productKey": "امتنانكاكاوخامRAWCACAO١٠٠جم",
+   "discountCalc": 20.8,
+   "srcBox": [
+    25,
+    34,
+    23,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-08",
+  "fields": {
+   "name": "ابو عوف هوت شوكلت ١٥٠ جم",
+   "size": "١٥٠ جم",
+   "price": 85.0,
+   "oldPrice": 112.0,
+   "packCount": null,
+   "sizeValue": 150.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 566.67,
+   "pricePerPiece": 85.0,
+   "productKey": "ابوعوفهوتشوكلت١٥٠جم",
+   "discountCalc": 24.1,
+   "srcBox": [
+    49,
+    34,
+    23,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-09",
+  "fields": {
+   "name": "ابو عوف سحلب ٢٠٠ جم",
+   "size": "٢٠٠ جم",
+   "price": 69.95,
+   "oldPrice": 89.5,
+   "packCount": null,
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 349.75,
+   "pricePerPiece": 69.95,
+   "productKey": "ابوعوفسحلب٢٠٠جم",
+   "discountCalc": 21.8,
+   "srcBox": [
+    73,
+    34,
+    26,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-10",
+  "fields": {
+   "name": "بن شاهين شرقي محوج ٢٠٠ جم",
+   "size": "٢٠٠ جم",
+   "price": 189.95,
+   "oldPrice": 225.0,
+   "packCount": null,
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 949.75,
+   "pricePerPiece": 189.95,
+   "productKey": "بنشاهينشرقيمحوج٢٠٠جم",
+   "discountCalc": 15.6,
+   "srcBox": [
+    1,
+    50,
+    11.5,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-10a",
+  "new_row": true,
+  "row": {
+   "id": "alrayah-hny-p20-10a",
+   "store": "الراية ماركت",
+   "name": "بن شاهين شرقي سادة ٢٠٠ جم",
+   "price": 149.95,
+   "oldPrice": 175.0,
+   "startDate": "2026-12-27",
+   "endDate": "2027-01-09",
+   "dateText": "من ٢٧ ديسمبر ٢٠٢٦ إلى ٩ يناير ٢٠٢٧ أو حتى نفاد الكمية",
+   "endType": "date",
+   "category": "بقالة",
+   "image": "",
+   "size": "٢٠٠ جم",
+   "alsoAt": [],
+   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p20",
+   "pageNo": 20,
+   "flyerFile": "magazines/alrayah-market/happy-new-year-offers/p20.jpg",
+   "srcBox": [
+    13,
+    50,
+    11,
+    16
+   ],
+   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/happy-new-year-offers",
+   "qtyText": "",
+   "qtyBasis": "name",
+   "pricePerPiece": 149.95,
+   "productKey": "بنشاهينشرقيسادة٢٠٠جم",
+   "availabilityNote": "حتى نفاد الكمية",
+   "branchNote": "",
+   "packCount": null,
+   "printedDiscount": null,
+   "printedSavings": null,
+   "discountCalc": 14.3,
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 749.75
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-11",
+  "fields": {
+   "name": "تي بريك شاي كرك ٢٥ جم علبة ١٨ ظرف",
+   "size": "٢٥ جم",
+   "price": 104.95,
+   "oldPrice": 118.0,
+   "packCount": 18,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "unitPrice": null,
+   "pricePerPiece": 5.83,
+   "productKey": "تيبريكشايكرك٢٥جمعلبة١٨ظرف",
+   "discountCalc": 11.1,
+   "srcBox": [
+    25,
+    50,
+    23,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-12",
+  "fields": {
+   "name": "مصر كافيه قهوة سريعة الذوبان كيس ٢٠٠ جم",
+   "size": "٢٠٠ جم",
+   "price": 248.95,
+   "oldPrice": 263.25,
+   "packCount": null,
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 1244.75,
+   "pricePerPiece": 248.95,
+   "productKey": "مصركافيهقهوةسريعةالذوبانكيس٢٠٠جم",
+   "discountCalc": 5.4,
+   "srcBox": [
+    49,
+    50,
+    23,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-13",
+  "fields": {
+   "name": "ابو عوف كابتشينو فانيلا / كلاسيك / بندق / موكا ٨ ظرف",
+   "size": "٨ ظرف",
+   "price": 74.95,
+   "oldPrice": 80.0,
+   "packCount": 8,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "unitPrice": null,
+   "pricePerPiece": 9.37,
+   "productKey": "ابوعوفكابتشينوفانيلاكلاسيكبندقموكا٨ظرف",
+   "discountCalc": 6.3,
+   "srcBox": [
+    73,
+    50,
+    26,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-14",
+  "fields": {
+   "name": "ليبتون شاي خرز ٢٥٠ جم",
+   "size": "٢٥٠ جم",
+   "price": 74.95,
+   "oldPrice": 81.0,
+   "packCount": null,
+   "sizeValue": 250.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 299.8,
+   "pricePerPiece": 74.95,
+   "productKey": "ليبتونشايخرز٢٥٠جم",
+   "discountCalc": 7.5,
+   "srcBox": [
+    1,
+    66,
+    11.5,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-14a",
+  "new_row": true,
+  "row": {
+   "id": "alrayah-hny-p20-14a",
+   "store": "الراية ماركت",
+   "name": "ليبتون شاي ناعم ٢٥٠ جم",
+   "price": 65.95,
+   "oldPrice": 67.95,
+   "startDate": "2026-12-27",
+   "endDate": "2027-01-09",
+   "dateText": "من ٢٧ ديسمبر ٢٠٢٦ إلى ٩ يناير ٢٠٢٧ أو حتى نفاد الكمية",
+   "endType": "date",
+   "category": "بقالة",
+   "image": "",
+   "size": "٢٥٠ جم",
+   "alsoAt": [],
+   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p20",
+   "pageNo": 20,
+   "flyerFile": "magazines/alrayah-market/happy-new-year-offers/p20.jpg",
+   "srcBox": [
+    13,
+    66,
+    11,
+    16
+   ],
+   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/happy-new-year-offers",
+   "qtyText": "",
+   "qtyBasis": "name",
+   "pricePerPiece": 65.95,
+   "productKey": "ليبتونشايناعم٢٥٠جم",
+   "availabilityNote": "حتى نفاد الكمية",
+   "branchNote": "",
+   "packCount": null,
+   "printedDiscount": null,
+   "printedSavings": null,
+   "discountCalc": 2.9,
+   "sizeValue": 250.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 263.8
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-15",
+  "fields": {
+   "name": "رويال شاي اخضر / اخضر بالنعناع ١٢ فتلة",
+   "size": "١٢ فتلة",
+   "price": 14.95,
+   "oldPrice": 17.0,
+   "packCount": null,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "unitPrice": null,
+   "pricePerPiece": 14.95,
+   "productKey": "رويالشاياخضراخضربالنعناع١٢فتلة",
+   "discountCalc": 12.1,
+   "srcBox": [
+    25,
+    66,
+    23,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-16",
+  "fields": {
+   "name": "رويال بقدونس و كرفس ١٢ فتلة",
+   "size": "١٢ فتلة",
+   "price": 16.95,
+   "oldPrice": 20.5,
+   "packCount": null,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "unitPrice": null,
+   "pricePerPiece": 16.95,
+   "productKey": "رويالبقدونسوكرفس١٢فتلة",
+   "discountCalc": 17.3,
+   "srcBox": [
+    49,
+    66,
+    11.5,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-16a",
+  "new_row": true,
+  "row": {
+   "id": "alrayah-hny-p20-16a",
+   "store": "الراية ماركت",
+   "name": "رويال ينسون / نعناع / كركديه ١٢ فتلة",
+   "price": 12.95,
+   "oldPrice": 15.5,
+   "startDate": "2026-12-27",
+   "endDate": "2027-01-09",
+   "dateText": "من ٢٧ ديسمبر ٢٠٢٦ إلى ٩ يناير ٢٠٢٧ أو حتى نفاد الكمية",
+   "endType": "date",
+   "category": "بقالة",
+   "image": "",
+   "size": "١٢ فتلة",
+   "alsoAt": [],
+   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p20",
+   "pageNo": 20,
+   "flyerFile": "magazines/alrayah-market/happy-new-year-offers/p20.jpg",
+   "srcBox": [
+    61,
+    66,
+    11,
+    16
+   ],
+   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/happy-new-year-offers",
+   "qtyText": "",
+   "qtyBasis": "name",
+   "pricePerPiece": 12.95,
+   "productKey": "رويالينسوننعناعكركديه١٢فتلة",
+   "availabilityNote": "حتى نفاد الكمية",
+   "branchNote": "",
+   "packCount": null,
+   "printedDiscount": null,
+   "printedSavings": null,
+   "discountCalc": 16.5
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-17",
+  "fields": {
+   "name": "ابو عوف بن محوج ٢٠٠ جم",
+   "size": "٢٠٠ جم",
+   "price": 269.95,
+   "oldPrice": 280.0,
+   "packCount": null,
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 1349.75,
+   "pricePerPiece": 269.95,
+   "productKey": "ابوعوفبنمحوج٢٠٠جم",
+   "discountCalc": 3.6,
+   "srcBox": [
+    73,
+    66,
+    13,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-17a",
+  "new_row": true,
+  "row": {
+   "id": "alrayah-hny-p20-17a",
+   "store": "الراية ماركت",
+   "name": "ابو عوف بن سادة ٢٠٠ جم",
+   "price": 199.95,
+   "oldPrice": 220.0,
+   "startDate": "2026-12-27",
+   "endDate": "2027-01-09",
+   "dateText": "من ٢٧ ديسمبر ٢٠٢٦ إلى ٩ يناير ٢٠٢٧ أو حتى نفاد الكمية",
+   "endType": "date",
+   "category": "بقالة",
+   "image": "",
+   "size": "٢٠٠ جم",
+   "alsoAt": [],
+   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p20",
+   "pageNo": 20,
+   "flyerFile": "magazines/alrayah-market/happy-new-year-offers/p20.jpg",
+   "srcBox": [
+    86.5,
+    66,
+    12.5,
+    16
+   ],
+   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/happy-new-year-offers",
+   "qtyText": "",
+   "qtyBasis": "name",
+   "pricePerPiece": 199.95,
+   "productKey": "ابوعوفبنسادة٢٠٠جم",
+   "availabilityNote": "حتى نفاد الكمية",
+   "branchNote": "",
+   "packCount": null,
+   "printedDiscount": null,
+   "printedSavings": null,
+   "discountCalc": 9.1,
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 999.75
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-18",
+  "fields": {
+   "name": "تانج عصير بودر مانجو / برتقال كيس ٤٠ جم",
+   "size": "٤٠ جم",
+   "price": 13.0,
+   "oldPrice": 14.0,
+   "packCount": null,
+   "sizeValue": 40.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 325.0,
+   "pricePerPiece": 13.0,
+   "productKey": "تانجعصيربودرمانجوبرتقالكيس٤٠جم",
+   "discountCalc": 7.1,
+   "srcBox": [
+    1,
+    82,
+    23,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-19",
+  "fields": {
+   "name": "اكوا دلتا مياه ١.٥ لتر ٦ مل كرتونة",
+   "size": "١.٥ لتر",
+   "price": 99.95,
+   "oldPrice": 120.0,
+   "packCount": 6,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "unitPrice": null,
+   "pricePerPiece": 16.66,
+   "productKey": "اكوادلتامياه١٥لتر٦ملكرتونة",
+   "discountCalc": 16.7,
+   "srcBox": [
+    25,
+    82,
+    23,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-20",
+  "fields": {
+   "name": "رويال شاي اسود ٢٠ فتلة",
+   "size": "٢٠ فتلة",
+   "price": 22.95,
+   "oldPrice": 27.25,
+   "packCount": null,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "unitPrice": null,
+   "pricePerPiece": 22.95,
+   "productKey": "رويالشاياسود٢٠فتلة",
+   "discountCalc": 15.8,
+   "srcBox": [
+    61,
+    82,
+    11,
+    16
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-20a",
+  "new_row": true,
+  "row": {
+   "id": "alrayah-hny-p20-20a",
+   "store": "الراية ماركت",
+   "name": "رويال شاي اسود ١٠٠ فتلة",
+   "price": 89.95,
+   "oldPrice": 109.0,
+   "startDate": "2026-12-27",
+   "endDate": "2027-01-09",
+   "dateText": "من ٢٧ ديسمبر ٢٠٢٦ إلى ٩ يناير ٢٠٢٧ أو حتى نفاد الكمية",
+   "endType": "date",
+   "category": "بقالة",
+   "image": "",
+   "size": "١٠٠ فتلة",
+   "alsoAt": [],
+   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p20",
+   "pageNo": 20,
+   "flyerFile": "magazines/alrayah-market/happy-new-year-offers/p20.jpg",
+   "srcBox": [
+    49,
+    82,
+    11.5,
+    16
+   ],
+   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/happy-new-year-offers",
+   "qtyText": "",
+   "qtyBasis": "name",
+   "pricePerPiece": 89.95,
+   "productKey": "رويالشاياسود١٠٠فتلة",
+   "availabilityNote": "حتى نفاد الكمية",
+   "branchNote": "",
+   "packCount": null,
+   "printedDiscount": null,
+   "printedSavings": null,
+   "discountCalc": 17.5
+  }
+ },
+ {
+  "id": "alrayah-hny-p20-21",
+  "fields": {
+   "name": "ليبتون شاي ٢٥ فتلة",
+   "size": "٢٥ فتلة",
+   "price": 32.95,
+   "oldPrice": 35.0,
+   "packCount": null,
+   "sizeValue": null,
+   "sizeUnit": null,
+   "unitBasis": null,
+   "unitType": null,
+   "unitPrice": null,
+   "pricePerPiece": 32.95,
+   "productKey": "ليبتونشاي٢٥فتلة",
+   "discountCalc": 5.9,
+   "srcBox": [
+    73,
+    82,
+    26,
+    16
+   ]
+  }
+ }
+]
