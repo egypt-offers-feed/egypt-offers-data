@@ -58,7 +58,7 @@ def build():
                 'sizeValue': None,
                 'sizeUnit': None,
                 'srcPage': '%s/p%02d' % (DIR, page),
-                'srcBox': [x, y, w, h],
+                'srcBox': [round(x*100,1), round(y*100,1), round(w*100,1), round(h*100,1)],
                 'pageNo': page,
                 'srcWeb': SRC,
                 'flyerFile': '%s/p%02d.jpg' % (DIR, page),
