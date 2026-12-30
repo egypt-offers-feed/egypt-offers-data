@@ -5264,5 +5264,41 @@
   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p07",
   "source": "الطباعة — إعادة بناء الراية ص٧ (٣٠ ديسمبر)",
   "note": "ص٧: الطباعة «باولا»."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p08-03",
+  "store": "الراية ماركت",
+  "field": "name",
+  "old": "اللشون بقري سادة / رندون / فلفل اسود واللشون دجاج 200 جم",
+  "new": "اللشون بقري سادة / زيتون / فلفل اسود 200 جم",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p08",
+  "source": "الطباعة — إعادة بناء الراية ص٨ (٣٠ ديسمبر)",
+  "note": "ص٨: الطباعة «زيتون» مش «رندون»."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "split",
+  "id": "alrayah-hny-p08-03b",
+  "store": "الراية ماركت",
+  "field": "row",
+  "old": "صف مدموج (بقري + دجاج)",
+  "new": "اللشون دجاج سادة 200 جم",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p08",
+  "source": "الطباعة — إعادة بناء الراية ص٨ (٣٠ ديسمبر)",
+  "note": "كارت فيه بديلين واضحين (بقري أحمر + دجاج أصفر) = صفين بنفس السعر ٤٩٫٩٥."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "unhide",
+  "id": "alrayah-hny p08",
+  "store": "الراية ماركت",
+  "field": "display",
+  "old": "مخفي",
+  "new": "ظاهر",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p08",
+  "source": "إعادة بناء ص٨ من الطباعة",
+  "note": "٨ صفوف ظاهرة (٧ كروت، واحد منهم اتقسم لصفين)."
  }
 ]

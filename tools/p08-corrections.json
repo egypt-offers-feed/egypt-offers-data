@@ -1,0 +1,58 @@
+[
+ {
+  "id": "alrayah-hny-p08-03",
+  "fields": {
+   "name": "اللشون بقري سادة / زيتون / فلفل اسود 200 جم",
+   "productKey": "اللشونبقريسادةزيتونفلفلاسود200جم",
+   "srcBox": [
+    79.5,
+    24,
+    10.5,
+    19
+   ]
+  }
+ },
+ {
+  "new_row": true,
+  "row": {
+   "id": "alrayah-hny-p08-03b",
+   "store": "الراية ماركت",
+   "name": "اللشون دجاج سادة 200 جم",
+   "price": 49.95,
+   "oldPrice": null,
+   "startDate": "2026-12-27",
+   "endDate": "2027-01-09",
+   "dateText": "من ٢٧ ديسمبر ٢٠٢٦ إلى ٩ يناير ٢٠٢٧ أو حتى نفاد الكمية",
+   "endType": "date",
+   "category": "لحوم ودواجن وأسماك",
+   "image": "",
+   "size": "200 جم",
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 249.75,
+   "alsoAt": [],
+   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p08",
+   "pageNo": 8,
+   "flyerFile": "magazines/alrayah-market/happy-new-year-offers/p08.jpg",
+   "srcBox": [
+    74.5,
+    24,
+    5.5,
+    19
+   ],
+   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/happy-new-year-offers",
+   "qtyText": "",
+   "qtyBasis": "name",
+   "pricePerPiece": 49.95,
+   "productKey": "اللشوندجاجسادة200جم",
+   "availabilityNote": "حتى نفاد الكمية",
+   "branchNote": "",
+   "packCount": null,
+   "printedDiscount": null,
+   "printedSavings": null,
+   "discountCalc": null
+  }
+ }
+]
