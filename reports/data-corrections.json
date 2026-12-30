@@ -5108,5 +5108,41 @@
   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p05",
   "source": "إعادة بناء ص٥ من الطباعة",
   "note": "١٩ صف رجعوا للعرض بعد التدقيق من الطباعة."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p06-02",
+  "store": "الراية ماركت",
+  "field": "oldPrice",
+  "old": "25.95/29.95",
+  "new": "25.95/35.95",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p06",
+  "source": "الطباعة — إعادة بناء الراية ص٦ (٣٠ ديسمبر)",
+  "note": "ص٦ (خضار وفاكهة): السعر القديم من الطباعة."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p06-05",
+  "store": "الراية ماركت",
+  "field": "oldPrice",
+  "old": "25.95/39.95",
+  "new": "25.95/39.25",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p06",
+  "source": "الطباعة — إعادة بناء الراية ص٦ (٣٠ ديسمبر)",
+  "note": "ص٦ (خضار وفاكهة): السعر القديم من الطباعة."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "unhide",
+  "id": "alrayah-hny p06",
+  "store": "الراية ماركت",
+  "field": "display",
+  "old": "مخفي",
+  "new": "ظاهر",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p06",
+  "source": "إعادة بناء ص٦ من الطباعة",
+  "note": "٦ صفوف رجعوا للعرض (٤ منهم كانوا سليمين)."
  }
 ]
