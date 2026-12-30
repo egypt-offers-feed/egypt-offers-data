@@ -1,0 +1,257 @@
+[
+ {
+  "id": "alrayah-hny-p13-01",
+  "fields": {
+   "discountCalc": 6.9,
+   "srcBox": [
+    1.5,
+    17,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-02",
+  "fields": {
+   "discountCalc": 12.8,
+   "srcBox": [
+    26,
+    17,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-03",
+  "fields": {
+   "discountCalc": 7.7,
+   "srcBox": [
+    50.5,
+    17,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-04",
+  "fields": {
+   "oldPrice": 159.95,
+   "discountCalc": 0.6,
+   "srcBox": [
+    75,
+    17,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-05",
+  "fields": {
+   "discountCalc": 12.2,
+   "srcBox": [
+    1.5,
+    34,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-06",
+  "fields": {
+   "discountCalc": 12.0,
+   "srcBox": [
+    26,
+    34,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-07",
+  "fields": {
+   "name": "موبي ريكفورد مثلثات",
+   "productKey": "موبيريكفوردمثلثات",
+   "discountCalc": 4.5,
+   "srcBox": [
+    50.5,
+    34,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-08",
+  "fields": {
+   "name": "عزبتنا جبنة مش ٤٥٠ جم",
+   "productKey": "عزبتناجبنةمش٤٥٠جم",
+   "oldPrice": 66.95,
+   "size": "٤٥٠ جم",
+   "sizeValue": 450.0,
+   "unitPrice": 139.89,
+   "discountCalc": 6.0,
+   "srcBox": [
+    75,
+    34,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-09",
+  "fields": {
+   "discountCalc": 20.3,
+   "srcBox": [
+    1.5,
+    51,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-10",
+  "fields": {
+   "name": "مزارع دينا زبادي طبيعي ٣+١",
+   "productKey": "مزارعدينازباديطبيعي٣١",
+   "oldPrice": 33.75,
+   "discountCalc": 11.3,
+   "srcBox": [
+    26,
+    51,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-11",
+  "fields": {
+   "discountCalc": 5.9,
+   "srcBox": [
+    50.5,
+    51,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-12",
+  "fields": {
+   "unitPrice": null,
+   "discountCalc": 22.1,
+   "srcBox": [
+    75,
+    51,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-13",
+  "fields": {
+   "discountCalc": 12.2,
+   "srcBox": [
+    1.5,
+    68,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-14",
+  "fields": {
+   "discountCalc": 6.7,
+   "srcBox": [
+    26,
+    68,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-15",
+  "fields": {
+   "unitPrice": null,
+   "discountCalc": 11.4,
+   "srcBox": [
+    50.5,
+    68,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-16",
+  "fields": {
+   "discountCalc": 8.6,
+   "srcBox": [
+    75,
+    68,
+    23,
+    16.6
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-17",
+  "fields": {
+   "discountCalc": 12.8,
+   "srcBox": [
+    1.5,
+    85,
+    23,
+    14.0
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-18",
+  "fields": {
+   "discountCalc": 12.0,
+   "srcBox": [
+    26,
+    85,
+    23,
+    14.0
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-19",
+  "fields": {
+   "discountCalc": 18.1,
+   "srcBox": [
+    50.5,
+    85,
+    23,
+    14.0
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p13-20",
+  "fields": {
+   "unitPrice": null,
+   "discountCalc": 2.2,
+   "srcBox": [
+    75,
+    85,
+    23,
+    14.0
+   ]
+  }
+ }
+]
