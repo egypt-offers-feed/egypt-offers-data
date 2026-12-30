@@ -1,0 +1,122 @@
+[
+ {
+  "id": "alrayah-hny-p04-01",
+  "fields": {
+   "name": "زبدة نيوزيلاندي طبيعي مستوردة ٢٠٠ جم",
+   "size": "٢٠٠ جم",
+   "price": 99.95,
+   "oldPrice": 129.95,
+   "packCount": null,
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 499.75,
+   "pricePerPiece": 99.95,
+   "productKey": "زبدةنيوزيلانديطبيعيمستوردة٢٠٠جم",
+   "discountCalc": 23.1,
+   "srcBox": [
+    1.5,
+    34,
+    32,
+    26
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p04-02",
+  "fields": {
+   "name": "جبنة رومي شمع اكسترا ٢٠٠ جم",
+   "size": "٢٠٠ جم",
+   "price": 92.95,
+   "oldPrice": 99.95,
+   "packCount": null,
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 464.75,
+   "pricePerPiece": 92.95,
+   "productKey": "جبنةروميشمعاكسترا٢٠٠جم",
+   "discountCalc": 7.0,
+   "srcBox": [
+    34,
+    34,
+    32,
+    26
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p04-03",
+  "fields": {
+   "name": "العابد بط فريش ١ كجم",
+   "size": "١ كجم",
+   "price": 134.95,
+   "oldPrice": 139.95,
+   "packCount": null,
+   "sizeValue": 1.0,
+   "sizeUnit": "kg",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 134.95,
+   "pricePerPiece": 134.95,
+   "productKey": "العابدبطفريش١كجم",
+   "discountCalc": 3.6,
+   "srcBox": [
+    66.5,
+    34,
+    32,
+    26
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p04-05",
+  "fields": {
+   "name": "كوكي ناجتس ١٫٢٥ كجم ٦٠ قطعة",
+   "size": "١٫٢٥ كجم",
+   "price": 289.95,
+   "oldPrice": 321.95,
+   "packCount": 60,
+   "sizeValue": 1250.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 231.96,
+   "pricePerPiece": 4.83,
+   "productKey": "كوكيناجتس١٢٥كجم٦٠قطعة",
+   "discountCalc": 9.9,
+   "srcBox": [
+    34,
+    60,
+    32,
+    25
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p04-07",
+  "fields": {
+   "name": "تانج عصير مانجو / برتقال بودرة ٢٠٠ جم علبة ١٢ قطعة",
+   "size": "٢٠٠ جم",
+   "price": 104.95,
+   "oldPrice": 108.0,
+   "packCount": 12,
+   "sizeValue": 200.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 524.75,
+   "pricePerPiece": 8.75,
+   "productKey": "تانجعصيرمانجوبرتقالبودرة٢٠٠جمعلبة١٢قطعة",
+   "discountCalc": 2.8,
+   "srcBox": [
+    34,
+    85,
+    65,
+    14
+   ]
+  }
+ }
+]
