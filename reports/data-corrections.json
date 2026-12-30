@@ -6140,5 +6140,17 @@
   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p13",
   "source": "الطباعة — إعادة بناء الراية ص١٣ (٣٠ ديسمبر)",
   "note": "٢٠ صف ظاهر + شبكة صناديق مضبوطة (١٦.٦٪ لكل صف)."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "unhide",
+  "id": "alrayah-hny p14",
+  "store": "الراية ماركت",
+  "field": "display",
+  "old": "مخفي",
+  "new": "ظاهر",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p14",
+  "source": "الطباعة — إعادة بناء الراية ص١٤ (٣٠ ديسمبر)",
+  "note": "٩ صفوف ظاهرة: الأسعار والأسماء والمقاسات طابقت الطباعة كلها، التصحيح الوحيد هو الصناديق (كانت مزحلقة فوق الكارت ومبتشملش الاسم)."
  }
 ]

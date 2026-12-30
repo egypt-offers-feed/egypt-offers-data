@@ -1,0 +1,101 @@
+[
+ {
+  "id": "alrayah-hny-p14-01",
+  "fields": {
+   "srcBox": [
+    2,
+    30.5,
+    29,
+    19.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p14-02",
+  "fields": {
+   "srcBox": [
+    34,
+    30.5,
+    29,
+    19.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p14-03",
+  "fields": {
+   "srcBox": [
+    67,
+    30.5,
+    29,
+    19.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p14-04",
+  "fields": {
+   "srcBox": [
+    2,
+    53.0,
+    29,
+    19.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p14-05",
+  "fields": {
+   "srcBox": [
+    34,
+    53.0,
+    29,
+    19.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p14-06",
+  "fields": {
+   "srcBox": [
+    67,
+    53.0,
+    29,
+    19.5
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p14-07",
+  "fields": {
+   "srcBox": [
+    2,
+    76.0,
+    29,
+    18.0
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p14-08",
+  "fields": {
+   "srcBox": [
+    34,
+    76.0,
+    29,
+    18.0
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p14-09",
+  "fields": {
+   "srcBox": [
+    67,
+    76.0,
+    29,
+    18.0
+   ]
+  }
+ }
+]
