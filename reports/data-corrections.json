@@ -5948,5 +5948,65 @@
   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p11",
   "source": "الطباعة — إعادة بناء الراية ص١١ (٣٠ ديسمبر)",
   "note": "٩ صفوف ظاهرة + صناديق مضبوطة على الكروت."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p12-01",
+  "store": "الراية ماركت",
+  "field": "unitPrice",
+  "old": "474.75",
+  "new": "",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p12",
+  "source": "الطباعة — إعادة بناء الراية ص١٢ (٣٠ ديسمبر)",
+  "note": "ص١٢: سعر الوحدة اتشال — كارت فيه أكثر من بديل مطبوع."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p12-02",
+  "store": "الراية ماركت",
+  "field": "name",
+  "old": "فريش فارم لاستون بقري قطاع لحم فاكيوم 200 جم",
+  "new": "فريش فارم لاستون بقري قطع بسطرمة / قطع لحم 200 جم",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p12",
+  "source": "الطباعة — إعادة بناء الراية ص١٢ (٣٠ ديسمبر)",
+  "note": "ص١٢: الاسم من الطباعة («قطع بسطرمة / قطع لحم»، و«زيتون» مش «رندون»)."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p12-04",
+  "store": "الراية ماركت",
+  "field": "name",
+  "old": "فريش فارم لاستون بقري / لاستون دجاج سادة / رندون / فلفل اسود 200 جم",
+  "new": "فريش فارم لاستون بقري / لاستون دجاج سادة / زيتون / فلفل اسود 200 جم",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p12",
+  "source": "الطباعة — إعادة بناء الراية ص١٢ (٣٠ ديسمبر)",
+  "note": "ص١٢: الاسم من الطباعة («قطع بسطرمة / قطع لحم»، و«زيتون» مش «رندون»)."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p12-04",
+  "store": "الراية ماركت",
+  "field": "unitPrice",
+  "old": "314.75",
+  "new": "",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p12",
+  "source": "الطباعة — إعادة بناء الراية ص١٢ (٣٠ ديسمبر)",
+  "note": "ص١٢: سعر الوحدة اتشال — كارت فيه أكثر من بديل مطبوع."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "unhide",
+  "id": "alrayah-hny p12",
+  "store": "الراية ماركت",
+  "field": "display",
+  "old": "مخفي",
+  "new": "ظاهر",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p12",
+  "source": "الطباعة — إعادة بناء الراية ص١٢ (٣٠ ديسمبر)",
+  "note": "٥ صفوف ظاهرة + صناديق موسّعة تغطي الاسم والسعر والصورة لكل كارت."
  }
 ]
