@@ -32,6 +32,17 @@
   "store": "أسواق الضحى",
   "title": "سعادة في سلة"
  },
+ "alrayah-market/crazy-hour-2": {
+  "cover": "p01.jpg",
+  "dir": "magazines/alrayah-market/crazy-hour-2",
+  "end": "2026-12-29",
+  "endDate": "2026-12-29",
+  "pages": 13,
+  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/crazy-hour-2",
+  "start": "2026-12-29",
+  "store": "الراية ماركت",
+  "title": "عرض الساعة — ٢٩ ديسمبر"
+ },
  "alrayah-market/happy-new-year-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/alrayah-market/happy-new-year-offers",
@@ -947,6 +958,17 @@
   "store": "أوسكار جراند",
   "title": "عروض كاش باك الكريسماس — مدينة نصر وإيتابا مول"
  },
+ "oscar-grand-stores/stock-up-and-save-17-december": {
+  "cover": "p01.jpg",
+  "dir": "magazines/oscar-grand-stores/stock-up-and-save-17-december",
+  "end": "2027-01-15",
+  "endDate": "2027-01-15",
+  "pages": 10,
+  "srcWeb": "https://www.wowdeals.me/eg/oscar-grand-stores/catalogs/stock-up-and-save-17-december",
+  "start": "2026-12-17",
+  "store": "أوسكار جراند",
+  "title": "Stock Up & Save — ١٧ ديسمبر"
+ },
  "raneen/50-100-egp-home-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/50-100-egp-home-offers",
@@ -1033,6 +1055,17 @@
   "start": "2026-12-29",
   "store": "رنين",
   "title": "Flash Sale — عروض الساعة يوم الثلاثاء"
+ },
+ "raneen/furniture-mattresses-carpets-discounts": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/furniture-mattresses-carpets-discounts",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-mattresses-carpets-discounts",
+  "start": "2026-12-31",
+  "store": "رنين",
+  "title": "عروض الأثاث والمراتب والسجاد — ٣١ ديسمبر–٢ يناير"
  },
  "raneen/furniture-offers": {
   "cover": "p01.jpg",
@@ -1493,27 +1526,5 @@
   "start": "2026-12-24",
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
- },
- "alrayah-market/crazy-hour-2": {
-  "cover": "p01.jpg",
-  "dir": "magazines/alrayah-market/crazy-hour-2",
-  "end": "2026-12-29",
-  "endDate": "2026-12-29",
-  "pages": 13,
-  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/crazy-hour-2",
-  "start": "2026-12-29",
-  "store": "الراية ماركت",
-  "title": "عرض الساعة — ٢٩ ديسمبر"
- },
- "raneen/furniture-mattresses-carpets-discounts": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/furniture-mattresses-carpets-discounts",
-  "end": "2027-01-02",
-  "endDate": "2027-01-02",
-  "pages": 45,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/furniture-mattresses-carpets-discounts",
-  "start": "2026-12-31",
-  "store": "رنين",
-  "title": "عروض الأثاث والمراتب والسجاد — ٣١ ديسمبر–٢ يناير"
  }
 }
