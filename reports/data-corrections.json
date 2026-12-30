@@ -4820,5 +4820,41 @@
   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p02",
   "source": "إعادة بناء ص٢ من الطباعة",
   "note": "٩ صفوف رجعوا للعرض. باقي ٢٣ صفحة مخفية."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p03-03",
+  "store": "الراية ماركت",
+  "field": "name/size",
+  "old": "لبنيتا لبن خيس ٤٠ مل عرض ٢٤ قطعة · ٤٠ مل",
+  "new": "لبنيتا لبن كيس ٤٥٠ مل عرض ٢٤ قطعة · ٤٥٠ مل",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p03",
+  "source": "الطباعة — إعادة بناء الراية ص٣ (٣٠ ديسمبر)",
+  "note": "الطباعة: «لبنيتا لبن كيس ٤٥٠ مل» (الداتا ٤٠ مل) و«وي ملمع زجاج رشاش ٥٠٠ مل + اقتصادي» (الاسم كان مشوّه)."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "fix",
+  "id": "alrayah-hny-p03-04",
+  "store": "الراية ماركت",
+  "field": "name/size",
+  "old": "وفي معلم جاج رشاش ٥٠٠ مل + اقتصادي كرتونة ٦ قطعة · ٥٠٠ مل",
+  "new": "وي ملمع زجاج رشاش ٥٠٠ مل + اقتصادي كرتونة ٦ قطعة · ٥٠٠ مل",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p03",
+  "source": "الطباعة — إعادة بناء الراية ص٣ (٣٠ ديسمبر)",
+  "note": "الطباعة: «لبنيتا لبن كيس ٤٥٠ مل» (الداتا ٤٠ مل) و«وي ملمع زجاج رشاش ٥٠٠ مل + اقتصادي» (الاسم كان مشوّه)."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "unhide",
+  "id": "alrayah-hny p03",
+  "store": "الراية ماركت",
+  "field": "display",
+  "old": "مخفي",
+  "new": "ظاهر",
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p03",
+  "source": "إعادة بناء ص٣ من الطباعة",
+  "note": "٥ صفوف (صفحة الجملة) رجعوا للعرض."
  }
 ]

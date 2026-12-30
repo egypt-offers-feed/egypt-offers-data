@@ -1,0 +1,50 @@
+[
+ {
+  "id": "alrayah-hny-p03-03",
+  "fields": {
+   "name": "لبنيتا لبن كيس ٤٥٠ مل عرض ٢٤ قطعة",
+   "size": "٤٥٠ مل",
+   "price": 598.8,
+   "oldPrice": 678.0,
+   "packCount": 24,
+   "sizeValue": 450.0,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم",
+   "unitPrice": 55.44,
+   "pricePerPiece": 24.95,
+   "productKey": "لبنيتالبنكيس٤٥٠ملعرض٢٤قطعة",
+   "discountCalc": 11.7,
+   "srcBox": [
+    34,
+    50,
+    32,
+    20
+   ]
+  }
+ },
+ {
+  "id": "alrayah-hny-p03-04",
+  "fields": {
+   "name": "وي ملمع زجاج رشاش ٥٠٠ مل + اقتصادي كرتونة ٦ قطعة",
+   "size": "٥٠٠ مل",
+   "price": 329.7,
+   "oldPrice": 366.0,
+   "packCount": 6,
+   "sizeValue": null,
+   "sizeUnit": "",
+   "unitBasis": "",
+   "unitType": "",
+   "unitPrice": null,
+   "pricePerPiece": 54.95,
+   "productKey": "ويملمعزجاجرشاش٥٠٠ملاقتصاديكرتونة٦قطعة",
+   "discountCalc": 9.9,
+   "srcBox": [
+    1.5,
+    70,
+    32,
+    27
+   ]
+  }
+ }
+]
