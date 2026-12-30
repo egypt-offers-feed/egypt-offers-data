@@ -1,0 +1,490 @@
+[
+ {
+  "new_row": true,
+  "id": "alrayah-hny-p24-13",
+  "row": {
+   "id": "alrayah-hny-p24-13",
+   "store": "الراية ماركت",
+   "name": "توريدو تونة قطعة واحدة كاري ١٨٥ جم",
+   "price": 86.95,
+   "oldPrice": 91.0,
+   "startDate": "2026-12-27",
+   "endDate": "2027-01-09",
+   "dateText": "من ٢٧ ديسمبر ٢٠٢٦ إلى ٩ يناير ٢٠٢٧ أو حتى نفاد الكمية",
+   "endType": "date",
+   "category": "بقالة",
+   "image": "",
+   "size": "١٨٥ جم",
+   "sizeValue": 185.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 470.0,
+   "alsoAt": [],
+   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p24",
+   "pageNo": 24,
+   "flyerFile": "magazines/alrayah-market/happy-new-year-offers/p24.jpg",
+   "srcBox": [
+    0.8,
+    30.0,
+    25.2,
+    16.9
+   ],
+   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/happy-new-year-offers",
+   "qtyText": "",
+   "qtyBasis": "name",
+   "pricePerPiece": 86.95,
+   "productKey": "توريدوتونةقطعةواحدةكاري١٨٥جم",
+   "availabilityNote": "حتى نفاد الكمية",
+   "branchNote": "",
+   "packCount": null,
+   "printedDiscount": null,
+   "printedSavings": null,
+   "discountCalc": 4.5
+  }
+ },
+ {
+  "new_row": true,
+  "id": "alrayah-hny-p24-14",
+  "row": {
+   "id": "alrayah-hny-p24-14",
+   "store": "الراية ماركت",
+   "name": "توريدو تونة قطعة واحدة دايت ١٨٥ جم",
+   "price": 81.95,
+   "oldPrice": 87.0,
+   "startDate": "2026-12-27",
+   "endDate": "2027-01-09",
+   "dateText": "من ٢٧ ديسمبر ٢٠٢٦ إلى ٩ يناير ٢٠٢٧ أو حتى نفاد الكمية",
+   "endType": "date",
+   "category": "بقالة",
+   "image": "",
+   "size": "١٨٥ جم",
+   "sizeValue": 185.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 442.97,
+   "alsoAt": [],
+   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p24",
+   "pageNo": 24,
+   "flyerFile": "magazines/alrayah-market/happy-new-year-offers/p24.jpg",
+   "srcBox": [
+    26.0,
+    30.0,
+    28.0,
+    16.9
+   ],
+   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/happy-new-year-offers",
+   "qtyText": "",
+   "qtyBasis": "name",
+   "pricePerPiece": 81.95,
+   "productKey": "توريدوتونةقطعةواحدةدايت١٨٥جم",
+   "availabilityNote": "حتى نفاد الكمية",
+   "branchNote": "",
+   "packCount": null,
+   "printedDiscount": null,
+   "printedSavings": null,
+   "discountCalc": 5.8
+  }
+ },
+ {
+  "new_row": true,
+  "id": "alrayah-hny-p24-15",
+  "row": {
+   "id": "alrayah-hny-p24-15",
+   "store": "الراية ماركت",
+   "name": "توريدو تونة قطعة واحدة حار ١٨٥ جم",
+   "price": 81.95,
+   "oldPrice": 87.0,
+   "startDate": "2026-12-27",
+   "endDate": "2027-01-09",
+   "dateText": "من ٢٧ ديسمبر ٢٠٢٦ إلى ٩ يناير ٢٠٢٧ أو حتى نفاد الكمية",
+   "endType": "date",
+   "category": "بقالة",
+   "image": "",
+   "size": "١٨٥ جم",
+   "sizeValue": 185.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 442.97,
+   "alsoAt": [],
+   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p24",
+   "pageNo": 24,
+   "flyerFile": "magazines/alrayah-market/happy-new-year-offers/p24.jpg",
+   "srcBox": [
+    54.0,
+    30.0,
+    25.3,
+    16.9
+   ],
+   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/happy-new-year-offers",
+   "qtyText": "",
+   "qtyBasis": "name",
+   "pricePerPiece": 81.95,
+   "productKey": "توريدوتونةقطعةواحدةحار١٨٥جم",
+   "availabilityNote": "حتى نفاد الكمية",
+   "branchNote": "",
+   "packCount": null,
+   "printedDiscount": null,
+   "printedSavings": null,
+   "discountCalc": 5.8
+  }
+ },
+ {
+  "new_row": true,
+  "id": "alrayah-hny-p24-16",
+  "row": {
+   "id": "alrayah-hny-p24-16",
+   "store": "الراية ماركت",
+   "name": "توريدو تونة قطعة واحدة سادة ١٨٥ جم",
+   "price": 81.95,
+   "oldPrice": 87.0,
+   "startDate": "2026-12-27",
+   "endDate": "2027-01-09",
+   "dateText": "من ٢٧ ديسمبر ٢٠٢٦ إلى ٩ يناير ٢٠٢٧ أو حتى نفاد الكمية",
+   "endType": "date",
+   "category": "بقالة",
+   "image": "",
+   "size": "١٨٥ جم",
+   "sizeValue": 185.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 442.97,
+   "alsoAt": [],
+   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p24",
+   "pageNo": 24,
+   "flyerFile": "magazines/alrayah-market/happy-new-year-offers/p24.jpg",
+   "srcBox": [
+    79.3,
+    30.0,
+    20.7,
+    16.9
+   ],
+   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/happy-new-year-offers",
+   "qtyText": "",
+   "qtyBasis": "name",
+   "pricePerPiece": 81.95,
+   "productKey": "توريدوتونةقطعةواحدةسادة١٨٥جم",
+   "availabilityNote": "حتى نفاد الكمية",
+   "branchNote": "",
+   "packCount": null,
+   "printedDiscount": null,
+   "printedSavings": null,
+   "discountCalc": 5.8
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-03",
+  "fields": {
+   "name": "توريدو ذرة حلوة ٤٠٠ جم",
+   "size": "٤٠٠ جم",
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 122.38,
+   "price": 48.95,
+   "oldPrice": 60.75,
+   "productKey": "توريدوذرةحلوة٤٠٠جم",
+   "discountCalc": 19.4,
+   "srcBox": [
+    0.8,
+    46.9,
+    25.2,
+    15.7
+   ],
+   "packCount": null,
+   "pricePerPiece": 48.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-04",
+  "fields": {
+   "name": "توريدو مشروم شرائح ٨٠٠ جم",
+   "size": "٨٠٠ جم",
+   "sizeValue": 800.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 106.19,
+   "price": 84.95,
+   "oldPrice": 88.95,
+   "productKey": "توريدومشرومشرائح٨٠٠جم",
+   "discountCalc": 4.5,
+   "srcBox": [
+    26.0,
+    46.9,
+    28.0,
+    15.7
+   ],
+   "packCount": null,
+   "pricePerPiece": 84.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-01",
+  "fields": {
+   "name": "توريدو تونة قطعة واحدة مدخنة ١٨٥ جم",
+   "size": "١٨٥ جم",
+   "sizeValue": 185.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 470.0,
+   "price": 86.95,
+   "oldPrice": 91.0,
+   "productKey": "توريدوتونةقطعةواحدةمدخنة١٨٥جم",
+   "discountCalc": 4.5,
+   "srcBox": [
+    54.0,
+    46.9,
+    25.3,
+    15.7
+   ],
+   "packCount": null,
+   "pricePerPiece": 86.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-02",
+  "fields": {
+   "name": "توريدو تونة قطعة واحدة سلطة ١٨٥ جم",
+   "size": "١٨٥ جم",
+   "sizeValue": 185.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 470.0,
+   "price": 86.95,
+   "oldPrice": 91.0,
+   "productKey": "توريدوتونةقطعةواحدةسلطة١٨٥جم",
+   "discountCalc": 4.5,
+   "srcBox": [
+    79.3,
+    46.9,
+    20.7,
+    15.7
+   ],
+   "packCount": null,
+   "pricePerPiece": 86.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-05",
+  "fields": {
+   "name": "توريدو دبس رمان ٣٥٠ جم",
+   "size": "٣٥٠ جم",
+   "sizeValue": 350.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 117.0,
+   "price": 40.95,
+   "oldPrice": 54.75,
+   "productKey": "توريدودبسرمان٣٥٠جم",
+   "discountCalc": 25.2,
+   "srcBox": [
+    0.8,
+    62.6,
+    25.2,
+    15.4
+   ],
+   "packCount": null,
+   "pricePerPiece": 40.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-06",
+  "fields": {
+   "name": "توريدو حمص بالطحينة ٤٠٠ جم",
+   "size": "٤٠٠ جم",
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 87.38,
+   "price": 34.95,
+   "oldPrice": 36.0,
+   "productKey": "توريدوحمصبالطحينة٤٠٠جم",
+   "discountCalc": 2.9,
+   "srcBox": [
+    26.0,
+    62.6,
+    28.0,
+    15.4
+   ],
+   "packCount": null,
+   "pricePerPiece": 34.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-07",
+  "fields": {
+   "name": "توريدو خل ابيض ١ لتر",
+   "size": "١ لتر",
+   "sizeValue": 1000.0,
+   "sizeUnit": "ml",
+   "unitBasis": "لتر",
+   "unitType": "حجم",
+   "unitPrice": 14.95,
+   "price": 14.95,
+   "oldPrice": 19.0,
+   "productKey": "توريدوخلابيض١لتر",
+   "discountCalc": 21.3,
+   "srcBox": [
+    54.0,
+    62.6,
+    25.3,
+    15.4
+   ],
+   "packCount": null,
+   "pricePerPiece": 14.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-08",
+  "fields": {
+   "name": "توريدو فول سادة ٤٠٠ جم",
+   "size": "٤٠٠ جم",
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 52.38,
+   "price": 20.95,
+   "oldPrice": 25.25,
+   "productKey": "توريدوفولسادة٤٠٠جم",
+   "discountCalc": 17.0,
+   "srcBox": [
+    79.3,
+    62.6,
+    20.7,
+    15.4
+   ],
+   "packCount": null,
+   "pricePerPiece": 20.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-09",
+  "fields": {
+   "name": "توريدو فاصوليا بيضاء ٤٠٠ جم",
+   "size": "٤٠٠ جم",
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 87.38,
+   "price": 34.95,
+   "oldPrice": 41.5,
+   "productKey": "توريدوفاصوليابيضاء٤٠٠جم",
+   "discountCalc": 15.8,
+   "srcBox": [
+    0.8,
+    78.0,
+    25.2,
+    17.0
+   ],
+   "packCount": null,
+   "pricePerPiece": 34.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-10",
+  "fields": {
+   "name": "توريدو فاصوليا حمراء ٤٠٠ جم",
+   "size": "٤٠٠ جم",
+   "sizeValue": 400.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 94.88,
+   "price": 37.95,
+   "oldPrice": 40.0,
+   "productKey": "توريدوفاصولياحمراء٤٠٠جم",
+   "discountCalc": 5.1,
+   "srcBox": [
+    26.0,
+    78.0,
+    28.0,
+    17.0
+   ],
+   "packCount": null,
+   "pricePerPiece": 37.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-11",
+  "fields": {
+   "name": "توريدو تونة مفتت شرنك ١٢٠ جم",
+   "size": "١٢٠ جم",
+   "sizeValue": 120.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 824.58,
+   "price": 98.95,
+   "oldPrice": 113.0,
+   "productKey": "توريدوتونةمفتتشرنك١٢٠جم",
+   "discountCalc": 12.4,
+   "srcBox": [
+    54.0,
+    78.0,
+    25.3,
+    17.0
+   ],
+   "packCount": null,
+   "pricePerPiece": 98.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ },
+ {
+  "id": "alrayah-hny-p24-12",
+  "fields": {
+   "name": "توريدو تونة قطع شرنك ١٢٠ جم",
+   "size": "١٢٠ جم",
+   "sizeValue": 120.0,
+   "sizeUnit": "g",
+   "unitBasis": "كجم",
+   "unitType": "وزن",
+   "unitPrice": 1241.25,
+   "price": 148.95,
+   "oldPrice": 158.75,
+   "productKey": "توريدوتونةقطعشرنك١٢٠جم",
+   "discountCalc": 6.2,
+   "srcBox": [
+    79.3,
+    78.0,
+    20.7,
+    17.0
+   ],
+   "packCount": null,
+   "pricePerPiece": 148.95,
+   "printedDiscount": null,
+   "printedSavings": null
+  }
+ }
+]
