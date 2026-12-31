@@ -9428,5 +9428,49 @@
   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p20.jpg",
   "source": "الطباعة",
   "note": "البوكس كان بيقطع شارة السعر (٢٦٫٤) وبيدخل على صنف الجار"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "fix",
+  "id": "alrayah-hny-p08-03",
+  "store": "الراية",
+  "field": "srcBox",
+  "old": [
+   79.5,
+   24,
+   10.5,
+   19
+  ],
+  "new": [
+   60,
+   23,
+   30,
+   20
+  ],
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p08.jpg",
+  "source": "الطباعة",
+  "note": "البديلين على كارت واحد بشارة سعر واحدة؛ البوكس بقى الكارت كله (٤٩٫٩٥ للاتنين)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "fix",
+  "id": "alrayah-hny-p08-03b",
+  "store": "الراية",
+  "field": "srcBox",
+  "old": [
+   74.5,
+   24,
+   5.5,
+   19
+  ],
+  "new": [
+   60,
+   23,
+   30,
+   20
+  ],
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p08.jpg",
+  "source": "الطباعة",
+  "note": "البديلين على كارت واحد بشارة سعر واحدة؛ البوكس بقى الكارت كله (٤٩٫٩٥ للاتنين)"
  }
 ]
