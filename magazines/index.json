@@ -814,6 +814,17 @@
   "store": "كازيون",
   "title": "عرض اليوم الواحد — بساطه مكرونة ١ ك"
  },
+ "kazyon/one-day-offer-basata-pasta-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/one-day-offer-basata-pasta-1",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offer-basata-pasta-1",
+  "start": "2026-12-31",
+  "store": "كازيون",
+  "title": "عرض اليوم الواحد — بساطة مكرونة"
+ },
  "kazyon/one-day-offer-red-eggs": {
   "cover": "p01.jpg",
   "dir": "magazines/kazyon/one-day-offer-red-eggs",
