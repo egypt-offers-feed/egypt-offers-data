@@ -11,6 +11,8 @@ URL = 'https://www.wowdeals.me/eg/lulu/catalogs/ahlan-ramadan-savers-appliances-
 START, END = '2026-12-30', '2027-01-05'
 DATE_TEXT = '٣٠ ديسمبر ٢٠٢٦ — ٥ يناير ٢٠٢٧'
 XS = [0.004, 0.334, 0.664]; WS = 0.328
+XS2 = [0.020, 0.512]; WS2 = 0.478
+TWO_COL = {16, 17}
 YS = [0.082, 0.390, 0.686]; HS = [0.306, 0.294, 0.288]
 HOME = 'منزل وأجهزة'; ELEC = 'إلكترونيات'; FURN = 'مفروشات'
 # (page, idx): (name_ar, name_en, price, old, discount_printed, category, size, pack)
@@ -121,9 +123,42 @@ P = {
  (13,7): ('ريشة مساحة زجاج أمامي للسيارة', 'Car Windshield Wiper', 199, 249, 20, HOME, '', None),
  (13,8): ('فلتر أكوا تريكس ٣ مراحل قاعدة واحدة', 'Aqua Trew Filter 3 Stage 1 Base Box', 799, 999, 20, HOME, '', None),
  (13,9): ('فلتر تانك ٧ مراحل', 'TANK FILTER 7STAGE', 3479, 4729, 26, HOME, '', None),
+ (14,1): ('مشاية النساجون ٨٠×٥٠ سم', 'Nasagon Door Mat 80 x 50', 50, 99, 49, FURN, '٨٠×٥٠ سم', None),
+ (14,2): ('سجادة النساجون ١٢٠×٦٥ سم', 'OrnCarpet Rerse 120x65', 350, 995, None, FURN, '١٢٠×٦٥ سم', None),
+ (14,3): ('سجادة النساجون ١٦٠×٤٠ سم', 'Oriental Weavers Carpet Goblan Lawes 40x160', 95, 155, 39, FURN, '١٦٠×٤٠ سم', None),
+ (14,4): ('كليم مقاس ١٠٠×١٥٠', 'Mac Carpet Kilim Dots 100x150', 619, 799, 23, FURN, '١٠٠×١٥٠', None),
+ (14,5): ('كوشن ٤٥×٤٥ سم', 'ForBed Cushion 45x45cm', 199, 250, 20, FURN, '٤٥×٤٥ سم', None),
+ (14,6): ('ستارة من الكتان مقاس ١٣٥×٢٥٠ أشكال متنوعة', 'NghW/Curtain linen 135x250-172', 399, 569, 30, FURN, '١٣٥×٢٥٠ سم', None),
+ (14,7): ('بطانية منتر فليس مقاس ١٨٠×٢٢٠ أشكال متنوعة', 'Mntr Fleec.Blanket 180x220', 319, 399, 20, FURN, '١٨٠×٢٢٠ سم', None),
+ (14,8): ('طقم سجادة حمام ٣ قطع أشكال متنوعة', 'Bath Mat Set Digital 3Pc', 249, 299, 17, FURN, '', 3),
+ (14,9): ('ستارة استحمام ١٨٠×٢٠٠ سم', 'Shower Curtain 180x200cm', 269, 359, 25, FURN, '١٨٠×٢٠٠ سم', None),
+ (15,1): ('ليستر حقيبة سفر صغيرة', 'Lester Hard Trolley Small', 1399, 1599, 13, HOME, '', None),
+ (15,2): ('ليستر حقيبة سفر وسط', 'Lester Hard Trolley Medium', 2049, 2499, 18, HOME, '', None),
+ (15,3): ('ليستر حقيبة سفر كبيرة', 'Lester Hard Trolley Large', 2759, 3499, None, HOME, '', None),
+ (15,4): ('ليستر طقم شنط سفر ٣ قطع S.M.L', 'Lester Trolley Bag Set 3Pc S.M.L', 4999, 5499, 9, HOME, '', 3),
+ (15,5): ('شواية بورسلين من لوتش ٢٧ سم', 'Louts Porcelain Grill 27cm', 499, 899, 44, HOME, '٢٧ سم', None),
+ (15,6): ('فحم ايكو ١ كجم', 'BBQ Charcoal 1Kg', 129, 165, 22, HOME, '١ كجم', None),
+ (15,7): ('عيدان شواء خشب وسط ٧٥', 'Ahly BBQ Kabab Sticks Medium 75', 9, 19, 53, HOME, '', None),
+ (15,8): ('عرض شواية ٤ قطع', 'Grill bundle 4pc', 499, 599, 17, HOME, '', 4),
+ (15,9): ('ترابيزة + ٢ كرسي', 'Safer Rttn 2Chair +Table Set', 1869, 2099, 11, FURN, '', None),
+ (16,1): ('غلاية مياه كهربائية استانلس ١.٨ لتر ١٥٠٠ وات فضي وأسود', 'Star Tech Electric Water Kettle 1.8 Liters 1500 Watt Silver and Black', 299, 399, 25, ELEC, '١.٨ لتر', None),
+ (16,2): ('غلاية كهربائية من الفولاذ المقاوم للصدأ ١.٥ لتر فضي', 'Flamngo FM3000 stainless steel electric kettle 1.5 liters silver', 229, 349, 34, ELEC, '١.٥ لتر', None),
+ (16,3): ('غلاية مياه كهربائية زادا ١.٥ لتر ١٥٠٠ وات', 'Zada Electric Kettle 1.5 Liter 1500 W ZKT-150SS', 299, 399, 25, ELEC, '١.٥ لتر', None),
+ (16,4): ('ستار تك غلاية كهربائية زجاجية سعة ٢.٢ لتر', 'Star Tech Electric Glass Kettle 2.2 Liters Clear 220watt', 499, 849, 41, ELEC, '٢.٢ لتر', None),
+ (16,5): ('ستار تك ماكينة قهوة تركي سعة ٥ أكواب', 'Star Tech plastic Turkish Coffee Pot 5 Cups 350 Watt', 199, 299, 33, ELEC, '', None),
+ (16,6): ('غلاية كهربائية تيفال أسود ١.٥ لتر', 'Tefal Thermo Protect Double Layer Kettle 1.5L Black KO1408E0', 2399, 2999, 20, ELEC, '١.٥ لتر', None),
+ (17,1): ('ماكينة أوكا قهوة تركي أسود ذهبي', 'Azm OkkaTrk Coffee Maker OK004/T BkGd', 2999, 3999, 25, ELEC, '', None),
+ (17,2): ('ماكينة قهوة أوكا إليت أوتوماتيك', 'OKKA ELIT Automatic Turkish Coffee Machine OK0040', 14999, 20799, 28, ELEC, '', None),
+ (17,3): ('محضر طعام إيدو ١٠٠٠ وات + مكواة بخار إيدو ٢٢٠٠ وات', 'Food Processor IDO 1000W 25 Functions + Steam Iron IDO 2200W', 3799, 5399, 30, ELEC, '', None),
+ (17,4): ('خلاط سوناي ٥٠٠ وات أسود وأبيض', 'Sonai Countertop Blender 500 W Black White MAR-2510', 1099, 1699, 35, ELEC, '', None),
+ (17,5): ('خلاط مولينكس ٤٠٠ وات أبيض', 'Moulinex Countertop Blender 400 W White LM2411EG', 1299, 1999, 35, ELEC, '', None),
+ (17,6): ('شواية تيفال إيزي فراي جريل XXL رقمية ٦.٥ لتر', 'Tefal Easy FryGrill XXL Digital 6.5 L 1800 W EY8018EG', 7699, 12999, 41, ELEC, '٦.٥ لتر', None),
 }
 
-def box(idx):
+def box(idx, page=None):
+    if page in TWO_COL:
+        r, c = divmod(idx - 1, 2)
+        return [round(XS2[c]*100, 1), round(YS[r]*100, 1), round(WS2*100, 1), round(HS[r]*100, 1)]
     r, c = divmod(idx - 1, 3)
     return [round(XS[c]*100, 1), round(YS[r]*100, 1), round(WS*100, 1), round(HS[r]*100, 1)]
 
@@ -138,7 +173,7 @@ def build():
         r['endType'] = 'date'; r['category'] = cat; r['image'] = ''
         r['size'] = size; r['alsoAt'] = []
         r['srcPage'] = '%s/p%02d' % (DIR, page); r['flyerFile'] = '%s/p%02d.jpg' % (DIR, page)
-        r['srcBox'] = box(idx); r['pageNo'] = page; r['srcWeb'] = URL
+        r['srcBox'] = box(idx, page); r['pageNo'] = page; r['srcWeb'] = URL
         r['id'] = 'lulu-rmd-p%02d-%02d' % (page, idx); r['flyer'] = 'lulu-ahlan-ramadan-savers-appliances-home'
         r['namePrinted'] = name_en
         calc = round((old - price) * 100.0 / old, 1) if old else None
