@@ -1849,5 +1849,27 @@
   "end": "2027-01-03",
   "endDate": "2027-01-03",
   "srcWeb": "https://www.wowdeals.me/eg/el-faraana-center/catalogs/4-day-homeware-deals"
+ },
+ "lulu/ahlan-ramadan-savers-appliances-home": {
+  "cover": "p01.jpg",
+  "dir": "magazines/lulu/ahlan-ramadan-savers-appliances-home",
+  "end": "2027-01-05",
+  "endDate": "2027-01-05",
+  "pages": 30,
+  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/ahlan-ramadan-savers-appliances-home",
+  "start": "2026-12-30",
+  "store": "لولو",
+  "title": "أهلاً رمضان — أجهزة ومنزل"
+ },
+ "lulu/ahlan-ramadan-savers-food-grocery": {
+  "cover": "p01.jpg",
+  "dir": "magazines/lulu/ahlan-ramadan-savers-food-grocery",
+  "end": "2027-01-05",
+  "endDate": "2027-01-05",
+  "pages": 27,
+  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/ahlan-ramadan-savers-food-grocery",
+  "start": "2026-12-30",
+  "store": "لولو",
+  "title": "أهلاً رمضان — بقالة"
  }
 }
