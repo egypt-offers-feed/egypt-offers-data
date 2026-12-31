@@ -28,6 +28,9 @@ BOX = {
 }
 
 # p, n, name, price, old, printedDiscount, printedSavings, size, sizeValue, sizeUnit, unitBasis, unitType
+PACK = {(2, 10): 6}
+NO_UNIT = {(2, 5)}  # كلوريل ١٫٥ – ٢ لتر: مدى ٣٣٪ → من غير سعر وحدة  # فاين ٦ علب × ٨٠ منديل
+
 R = [
     (1,1,'مولفيكس بريموم حفاضات اطفال اكس لارج ٦ – ٤٦ ق',388.95,430.95,10,None,'اكس لارج ٦ – ٤٦ ق',None,None,None,None),
     (1,2,'مولفيكس بريموم حفاضات اطفال جونيور ٥ – ٦٠ ق',494.95,512.95,None,None,'جونيور ٥ – ٦٠ ق',None,None,None,None),
@@ -38,12 +41,12 @@ R = [
     (2,2,'اريال مسحوق غسيل اتوماتيك ٢٫٥ كجم',238.95,272.45,12,None,'٢٫٥ كجم',2.5,'kg','كجم','وزن'),
     (2,3,'تايد مسحوق غسيل اتوماتيك ٨ كجم',429.95,489.00,12,None,'٨ كجم',8.0,'kg','كجم','وزن'),
     (2,4,'فيلفيتا منعم ملابس ١ لتر',73.95,78.45,6,None,'١ لتر',1000,'ml','لتر','حجم'),
-    (2,5,'كلوريل كلور للجميع الاغراض ١٫٥ – ٢ لتر',49.95,59.95,17,10,'١٫٥ – ٢ لتر',None,None,None,None),
+    (2,5,'كلوريل كلور للجميع الاغراض ١٫٥ – ٢ لتر',49.95,59.95,17,10,'١٫٥ – ٢ لتر',1500,'ml','', ''),
     (2,6,'فيبا منظف اطباق ٣ كجم',108.95,148.95,26,40,'٣ كجم',3.0,'kg','كجم','وزن'),
     (2,7,'مستر جرين ليفة تنظيف اطباق - ١ ق',22.95,24.95,8,None,'١ ق',None,None,None,None),
     (2,8,'مستر جرين اسفنجة تنظيف اطباق - ٣ ق',29.95,32.95,9,None,'٣ ق',None,None,None,None),
     (2,9,'فاميليا مناديل مطبخ ٦ رول',63.95,89.95,29,None,'٦ رول',None,None,None,None),
-    (2,10,'فاين مناديل وجه ورقية ٦ ق × ٨٠ منديل',139.95,169.95,18,None,'٦ ق × ٨٠ منديل',None,None,None,None),
+    (2,10,'فاين مناديل وجه ورقية ٨٠ منديل × ٦ ق',139.95,169.95,18,None,'٨٠ منديل × ٦ ق',None,None,None,None),
     (2,11,'فاميليا مناديل تواليت ٢٤ رول',123.95,139.95,11,None,'٢٤ رول',None,None,None,None),
     (2,12,'كلاسيك مناديل مضغوط ١ بكرة',59.95,74.95,20,None,'١ بكرة',None,None,None,None),
 ]
@@ -73,14 +76,14 @@ def build():
             'category': CAT, 'image': '',
             'size': size, 'sizeValue': sv, 'sizeUnit': su or '',
             'unitBasis': ub or '', 'unitType': ut or '',
-            'unitPrice': (round(pr / (sv / 1000.0), 2) if su == 'ml' else round(pr / sv, 2)) if sv else None,
+            'unitPrice': None if (p, n) in NO_UNIT else ((round(pr / (sv / 1000.0), 2) if su == 'ml' else round(pr / sv, 2)) if sv else None),
             'alsoAt': [],
             'srcPage': '%s/p%02d' % (DIR, p), 'pageNo': p,
             'flyerFile': '%s/p%02d.jpg' % (DIR, p),
             'srcBox': list(BOX[p][n - 1]), 'srcWeb': SRC_WEB,
             'qtyText': '', 'qtyBasis': 'name', 'pricePerPiece': pr,
             'productKey': pkey(name), 'availabilityNote': '', 'branchNote': '',
-            'packCount': None, 'printedDiscount': pd, 'printedSavings': ps,
+            'packCount': PACK.get((p, n)), 'printedDiscount': pd, 'printedSavings': ps,
             'discountCalc': round((op - pr) * 100.0 / op, 1) if op else None,
             'sizeNote': '',
         })
