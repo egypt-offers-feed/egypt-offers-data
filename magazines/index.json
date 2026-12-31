@@ -1916,5 +1916,16 @@
   "start": "2026-12-31",
   "store": "فتح الله ماركت",
   "title": "عروض الكريسماس — دواجن"
+ },
+ "kazyon/one-day-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/one-day-offers-1",
+  "end": "2027-01-01",
+  "endDate": "2027-01-01",
+  "pages": 3,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offers-1",
+  "start": "2027-01-01",
+  "store": "كازيون",
+  "title": "عروض اليوم الواحد"
  }
 }
