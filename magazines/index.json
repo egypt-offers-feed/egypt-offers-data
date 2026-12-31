@@ -140,6 +140,17 @@
   "store": "باسم ماركت",
   "title": "عروض ٢٤ ديسمبر – ١٠ يناير — فروع القاهرة"
  },
+ "bassem-market/weekend-deals-mokattam": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bassem-market/weekend-deals-mokattam",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 10,
+  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/weekend-deals-mokattam",
+  "start": "2026-12-31",
+  "store": "باسم ماركت",
+  "title": "Weekend Deals — فرع المقطم"
+ },
  "bassem-market/winter-offers-sharm-el-sheikh-10-december": {
   "cover": "p01.jpg",
   "dir": "magazines/bassem-market/winter-offers-sharm-el-sheikh-10-december",
