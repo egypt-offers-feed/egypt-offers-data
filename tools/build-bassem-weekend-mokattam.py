@@ -115,9 +115,7 @@ def build():
     for p, n, name, pr, size, sv, su, ub, ut, cat, note in R:
         seen[p] = seen.get(p, 0) + 1
         assert seen[p] == n, (p, n)
-        if sv and su == 'g':
-            unit = round(pr / (sv / 1000.0), 2)
-        elif sv and su == 'ml':
+        if sv and su in ('g', 'ml') and ub:   # مفيش سعر وحدة لو الوحدة مش معلومة (كارت متعدد/مقاس مش متأكد)
             unit = round(pr / (sv / 1000.0), 2)
         else:
             unit = None
