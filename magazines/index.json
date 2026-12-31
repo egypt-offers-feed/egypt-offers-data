@@ -708,6 +708,17 @@
   "store": "فتح الله ماركت",
   "title": "عروض نهاية العام"
  },
+ "halal-market/one-day-grocery-butcher-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/halal-market/one-day-grocery-butcher-offers",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/halal-market/catalogs/one-day-grocery-butcher-offers",
+  "start": "2026-12-30",
+  "store": "حلال ماركت",
+  "title": "عرض اليوم الواحد — بقالة وجزارة"
+ },
  "halal/weekly-offers-1": {
   "cover": "p01.jpg",
   "dir": "magazines/halal/weekly-offers-1",
