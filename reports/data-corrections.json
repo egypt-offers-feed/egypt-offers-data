@@ -9472,5 +9472,29 @@
   "srcPage": "magazines/alrayah-market/happy-new-year-offers/p08.jpg",
   "source": "الطباعة",
   "note": "البديلين على كارت واحد بشارة سعر واحدة؛ البوكس بقى الكارت كله (٤٩٫٩٥ للاتنين)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "fix",
+  "id": "metro-83c248e3",
+  "store": "مترو ماركت",
+  "field": "oldPrice",
+  "old": 24.95,
+  "new": 24.99,
+  "srcPage": "magazines/metro/surprise-savings-16-to-31-december/p11",
+  "source": "الطباعة",
+  "note": "السعر القديم المطبوع 24.99 مش 24.95"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "fix",
+  "id": "carrefour-ye23-p28-03",
+  "store": "كارفور",
+  "field": "printedDiscount",
+  "old": null,
+  "new": 67,
+  "srcPage": "magazines/carrefour/year-end-offers/p28",
+  "source": "الطباعة",
+  "note": "الفلاير مطبوع 67% Discount والسعرين 139←44.95؛ النسبة المعروضة تتبع المطبوع"
  }
 ]
