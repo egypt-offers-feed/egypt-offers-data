@@ -12,7 +12,7 @@ START, END = '2026-12-30', '2027-01-05'
 DATE_TEXT = '٣٠ ديسمبر ٢٠٢٦ — ٥ يناير ٢٠٢٧'
 XS = [0.004, 0.334, 0.664]; WS = 0.328
 XS2 = [0.020, 0.512]; WS2 = 0.478
-TWO_COL = {16, 17, 18, 19, 20}
+TWO_COL = {16, 17, 18, 19, 20, 21, 22, 23, 24, 25}
 YS = [0.082, 0.390, 0.686]; HS = [0.306, 0.294, 0.288]
 HOME = 'منزل وأجهزة'; ELEC = 'إلكترونيات'; FURN = 'مفروشات'
 # (page, idx): (name_ar, name_en, price, old, discount_printed, category, size, pack)
@@ -171,9 +171,44 @@ P = {
  (20,4): ('بوتاجاز غاز زانوسي ٤ شعلة ستانلس ستيل', 'ZANUSSI Steel Cooker 4 Burners ZCG622A6XB', 9999, 12499, 20, ELEC, '', None),
  (20,5): ('بوتاجاز توشيبا غاز ٩٠ سم ديجيتال رمادي', 'Toshiba Gas Cooker 90MG5GEMG90x60.5B', 22999, 25499, 10, ELEC, '', None),
  (20,6): ('بوتاجاز ميديا ٦٠ سم أمان كامل', 'MidC/RngMFOMG24TESSVT 60x60.4B', 11499, 12499, 8, ELEC, '', None),
+ (21,1): ('تيفال مكنسة كهربائية تنظيف تيربو', 'Tefal Canister Compact PowerVacuum Cleaner Turquoise - TW3751EG', 4999, 6999, 29, HOME, '', None),
+ (21,2): ('بي تك مكنسة كهربائية ٢٠٠٠ وات', 'BTC Vacuum Cleaners VC-208VN 2000W', 4199, 5999, 30, HOME, '', None),
+ (21,3): ('ميديا مكنسة كهربائية ٣ لتر ١٨٠٠ وات ١٢ برنامج', 'Midea Vacuum Cleaners V/Cleaner 16A 1800W', 4199, 5499, 24, HOME, '٣ لتر', None),
+ (21,4): ('باناسونيك مكنسة كهربائية ١٧٠٠ وات', 'Panasonic Vacuum Cleaners 1700 Watt-Red - MC-CG525', 6666, 7999, None, HOME, '', None),
+ (21,5): ('هاير غسالة فوق أوتوماتيك ١٠ كجم فضي غامق', 'Haier Top Loading Washing Machine-MchHWM100-316S6', 12999, 14999, 13, HOME, '١٠ كجم', None),
+ (21,6): ('توشيبا غسالة تحميل علوي انفرتر رمادي', 'TOSHIBA Top Loading Washing Inverter motor - Morandi Grey', 21499, 24499, 12, HOME, '', None),
+ (22,1): ('ميديا غسالة أطباق ١٣ فرد فضي', 'Midea Dishwasher - 13 Persons Silver - MDWPF133C(S)-W-EG', 16999, 21999, 23, HOME, '١٣ فرد', None),
+ (22,2): ('شارب غسالة أطباق ١٣ فرد ٦٠ سم شاشة رقمية ٨ برامج', 'Sharp Dish Washer QW-V813-SS2 8Pg', 29239, 32999, 11, HOME, '٦٠ سم', None),
+ (22,3): ('زانوسي غسالة ملابس ٩ كجم تحميل أمامي ١٢٠٠ لفة', 'ZANUSSI W/M ZWF9221SD7 INV 9Kg', 20499, 23499, 13, HOME, '٩ كجم', None),
+ (22,4): ('هوفر غسالة فول أوتوماتيك ٧ كجم انفرتر سيلفر', 'Hoover Fully Automatic Washing Machine 7kg Inverter Motor Silver H3WS17TMF3R-ELA', 18999, 22999, 17, HOME, '٧ كجم', None),
+ (22,5): ('فريش غسالة فول أوتوماتيك ٨ كجم انفرتر فضي', 'FRESH-8Kg FL W/Mch.W8DD1255G1-DS', 21999, 25299, 13, HOME, '٨ كجم', None),
+ (22,6): ('زانوسي غسالة ملابس ٧ كيلو أوتوماتيك ١٠٠٠ لفة', 'Zns FL W/Mh ZWF7240SS6(453)7Kg', 15299, 17499, 13, HOME, '٧ كيلو', None),
+ (23,1): ('زانوسي سخان كهرباء ٥٠ لتر ديجيتال', 'ZANUSSI WH NEPTUNE 50L DIGITAL', 4399, 5999, 27, HOME, '٥٠ لتر', None),
+ (23,2): ('أوليمبيك سخان كهربائي هيرو ٥٠ لتر ١٥٠٠ وات', 'Olympic Electric Water Heater Hero 50 liter Mechanical Control-1500 Watt - 945105411', 4199, 5199, 19, HOME, '٥٠ لتر', None),
+ (23,3): ('بي تك سخان مياه يعمل بالغاز ١٠ لتر', 'BTC Gas W/Heater GWH-NE103W 10L', 4499, 5999, 25, HOME, '١٠ لتر', None),
+ (23,4): ('أوليمبيك سخان كهربائي هيرو توربو ٥٠ لتر أبيض', 'Olympic Electric Hero Turbo Electric Water Heater, 50 Liter White', 4799, 6399, 25, HOME, '٥٠ لتر', None),
+ (23,5): ('زادا دفاية هالوجين ١٥٠٠ وات أسود', 'Zada Quartz Heater 1500 Watt, Black - ZQH-110', 549, 699, 21, HOME, '', None),
+ (23,6): ('تاتش مدفأة مزودة بمراوح ٢٠٠٠ وات أبيض', 'Touch Fan Heater - 2000 Watt White - 41109', 1129, 1499, 25, HOME, '', None),
+ (24,1): ('تاتش مدفأة كهربائية ٢٠٠٠ واط أبيض', 'Touch Fan Heater 41111', 1609, 1999, 20, HOME, '', None),
+ (24,2): ('سونال دفاية كهرباء ٢٠٠٠ وات', 'Sonal Fan Heater MAR 910 2000W', 999, 1499, 33, HOME, '', None),
+ (24,3): ('ميديا تك دفاية سيراميك ٢٠٠٠ وات عمودية سوداء', 'Ceramic Heater MediaTek 2000 Watt Vertical MT-TCH010 - Black', 4299, 4999, 14, HOME, '', None),
+ (24,4): ('بلاك اند ديكر مدفأة زيت ٩ ريشة ٢٠٠٠ وات أسود', 'Black & Decker OR09OD-B9 Oil Radiator Heater, 9 Fin - 2000 Watt - Black', 9599, 11999, 20, HOME, '', None),
+ (24,5): ('آي دي أو مدفأة زيت ديجيتال ٩ ريشة', 'IDO Oil Radiator DOH9F WH 9Fin', 7599, 9799, 22, HOME, '', None),
+ (25,1): ('آي دي أو مدفأة زيت ديجيتال ١١ ريشة', 'IDO Oil Radiator DOH11F WH 11Fin', 8599, 10999, 22, HOME, '', None),
+ (25,2): ('آي دي أو مدفأة زيت ديجيتال ١٣ ريشة', 'IDO Oil Radiator DOH13F WH 13Fin', 9599, 11999, 20, HOME, '', None),
+ (25,3): ('آي دي أو مكواة بخار قاعدة سيراميك أخضر وأسود', 'IDO Steam Iron SI2200 MGR 2200W', 1045, 1499, 30, HOME, '', None),
+ (25,4): ('آي دي أو مكواة بخار أزرق ورمادي خزان ٤٠٠ مل', 'IDO Steam Iron SI2400 BGY 2400W', 1395, 1799, 22, HOME, '٤٠٠ مل', None),
+ (25,5): ('باناسونيك مكواة بخار أبيض وأزرق', 'Panasonic Steamiron NI-S430GTD-2300W', 1749, 1999, 13, HOME, '', None),
+ (25,6): ('فلامنجو مكواة بخار ٣٠٠٠ وات أسود وأبيض', 'Flamingo Steam Iron 3000W', 1075, 2199, 51, HOME, '', None),
+
 }
 
 def box(idx, page=None):
+    if page == 24 and idx == 1:            # كارت واحد عريض في الصف الأول
+        return [2.0, round(YS[0]*100, 1), 95.6, round(HS[0]*100, 1)]
+    if page == 24:
+        r, c = divmod(idx - 2, 2)
+        return [round(XS2[c]*100, 1), round(YS[r+1]*100, 1), round(WS2*100, 1), round(HS[r+1]*100, 1)]
     if page in TWO_COL:
         r, c = divmod(idx - 1, 2)
         return [round(XS2[c]*100, 1), round(YS[r]*100, 1), round(WS2*100, 1), round(HS[r]*100, 1)]
