@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """سعودي ماركت — عروض رأس السنة (New Year) — ٢٨ ديسمبر ٢٠٢٦ ← ٩ يناير ٢٠٢٧ — ٧٧ صفحة."""
-import json, os, sys
+import json, re, os, sys
 from collections import OrderedDict
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STORE = 'سعودي ماركت'
@@ -146,6 +146,10 @@ def build():
         elif compact in ('١لتر', '١٠٠٠مل'):
             r['unitPrice'] = float(price); r['unitBasis'] = 'لتر'; r['unitType'] = 'حجم'
             r['sizeUnit'] = 'ml'; r['sizeValue'] = 1000.0
+        m = re.search(r'(\d+)\s*-\s*(\d+)', size)
+        if m and r.get('sizeValue') is None:
+            r['sizeValue'] = float(m.group(1))
+            r['sizeUnit'] = 'ml' if 'مل' in size else 'g'
         out.append(r)
     return out
 
