@@ -1984,5 +1984,16 @@
   "store": "سوپيكو",
   "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/ramadan-savings",
   "dateText": "١ يناير — ١٧ يناير ٢٠٢٧"
+ },
+ "bim-egypt/two-day-egg-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/two-day-egg-offers",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/two-day-egg-offers",
+  "start": "2027-01-01",
+  "store": "بيم",
+  "title": "عرض البيض — يومين"
  }
 }
