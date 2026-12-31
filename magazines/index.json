@@ -1777,5 +1777,14 @@
   "end": "2027-01-02",
   "endDate": "2027-01-02",
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-clothing-footwear-offers-1"
+ },
+ "supeco-egypt/new-year-weekend-offers": {
+  "pages": 19,
+  "dir": "magazines/supeco-egypt/new-year-weekend-offers",
+  "cover": "p01.jpg",
+  "start": "2026-12-31",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/new-year-weekend-offers"
  }
 }
