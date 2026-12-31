@@ -9384,5 +9384,49 @@
   "srcPage": "",
   "source": "Seoudi GraphQL feed",
   "note": "عرض جديد من الفيد الرسمي"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "fix",
+  "id": "alrayah-hny-p20-10",
+  "store": "الراية",
+  "field": "srcBox",
+  "old": [
+   1,
+   50,
+   11.5,
+   16
+  ],
+  "new": [
+   3,
+   50,
+   14.5,
+   16
+  ],
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p20.jpg",
+  "source": "الطباعة",
+  "note": "البوكس كان بيقطع صورة الصنف ويدخل على البديل التاني"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "fix",
+  "id": "alrayah-hny-p20-10a",
+  "store": "الراية",
+  "field": "srcBox",
+  "old": [
+   13,
+   50,
+   11,
+   16
+  ],
+  "new": [
+   18,
+   50,
+   8.5,
+   16
+  ],
+  "srcPage": "magazines/alrayah-market/happy-new-year-offers/p20.jpg",
+  "source": "الطباعة",
+  "note": "البوكس كان بيقطع شارة السعر (٢٦٫٤) وبيدخل على صنف الجار"
  }
 ]
