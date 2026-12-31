@@ -1871,5 +1871,17 @@
   "start": "2026-12-30",
   "store": "لولو",
   "title": "أهلاً رمضان — بقالة"
+ },
+ "awlad-ragab/new-year-weekend-offers-selected-branches": {
+  "store": "أولاد رجب",
+  "title": "عروض رأس السنة Weekend — فروع مختارة",
+  "dir": "magazines/awlad-ragab/new-year-weekend-offers-selected-branches",
+  "pages": 12,
+  "start": "2026-12-31",
+  "end": "2027-01-02",
+  "startDate": "2026-12-31",
+  "endDate": "2027-01-02",
+  "cover": "p01.jpg",
+  "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/new-year-weekend-offers-selected-branches"
  }
 }
