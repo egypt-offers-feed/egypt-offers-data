@@ -1768,5 +1768,14 @@
   "start": "2026-12-24",
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
+ },
+ "raneen/january-clothing-footwear-offers-1": {
+  "pages": 37,
+  "dir": "magazines/raneen/january-clothing-footwear-offers-1",
+  "cover": "p01.jpg",
+  "start": "2026-12-31",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-clothing-footwear-offers-1"
  }
 }
