@@ -1795,5 +1795,14 @@
   "end": "2027-01-01",
   "endDate": "2027-01-01",
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-friday-hourly-deals"
+ },
+ "fathalla-market/weekend-offers-1": {
+  "pages": 19,
+  "dir": "magazines/fathalla-market/weekend-offers-1",
+  "cover": "p01.jpg",
+  "start": "2026-12-31",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/weekend-offers-1"
  }
 }
