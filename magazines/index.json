@@ -1786,5 +1786,14 @@
   "end": "2027-01-03",
   "endDate": "2027-01-03",
   "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/new-year-weekend-offers"
+ },
+ "raneen/flash-sale-friday-hourly-deals": {
+  "pages": 45,
+  "dir": "magazines/raneen/flash-sale-friday-hourly-deals",
+  "cover": "p01.jpg",
+  "start": "2027-01-01",
+  "end": "2027-01-01",
+  "endDate": "2027-01-01",
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-friday-hourly-deals"
  }
 }
