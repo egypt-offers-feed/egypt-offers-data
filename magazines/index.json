@@ -1822,5 +1822,14 @@
   "end": "2027-01-02",
   "endDate": "2027-01-02",
   "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/weekend-offers-1"
+ },
+ "hyper-panda/weekend-offers-4": {
+  "pages": 20,
+  "dir": "magazines/hyper-panda/weekend-offers-4",
+  "cover": "p01.jpg",
+  "start": "2026-12-31",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/weekend-offers-4"
  }
 }
