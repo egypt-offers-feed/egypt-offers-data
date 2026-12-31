@@ -1894,5 +1894,16 @@
   "start": "2026-12-28",
   "store": "سعودي ماركت",
   "title": "عروض رأس السنة"
+ },
+ "kazyon/almarai-cheese-offer": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/almarai-cheese-offer",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/almarai-cheese-offer",
+  "start": "2026-12-31",
+  "store": "كازيون",
+  "title": "كل عام وأنتم بخير — بطاقة تحية من المهندس يحيى العراقي (صفحة بدون أسعار)"
  }
 }
