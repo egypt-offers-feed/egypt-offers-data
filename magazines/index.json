@@ -1188,6 +1188,17 @@
   "store": "رنين",
   "title": "Flash Sale — عروض الساعة يوم الأحد"
  },
+ "raneen/flash-sale-thursday-hourly-deals": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/flash-sale-thursday-hourly-deals",
+  "end": "2026-12-31",
+  "endDate": "2026-12-31",
+  "pages": 42,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-thursday-hourly-deals",
+  "start": "2026-12-31",
+  "store": "رنين",
+  "title": "Flash Sale — عروض الساعة الخميس ٣١ ديسمبر"
+ },
  "raneen/flash-sale-tuesday-hourly-deals": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/flash-sale-tuesday-hourly-deals",
