@@ -1905,5 +1905,16 @@
   "start": "2026-12-31",
   "store": "كازيون",
   "title": "كل عام وأنتم بخير — بطاقة تحية من المهندس يحيى العراقي (صفحة بدون أسعار)"
+ },
+ "fathalla-market/christmas-poultry-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/fathalla-market/christmas-poultry-offers",
+  "end": "2027-01-08",
+  "endDate": "2027-01-08",
+  "pages": 6,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/christmas-poultry-offers",
+  "start": "2026-12-31",
+  "store": "فتح الله ماركت",
+  "title": "عروض الكريسماس — دواجن"
  }
 }
