@@ -23,6 +23,8 @@ BOX = [3, 3, 94, 94]
 BRANCH = '٤٩ فرع من رنين'
 W = {'b': 'عرض الساعة ٦–٧ مساءً — الخميس ٣١ ديسمبر',
      'c': 'عرض الساعة ٩–١٠ مساءً — الخميس ٣١ ديسمبر'}
+# عرض بساعة: endType=datetime وبيختفي في نفس الدقيقة (ميكانيزم الساعة من ٢٣ ديسمبر)
+T = {'b': ('18:00', '19:00'), 'c': ('21:00', '22:00')}
 
 # (page, name, price, old, category, window)
 ROWS = [
@@ -44,7 +46,8 @@ def build():
         out.append({
             'id': f'raneen-flash-thu-p{page:02d}', 'store': STORE, 'name': name,
             'price': float(price), 'oldPrice': float(old) if old else None,
-            'startDate': DAY, 'endDate': DAY, 'dateText': DATETEXT, 'endType': 'date',
+            'startDate': DAY, 'endDate': DAY, 'dateText': DATETEXT, 'endType': 'datetime',
+            'startTime': T[w][0], 'endTime': T[w][1],
             'category': cat, 'image': '', 'size': '', 'alsoAt': [],
             'srcPage': f'{SLUG}/p{page:02d}', 'flyerFile': f'magazines/{SLUG}/p{page:02d}.jpg',
             'pageNo': page, 'srcWeb': SRCWEB, 'srcBox': list(BOX),
