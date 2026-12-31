@@ -150,6 +150,16 @@ def build():
         if m and r.get('sizeValue') is None:
             r['sizeValue'] = float(m.group(1))
             r['sizeUnit'] = 'ml' if 'مل' in size else 'g'
+            if name.startswith('٢ دجاجة'):
+                r['packCount'] = 2
+            lo, hi = float(m.group(1)), float(m.group(2))
+            if (hi - lo) / lo * 100 <= 10:
+                pc = r.get('packCount') or 1
+                qty = (r['sizeValue'] / 1000.0) * pc
+                if r['sizeUnit'] == 'ml':
+                    r['unitPrice'] = round(price / qty, 2); r['unitBasis'] = 'لتر'; r['unitType'] = 'حجم'
+                else:
+                    r['unitPrice'] = round(price / qty, 2); r['unitBasis'] = 'كجم'; r['unitType'] = 'وزن'
         out.append(r)
     return out
 
