@@ -80,6 +80,7 @@ P = {
  (8,6): ('وايت مناديل سحب ٤×٣ ق', 59.99, 80.00, TISSUE, '٤×٣ ق', 25),
  (8,7): ('وايت ماجيك رول متعدد الأغراض / ماجيك رول تواليت ١ رول', 53.99, 87.00, TISSUE, '١ رول', None),
 }
+PACK = {(8,1): 3, (8,2): 12, (8,6): 4}  # عدد العبوات المطبوع على الكارت
 NO_UNIT = {(2,9)}  # كارت بديلين (صوابع/كورة) — مفيش سعر وحدة
 # [x, y, w, h] نسب مئوية
 BOXES = {
@@ -126,7 +127,7 @@ def build():
         r['namePrinted'] = ''
         r['printedDiscount'] = pdisc
         r['printedSavings'] = None
-        r['packCount'] = None; r['unitPrice'] = None
+        r['packCount'] = PACK.get((page, idx)); r['unitPrice'] = None
         r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
         r['availabilityNote'] = 'حتى نفاد الكمية'
         compact = size.replace(' ', '').replace('\u00a0', '')
