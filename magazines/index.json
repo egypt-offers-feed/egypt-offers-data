@@ -369,6 +369,17 @@
   "store": "بيم",
   "title": "عرض نهاية الأسبوع — ماتشيلش هم الشتا (منظفات وحفاضات)"
  },
+ "bim-egypt/weekend-clothing-household-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/weekend-clothing-household-offers",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekend-clothing-household-offers",
+  "start": "2026-12-31",
+  "store": "بيم",
+  "title": "عرض نهاية الأسبوع — ملابس ومنزل"
+ },
  "bim-egypt/weekend-dairy-cheese-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/bim-egypt/weekend-dairy-cheese-offers",
