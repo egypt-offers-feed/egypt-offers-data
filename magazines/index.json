@@ -1949,5 +1949,16 @@
   "start": "2026-12-31",
   "store": "باسم ماركت",
   "title": "عروض شرم الشيخ"
+ },
+ "raneen/january-mobiles-electronics-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-mobiles-electronics-offers",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 5,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-mobiles-electronics-offers",
+  "start": "2027-01-01",
+  "store": "رنين",
+  "title": "عروض يناير للموبايلات والإلكترونيات"
  }
 }
