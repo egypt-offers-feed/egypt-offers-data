@@ -1972,5 +1972,17 @@
   "start": "2026-12-24",
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
+ },
+ "supeco-egypt/ramadan-savings": {
+  "pages": 9,
+  "dir": "magazines/supeco-egypt/ramadan-savings",
+  "cover": "p01.jpg",
+  "start": "2027-01-01",
+  "end": "2027-01-17",
+  "endDate": "2027-01-17",
+  "endType": "date",
+  "store": "سوپيكو",
+  "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/ramadan-savings",
+  "dateText": "١ يناير — ١٧ يناير ٢٠٢٧"
  }
 }
