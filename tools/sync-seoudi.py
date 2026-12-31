@@ -159,6 +159,7 @@ def fetch(r):
 
 def main():
     apply = '--apply' in sys.argv
+    keep_missing = '--keep-missing' in sys.argv   # main (31 Dec): don't drop rows the store no longer lists
     live = json.load(open(LIVE, encoding='utf-8'))
     data = json.load(open(os.path.join(HERE, 'offers.json'), encoding='utf-8'))
     cur = [r for r in data if r['store'] == STORE]
@@ -276,11 +277,29 @@ def main():
             print('  ', r['name'][:55], '|', r['price'], '|', r.get('size'), '|', r.get('unitPrice'))
         return
 
-    out = [r for r in data if r['store'] != STORE or r['sku'] not in {g['sku'] for g in gone}]
+    drop = [] if keep_missing else [g['sku'] for g in gone]
+    out = [r for r in data if r['store'] != STORE or r['sku'] not in set(drop)]
     last = max(i for i, x in enumerate(out) if x['store'] == STORE)
     out = out[:last + 1] + recs + out[last + 1:]
     open(os.path.join(HERE, 'offers.json'), 'w', encoding='utf-8').write(
         json.dumps(out, ensure_ascii=False, separators=(',', ':')))
+    # سجل التصحيحات
+    try:
+        cl = json.load(open(os.path.join(HERE, 'reports', 'data-corrections.json'), encoding='utf-8'))
+    except Exception:
+        cl = []
+    for rid, diff in changed:
+        for f, (o, n) in diff.items():
+            cl.append({'date': TODAY, 'kind': 'fix', 'id': rid, 'store': STORE, 'field': f,
+                       'old': o, 'new': n, 'srcPage': '', 'source': 'Seoudi GraphQL feed',
+                       'note': 'مزامنة سعودي من الفيد الرسمي'})
+    for rec in recs:
+        cl.append({'date': TODAY, 'kind': 'add', 'id': rec['id'], 'store': STORE,
+                   'field': 'row', 'old': None, 'new': rec['price'], 'srcPage': '',
+                   'source': 'Seoudi GraphQL feed', 'note': 'عرض جديد من الفيد الرسمي'})
+    open(os.path.join(HERE, 'reports', 'data-corrections.json'), 'w', encoding='utf-8').write(
+        json.dumps(cl, ensure_ascii=False, indent=1) + '\n')
+    print('corrections logged %d' % (sum(len(d) for _, d in changed) + len(recs)))
     print('removed %d | added %d | total %d | seoudi now %d'
           % (len(gone), len(recs), len(out), sum(1 for x in out if x['store'] == STORE)))
     for g in gone:
