@@ -48,7 +48,7 @@ def build():
         r['srcPage']='%s/p%02d'%(DIR,page); r['flyerFile']='%s/p%02d.jpg'%(DIR,page)
         r['srcBox']=list(BOX); r['pageNo']=page; r['srcWeb']=URL
         r['id']='supeco-ny-p%02d'%page; r['flyer']='supeco-'+SLUG
-        r['printedDiscount']=None; r['packCount']=None
+        r['printedDiscount']=None; r['packCount']=3 if page==16 else None
         r['unitPrice']=float(price) if page in (2,3) else None  # ١ كجم: سعر الكيلو = سعر الوحدة
         if page in (2,3): r['unitBasis']='كجم'; r['unitType']='وزن'; r['sizeUnit']='kg'
         r['discountCalc']=round((old-price)*100.0/old,1) if old else None
