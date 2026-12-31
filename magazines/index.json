@@ -1831,5 +1831,14 @@
   "end": "2027-01-02",
   "endDate": "2027-01-02",
   "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/weekend-offers-4"
+ },
+ "royal-house-supermarket/weekend-offers-1": {
+  "pages": 37,
+  "dir": "magazines/royal-house-supermarket/weekend-offers-1",
+  "cover": "p01.jpg",
+  "start": "2026-12-31",
+  "end": "2027-01-09",
+  "endDate": "2027-01-09",
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/weekend-offers-1"
  }
 }
