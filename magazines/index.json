@@ -792,6 +792,17 @@
   "store": "كازيون",
   "title": "فرش كازيون"
  },
+ "kazyon/fresh-offers-fruit-vegetables-dates": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/fresh-offers-fruit-vegetables-dates",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 2,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/fresh-offers-fruit-vegetables-dates",
+  "start": "2026-12-31",
+  "store": "كازيون",
+  "title": "عروض فرش كازيون — فواكه وخضار وتمر"
+ },
  "kazyon/marjana-oil-special-offer": {
   "cover": "p01.jpg",
   "dir": "magazines/kazyon/marjana-oil-special-offer",
@@ -874,6 +885,17 @@
   "start": "2026-12-22",
   "store": "كازيون",
   "title": "أحلى سهرة بأوفر سعر"
+ },
+ "kazyon/weekend-price-smash-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/weekend-price-smash-offers",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 3,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/weekend-price-smash-offers",
+  "start": "2026-12-31",
+  "store": "كازيون",
+  "title": "تحطيم الأسعار — ويك إند"
  },
  "kazyon/weekly-price-surprise": {
   "cover": "p03.jpg",
