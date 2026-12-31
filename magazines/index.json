@@ -292,6 +292,17 @@
   "store": "بيم",
   "title": "عرض نهاية الأسبوع — شيف ميت لحوم بلدي"
  },
+ "bim-egypt/fireway-frozen-meat-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/fireway-frozen-meat-offers-1",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/fireway-frozen-meat-offers-1",
+  "start": "2026-12-31",
+  "store": "بيم",
+  "title": "عرض نهاية الأسبوع — لحوم مجمدة (فايرواي)"
+ },
  "bim-egypt/one-day-fruits-vegetables-offer": {
   "cover": "p01.jpg",
   "dir": "magazines/bim-egypt/one-day-fruits-vegetables-offer",
