@@ -424,6 +424,17 @@
   "store": "بيم",
   "title": "عرض نهاية الأسبوع — خضار وفاكهة"
  },
+ "bim-egypt/weekly-home-appliances-winter-fashion-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/weekly-home-appliances-winter-fashion-offers",
+  "end": "2027-01-06",
+  "endDate": "2027-01-06",
+  "pages": 3,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekly-home-appliances-winter-fashion-offers",
+  "start": "2026-12-31",
+  "store": "بيم",
+  "title": "كل احتياجات البيت تحت البيت"
+ },
  "bim-egypt/weekly-household-essentials": {
   "cover": "p01.jpg",
   "dir": "magazines/bim-egypt/weekly-household-essentials",
