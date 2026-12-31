@@ -8,6 +8,7 @@
 والصفحات الباقية أغلبها صفحات عروض سلة (خصم ٢٥٪ / اشتري واحدة والتانية…) من غير سعر مفرد.
 """
 import json, os, sys
+from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from importlib.machinery import SourceFileLoader
 pkey = SourceFileLoader('m', os.path.join(os.path.dirname(os.path.abspath(__file__)),
@@ -18,6 +19,7 @@ STORE = 'رنين'
 SLUG = 'raneen/flash-sale-thursday-hourly-deals'
 DAY = '2026-12-31'
 DATETEXT = '٣١ ديسمبر ٢٠٢٦'
+CAIRO = timezone(timedelta(hours=2))
 SRCWEB = 'https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-thursday-hourly-deals'
 BOX = [3, 3, 94, 94]
 BRANCH = '٤٩ فرع من رنين'
@@ -42,6 +44,9 @@ ROWS = [
 def build():
     out = []
     for page, name, price, old, cat, w in ROWS:
+        end_dt = datetime.strptime(DAY + ' ' + T[w][1], '%Y-%m-%d %H:%M').replace(tzinfo=CAIRO)
+        if end_dt <= datetime.now(CAIRO):
+            continue
         disc = round((old - price) / old * 100, 1) if old and old > price else None
         out.append({
             'id': f'raneen-flash-thu-p{page:02d}', 'store': STORE, 'name': name,
@@ -66,8 +71,7 @@ def main():
     if '--apply' in sys.argv:
         path = os.path.join(ROOT, 'offers.json')
         data = json.load(open(path, encoding='utf-8'))
-        ids = {r['id'] for r in rows}
-        data = [r for r in data if r['id'] not in ids] + rows
+        data = [r for r in data if not str(r.get('id','')).startswith('raneen-flash-thu-')] + rows
         with open(path, 'w', encoding='utf-8') as f:
             f.write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
         print('applied -> total', len(data))
