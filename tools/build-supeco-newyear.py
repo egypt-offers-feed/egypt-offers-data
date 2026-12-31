@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""سوبيكو — «New Year Weekend Offers»: ١٩ صفحة، ١٨ صف (كارت لكل صفحة).
+"""سوپيكو — «New Year Weekend Offers»: ١٩ صفحة، ١٨ صف (كارت لكل صفحة).
 ٥ صفوف السعر القديم المطبوع فيها اتعارض مع فقاعة «وفر» المطبوعة → oldPrice فاضي."""
 import json, os, sys
 from collections import OrderedDict
@@ -10,7 +10,7 @@ DIR = 'magazines/supeco-egypt/' + SLUG
 URL = 'https://www.wowdeals.me/eg/supeco-egypt/catalogs/new-year-weekend-offers'
 START, END = '2026-12-31', '2027-01-03'
 DATE_TEXT = '٣١ ديسمبر ٢٠٢٦ — ٣ يناير ٢٠٢٧'
-STORE = 'سوبيكو'
+STORE = 'سوپيكو'
 BOX = [3, 3, 94, 94]
 
 # page, name, price, oldPrice|None, category, size
