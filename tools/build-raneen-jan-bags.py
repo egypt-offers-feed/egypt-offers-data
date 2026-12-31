@@ -1,134 +1,105 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""رنين — January Bags Offers (٤٥ صفحة، حتى ٣٠ ديسمبر ٢٠٢٦)."""
-import json, os, re, sys
-
+"""رنين — «January Bags Offers»: ٤٣ صفحة، ٣١ ديسمبر ٢٠٢٦ ← ٤ يناير ٢٠٢٧.
+صفحات بمقاس واحد = صف؛ صفحات ٣ مقاسات = صف لكل مقاس (قاعدة main ٣٠ ديسمبر)."""
+import json, os, sys
+from collections import OrderedDict
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SLUG = 'raneen/january-bags-offers'
-DIR = 'magazines/raneen/january-bags-offers'
-SRC = 'https://www.wowdeals.me/eg/raneen/catalogs/january-bags-offers'
+SLUG = 'january-bags-offers-1'
+DIR = 'magazines/raneen/' + SLUG
+URL = 'https://www.wowdeals.me/eg/raneen/catalogs/january-bags-offers-1'
+START, END = '2026-12-31', '2027-01-04'
+DATE_TEXT = '٣١ ديسمبر ٢٠٢٦ — ٤ يناير ٢٠٢٧'
 STORE = 'رنين'
-START = '2026-12-29'
-END = '2026-12-30'
-DATE_TEXT = 'عروض يناير على الشنط — حتى ٣٠ ديسمبر ٢٠٢٦ (رنين)'
-CAT = 'عروض متنوعة'
+BOX = [3, 3, 94, 94]
+C = 'عروض متنوعة'
 
-PROMO = {1: 'غلاف: اختار شنطتك بأوفر سعر — كاش باك وتقسيط تريل زيرو 0000'}
-
-SINGLE = [1.0, 10.0, 98.0, 85.0]
-COLS = [[1.0, 52.0, 32.0, 43.0], [34.0, 52.0, 32.0, 43.0], [66.0, 52.0, 33.0, 43.0]]
-
-# (page, suffix, name, size, price, old, packCount, srcBox)
-CARDS = [
-    (2,  '', 'شنطة سفر ترولي سيلكون 3 قطع ART ROCK BAG', 'مقاسات ٢٠ و ٢٤ و ٢٨ بوصة - ٤ عجل باور + قفل رقمي', 2999.0, 4418.0, 3, SINGLE),
-    (3,  '', 'شنطة مدرسية موباج', 'مقاس ١٩ بوصة + بوك', 799.0, 958.0, None, SINGLE),
-    (4,  '', 'شنطة كروس Mini Black', 'مقاس ٣٠ × ١٩ سم - مخرج USB', 449.0, 618.0, None, SINGLE),
-    (5,  '', 'شنطة ظهر مايكروفايبر', 'مقاس ١٦ بوصة - ١-٢ سوستة - أشكال و ألوان مختلفة', 275.0, 372.0, None, SINGLE),
-    (6,  '', 'شنطة ترولي سيلكون ALBATROS', 'مقاسات ١٩ - ٢٣ - ٢٧ بوصة - ٤ عجل باور - ١ سوستة توسيع - قفل رقمي', 4575.0, 5378.0, None, SINGLE),
-    (7,  'a', 'شنطة ترولي سيلكون ALBATROS', 'مقاس ١٩ بوصة', 899.0, 1243.0, None, COLS[0]),
-    (7,  'b', 'شنطة ترولي سيلكون ALBATROS', 'مقاس ٢٣ بوصة', 1575.0, 1750.0, None, COLS[1]),
-    (7,  'c', 'شنطة ترولي سيلكون ALBATROS', 'مقاس ٢٧ بوصة', 2099.0, 2385.0, None, COLS[2]),
-    (8,  'a', 'شنطة ترولي سيلكون ART ROCK BAG', 'مقاس ٢١ بوصة', 699.0, 1058.0, None, COLS[0]),
-    (8,  'b', 'شنطة ترولي سيلكون ART ROCK BAG', 'مقاس ٢٥ بوصة', 1550.0, 2320.0, None, COLS[1]),
-    (8,  'c', 'شنطة ترولي سيلكون ART ROCK BAG', 'مقاس ٢٩ بوصة', 1750.0, 2420.0, None, COLS[2]),
-    (9,  'a', 'شنطة ترولي سيلكون ART ROCK BAG', 'مقاس ٢٠ بوصة', 475.0, 693.0, None, COLS[0]),
-    (9,  'b', 'شنطة ترولي سيلكون ART ROCK BAG', 'مقاس ٢٤ بوصة', 1175.0, 1750.0, None, COLS[1]),
-    (9,  'c', 'شنطة ترولي سيلكون ART ROCK BAG', 'مقاس ٢٨ بوصة', 1349.0, 1975.0, None, COLS[2]),
-    (10, '', 'شنطة سفر ترولي Three 1m', 'مقاس ٢٠ بوصة - ووتربروف - ٤ سوست - ألوان مختلفة', 1599.0, 2120.0, None, SINGLE),
-    (11, '', 'شنطة مدرسية 3D', 'مقاس ١٦ بوصة', 449.0, 618.0, None, SINGLE),
-    (12, '', 'شنطة مدرسية 3D', 'مقاس ١٤ بوصة', 449.0, 618.0, None, SINGLE),
-    (13, '', 'شنطة مدرسية', 'مقاس ٣١ × ٢٦ سم + بوك - أشكال و ألوان', 399.0, 498.0, None, SINGLE),
-    (14, '', 'شنطة مدرسية', 'مقاس ١٦ بوصة + بوك', 349.0, 493.0, None, SINGLE),
-    (15, '', 'شنطة حضانة', 'مقاس ١٤ بوصة + بوك', 275.0, 387.0, None, SINGLE),
-    (16, '', 'شنطة حضانة كاتيونيه', 'مقاس ٢٠×٣٠ سم - أشكال و ألوان مختلفة', 225.0, 292.0, None, SINGLE),
-    (17, '', 'شنطة حضانة', 'مقاس ١٢ بوصة', 225.0, 292.0, None, SINGLE),
-    (18, '', 'شنطة كتف بيش LUPO BIANCO', 'بوليسر - ٣ سوستة - مقاس ٣٨×٦٥ سم', 899.0, 1143.0, None, SINGLE),
-    (19, '', 'شنطة هاند باج كيتي باج LUPO BIANCO', 'جلد نوبل - ٥ سوستة - مقاس ٥٦×٢١×٢٥ سم', 1049.0, 1328.0, None, SINGLE),
-    (20, '', 'شنطة هاندباج ROVER 1×2', 'كتان - مقاس ٦٠×٣٠×٣٠ سم - ٥-٦ سوستة - قطعة واحدة', 499.0, 668.0, 1, SINGLE),
-    (21, '', 'شنطة هاندباج ROVER 1×2', 'كتان - ٦ سوستة - مقاس ٦٠×٣٠×٣٠ سم - قطعة واحدة', 499.0, 668.0, 1, SINGLE),
-    (22, '', 'شنطة لاب توب ترافيل LUPO BIANCO', 'بوليسر - ٦ سوستة - مقاس ١٩ بوصة', 1049.0, 1338.0, None, SINGLE),
-    (23, '', 'شنطة لاب توب Grand Bange', 'ووتربروف - مقاس ٤٧×٣٥ سم - مخرج USB - ألوان مختلفة', 999.0, 1243.0, None, SINGLE),
-    (24, '', 'شنطة لاب توب أكس جير LUPO BIANCO', 'مقاس ١٧ بوصة', 999.0, 1293.0, None, SINGLE),
-    (25, '', 'شنطة لاب توب مالتي بوكيت LUPO BIANCO', 'كتان - ٥ سوستة - مقاس ١٧ بوصة', 849.0, 1243.0, None, SINGLE),
-    (26, '', 'شنطة لاب توب Mega Bange', 'مقاس ٤٠×٢٩ سم', 799.0, 1048.0, None, SINGLE),
-    (27, '', 'شنطة لاب توب اكس ال LUPO BIANCO', 'كتان - ٤ سوستة - مقاس ١٧ بوصة', 749.0, 1143.0, None, SINGLE),
-    (28, '', 'شنطة لاب توب سبيس LUPO BIANCO', 'بوليسر - ٥ سوستة - مقاس ٢٠ بوصة', 749.0, 1178.0, None, SINGLE),
-    (29, '', 'شنطة لاب توب Casual Meinaili', 'مقاس ٣٧×٢٥ سم + مخرج USB - ووتربروف - ألوان مختلفة', 675.0, 843.0, None, SINGLE),
-    (30, '', 'شنطة لاب توب ادفينشر LUPO BIANCO', 'بوليسر - ٢ سوستة - مقاس ١٧ بوصة', 675.0, 1048.0, None, SINGLE),
-    (31, '', 'شنطة لاب توب Slim Bange', 'مقاس ٤٣×٣٠ سم + مخرج USB', 675.0, 843.0, None, SINGLE),
-    (32, '', 'شنطة لاب توب اسينشالز LUPO BIANCO', 'بوليسر - ٣ سوستة - مقاس ١٦ بوصة', 599.0, 988.0, None, SINGLE),
-    (33, '', 'شنطة لاب توب LUPO BIANCO', 'مقاس ١٦ بوصة - ميني لوبو', 449.0, 568.0, None, SINGLE),
-    (34, '', 'حافظة لاب توب ال باد LUPO BIANCO', 'كتان - ٢ سوستة - مقاس ٣٥×٢٥ سم', 399.0, 528.0, None, SINGLE),
-    (35, '', 'شنطة رحالة QA', 'مقاس ٥٥×٣٤ سم - أشكال و ألوان مختلفة', 599.0, 768.0, None, SINGLE),
-    (36, '', 'شنطة رحالة Star', 'مقاس ٢٢ بوصة - ٤ سوستة - أشكال و ألوان مختلفة', 425.0, 568.0, None, SINGLE),
-    (37, '', 'شنطة رحالة Star', 'مقاس ٢٦ بوصة - سوستة توسيع - ألوان', 375.0, 493.0, None, SINGLE),
-    (38, '', 'شنطة Extra Bange', 'ووتربروف - مقاس ٤٧ × ٣٠ سم - مخرج USB - ألوان مختلفة', 825.0, 1013.0, None, SINGLE),
-    (39, '', 'شنطة وسط ديزل LUPO BIANCO', 'جلد مشحم - ٣ سوستة - مقاس ٣٠×١٧ سم', 675.0, 1068.0, None, SINGLE),
-    (40, '', 'شنطة كروس Kingsun', 'مقاس ٣٣ × ٢٠ سم - مخرج USB', 499.0, 618.0, None, SINGLE),
-    (41, '', 'شنطة يد دريفت LUPO BIANCO', 'جلد محبب - ٣ سوستة - مقاس ٢٢×١١ سم', 449.0, 743.0, None, SINGLE),
-    (42, '', 'شنطة يد', '٢ سوستة - مقاس ٢٣×١٣ سم - أشكال مختلفة', 349.0, 443.0, None, SINGLE),
-    (43, '', 'شنطة مستلزمات بيبي LUPO BIANCO', 'كتان - مقاس ٣٥×٢٠×٤٥ سم', 375.0, 483.0, None, SINGLE),
-    (44, '', 'شنطة تخزين', '١ سوستة - مقاس ٥٨×٧٢ سم - ٢ يد', 225.0, 322.0, None, SINGLE),
-    (45, '', 'شنطة تخزين', 'مقاس ٧٠×٦٤×٣٣ سم - ألوان مختلفة', 125.0, 157.0, None, SINGLE),
+# (page, name, [(size, price, old)], )
+R = [
+ (2,'شنطة مستلزمات بيبي Lupo bianco كانان',[('٢٠×٣٥×٤٥ سم',399,483)]),
+ (3,'شنطة ترولي سيلكون ART ROCK BAG ٢ سوستة قفل رقمي',[('٢٥ بوصة',1599,2320)]),
+ (4,'شنطة لاب توب Lupo bianco',[('١٦ بوصة',449,568)]),
+ (5,'شنطة ترولي سيلكون ١ سوستة + سوستة توسيع',[('٢٤ بوصة',1875,2120)]),
+ (6,'شنطة سفر ترولي ٤ ويليز',[('٢٧ بوصة',2175,2385),('٢٣ بوصة',1575,1750),('١٩ بوصة',1175,1243)]),
+ (7,'شنطة سفر ترولي ٤ ويليز',[('٢٠ بوصة',1975,2120)]),
+ (8,'شنطة سفر ترولي ٣ مقاسات',[('٢٨ بوصة',1775,2035),('٢٤ بوصة',1699,1945),('٢٠ بوصة',899,1043)]),
+ (9,'شنطة سفر ترولي ٣ مقاسات',[('٢٨ بوصة',1775,1975),('٢٤ بوصة',1499,1750),('٢٠ بوصة',649,693)]),
+ (10,'شنطة سفر ترولي ٣ مقاسات',[('٢٨ بوصة',1775,2035),('٢٤ بوصة',1699,1945),('٢٠ بوصة',899,1043)]),
+ (11,'شنطة سفر ترولي ٣ مقاسات',[('٢٩ بوصة',1699,2420),('٢٥ بوصة',1599,2320),('٢١ بوصة',749,1058)]),
+ (12,'شنطة ترولي سيلكون ART ROCK BAG ١ سوستة + سوستة توسيع قفل رقمي',[('٢٤ بوصة',1499,1750)]),
+ (13,'شنطة مدرسية + بوك',[('٣١×٢٦ سم',399,498)]),
+ (14,'شنطة مدرسية ٢ سوستة + بوك',[('٣٠×٤٠ سم',375,493)]),
+ (15,'شنطة حضانة',[('١٢ بوصة',225,292)]),
+ (16,'شنطة ظهر مايكروفايبر ٢ سوستة',[('١٦ بوصة',275,372)]),
+ (17,'شنطة لاب توب اكس ترافيل Lupo bianco جلد مشحم',[('١٨ بوصة',1349,1760)]),
+ (18,'شنطة لاب توب Lupo bianco اكس درجت',[('١٧ بوصة',1275,1605)]),
+ (19,'شنطة لاب توب ترافيل Lupo bianco بوليسر ٦ سوستة',[('١٩ بوصة',1049,1338)]),
+ (20,'شنطة لاب توب مالتى بوكيت Lupo bianco',[('١٧ بوصة',999,1243)]),
+ (21,'شنطة لاب توب أكس جير Lupo bianco',[('١٧ بوصة',999,1293)]),
+ (22,'شنطة لاب توب Grand Bange ووتربروف مدخل USB',[('٣٥×٤٧ سم',975,1243)]),
+ (23,'شنطة لاب توب كلاس اكسفورد Lupo bianco',[('١٨ بوصة',899,1163)]),
+ (24,'شنطة لاب توب Mega Bange',[('٢٩×٤٠ سم',799,1048)]),
+ (25,'شنطة لاب توب اسبنشال',[('١٦ بوصة',749,958)]),
+ (26,'شنطة لاب توب دريفت Lupo bianco جلد',[('١٨ بوصة',675,878)]),
+ (27,'شنطة لاب توب Casual Meinali مدخل USB ووتربروف',[('٢٥×٣٧ سم',675,843)]),
+ (28,'شنطة لاب توب دريفت Lupo bianco',[('١٨ بوصة',675,918)]),
+ (29,'شنطة لاب توب Multi Meinali مدخل USB',[('١٨ بوصة',649,843)]),
+ (30,'شنطة لاب توب بوكيت Lupo bianco',[('١٦ بوصة',499,663)]),
+ (31,'شنطة رحالة CAT ART ROCK BAG مطاطة',[('٢٢ بوصة',499,663)]),
+ (32,'شنطة لاب توب ووتربروف CAIRO ٣ سوستة',[('١٨ بوصة',299,387)]),
+ (33,'شنطة هاند باق كتف Lupo bianco ٥ سوستة',[('٥٦×٢١×٢٥ سم',1049,1328)]),
+ (34,'شنطة هاند باق ROVER Lupo bianco جلد',[('٦٠×٢٨×٤٠ سم',775,1008)]),
+ (35,'شنطة هاندباج ROVER ١+٢ Lupo bianco ٦ سوستة',[('٣٠×٦٠×٥٠ سم',499,668)]),
+ (36,'شنطة Extra Bange ووتربروف مدخل USB',[('٥٠×٤٧ سم',799,1013)]),
+ (37,'شنطة يد ال دريفت Lupo bianco جلد محبب ٤ سوستة',[('٧×٢٥ سم',775,1008)]),
+ (38,'شنطة يد دريفت Lupo bianco جلد محبب ٣ سوستة',[('١١×٢٢ سم',575,743)]),
+ (39,'شنطة رحالة مقاس ٣٤×٥٥ سم',[('٣٤×٥٥ سم',599,768)]),
+ (40,'شنطة كروس Kingsun مدخل USB',[('٢٠×٣٣ سم',449,618)]),
+ (41,'شنطة كروس Mini Black مدخل USB',[('١٩×٣٠ سم',449,618)]),
+ (42,'شنطة وسط حزام CAIRO ووتربروف',[('١٧×٢٧ سم',99,137)]),
+ (43,'شنطة تخزين ١ سوستة',[('٥٨×٢٨ سم',225,322)]),
 ]
-
-
-def pkey(name, size):
-    k = re.sub(r'[\s\-–—.,،:()\[\]/\\*+%]', '', name)
-    return k + '|' + re.sub(r'[\s]', '', size or '')
-
 
 def build():
     out = []
-    for page, suf, name, size, price, old, pack, box in CARDS:
-        row = {
-            'id': 'raneen-jbags-p%02d%s' % (page, suf),
-            'store': STORE,
-            'name': name,
-            'price': price,
-            'oldPrice': old,
-            'startDate': START,
-            'endDate': END,
-            'dateText': DATE_TEXT,
-            'endType': 'date',
-            'category': CAT,
-            'size': size,
-            'sizeValue': None,
-            'sizeUnit': None,
-            'unitBasis': None,
-            'unitType': None,
-            'unitPrice': None,
-            'packCount': pack,
-            'srcPage': '%s/p%02d' % (SLUG, page),
-            'flyerFile': '%s/p%02d.jpg' % (DIR, page),
-            'pageNo': page,
-            'srcBox': box,
-            'srcWeb': SRC,
-            'image': '',
-            'alsoAt': [],
-            'spec': size,
-            'discountCalc': round((old - price) * 100.0 / old, 1) if old else None,
-            'productKey': pkey(name, size),
-        }
-        out.append(row)
+    for page, name, variants in R:
+        for vi, (size, price, old) in enumerate(variants, 1):
+            r = OrderedDict()
+            r['store'] = STORE
+            r['name'] = name
+            r['price'] = float(price)
+            r['oldPrice'] = float(old)
+            r['startDate'] = START
+            r['endDate'] = END
+            r['dateText'] = DATE_TEXT
+            r['endType'] = 'date'
+            r['category'] = C
+            r['image'] = ''
+            r['size'] = size
+            r['alsoAt'] = []
+            r['srcPage'] = '%s/p%02d' % (DIR, page)
+            r['flyerFile'] = '%s/p%02d.jpg' % (DIR, page)
+            r['srcBox'] = list(BOX)
+            r['pageNo'] = page
+            r['srcWeb'] = URL
+            suf = '' if len(variants) == 1 else '-v%d' % vi
+            r['id'] = 'raneen-bg-jan-p%02d%s' % (page, suf)
+            r['flyer'] = 'raneen-' + SLUG
+            r['printedDiscount'] = None
+            r['packCount'] = None
+            r['unitPrice'] = None
+            r['discountCalc'] = round((old - price) * 100.0 / old, 1)
+            out.append(r)
     return out
-
 
 if __name__ == '__main__':
     rows = build()
-    if len(sys.argv) > 1 and sys.argv[1] == '--apply':
+    if '--apply' in sys.argv:
         p = os.path.join(HERE, 'offers.json')
         data = json.load(open(p, encoding='utf-8'))
-        data = [r for r in data if not str(r.get('id', '')).startswith('raneen-jbags-')]
-        data.extend(rows)
+        data = [o for o in data if not str(o.get('id','')).startswith('raneen-bg-jan-')] + rows
         with open(p, 'w', encoding='utf-8') as f:
             f.write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
-        idx_path = os.path.join(HERE, 'magazines/index.json')
-        idx = json.load(open(idx_path, encoding='utf-8'), object_pairs_hook=dict)
-        idx[SLUG] = {'dir': DIR, 'pages': 45, 'start': START, 'end': END, 'srcWeb': SRC, 'store': STORE,
-                     'title': 'عروض يناير على الشنط — حتى ٣٠ ديسمبر ٢٠٢٦'}
-        with open(idx_path, 'w', encoding='utf-8') as f:
-            f.write(json.dumps(idx, ensure_ascii=False, indent=2))
-        print('applied %d rows -> total %d' % (len(rows), len(data)))
+        print('applied', len(rows), 'total', len(data))
     else:
-        print('rows %d' % len(rows))
+        print('rows', len(rows))
