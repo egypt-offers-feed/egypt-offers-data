@@ -85,6 +85,15 @@
   "store": "الراية ماركت",
   "title": "عروض نهاية الأسبوع"
  },
+ "alrayah-market/weekend-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/alrayah-market/weekend-offers-1",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 31,
+  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/weekend-offers-1",
+  "start": "2026-12-31"
+ },
  "alrayah-market/wholesale-offers-18-december": {
   "cover": "p01.jpg",
   "dir": "magazines/alrayah-market/wholesale-offers-18-december",
@@ -118,6 +127,18 @@
   "store": "أولاد رجب",
   "title": "عروض وسط الأسبوع ٢٨ – ٢٩ ديسمبر"
  },
+ "awlad-ragab/new-year-weekend-offers-selected-branches": {
+  "cover": "p01.jpg",
+  "dir": "magazines/awlad-ragab/new-year-weekend-offers-selected-branches",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 12,
+  "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/new-year-weekend-offers-selected-branches",
+  "start": "2026-12-31",
+  "startDate": "2026-12-31",
+  "store": "أولاد رجب",
+  "title": "عروض رأس السنة Weekend — فروع مختارة"
+ },
  "bassem-market/bottled-water-weekend-deals-mokattam": {
   "cover": "p01.jpg",
   "dir": "magazines/bassem-market/bottled-water-weekend-deals-mokattam",
@@ -139,6 +160,17 @@
   "start": "2026-12-24",
   "store": "باسم ماركت",
   "title": "عروض ٢٤ ديسمبر – ١٠ يناير — فروع القاهرة"
+ },
+ "bassem-market/sharm-el-sheikh-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bassem-market/sharm-el-sheikh-offers",
+  "end": "2027-01-17",
+  "endDate": "2027-01-17",
+  "pages": 34,
+  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/sharm-el-sheikh-offers",
+  "start": "2026-12-31",
+  "store": "باسم ماركت",
+  "title": "عروض شرم الشيخ"
  },
  "bassem-market/weekend-deals-mokattam": {
   "cover": "p01.jpg",
@@ -226,6 +258,15 @@
   "start": "2026-12-24",
   "store": "بيت الجملة",
   "title": "الويك إند أحلى مع عروض بيت الجملة"
+ },
+ "beit-elgomla/weekend-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/beit-elgomla/weekend-offers-1",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 24,
+  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/weekend-offers-1",
+  "start": "2026-12-31"
  },
  "beit-elgomla/winter-offers-15-december": {
   "cover": "p02.jpg",
@@ -564,6 +605,15 @@
   "store": "كارفور",
   "title": "عروض آخر السنة"
  },
+ "el-faraana-center/4-day-homeware-deals": {
+  "cover": "p01.jpg",
+  "dir": "magazines/el-faraana-center/4-day-homeware-deals",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "pages": 97,
+  "srcWeb": "https://www.wowdeals.me/eg/el-faraana-center/catalogs/4-day-homeware-deals",
+  "start": "2026-12-31"
+ },
  "el-fergany-market/year-end-discounts": {
   "cover": "p01.jpg",
   "dir": "magazines/el-fergany-market/year-end-discounts",
@@ -607,6 +657,17 @@
   "start": "2026-12-11",
   "store": "الملاوي ستورز",
   "title": "سحب جوائز منتجات سكاي"
+ },
+ "fathalla-market/christmas-poultry-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/fathalla-market/christmas-poultry-offers",
+  "end": "2027-01-08",
+  "endDate": "2027-01-08",
+  "pages": 6,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/christmas-poultry-offers",
+  "start": "2026-12-31",
+  "store": "فتح الله ماركت",
+  "title": "عروض الكريسماس — دواجن"
  },
  "fathalla-market/egp-100-housewares-offers": {
   "cover": "p01.jpg",
@@ -686,6 +747,15 @@
   "store": "فتح الله ماركت",
   "title": "عروض الويكند"
  },
+ "fathalla-market/weekend-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/fathalla-market/weekend-offers-1",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 19,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/weekend-offers-1",
+  "start": "2026-12-31"
+ },
  "fathalla-market/winter-needs-this": {
   "cover": "p01.jpg",
   "dir": "magazines/fathalla-market/winter-needs-this",
@@ -707,6 +777,17 @@
   "start": "2026-12-17",
   "store": "فتح الله ماركت",
   "title": "عروض الأجهزة الكهربائية"
+ },
+ "fathalla-market/year-end-appliance-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/fathalla-market/year-end-appliance-offers-1",
+  "end": "2027-01-13",
+  "endDate": "2027-01-13",
+  "pages": 21,
+  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/year-end-appliance-offers-1",
+  "start": "2026-12-31",
+  "store": "فتح الله ماركت",
+  "title": "عروض نهاية العام للأجهزة الكهربائية"
  },
  "fathalla-market/year-end-offers-9-december": {
   "cover": "p01.jpg",
@@ -839,6 +920,18 @@
   "store": "هايبر وان",
   "title": "عروض الشتاء — بقالة وأطعمة مالحة"
  },
+ "hyper-panda/citrus-festival": {
+  "cover": "p01.jpg",
+  "dateText": "١ يناير ٢٠٢٧ — ٧ يناير ٢٠٢٧ أو حتى نفاد الكمية",
+  "dir": "magazines/hyper-panda/citrus-festival",
+  "end": "2027-01-07",
+  "endDate": "2027-01-07",
+  "endType": "until_stock",
+  "pages": 22,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/citrus-festival",
+  "start": "2027-01-01",
+  "store": "هايبر بنده"
+ },
  "hyper-panda/monday-one-day-deals-1": {
   "dir": "magazines/hyper-panda/monday-one-day-deals-1",
   "end": "2026-12-28",
@@ -857,6 +950,15 @@
   "start": "2026-12-24",
   "store": "هايبر بنده",
   "title": "عروض نهاية الأسبوع"
+ },
+ "hyper-panda/weekend-offers-4": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-panda/weekend-offers-4",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 20,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/weekend-offers-4",
+  "start": "2026-12-31"
  },
  "hyper-panda/weekend-offers-ricon-plaza-mall": {
   "cover": "p01.jpg",
@@ -879,6 +981,17 @@
   "start": "2026-12-16",
   "store": "هايبر بنده",
   "title": "نهاية العام والسنة الجديدة"
+ },
+ "kazyon/almarai-cheese-offer": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/almarai-cheese-offer",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/almarai-cheese-offer",
+  "start": "2026-12-31",
+  "store": "كازيون",
+  "title": "كل عام وأنتم بخير — بطاقة تحية من المهندس يحيى العراقي (صفحة بدون أسعار)"
  },
  "kazyon/fresh-fruit-vegetable-offers-dec27": {
   "cover": "p01.jpg",
@@ -954,6 +1067,17 @@
   "start": "2026-12-28",
   "store": "كازيون"
  },
+ "kazyon/one-day-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/one-day-offers-1",
+  "end": "2027-01-01",
+  "endDate": "2027-01-01",
+  "pages": 3,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offers-1",
+  "start": "2027-01-01",
+  "store": "كازيون",
+  "title": "عروض اليوم الواحد"
+ },
  "kazyon/price-smash-offers-1": {
   "cover": "p01.jpg",
   "dir": "magazines/kazyon/price-smash-offers-1",
@@ -1016,6 +1140,28 @@
   "start": "2026-12-16",
   "store": "خير زمان",
   "title": "عروض ١٦ ديسمبر – ٣١ ديسمبر"
+ },
+ "lulu/ahlan-ramadan-savers-appliances-home": {
+  "cover": "p01.jpg",
+  "dir": "magazines/lulu/ahlan-ramadan-savers-appliances-home",
+  "end": "2027-01-05",
+  "endDate": "2027-01-05",
+  "pages": 30,
+  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/ahlan-ramadan-savers-appliances-home",
+  "start": "2026-12-30",
+  "store": "لولو",
+  "title": "أهلاً رمضان — أجهزة ومنزل"
+ },
+ "lulu/ahlan-ramadan-savers-food-grocery": {
+  "cover": "p01.jpg",
+  "dir": "magazines/lulu/ahlan-ramadan-savers-food-grocery",
+  "end": "2027-01-05",
+  "endDate": "2027-01-05",
+  "pages": 27,
+  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/ahlan-ramadan-savers-food-grocery",
+  "start": "2026-12-30",
+  "store": "لولو",
+  "title": "أهلاً رمضان — بقالة"
  },
  "lulu/anniversary-offers-2": {
   "cover": "p01.jpg",
@@ -1188,6 +1334,15 @@
   "store": "رنين",
   "title": "منتجات تكمل بيتك بـ٢٠٠ جنيه"
  },
+ "raneen/flash-sale-friday-hourly-deals": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/flash-sale-friday-hourly-deals",
+  "end": "2027-01-01",
+  "endDate": "2027-01-01",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-friday-hourly-deals",
+  "start": "2027-01-01"
+ },
  "raneen/flash-sale-sunday-hourly-deals": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/flash-sale-sunday-hourly-deals",
@@ -1304,6 +1459,15 @@
   "start": "2026-12-29",
   "store": "رنين",
   "title": "عروض يناير على الملابس والأحذية — حتى ٣٠ ديسمبر ٢٠٢٦"
+ },
+ "raneen/january-clothing-footwear-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-clothing-footwear-offers-1",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 37,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-clothing-footwear-offers-1",
+  "start": "2026-12-31"
  },
  "raneen/january-curtains-home-textiles": {
   "cover": "p01.jpg",
@@ -1461,6 +1625,17 @@
   "start": "2026-12-25",
   "store": "رنين",
   "title": "خصومات قوية على منتجات المطبخ — ٢٥–٢٦ ديسمبر"
+ },
+ "raneen/january-mobiles-electronics-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-mobiles-electronics-offers",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 5,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-mobiles-electronics-offers",
+  "start": "2027-01-01",
+  "store": "رنين",
+  "title": "عروض يناير للموبايلات والإلكترونيات"
  },
  "raneen/january-offers-sheikh-zayed-branch": {
   "cover": "p01.jpg",
@@ -1684,6 +1859,26 @@
   "store": "رويال هاوس",
   "title": "عروض الويكند"
  },
+ "royal-house-supermarket/weekend-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/royal-house-supermarket/weekend-offers-1",
+  "end": "2027-01-09",
+  "endDate": "2027-01-09",
+  "pages": 37,
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/weekend-offers-1",
+  "start": "2026-12-31"
+ },
+ "seoudi-supermarket/new-year-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/seoudi-supermarket/new-year-offers",
+  "end": "2027-01-09",
+  "endDate": "2027-01-09",
+  "pages": 77,
+  "srcWeb": "https://www.wowdeals.me/eg/seoudi-supermarket/catalogs/new-year-offers",
+  "start": "2026-12-28",
+  "store": "سعودي ماركت",
+  "title": "عروض رأس السنة"
+ },
  "spinneys/extra-weekly-poultry-picks": {
   "cover": "p01.jpg",
   "dir": "magazines/spinneys/extra-weekly-poultry-picks",
@@ -1727,6 +1922,15 @@
   "store": "سبينس",
   "title": "عروض رأس السنة"
  },
+ "supeco-egypt/new-year-weekend-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/supeco-egypt/new-year-weekend-offers",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "pages": 19,
+  "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/new-year-weekend-offers",
+  "start": "2026-12-31"
+ },
  "supeco/new-damietta-branch-opening-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/supeco/new-damietta-branch-opening-offers",
@@ -1768,197 +1972,5 @@
   "start": "2026-12-24",
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
- },
- "raneen/january-clothing-footwear-offers-1": {
-  "pages": 37,
-  "dir": "magazines/raneen/january-clothing-footwear-offers-1",
-  "cover": "p01.jpg",
-  "start": "2026-12-31",
-  "end": "2027-01-02",
-  "endDate": "2027-01-02",
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-clothing-footwear-offers-1"
- },
- "supeco-egypt/new-year-weekend-offers": {
-  "pages": 19,
-  "dir": "magazines/supeco-egypt/new-year-weekend-offers",
-  "cover": "p01.jpg",
-  "start": "2026-12-31",
-  "end": "2027-01-03",
-  "endDate": "2027-01-03",
-  "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/new-year-weekend-offers"
- },
- "raneen/flash-sale-friday-hourly-deals": {
-  "pages": 45,
-  "dir": "magazines/raneen/flash-sale-friday-hourly-deals",
-  "cover": "p01.jpg",
-  "start": "2027-01-01",
-  "end": "2027-01-01",
-  "endDate": "2027-01-01",
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/flash-sale-friday-hourly-deals"
- },
- "fathalla-market/weekend-offers-1": {
-  "pages": 19,
-  "dir": "magazines/fathalla-market/weekend-offers-1",
-  "cover": "p01.jpg",
-  "start": "2026-12-31",
-  "end": "2027-01-02",
-  "endDate": "2027-01-02",
-  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/weekend-offers-1"
- },
- "beit-elgomla/weekend-offers-1": {
-  "pages": 24,
-  "dir": "magazines/beit-elgomla/weekend-offers-1",
-  "cover": "p01.jpg",
-  "start": "2026-12-31",
-  "end": "2027-01-02",
-  "endDate": "2027-01-02",
-  "srcWeb": "https://www.wowdeals.me/eg/beit-elgomla/catalogs/weekend-offers-1"
- },
- "alrayah-market/weekend-offers-1": {
-  "pages": 31,
-  "dir": "magazines/alrayah-market/weekend-offers-1",
-  "cover": "p01.jpg",
-  "start": "2026-12-31",
-  "end": "2027-01-02",
-  "endDate": "2027-01-02",
-  "srcWeb": "https://www.wowdeals.me/eg/alrayah-market/catalogs/weekend-offers-1"
- },
- "hyper-panda/weekend-offers-4": {
-  "pages": 20,
-  "dir": "magazines/hyper-panda/weekend-offers-4",
-  "cover": "p01.jpg",
-  "start": "2026-12-31",
-  "end": "2027-01-02",
-  "endDate": "2027-01-02",
-  "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/weekend-offers-4"
- },
- "royal-house-supermarket/weekend-offers-1": {
-  "pages": 37,
-  "dir": "magazines/royal-house-supermarket/weekend-offers-1",
-  "cover": "p01.jpg",
-  "start": "2026-12-31",
-  "end": "2027-01-09",
-  "endDate": "2027-01-09",
-  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/weekend-offers-1"
- },
- "el-faraana-center/4-day-homeware-deals": {
-  "pages": 97,
-  "dir": "magazines/el-faraana-center/4-day-homeware-deals",
-  "cover": "p01.jpg",
-  "start": "2026-12-31",
-  "end": "2027-01-03",
-  "endDate": "2027-01-03",
-  "srcWeb": "https://www.wowdeals.me/eg/el-faraana-center/catalogs/4-day-homeware-deals"
- },
- "lulu/ahlan-ramadan-savers-appliances-home": {
-  "cover": "p01.jpg",
-  "dir": "magazines/lulu/ahlan-ramadan-savers-appliances-home",
-  "end": "2027-01-05",
-  "endDate": "2027-01-05",
-  "pages": 30,
-  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/ahlan-ramadan-savers-appliances-home",
-  "start": "2026-12-30",
-  "store": "لولو",
-  "title": "أهلاً رمضان — أجهزة ومنزل"
- },
- "lulu/ahlan-ramadan-savers-food-grocery": {
-  "cover": "p01.jpg",
-  "dir": "magazines/lulu/ahlan-ramadan-savers-food-grocery",
-  "end": "2027-01-05",
-  "endDate": "2027-01-05",
-  "pages": 27,
-  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/ahlan-ramadan-savers-food-grocery",
-  "start": "2026-12-30",
-  "store": "لولو",
-  "title": "أهلاً رمضان — بقالة"
- },
- "awlad-ragab/new-year-weekend-offers-selected-branches": {
-  "store": "أولاد رجب",
-  "title": "عروض رأس السنة Weekend — فروع مختارة",
-  "dir": "magazines/awlad-ragab/new-year-weekend-offers-selected-branches",
-  "pages": 12,
-  "start": "2026-12-31",
-  "end": "2027-01-02",
-  "startDate": "2026-12-31",
-  "endDate": "2027-01-02",
-  "cover": "p01.jpg",
-  "srcWeb": "https://www.wowdeals.me/eg/awlad-ragab/catalogs/new-year-weekend-offers-selected-branches"
- },
- "seoudi-supermarket/new-year-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/seoudi-supermarket/new-year-offers",
-  "end": "2027-01-09",
-  "endDate": "2027-01-09",
-  "pages": 77,
-  "srcWeb": "https://www.wowdeals.me/eg/seoudi-supermarket/catalogs/new-year-offers",
-  "start": "2026-12-28",
-  "store": "سعودي ماركت",
-  "title": "عروض رأس السنة"
- },
- "kazyon/almarai-cheese-offer": {
-  "cover": "p01.jpg",
-  "dir": "magazines/kazyon/almarai-cheese-offer",
-  "end": "2027-01-04",
-  "endDate": "2027-01-04",
-  "pages": 1,
-  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/almarai-cheese-offer",
-  "start": "2026-12-31",
-  "store": "كازيون",
-  "title": "كل عام وأنتم بخير — بطاقة تحية من المهندس يحيى العراقي (صفحة بدون أسعار)"
- },
- "fathalla-market/christmas-poultry-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/fathalla-market/christmas-poultry-offers",
-  "end": "2027-01-08",
-  "endDate": "2027-01-08",
-  "pages": 6,
-  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/christmas-poultry-offers",
-  "start": "2026-12-31",
-  "store": "فتح الله ماركت",
-  "title": "عروض الكريسماس — دواجن"
- },
- "kazyon/one-day-offers-1": {
-  "cover": "p01.jpg",
-  "dir": "magazines/kazyon/one-day-offers-1",
-  "end": "2027-01-01",
-  "endDate": "2027-01-01",
-  "pages": 3,
-  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offers-1",
-  "start": "2027-01-01",
-  "store": "كازيون",
-  "title": "عروض اليوم الواحد"
- },
- "fathalla-market/year-end-appliance-offers-1": {
-  "cover": "p01.jpg",
-  "dir": "magazines/fathalla-market/year-end-appliance-offers-1",
-  "end": "2027-01-13",
-  "endDate": "2027-01-13",
-  "pages": 21,
-  "srcWeb": "https://www.wowdeals.me/eg/fathalla-market/catalogs/year-end-appliance-offers-1",
-  "start": "2026-12-31",
-  "store": "فتح الله ماركت",
-  "title": "عروض نهاية العام للأجهزة الكهربائية"
- },
- "bassem-market/sharm-el-sheikh-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/bassem-market/sharm-el-sheikh-offers",
-  "end": "2027-01-17",
-  "endDate": "2027-01-17",
-  "pages": 34,
-  "srcWeb": "https://www.wowdeals.me/eg/bassem-market/catalogs/sharm-el-sheikh-offers",
-  "start": "2026-12-31",
-  "store": "باسم ماركت",
-  "title": "عروض شرم الشيخ"
- },
- "raneen/january-mobiles-electronics-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/january-mobiles-electronics-offers",
-  "end": "2027-01-02",
-  "endDate": "2027-01-02",
-  "pages": 5,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-mobiles-electronics-offers",
-  "start": "2027-01-01",
-  "store": "رنين",
-  "title": "عروض يناير للموبايلات والإلكترونيات"
  }
 }
