@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""لولو — Ahlan Ramadan Savers (بقالة) — ٣٠ ديسمبر ٢٠٢٦ ← ٥ يناير ٢٠٢٧ — ٢٧ صفحة، شبكة ٣×٣."""
+import json, os, sys
+from collections import OrderedDict
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STORE = 'لولو'
+SLUG = 'lulu/ahlan-ramadan-savers-food-grocery'
+DIR = 'magazines/' + SLUG
+URL = 'https://www.wowdeals.me/eg/lulu/catalogs/ahlan-ramadan-savers-food-grocery'
+START, END = '2026-12-30', '2027-01-05'
+DATE_TEXT = '٣٠ ديسمبر ٢٠٢٦ — ٥ يناير ٢٠٢٧'
+XS = [0.008, 0.336, 0.664]; WS = 0.328
+YS = [0.080, 0.385, 0.685]; HS = [0.305, 0.300, 0.300]
+OIL = 'زيوت وسمن'; SUG = 'سكر ودقيق'; RICE = 'أرز ومكرونة'; CAN = 'معلبات وصلصات'
+SPICE = 'بهارات'; TEA = 'قهوة وشاي'; JAM = 'مربى وعسل'; SNK = 'سناكس'
+FRZ = 'مجمدات'; NUT = 'مكسرات'
+
+P = {
+ (2,1): ('رافيتا زيت خليط ١ لتر', 'Ravita Pure Blended Oil 1 Liter', 81.95, 100.00, 18, OIL, '١ لتر', None),
+ (2,2): ('الضحى ارز مصرى ٥ كجم', 'Al Doha Egyptian Rice 5kg', 169.95, 209.95, 19, RICE, '٥ كجم', None),
+ (2,3): ('ملوخي بانيه الدجاج ١ كيلو بار / حار', 'Melody Chicken Pane/Hot 1kg PO', 129.95, 156.00, 17, FRZ, '١ كجم', None),
+ (2,4): ('فستق محمص مملح مجروش ٢٥٠ جم', 'Roasted S/Pistachio W/S 250 gm', 299.95, 375.00, 20, NUT, '٢٥٠ جم', None),
+ (2,5): ('عين جمل أنصاف مجروش ٢٥٠ جم', 'Walnuts Halves/Pieces 250 gm', 144.99, 162.50, 11, NUT, '٢٥٠ جم', None),
+ (2,6): ('قراصيا مخملية ٢٥٠ جم', 'Prunes Pitted 250 gm', 124.99, 150.00, 16, NUT, '٢٥٠ جم', None),
+ (3,1): ('لولو أرز مصرى ١ كجم', 'Lulu Egyptian Rice 1kg', 39.95, None, None, RICE, '١ كجم', None),
+ (3,2): ('لولو دقيق لجميع الأغراض ١ كجم', 'Lulu All Purpose Flour 1kg', 34.95, None, None, SUG, '١ كجم', None),
+ (3,3): ('لولو دقيق قمح ١ كجم', 'Lulu Wheat Flour 1kg', 44.95, None, None, SUG, '١ كجم', None),
+ (3,4): ('لولو زيت زيتون بكر ٢٥٠ مل', 'Lulu Virgin Olive Oil 250ml', 214.95, None, None, OIL, '٢٥٠ مل', None),
+ (3,5): ('لولو مربى متنوعة ٤٥٠ جم', 'Lulu Jam Assorted 450g 1pc', 36.95, None, None, JAM, '٤٥٠ جم', 1),
+ (3,6): ('لولو ملوخية مقطعة ٤٠٠ جم', 'Lulu Molokhia Chopped 400g', 17.95, None, None, FRZ, '٤٠٠ جم', None),
+ (3,7): ('لولو بامية ممتازة مجمدة ٤٠٠ جم × ٢', 'Lulu Okra Fine Frozen 400gm 2s', 54.95, None, None, FRZ, '٤٠٠ جم × ٢', 2),
+ (3,8): ('شوكولاتة بالكافئة وكريمة الفستق ١٨٠ جم', 'L/MilkChoc Kunfa Psta Bag180g', 129.95, None, None, JAM, '١٨٠ جم', None),
+ (3,9): ('سبريد فستق ٣٠٠ جم', 'C/L Pistachio Spread 300g', 224.95, None, None, JAM, '٣٠٠ جم', None),
+ (4,1): ('الباشا ارز مصرى ١ كجم', 'Al Basha Egyptian Rice 1kg', 27.95, 31.50, 11, RICE, '١ كجم', None),
+ (4,2): ('تريد / جواهر مكرونة متنوعة ٣٥٠ جم', 'Tazeed/Gawahr Assorted Pasta 350g', 11.95, 15.00, 20, RICE, '٣٥٠ جم', None),
+ (4,3): ('الفندي / سندة فول ٢٥٠ جم', 'Afandi/Sanda Fava Beans 250gm', 12.95, 15.95, 19, CAN, '٢٥٠ جم', None),
+ (4,4): ('الفندي / سندة عدس أصفر ٢٥٠ جم', 'Afandi/Sanda Yellow Lentils 250gm', 16.95, 19.95, None, CAN, '٢٥٠ جم', None),
+ (4,5): ('سكر ابيض لقطة ١ كجم', 'Looqah White Sugar 1kg', 29.50, 33.95, 13, SUG, '١ كجم', None),
+ (4,6): ('رافيتا زيت خليط ٦٥٠ مل', 'Ravita Pure Blended Oil 650ml', 54.95, 65.00, None, OIL, '٦٥٠ مل', None),
+ (4,7): ('حبوبية سمنة قليلة الكولسترول ٣٠٠ جم', 'Haboba Vegetable Ghee Pouch300g', 35.95, 45.00, 20, OIL, '٣٠٠ جم', None),
+ (4,8): ('شاي بريك بوند ٤٠ فتلة', 'B/Bond Red Label Tea 40g', 5.95, 9.50, 37, TEA, '٤٠ فتلة', None),
+ (4,9): ('ميرو صلصة طماطم ٢٨٠ جم', 'Miro Tomato Paste Pouch 280gm', 15.95, 20.00, 20, CAN, '٢٨٠ جم', None),
+ (5,1): ('ريحانة زيت عباد الشمس ٢٫٢ لتر', 'Rehana Sunflower OIL 2.2Lt', 236.50, 269.95, 12, OIL, '٢٫٢ لتر', None),
+ (5,2): ('عافية بيور زيت ذرة ٢٫٢٥ لتر', 'Afia Pure Corn Oil 2.25Lt', 289.95, 335.00, 13, OIL, '٢٫٢٥ لتر', None),
+ (5,3): ('حلوة زيت خليط ٤٫٥ لتر', 'Helwa Mixed Oil 4.5Lt', 389.95, 435.00, 10, OIL, '٤٫٥ لتر', None),
+ (5,4): ('المرومة زيت زيتون ممتاز بكر ١ لتر', 'Elmwra Extra Virgin Olive Oil 1L', 399.95, 499.95, 20, OIL, '١ لتر', None),
+ (5,5): ('حبوبية سمن نباتي ٣٠٠ جم', 'Haboba Vegetable Ghee Pouch300g', 35.95, 45.00, 20, OIL, '٣٠٠ جم', None),
+ (5,6): ('ايديال جرين سمن نبات ٧٠٠ جم', 'Ideal Grn Pure Vgtable Ghee 700g', 79.95, 94.95, 16, OIL, '٧٠٠ جم', None),
+ (5,7): ('ريحانة سكر ابيض فاخر ١ كجم', 'Rehana White Sugar 1kg', 31.95, 41.75, 23, SUG, '١ كجم', None),
+ (5,8): ('ريحانة دقيق ابيض فاخر ١ كجم', 'Rehana Fine Flour White 1kg', 31.95, 41.95, 24, SUG, '١ كجم', None),
+ (5,9): ('هاينز خل ابيض طبيعي ١ لتر', 'Hnz Natural Vinegar 1Lt', 21.95, 26.00, 16, CAN, '١ لتر', None),
+ (6,1): ('ريحانة ارز مصري ١ كجم', 'Rehana Egyptian White Rice 1kg', 32.95, 41.95, 21, RICE, '١ كجم', None),
+ (6,2): ('المطبخ ارز مصري ١ كجم', 'Elmatbakh Egy.Calrose Rice 1kg', 28.95, 36.50, 21, RICE, '١ كجم', None),
+ (6,3): ('زمزم سيلا بسمتي ١ كجم', 'Z/Zam Sella Basmati Rice 1kg', 74.95, 100.00, 25, RICE, '١ كجم', None),
+ (6,4): ('ايطالينو مكرونة انواع ٤٠٠ جم', 'Italian Pasta assorted 400g', 23.45, 27.00, 13, RICE, '٤٠٠ جم', None),
+ (6,5): ('رويال مكرونة انواع ١ كجم', 'Royal Pasta assorted 1kg', 30.95, 37.00, 16, RICE, '١ كجم', None),
+ (6,6): ('كيلوج نودلز ترياكي لحم / بي بي كيو فراخ / سويت شيلي / ليمون ٨٠ جم', 'Intl Ndl Teriyaki Beef/Japn Chicken BBQ/Swe Chili/Lemo 80g', 38.95, 50.00, None, CAN, '٨٠ جم', None),
+ (6,7): ('كنانة صلصة طماطم ٣٠٠ جم', 'Kenana Tomato Sauce 300gm', 20.95, 29.95, 30, CAN, '٣٠٠ جم', None),
+ (6,8): ('هاينز بندل كاتشب + مايونيز ٢٨٥ جم × ٢', 'Tmtoktchp Pch285g + Mynse Pch285g', 83.95, 94.00, 11, CAN, '٢٨٥ جم × ٢', 2),
+ (6,9): ('توليدو مشروم شرائح ٤٠٠ جم', 'Tolido P6S Mushrooms 400g', 41.95, 50.00, 16, CAN, '٤٠٠ جم', None),
+}
+
+BOXES = {
+ (2,1):[0.5,31.5,32.0,31.5],(2,2):[33.3,31.5,32.0,31.5],(2,3):[66.3,31.5,33.0,31.5],
+ (2,4):[0.5,64.5,32.0,29.5],(2,5):[33.3,64.5,32.0,29.5],(2,6):[66.3,64.5,33.0,29.5],
+}
+
+PAGE_GRID = {4: ([0.128, 0.503, 0.778], [0.370, 0.272, 0.215])}
+
+def box(idx, page=None):
+    if (page, idx) in BOXES:
+        return BOXES[(page, idx)]
+    ys, hs = PAGE_GRID.get(page, (YS, HS))
+    r, c = divmod(idx - 1, 3)
+    return [round(XS[c]*100, 1), round(ys[r]*100, 1), round(WS*100, 1), round(hs[r]*100, 1)]
+
+def build():
+    out = []
+    for (page, idx) in sorted(P):
+        name, name_en, price, old, disc, cat, size, pack = P[(page, idx)]
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = cat; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p%02d' % (DIR, page); r['flyerFile'] = '%s/p%02d.jpg' % (DIR, page)
+        r['srcBox'] = box(idx, page); r['pageNo'] = page; r['srcWeb'] = URL
+        r['id'] = 'lulu-grc-p%02d-%02d' % (page, idx); r['flyer'] = 'lulu-ahlan-ramadan-savers-food-grocery'
+        r['namePrinted'] = name_en
+        calc = round((old - price) * 100.0 / old, 1) if old else None
+        r['printedDiscount'] = disc
+        r['packCount'] = pack; r['unitPrice'] = None; r['discountCalc'] = calc
+        if size == '١ كجم':
+            r['unitPrice'] = float(price); r['unitBasis'] = 'كجم'; r['unitType'] = 'وزن'
+            r['sizeUnit'] = 'g'; r['sizeValue'] = 1000.0
+        elif size == '١ لتر':
+            r['unitPrice'] = float(price); r['unitBasis'] = 'لتر'; r['unitType'] = 'حجم'
+            r['sizeUnit'] = 'ml'; r['sizeValue'] = 1000.0
+        out.append(r)
+    return out
+
+if __name__ == '__main__':
+    rows = build()
+    if '--apply' in sys.argv:
+        p = os.path.join(HERE, 'offers.json'); data = json.load(open(p, encoding='utf-8'))
+        data = [o for o in data if not str(o.get('id', '')).startswith('lulu-grc-')] + rows
+        open(p, 'w', encoding='utf-8').write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+        print('applied', len(rows), 'total', len(data))
+    else:
+        print('rows', len(rows))
