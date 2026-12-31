@@ -281,6 +281,17 @@
   "store": "بيم",
   "title": "شيف ميت — عرض لمدة يوم واحد ٢٩ ديسمبر"
  },
+ "bim-egypt/chef-meat-weekend-fresh-beef-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/chef-meat-weekend-fresh-beef-offers",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 2,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/chef-meat-weekend-fresh-beef-offers",
+  "start": "2026-12-31",
+  "store": "بيم",
+  "title": "عرض نهاية الأسبوع — شيف ميت لحوم بلدي"
+ },
  "bim-egypt/one-day-fruits-vegetables-offer": {
   "cover": "p01.jpg",
   "dir": "magazines/bim-egypt/one-day-fruits-vegetables-offer",
@@ -347,6 +358,17 @@
   "store": "بيم",
   "title": "ماتشيش هم الشتا — حفاضات أطفال"
  },
+ "bim-egypt/weekend-dairy-cheese-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/weekend-dairy-cheese-offers",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekend-dairy-cheese-offers",
+  "start": "2026-12-31",
+  "store": "بيم",
+  "title": "عرض نهاية الأسبوع — ألبان وأجبان"
+ },
  "bim-egypt/weekend-fresh-produce-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/bim-egypt/weekend-fresh-produce-offers",
@@ -357,6 +379,17 @@
   "start": "2026-12-24",
   "store": "بيم",
   "title": "عرض ٣ أيام — فاكهة طازة"
+ },
+ "bim-egypt/weekend-fresh-produce-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/weekend-fresh-produce-offers-1",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekend-fresh-produce-offers-1",
+  "start": "2026-12-31",
+  "store": "بيم",
+  "title": "عرض نهاية الأسبوع — خضار وفاكهة"
  },
  "bim-egypt/weekly-household-essentials": {
   "cover": "p01.jpg",
