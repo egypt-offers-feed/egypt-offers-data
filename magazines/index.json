@@ -1058,6 +1058,17 @@
   "store": "لولو",
   "title": "أهلًا رمضان — نهاية الأسبوع"
  },
+ "lulu/welcome-2027": {
+  "cover": "p01.jpg",
+  "dir": "magazines/lulu/welcome-2027",
+  "end": "2027-01-01",
+  "endDate": "2027-01-01",
+  "pages": 5,
+  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/welcome-2027",
+  "start": "2026-12-31",
+  "store": "lulu",
+  "title": "Welcome 2027"
+ },
  "mekawy-market/happy-new-year-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/mekawy-market/happy-new-year-offers",
@@ -1274,6 +1285,17 @@
   "store": "رنين",
   "title": "عروض يناير على الشنط — حتى ٣٠ ديسمبر ٢٠٢٦"
  },
+ "raneen/january-bags-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-bags-offers-1",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 43,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-bags-offers-1",
+  "start": "2026-12-31",
+  "store": "رنين",
+  "title": "January Bags Offers"
+ },
  "raneen/january-clothing-footwear-offers": {
   "dir": "magazines/raneen/january-clothing-footwear-offers",
   "end": "2026-12-30",
@@ -1293,6 +1315,17 @@
   "start": "2026-12-27",
   "store": "رنين",
   "title": "عروض يناير — المفروشات والستائر"
+ },
+ "raneen/january-curtains-home-textiles-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-curtains-home-textiles-offers",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-curtains-home-textiles-offers",
+  "start": "2026-12-31",
+  "store": "رنين",
+  "title": "January Curtains & Home Textiles Offers"
  },
  "raneen/january-electrical-appliance-offers": {
   "cover": "p01.jpg",
@@ -1315,6 +1348,17 @@
   "start": "2026-12-27",
   "store": "رنين",
   "title": "عروض يناير — الأثاث والمراتب"
+ },
+ "raneen/january-furniture-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-furniture-offers",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-furniture-offers",
+  "start": "2026-12-31",
+  "store": "رنين",
+  "title": "January Furniture Offers"
  },
  "raneen/january-home-decor-offers": {
   "cover": "p01.jpg",
@@ -1344,6 +1388,17 @@
   "store": "رنين",
   "title": "عروض يناير على الشنط وألعاب الأطفال — حتى ٣٠ ديسمبر ٢٠٢٦"
  },
+ "raneen/january-kids-toys-bags-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-kids-toys-bags-offers-1",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kids-toys-bags-offers-1",
+  "start": "2026-12-31",
+  "store": "رنين",
+  "title": "January Kids Toys & Bags Offers"
+ },
  "raneen/january-kids-toys-needs-offers": {
   "dir": "magazines/raneen/january-kids-toys-needs-offers",
   "end": "2026-12-30",
@@ -1352,6 +1407,17 @@
   "start": "2026-12-29",
   "store": "رنين",
   "title": "عروض يناير على احتياجات الأطفال — حتى ٣٠ ديسمبر ٢٠٢٦"
+ },
+ "raneen/january-kids-toys-needs-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-kids-toys-needs-offers-1",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kids-toys-needs-offers-1",
+  "start": "2026-12-31",
+  "store": "رنين",
+  "title": "January Kids Toys & Needs Offers"
  },
  "raneen/january-kitchen-offers": {
   "cover": "p01.jpg",
@@ -1362,6 +1428,17 @@
   "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kitchen-offers",
   "start": "2026-12-29",
   "startDate": "2026-12-29"
+ },
+ "raneen/january-kitchen-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-kitchen-offers-1",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kitchen-offers-1",
+  "start": "2027-01-01",
+  "store": "رنين",
+  "title": "January Kitchen Offers"
  },
  "raneen/january-kitchenware-offers": {
   "cover": "p01.jpg",
@@ -1384,6 +1461,17 @@
   "start": "2026-12-25",
   "store": "رنين",
   "title": "خصومات قوية على منتجات المطبخ — ٢٥–٢٦ ديسمبر"
+ },
+ "raneen/january-offers-sheikh-zayed-branch": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-offers-sheikh-zayed-branch",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 39,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-offers-sheikh-zayed-branch",
+  "start": "2026-12-31",
+  "store": "رنين",
+  "title": "January Offers – Sheikh Zayed Branch"
  },
  "raneen/january-savings-sheikh-zayed": {
   "cover": "p01.jpg",
