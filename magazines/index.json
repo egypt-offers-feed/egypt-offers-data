@@ -1840,5 +1840,14 @@
   "end": "2027-01-09",
   "endDate": "2027-01-09",
   "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/weekend-offers-1"
+ },
+ "el-faraana-center/4-day-homeware-deals": {
+  "pages": 97,
+  "dir": "magazines/el-faraana-center/4-day-homeware-deals",
+  "cover": "p01.jpg",
+  "start": "2026-12-31",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "srcWeb": "https://www.wowdeals.me/eg/el-faraana-center/catalogs/4-day-homeware-deals"
  }
 }
