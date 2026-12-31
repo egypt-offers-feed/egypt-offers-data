@@ -12,7 +12,7 @@ START, END = '2026-12-30', '2027-01-05'
 DATE_TEXT = '٣٠ ديسمبر ٢٠٢٦ — ٥ يناير ٢٠٢٧'
 XS = [0.004, 0.334, 0.664]; WS = 0.328
 XS2 = [0.020, 0.512]; WS2 = 0.478
-TWO_COL = {16, 17}
+TWO_COL = {16, 17, 18, 19, 20}
 YS = [0.082, 0.390, 0.686]; HS = [0.306, 0.294, 0.288]
 HOME = 'منزل وأجهزة'; ELEC = 'إلكترونيات'; FURN = 'مفروشات'
 # (page, idx): (name_ar, name_en, price, old, discount_printed, category, size, pack)
@@ -153,6 +153,24 @@ P = {
  (17,4): ('خلاط سوناي ٥٠٠ وات أسود وأبيض', 'Sonai Countertop Blender 500 W Black White MAR-2510', 1099, 1699, 35, ELEC, '', None),
  (17,5): ('خلاط مولينكس ٤٠٠ وات أبيض', 'Moulinex Countertop Blender 400 W White LM2411EG', 1299, 1999, 35, ELEC, '', None),
  (17,6): ('شواية تيفال إيزي فراي جريل XXL رقمية ٦.٥ لتر', 'Tefal Easy FryGrill XXL Digital 6.5 L 1800 W EY8018EG', 7699, 12999, 41, ELEC, '٦.٥ لتر', None),
+ (18,1): ('قلاية هوائية بدون زيت شارب ١٨٠٠ وات', 'Sharp Air Fryer KF-AF70RT-ES2', 8399, 9999, 16, ELEC, '', None),
+ (18,2): ('قلاية إي دي إير فراير ١٠ لتر ٢٤٠٠ وات أسود', 'IDO AirFryer AF26002D-BK 10L', 7699, 9999, 23, ELEC, '١٠ لتر', None),
+ (18,3): ('ميكرويف بدون شواية ميديا سعة ٢٠ لتر ٧٠٠ وات أسود', 'Midea Microwave Oven MM720C2VR 20L', 4299, 5399, 20, ELEC, '٢٠ لتر', None),
+ (18,4): ('ميكرويف ميديا ميكانيكي سولو ٢٥ لتر', 'Midea Microwave Oven MM8P022VV 25L', 5199, 6199, 16, ELEC, '٢٥ لتر', None),
+ (18,5): ('ميكرويف تورنيدو سولو ٢٥ لتر ٩٠٠ وات أسود', 'TORNADO Microwave Solo 25 Liter 900 Watt TMDS-25EL-BKS', 7599, 8199, None, ELEC, '٢٥ لتر', None),
+ (18,6): ('ميكرويف بدون شواية توشيبا سعة ٤٥ لتر', 'Toshiba Microwave Oven ML3-EM45PFI(MB) 45L', 9699, 11999, 19, ELEC, '٤٥ لتر', None),
+ (19,1): ('فرن تورنيدو كهرباء سعة ٤٨ لتر ١٨٠٠ وات مع مجموعة شواء', 'TORNADO Elec.Oven TEO-48DGE(K) 48L', 4499, 5499, 18, ELEC, '٤٨ لتر', None),
+ (19,2): ('تلاجة توشيبا ٥٣٥ لتر انفرتر فضي', 'Toshiba 535 Liter Inverter Refrigerator Silver GR-RT702WE-PMN(57)', 39199, 42999, 9, ELEC, '٥٣٥ لتر', None),
+ (19,3): ('تلاجة توشيبا أوريجين انفرتر ٤٦٥ لتر استانلس ستيل', 'Toshiba Refrigerator Origin Inverter GR-RT558WE-PMN(57)', 26999, 29999, 10, ELEC, '٤٦٥ لتر', None),
+ (19,4): ('تلاجة زانوسي نوفروست ٤٦٣ لتر فضي', 'Zanussi No-Frost Refrigerator 463 Liters ZTB60025A', 27999, 29999, 7, ELEC, '٤٦٣ لتر', None),
+ (19,5): ('تلاجة زانوسي نوفروست ٣٣٨ لتر فضي', 'Zanussi No-Frost Refrigerator 338 Liters ZTB40025A', 19989, 22499, 11, ELEC, '٣٣٨ لتر', None),
+ (19,6): ('تلاجة ميديا ٣٧٩ لتر نوفروست انفرتر فضي', 'Midea Refrigerator 379 Liters MDRT533MMN46DO', 19299, 23499, 18, ELEC, '٣٧٩ لتر', None),
+ (20,1): ('تلاجة ميديا بابين ٥٠٥ لتر نوفروست فضي', 'Midea No-Frost Refrigerator 505 Liters MDRT689MMN46DO', 28999, 30999, 6, ELEC, '٥٠٥ لتر', None),
+ (20,2): ('ديب فريزر توشيبا ٢٣٨ لتر', 'Toshiba U/Freezer GRRU312WEDMN(57) 238L', 28449, 30499, 7, ELEC, '٢٣٨ لتر', None),
+ (20,3): ('بوتاجاز غاز زانوسي ٥ شعلة ستانلس ستيل', 'ZANUSSI Steel Plus Gas Cooker 5 Burners ZCG922A6XB', 14999, 17999, 17, ELEC, '', None),
+ (20,4): ('بوتاجاز غاز زانوسي ٤ شعلة ستانلس ستيل', 'ZANUSSI Steel Cooker 4 Burners ZCG622A6XB', 9999, 12499, 20, ELEC, '', None),
+ (20,5): ('بوتاجاز توشيبا غاز ٩٠ سم ديجيتال رمادي', 'Toshiba Gas Cooker 90MG5GEMG90x60.5B', 22999, 25499, 10, ELEC, '', None),
+ (20,6): ('بوتاجاز ميديا ٦٠ سم أمان كامل', 'MidC/RngMFOMG24TESSVT 60x60.4B', 11499, 12499, 8, ELEC, '', None),
 }
 
 def box(idx, page=None):
