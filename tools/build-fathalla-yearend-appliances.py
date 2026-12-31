@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""فتح الله ماركت — عروض نهاية العام للأجهزة الكهربائية — ٣١ ديسمبر ٢٠٢٦ ← ١٣ يناير ٢٠٢٧ — ٢١ صفحة."""
+import json, re, os, sys
+from collections import OrderedDict
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STORE = 'فتح الله ماركت'
+SLUG = 'fathalla-market/year-end-appliance-offers-1'
+DIR = 'magazines/' + SLUG
+URL = 'https://www.wowdeals.me/eg/fathalla-market/catalogs/year-end-appliance-offers-1'
+START, END = '2026-12-31', '2027-01-13'
+DATE_TEXT = 'عروض نهاية العام — من ٣١ ديسمبر ٢٠٢٦ إلى ١٣ يناير ٢٠٢٧'
+FLYER = 'year-end-appliance-offers-1'
+ELEC = 'إلكترونيات'; HOME = 'منزل وأجهزة'
+
+# (name, price, oldPrice, category, size, printedDiscount)
+P = {
+ # ص٤ — ٦ شاشات (٢×٣)
+ (4,1): ('ال جي تلفزيون سمارت ٧٥ بوصة برسيفر + ماجيك ريموت 75NU830B6LA.AFU', 37499.0, 41499.0, ELEC, '٧٥ بوصة', 4000),
+ (4,2): ('سامسونج شاشة ٦٥ بوصة موديل UA65U8000H', 25999.0, 28999.0, ELEC, '٦٥ بوصة', 3000),
+ (4,3): ('ال جي تلفزيون سمارت ٦٥ بوصة برسيفر + ماجيك ريموت 65NU830B6LA.AFU', 26499.0, 29699.0, ELEC, '٦٥ بوصة', 3200),
+ (4,4): ('توشيبا شاشة ٦٥ بوصة سمارت ريسيفر داخلى 65M450RP', 26999.0, 29999.0, ELEC, '٦٥ بوصة', 3000),
+ (4,5): ('توشيبا شاشة ٦٥ بوصة سمارت ريسيفر داخلى 65C350RP', 22499.0, 25999.0, ELEC, '٦٥ بوصة', 3500),
+ (4,6): ('توشيبا شاشة ٥٨ بوصة سمارت ريسيفر داخلي 58M450RP', 21299.0, 24499.0, ELEC, '٥٨ بوصة', None),
+}
+
+# [x, w, y, h] بنسبة مئوية
+BOXES = {
+ (4,1): [0.008, 0.484, 0.075, 0.322], (4,2): [0.505, 0.487, 0.075, 0.322],
+ (4,3): [0.008, 0.484, 0.402, 0.330], (4,4): [0.505, 0.487, 0.402, 0.330],
+ (4,5): [0.008, 0.484, 0.735, 0.245], (4,6): [0.505, 0.487, 0.735, 0.245],
+}
+GRID = ([0.008, 0.505], [0.484, 0.487], [0.075, 0.402, 0.735], [0.322, 0.330, 0.245])
+
+
+def box(idx, page):
+    if (page, idx) in BOXES:
+        b = BOXES[(page, idx)]
+        return [round(b[0]*100, 1), round(b[2]*100, 1), round(b[1]*100, 1), round(b[3]*100, 1)]
+    xs, ws, ys, hs = GRID
+    r, c = divmod(idx - 1, 2)
+    return [round(xs[c]*100, 1), round(ys[r]*100, 1), round(ws[c]*100, 1), round(hs[r]*100, 1)]
+
+
+def build():
+    out = []
+    for (page, idx) in sorted(P):
+        name, price, old, cat, size, badge = P[(page, idx)]
+        r = OrderedDict()
+        r['store'] = STORE
+        r['name'] = name
+        r['price'] = float(price)
+        r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'
+        r['category'] = cat
+        r['image'] = ''
+        r['size'] = size
+        r['alsoAt'] = []
+        r['srcPage'] = '%s/p%02d' % (DIR, page)
+        r['flyerFile'] = '%s/p%02d.jpg' % (DIR, page)
+        r['srcBox'] = box(idx, page)
+        r['pageNo'] = page
+        r['srcWeb'] = URL
+        r['id'] = 'fathalla-ya-p%02d-%02d' % (page, idx)
+        r['flyer'] = FLYER
+        r['printedDiscount'] = None
+        r['printedSavings'] = float(badge) if badge else None
+        r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    return out
+
+
+if __name__ == '__main__':
+    rows = build()
+    if '--apply' in sys.argv:
+        p = os.path.join(HERE, 'offers.json')
+        data = json.load(open(p, encoding='utf-8'))
+        data = [o for o in data if not str(o.get('id', '')).startswith('fathalla-ya-')] + rows
+        open(p, 'w', encoding='utf-8').write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+        print('applied', len(rows), 'total', len(data))
+    else:
+        print(json.dumps(rows, ensure_ascii=False, indent=1)[:2000])
+        print('rows', len(rows))
