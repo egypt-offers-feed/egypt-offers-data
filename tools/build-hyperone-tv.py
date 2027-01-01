@@ -21,6 +21,18 @@ GRID = {
 
 GIFT = 'مع الشاشة قسيمة شراء ١٥٠٠ جنيه + ريموتين وملحقات'
 
+# كروت مخصصة (مش شبكة): [x, y, w, h]
+BOXES = {
+    (4, 1): [2.0, 14.0, 96.0, 26.0],
+    (4, 2): [2.0, 41.0, 96.0, 25.0],
+    (4, 3): [2.0, 68.5, 96.0, 25.5],
+    (5, 1): [2.0, 11.5, 96.0, 30.0],
+    (5, 2): [2.0, 43.0, 47.0, 27.0],
+    (5, 3): [51.0, 43.0, 47.0, 27.0],
+    (5, 4): [2.0, 71.8, 47.0, 25.0],
+    (5, 5): [51.0, 71.8, 47.0, 25.0],
+}
+
 # (page, idx, name, price, old, size, row, col, note)
 P68 = [
     (2, 1, 'LG TV NANO 50NU820B6LA.AFU ٥٠ بوصة', 19499, 21499, '٥٠ بوصة', 0, 0,
@@ -44,10 +56,29 @@ P68 = [
      'الطباعة: شاشة LG QNED AI 2026 Mini LED ٨٥ بوصة — ' + GIFT),
     (3, 4, 'LG TV NANO 85NU820B6LA.AFU ٨٥ بوصة', 63999, 69999, '٨٥ بوصة', 1, 1,
      'الطباعة: شاشة LG NANO 4K UHD AI 2026 سمارت ٨٥ بوصة — ' + GIFT),
+    (4, 1, 'LG TV OLED77B66LA.AFU ٧٧ بوصة', 145499, 172499, '٧٧ بوصة', 1, -1,
+     'الطباعة: شاشة LG OLED ٧٧ بوصة + شاشة LG QNED ٥٥ بوصة ٢٠٢٥ في نفس الكارت بعلامة + '
+     '(الفلاير مش كاتب عليها Free) — سطر الموديل مكتوب LG TV OLED77B66LA.AFU بس'),
+    (4, 2, 'LG TV OLED65CS6VA.AFU + LG TV QNED 55QNED72B6T Free ٦٥ بوصة', 94199, 124099, '٦٥ بوصة', 2, -1,
+     'الطباعة: باقة شاشة OLED ٦٥ بوصة + شاشة QNED ٥٥ بوصة هدية مجانية — المقاس للشاشة الأساسية'),
+    (4, 3, 'LG TV OLED55CS6VA.AFU + LG TV QNED 50QNED72B6T Free ٥٥ بوصة', 76499, 102698, '٥٥ بوصة', 3, -1,
+     'الطباعة: باقة شاشة OLED ٥٥ بوصة + شاشة QNED ٥٠ بوصة هدية مجانية — المقاس للشاشة الأساسية'),
+    (5, 1, 'LED HAIER H65K85GUX 4K ٦٥ بوصة', 23999, 27499, '٦٥ بوصة', 1, -1,
+     'الطباعة: LED HAIER H65K85GUX 4K — AI Picture Quality و Dolby و 2+32G'),
+    (5, 2, 'HAIER TV LED H32K70G BASIC ٣٢ بوصة', 5799, 6999, '٣٢ بوصة', 2, -1,
+     'الطباعة: HAIER TV LED H32K70G BASIC'),
+    (5, 3, 'HAIER TV QLED H43S80GFX ٤٣ بوصة', 13199, 15699, '٤٣ بوصة', 3, -1,
+     'الطباعة: HAIER TV QLED H43S80GFX — Google TV و HDR 10 و Dolby'),
+    (5, 4, 'HAIER TV LED H50K85GUX ٥٠ بوصة', 17499, 18999, '٥٠ بوصة', 4, -1,
+     'الطباعة: HAIER TV LED H50K85GUX'),
+    (5, 5, 'HAIER TV LED H55K85GUX ٥٥ بوصة', 18999, 22299, '٥٥ بوصة', 5, -1,
+     'الطباعة: HAIER TV LED H55K85GUX — Google TV و AI Picture Quality'),
 ]
 
 
 def box_of(page, row, col):
+    if (page, row) in BOXES and col == -1:
+        return BOXES[(page, row)]
     rows, cols = GRID[page]
     y, h = rows[row]
     x, w = cols[col]
