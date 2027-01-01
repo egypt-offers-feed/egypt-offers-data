@@ -1019,6 +1019,22 @@ for (idx, nm, pr, old, sz, box, pk, note, uoff) in _p60:
     P[(60, idx)] = d
 
 
+# ===== ص٦١: جازيل (الدفعة الأولى) =====
+_p61 = [
+    (1, 'جازيل كبسولات غسيل ٥ في ١ ٣٠ كبسولة', 282.95, 338.95, '٣٠ كبسولة', [8.5, 33.0, 35.5, 16.5], 30, 'الطباعة: Jazeel Laundry Capsules 5 in 1 — 30'),
+    (2, 'جازيل كبسولات غسيل ٦ كبسولات', 62.95, 79.95, '٦ كبسولات', [3.0, 48.0, 23.5, 11.5], 6, 'الطباعة: Jazeel Laundry Capsules 6 — اتنين أكياس (أخضر ووردي) بنفس السعر'),
+    (3, 'جازيل شوز كلينر', 152.95, 214.95, '', [54.0, 35.5, 9.0, 13.0], None, 'الطباعة: Jazeel Shoe Cleaner'),
+    (4, 'جازيل ستين ريموفر ستيك', 122.45, 159.95, '', [62.0, 35.5, 6.5, 12.5], None, 'الطباعة: Jazeel Stain Remover Stick'),
+    (5, 'جازيل ستين ريموفر سبراي', 113.45, 162.45, '', [69.8, 35.5, 6.8, 12.5], None, 'الطباعة: Jazeel Stain Remover Spray'),
+    (6, 'جازيل برايت آند سوفت سائل أطباق ٣ لتر', 196.45, 239.45, '٣ لتر', [78.0, 30.0, 18.0, 20.5], None, 'الطباعة: Jazeel Dish Soap Bright & Soft 3L'),
+]
+for (idx, nm, pr, old, sz, box, pk, note) in _p61:
+    d = dict(name=nm, price=pr, old=old, cat='العناية الشخصية', box=box, note=note)
+    if sz: d['size'] = sz
+    if pk: d['pack'] = pk
+    P[(61, idx)] = d
+
+
 def build():
     out = []
     for (page, idx) in sorted(P):
