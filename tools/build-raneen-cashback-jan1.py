@@ -818,6 +818,58 @@ def _rows33():
     return out
 
 
+def P34(c, r):
+    xs = [(3.2, 29.0), (35.4, 29.0), (67.4, 29.3)]
+    ys = [(18.0, 19.4), (37.6, 18.2), (56.2, 18.6), (75.2, 19.2)]
+    x0, w = xs[c]
+    y0, h = ys[r]
+    return [x0, y0, w, h]
+
+
+CARDS_34 = [
+    ('سخان كهرباء 15 لتر أريستون', '١٥ لتر', 3199, 3519, P34(0, 0), W5),
+    ('سخان كهرباء 30 لتر أريستون', '٣٠ لتر', 3839, 4139, P34(1, 0), W5),
+    ('سخان كهرباء 35 لتر أريستون', '٣٥ لتر', 3889, 4189, P34(2, 0), W5),
+
+    ('سخان كهرباء 55 لتر أريستون', '٥٥ لتر', 4119, 4419, P34(0, 1), W5),
+    ('سخان كهرباء 50 لتر أريستون', '٥٠ لتر', 3999, 4369, P34(1, 1), W5),
+    ('سخان كهرباء 40 لتر أريستون', '٤٠ لتر', 3939, 4239, P34(2, 1), W5),
+
+    ('سخان كهرباء 80 لتر أفقي أريستون', '٨٠ لتر', 8529, 8824, P34(0, 2),
+     'الطباعة: أفقي — ضمان ١٠ سنوات — متوفر 50 لتر بـ٧٬٤٢٩'),
+    ('سخان كهرباء 50 لتر أفقي أريستون', '٥٠ لتر', 7429, None, P34(0, 2),
+     'الطباعة: «متوفر 50 لتر» بنفس الكارت — ضمان ١٠ سنوات'),
+    ('سخان فوري كهرباء 9.5 كيلو أريستون', '٩٫٥ كجم', 11729, 12029, P34(1, 2), W5),
+    ('سخان غاز 10 لتر إيطالي أريستون', '١٠ لتر', 6679, 6974, P34(2, 2), W5),
+
+    ('سخان غاز 6 لتر بلاديوم أريستون', '٦ لتر', 5179, 5474, P34(0, 3), W5),
+    ('سخان غاز 6 لتر أريستون', '٦ لتر', 4929, 5224, P34(1, 3), W5),
+    ('سخان غاز 10 لتر بلاديوم أريستون', '١٠ لتر', 6979, 7274, P34(2, 3), W5),
+]
+
+
+def _rows34():
+    out = []
+    for i, (name, size, price, old, box, note) in enumerate(CARDS_34, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p34' % DIR; r['flyerFile'] = '%s/p34.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 34; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p34-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    return out
+
+
 def _rows30():
     out = []
     for i, (name, size, price, old, box, note) in enumerate(CARDS_30, 1):
@@ -1140,6 +1192,7 @@ def build():
     out.extend(_rows31())
     out.extend(_rows32())
     out.extend(_rows33())
+    out.extend(_rows34())
     return out
 
 
