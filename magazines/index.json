@@ -2006,5 +2006,16 @@
   "start": "2027-01-01",
   "store": "هايبر إيجل",
   "title": "عروض رأس السنة والكريسماس"
+ },
+ "kheir-zaman/new-year-savings": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kheir-zaman/new-year-savings",
+  "end": "2027-01-15",
+  "endDate": "2027-01-15",
+  "pages": 7,
+  "srcWeb": "https://www.wowdeals.me/eg/kheir-zaman/catalogs/new-year-savings",
+  "start": "2027-01-01",
+  "store": "خير زمان",
+  "title": "عروض رأس السنة"
  }
 }
