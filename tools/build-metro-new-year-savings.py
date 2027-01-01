@@ -125,6 +125,20 @@ P = {
  (17,12): dict(name='جبن دومتي موتزاريلا طبيعي جولد ٢٨٠ جرام', price=134.99, old=152.99, cat=CHZ, size='٢٨٠ جرام', sav=18.00, box=[28.5,75.5,23,22]),
  (17,13): dict(name='ليمون مخلل بالعصفر ٢٥٠ جرام', price=20.00, old=23.75, cat=OLIVE, size='٢٥٠ جرام', sav=None, box=[52,75.5,21.5,22]),
  (17,14): dict(name='زيتون اخضر شرائح ٢٥٠ جرام', price=50.00, old=58.75, cat=OLIVE, size='٢٥٠ جرام', sav=None, box=[73.5,75.5,23,22]),
+    # ---- p18 ----
+    (18,1): dict(name='جبن مطبوخة كاريبي بالشيدر - قشطه - رومي كوب ٥٠٠ جرام', price=129.99, old=159.99, sav=30.00, cat=CHZ, size='٥٠٠ جرام', box=[4.8,6.5,29.5,20]),
+    (18,2): dict(name='جبن رودس أنواع ٥٠٠ جرام', price=64.99, old=72.50, cat=CHZ, size='٥٠٠ جرام', box=[35,6.5,24.5,20]),
+    (18,3): dict(name='جبن بلو ريفر شرائح شيدر - مدخن - بالفلفل الحار', price=138.99, old=153.99, sav=15.00, cat=CHZ, note='مكتوب على العلبة 10 شرائح', box=[67,15.9,27,31.8]),
+    (18,4): dict(name='جبن أبيض بوبوليس دبل كريم ٤٥٠ جرام', price=109.99, old=139.99, sav=30.00, cat=CHZ, size='٤٥٠ جرام', box=[4.8,29,29.5,20.5]),
+    (18,5): dict(name='جبن المراعي مربعات ٢٤ قطعه', price=199.99, old=234.99, sav=35.00, cat=CHZ, pack=24, box=[35,29,24.5,20.5]),
+    (18,6): dict(name='جبن مربعات باندا جورميه ٨ قطعة', price=79.99, old=94.99, sav=15.00, cat=CHZ, pack=8, box=[5,51,28.5,22.5]),
+    (18,7): dict(name='جبن مربعات باندا جورميه ٦ قطعة', price=59.99, old=69.99, sav=10.00, cat=CHZ, pack=6, box=[34,51,26,22.5]),
+    (18,8): dict(name='جبن أبيض بوبوليس أنواع ٤٥٠ جرام', price=90.00, old=134.99, sav=44.99, cat=CHZ, size='٤٥٠ جرام', box=[63,51,32,22.5]),
+    (18,9): dict(name='كريمة الخفق - الطهي المراعي ١ لتر', price=239.99, old=272.99, sav=33.00, cat=CHZ, size='١ لتر', box=[5,73.5,21.5,23.5]),
+    (18,10): dict(name='جبن أبيض عبور لاند فيتا طبيعي جولد ٥٠٠ جرام', price=42.99, old=51.99, sav=9.00, cat=CHZ, size='٥٠٠ جرام', box=[26.6,73.5,17,23.5]),
+    (18,11): dict(name='جبن أبيض افانتي تتراباك فيتا طبيعي ٥٠٠ جرام', price=74.99, old=109.99, sav=35.00, cat=CHZ, size='٥٠٠ جرام', box=[46,73.5,22.4,23.5]),
+    (18,12): dict(name='جبن قالي شرائح للبرجر ١٧٠ جرام', price=124.99, old=139.99, sav=15.00, cat=CHZ, size='١٧٠ جرام', box=[68.5,73.5,23.5,23.5]),
+
 }
 
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
@@ -150,7 +164,7 @@ def build():
         r['price'] = float(d['price']); r['oldPrice'] = float(d['old']) if d.get('old') else None
         r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
         r['endType'] = 'date'; r['category'] = d['cat']; r['image'] = ''
-        r['size'] = d['size']; r['alsoAt'] = []
+        r['size'] = d.get('size',''); r['alsoAt'] = []
         r['srcPage'] = '%s/p%02d' % (DIR, page); r['flyerFile'] = '%s/p%02d.jpg' % (DIR, page)
         r['srcBox'] = d['box']; r['pageNo'] = page; r['srcWeb'] = URL
         r['id'] = 'metro-nys-p%02d-%02d' % (page, idx)
@@ -159,7 +173,7 @@ def build():
         r['printedSavings'] = d.get('sav')
         r['sizeNote'] = d.get('note')
         r['packCount'] = d.get('pack')
-        sv, su, ub, ut, up = unit_calc(d['size'], d['price'])
+        sv, su, ub, ut, up = unit_calc(d.get('size',''), d['price'])
         r['sizeValue'] = sv; r['sizeUnit'] = su; r['unitBasis'] = ub; r['unitType'] = ut
         r['unitPrice'] = up
         if d.get('sv') is not None:
