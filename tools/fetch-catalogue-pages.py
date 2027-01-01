@@ -22,7 +22,7 @@ def get(url, binary=False):
 def page_urls(store, slug):
     html = get(PAGE % (store, slug))
     html = html.replace('\\/', '/')
-    hits = re.findall(r'issues/(\d+)/(\d+)/pages/(\d+)-(\d+)\.jpg', html)
+    hits = re.findall(r'issues/(\d+)/(\d+)/pages/(\d+)-(\d+)\.(?:jpg|jpeg|jfif|png|webp)', html)
     seen = {}
     for a, b, ts, n in hits:
         seen[int(n)] = '%sissues/%s/%s/pages/%s-%d.jpg' % (CDN, a, b, ts, int(n))

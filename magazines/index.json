@@ -2138,5 +2138,16 @@
   "start": "2026-12-31",
   "store": "أوسكار جراند",
   "title": "عروض رأس السنة"
+ },
+ "carrefour/anniversary-fresh-food-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/anniversary-fresh-food-offers",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "pages": 10,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/anniversary-fresh-food-offers",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "عروض عيد ميلاد كارفور ٢٤ سنة — فريش فود"
  }
 }
