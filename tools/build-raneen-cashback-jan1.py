@@ -942,6 +942,51 @@ def _rows35():
     return out
 
 
+def P36(c, r):
+    xs = [(2.8, 30.0), (34.9, 29.5), (66.5, 30.5)]
+    ys = [(12.2, 26.6), (40.0, 27.0), (68.3, 25.0)]
+    x0, w = xs[c]
+    y0, h = ys[r]
+    return [x0, y0, w, h]
+
+
+CARDS_36 = [
+    ('تكييف 3 حصان كاريير بارد/ساخن أوتوماتيك', '٣ حصان', 47999, 51699, P36(0, 0), 'الطباعة: بضمان الوكيل — ضمان ٥ سنوات'),
+    ('تكييف 3 حصان هاير بارد إنفرتر', '٣ حصان', 44999, 46599, P36(1, 0), 'الطباعة: بضمان الوكيل — ضمان ٥ سنوات'),
+    ('تكييف 3 حصان يونيون إير اريجاني بارد/ساخن', '٣ حصان', 32899, 41599, P36(2, 0), 'الطباعة: بضمان الوكيل — ضمان ٢ سنة'),
+
+    ('تكييف 1.25 حصان فريش بارد نيو', '١٫٢٥ حصان', 15999, 19049, P36(0, 1), 'الطباعة: بضمان الوكيل — ضمان ٥ سنوات'),
+    ('تكييف 2.25 حصان بيكو بارد/ساخن إنفرتر', '٢٫٢٥ حصان', 40999, 41999, P36(1, 1), 'الطباعة: بضمان الوكيل — ضمان ٥ سنوات'),
+    ('تكييف 1.75 حصان يونيون إير اريجاني بارد إنفرتر', '١٫٧٥ حصان', 20899, 26599, P36(2, 1), 'الطباعة: بضمان الوكيل — ضمان ٢ سنة'),
+
+    ('تكييف 1.5 حصان فريش بارد إنفرتر', '١٫٥ حصان', 20999, 23849, P36(0, 2), 'الطباعة: بضمان الوكيل — ضمان ٥ سنوات'),
+    ('تكييف 1.5 حصان بيكو بارد/ساخن إنفرتر', '١٫٥ حصان', 20999, 26999, P36(1, 2), 'الطباعة: بضمان الوكيل — ضمان ٥ سنوات'),
+    ('تكييف 1.5 حصان يونيون إير اريجاني بارد إنفرتر', '١٫٥ حصان', 18899, 24899, P36(2, 2), 'الطباعة: بضمان الوكيل — ضمان ٢ سنة'),
+]
+
+
+def _rows36():
+    out = []
+    for i, (name, size, price, old, box, note) in enumerate(CARDS_36, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p36' % DIR; r['flyerFile'] = '%s/p36.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 36; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p36-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    return out
+
+
 def _rows30():
     out = []
     for i, (name, size, price, old, box, note) in enumerate(CARDS_30, 1):
@@ -1266,6 +1311,7 @@ def build():
     out.extend(_rows33())
     out.extend(_rows34())
     out.extend(_rows35())
+    out.extend(_rows36())
     return out
 
 
