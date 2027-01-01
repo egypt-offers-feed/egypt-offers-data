@@ -301,6 +301,27 @@ for (idx, nm, pr, old, sz, cat, box, note) in _p22:
     P[(22, idx)] = dict(name=nm, price=pr, old=old, cat=cat, size=sz, box=box, note=note, pack=12 if idx in (4, 5) else None)
 
 
+# ===== ص٢٣: Ovo Naturelle — إعلان براند كامل بدون أسعار أو أوزان مطبوعة (مفيش صفوف) =====
+
+
+# ===== ص٢٤: إيزي ستيب (Easy Step / MAFG) — مجمدات =====
+_p24 = [
+    (1, 'Easy Step Meat Kibbeh', 204.95, 229.95, [3.9, 10.6, 28.3, 12.9]),
+    (2, 'Easy Step Chicken Kibbeh', 142.95, 157.95, [36.6, 10.6, 25.0, 12.9]),
+    (3, 'Easy Step Meat Safayeh', 130.95, 144.95, [66.6, 10.6, 25.5, 12.9]),
+    (4, 'Easy Step Spinach Safayeh', 94.95, 104.95, [3.9, 24.3, 27.7, 12.5]),
+    (5, 'Easy Step Shawarma Kibbeh', 224.95, 249.95, [63.3, 23.9, 29.4, 12.9]),
+    (6, 'Easy Step Chicken Spring Rolls', 155.95, 174.95, [3.9, 37.3, 28.3, 12.9]),
+    (7, 'Easy Step Vegetable Spring Rolls', 99.95, 109.95, [63.3, 36.9, 29.4, 13.3]),
+    (8, 'Easy Step Cheese Samosa', 116.95, 129.95, [3.9, 50.6, 27.7, 12.5]),
+    (9, 'Easy Step Meat Samosa', 195.95, 219.95, [34.4, 50.6, 28.3, 12.5]),
+    (10, 'Easy Step Cheese Safayeh', 102.95, 114.95, [63.3, 50.6, 29.4, 12.5]),
+]
+for (idx, nm, pr, old, box) in _p24:
+    P[(24, idx)] = dict(name=nm, price=pr, old=old, cat='مجمدات', size='', box=box,
+                        note='الوزن مش مطبوع على الكارت؛ الاسم مطبوع بالإنجليزي على العلبة')
+
+
 def build():
     out = []
     for (page, idx) in sorted(P):
