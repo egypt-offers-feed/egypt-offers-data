@@ -1178,6 +1178,50 @@ def _rows39():
     return out
 
 
+# ص٤٠ — IDEAL HOME + nouval: أطقم جرانيت واستانلس
+P40B = {
+    'a1': [2.8, 40.9, 32.5, 10.0], 'a2': [35.8, 40.9, 30.9, 10.0], 'a3': [67.2, 40.9, 30.4, 10.0],
+    'n1': [2.8, 69.8, 47.0, 13.4], 'n2': [50.2, 69.8, 47.4, 13.4],
+}
+
+CARDS_40 = [
+    ('طقم مقالية جرانيت اوكتاجون ٣ قطع', '٣ قطع', 3, 2159, 'a1',
+     'الطباعة: IDEAL HOME — المقاسات المطبوعة ٢٠ · ٢٤ · ٢٨ سم · عدد القطع من عدد المقاسات المطبوعة'),
+    ('طقم حوانيّ فرن جرانيت اوكتاجون ٢ قطع', '٢ قطع', 2, 2029, 'a2',
+     'الطباعة: IDEAL HOME — المقاسات المطبوعة ٢٦ · ٣٠ سم · عدد القطع من عدد المقاسات المطبوعة'),
+    ('طقم حوانيّ بيتزا جرانيت اوكتاجون ٣ قطع', '٣ قطع', 3, 1619, 'a3',
+     'الطباعة: IDEAL HOME — المقاسات المطبوعة ٢٤ · ٢٨ · ٣٠ سم · عدد القطع من عدد المقاسات المطبوعة'),
+    ('طقم استانلس اليت ١٠ قطع حلل', '١٠ قطع', 10, 5599, 'n1',
+     'الطباعة: nouval IDEAL KITCHEN — 10 قطع حلّة · المقاسات ١٨ · ٢٠ · ٢٢ · ٢٦ · ٣٢ سم'),
+    ('طقم استانلس لوسو ١٠ قطع حلل', '١٠ قطع', 10, 5449, 'n2',
+     'الطباعة: nouval IDEAL KITCHEN — 10 قطع حلّة · المقاسات ١٦ · ١٨ · ٢٠ · ٢٤ · ٢٨ سم · الكابشن مطبوع «نوسو» والعنوان «لوسو»'),
+]
+
+
+def _rows40():
+    out = []
+    for i, (name, size, pack, price, box, note) in enumerate(CARDS_40, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p40' % DIR; r['flyerFile'] = '%s/p40.jpg' % DIR
+        r['srcBox'] = P40B[box]; r['pageNo'] = 40; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p40-%02d' % i
+        r['flyer'] = 'عروض يناير — أدوات منزلية'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note
+        r['packCount'] = pack
+        r['sizeValue'] = float(pack); r['sizeUnit'] = 'pcs'
+        r['unitBasis'] = 'قطعة'; r['unitType'] = 'عدد'
+        r['unitPrice'] = round(price / float(pack), 2)
+        r['discountCalc'] = None
+        out.append(r)
+    return out
+
+
 def _rows30():
     out = []
     for i, (name, size, price, old, box, note) in enumerate(CARDS_30, 1):
@@ -1506,6 +1550,7 @@ def build():
     out.extend(_rows37())
     out.extend(_rows38())
     out.extend(_rows39())
+    out.extend(_rows40())
     return out
 
 
