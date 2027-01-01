@@ -17,6 +17,8 @@ CHZ = 'ألبان وأجبان'
 FRZ = 'مجمدات'
 COLD = 'لحوم باردة'
 BAK = 'مخبوزات'
+GRO = 'بقالة'
+CAN = 'معلبات وعطارة'
 
 # شبكة الصفحة: ٥ أعمدة × ٦ صفوف
 CX = [0.5, 21.9, 40.5, 59.2, 78.5]
@@ -25,8 +27,17 @@ RY = [15.2, 28.9, 42.5, 56.1, 69.7, 83.3]
 RH = [13.9, 13.9, 13.9, 13.9, 13.9, 13.9]
 
 
-def bx(col, row):
-    return [CX[col - 1], RY[row - 1], CW[col - 1], RH[row - 1]]
+GRID = {
+    2: dict(cx=[0.5, 21.9, 40.5, 59.2, 78.5], cw=[21.4, 18.6, 18.7, 19.3, 21.3],
+            ry=[15.2, 28.9, 42.5, 56.1, 69.7, 83.3], rh=[13.9] * 6),
+    3: dict(cx=[0.5, 21.5, 40.2, 60.4, 79.5], cw=[21.0, 18.7, 20.2, 19.1, 20.2],
+            ry=[14.2, 31.5, 48.2, 64.9, 81.6], rh=[17.2, 16.6, 16.6, 16.6, 16.6]),
+}
+
+
+def bx(page, col, row):
+    g = GRID[page]
+    return [g['cx'][col - 1], g['ry'][row - 1], g['cw'][col - 1], g['rh'][row - 1]]
 
 
 # (page, idx) -> dict(name, price, cat, size, box, note?, pack?)
@@ -64,7 +75,39 @@ _rows = [
     (6, 5, 'المراعي لحم رومي مدخن الكيلو', 329.99, COLD, '١ كيلو', None, None),
 ]
 for (row, col, nm, pr, cat, sz, note, pack) in _rows:
-    P[(2, (row - 1) * 5 + col)] = dict(name=nm, price=pr, cat=cat, size=sz, note=note, pack=pack, box=bx(col, row))
+    P[(2, (row - 1) * 5 + col)] = dict(name=nm, price=pr, cat=cat, size=sz, note=note, pack=pack, box=bx(2, col, row))
+
+_p3 = [
+    (1, 1, 'غالية ارز بلدي شكارة ١٠ كجم', 234.99, GRO, '١٠ كجم', None, None),
+    (1, 2, 'حلو الشام دقيق فاخر ٩٠٠ جم', 22.50, GRO, '٩٠٠ جم', None, None),
+    (1, 3, 'درية زيت زيتون ممتاز ٥٠٠ مل', 299.99, GRO, '٥٠٠ مل', 'عرض مطبوع: ١+١ هدية', None),
+    (1, 4, 'فينسيا مكرونة انواع ٤٠٠ جم ٤ كيس + بيور فود صلصة ٣٧٥ جم', 79.99, GRO, '٤٠٠ جم', 'عرض مطبوع: ٤ كيس + صلصة ٣٧٥ جم', 4),
+    (1, 5, 'درية تونة مفتت ١٤٠ جم عبوة', 99.99, CAN, '١٤٠ جم', 'عرض مطبوع: ١+٣ هدية', None),
+    (2, 1, 'عدس أصفر الكيلو', 49.99, GRO, '١ كيلو', None, None),
+    (2, 2, 'درية ارز بسمتي طويل الحبة', 69.99, GRO, '', None, None),
+    (2, 3, 'سلايت زيت عباد ٢٫١ لتر عبوة', 239.99, GRO, '٢٫١ لتر', None, None),
+    (2, 4, 'الرشيدي الميزان صلصة طماطم ٣٠٠ جم برطمان', 69.99, CAN, '٣٠٠ جم', 'عرض مطبوع: ١+٢ عبوة', None),
+    (2, 5, 'بوردن لانشون دجاج / لحم ٣٢٠ جم علبة', 99.99, COLD, '٣٢٠ جم', 'عرض مطبوع: ١+٢ عبوة', None),
+    (3, 1, 'مزيج أرز بسمتي ذهبي الكيلو', 49.99, GRO, '١ كيلو', None, None),
+    (3, 2, 'افندي ارز بسمتي كيلو شكارة', 134.99, GRO, '١ كيلو', None, None),
+    (3, 3, 'حلوة زيت قلي فاخر ٤٫٥ لتر', 399.99, GRO, '٤٫٥ لتر', None, None),
+    (3, 4, 'الملكة مكرونة انواع ١ كيلو كيس', 34.99, GRO, '١ كيلو', None, None),
+    (3, 5, 'رايت / هنية فول سادة ٤٠٠ جم', 44.99, CAN, '٤٠٠ جم', 'عرض مطبوع: ١+٢ عبوة', None),
+    (4, 1, 'فاصوليا بلدي / لوبيا فاخرة الكيلو', 64.99, GRO, '١ كيلو', None, None),
+    (4, 2, 'لمتاجر عزيز ٥ كجم شكارة', 149.99, GRO, '٥ كجم', None, None),
+    (4, 3, 'عافية بلس زيت ذرة ٢٫٢ لتر عبوة', 299.99, GRO, '٢٫٢ لتر', None, None),
+    (4, 4, 'مصرية مكرونة ١ كجم كيس', 44.99, GRO, '١ كجم', None, None),
+    (4, 5, 'سردينيتو سردين مفيلي ١٢٥ جم علبة', 44.99, CAN, '١٢٥ جم', None, None),
+    (5, 1, 'غالية مكرونة فاخر ١٠ كجم', 264.99, GRO, '١٠ كجم', None, None),
+    (5, 2, 'كنور مرقة دجاج ١٢ مكعب باكو', 39.99, GRO, '', 'عرض مطبوع: ١+٢ عبوة', 12),
+    (5, 3, 'بيور فود خل التر عبوة', 39.99, GRO, '', 'عرض مطبوع: ١+٢ عبوة', None),
+    (5, 4, 'هانيز كاتشب دوبياك ٢٨٥ جم شركة', 74.99, GRO, '٢٨٥ جم', None, None),
+    (5, 5, 'هانيز مايونيز دوبياك ٢٨٥ جم شركة', 86.99, GRO, '٢٨٥ جم', None, None),
+]
+for (row, col, nm, pr, cat, sz, note, pack) in _p3:
+    P[(3, (row - 1) * 5 + col)] = dict(name=nm, price=pr, cat=cat, size=sz, note=note, pack=pack,
+                                       box=bx(3, col, row), pdisc={24: 10, 25: 20}.get((row - 1) * 5 + col),
+                                       nounit=((row, col) == (1, 4)))
 
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
 
@@ -97,13 +140,16 @@ def build():
         r['srcBox'] = d['box']; r['pageNo'] = page; r['srcWeb'] = URL
         r['id'] = 'mahlawy-nys-p%02d-%02d' % (page, idx)
         r['flyer'] = 'new-year-offers-el-mahlawy-mart-ville'; r['namePrinted'] = ''
-        r['printedDiscount'] = None
+        r['printedDiscount'] = d.get('pdisc')
         r['printedSavings'] = None
         r['sizeNote'] = d.get('note')
         r['packCount'] = d.get('pack')
         sv, su, ub, ut, up = unit_calc(d.get('size', ''), d['price'])
         r['sizeValue'] = sv; r['sizeUnit'] = su; r['unitBasis'] = ub; r['unitType'] = ut
         r['unitPrice'] = up
+        if d.get('nounit'):
+            r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+            r['unitType'] = None; r['unitPrice'] = None
         r['discountCalc'] = None
         out.append(r)
     return out
