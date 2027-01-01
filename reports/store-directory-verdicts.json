@@ -1,11 +1,12 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2027-01-01",
   "rule": "One verdict per store, written by the daily 04:00 review. Only a value the store publishes on its own site or flyer is recorded; a field nobody publishes stays empty. deadEnds lists routes already tried so the next run does not repeat them.",
   "codesAndInstallments": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2027-01-01",
     "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
-    "result": "Read 30 Dec on config-b: HyperOne 12 months 0% (01/11/2026-31/12/2026), Fathallah Markets 6 months 0% (01/11/2026-31/12/2026), Carrefour up to 20% discount online (01/09/2026-31/12/2026), all still flagged 'Expires soon on 31/12/2026'. Unchanged, so codes.json and bank-offers.json were left untouched.",
-    "howToRead": "Open https://www.cibeg.com/en/personal/cib-offers/offers?q=HyperOne (and ?q=Fathalla, ?q=Carrefour) in the browser and read the page text. The list is paginated 12 of 74, so the plain page does not show every supermarket card. On 30 Dec the Imperva front end started answering config-h with 'Access denied - Error 16' (incident 102400250642485090-288334877068101223); config-b loaded the same URLs normally, so use config-b for cibeg.com and keep the request count low."
+    "howToRead": "Open https://www.cibeg.com/en/personal/cib-offers/offers?q=<store> in the browser on config-b (config-h gets an Imperva Error 16 page). The plain page is paginated 12 of 74, so the ?q= search is the reliable way to see one store's cards.",
+    "result": "1 Jan 2027, the day after the 31/12/2026 expiry: the HyperOne 12-month 0% and Fathallah Markets 6-month 0% cards are gone from the page, and the Carrefour 20% online discount (MA15/MA20) is gone too. In their place the supermarket section holds one new card: '5% Extra Cashback - Carrefour - 5% extra cashback when using your CIB SHARE credit card - Starts on 01/01/2027 - Valid until 31/01/2027'. Removed the four CIB entries that ended from codes.json and the CIB Fathallah installment from bank-offers.json, and added the new Carrefour cashback to both.",
+    "otherBanksToCheck": "Other banks' Carrefour codes in codes.json were not re-read today: Emirates NBD's own page still says 'The offer is valid until 31 December 2026' (so its MA15/MA20 entries are expired), Suez Canal Bank's campaign page still says 01/11/2026-31/12/2026 (its Carrefour 0% installment in bank-offers.json is expired), and the HSBC, Banque Misr, Banque du Caire and AlexBank Carrefour pages were not re-read. Those entries belong to their own bank sources and were left untouched."
   },
   "stores": [
     {
@@ -52,13 +53,13 @@
     {
       "store": "لولو",
       "verdict": "blocked",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-01",
       "sources": [
         "https://www.luluhypermarket.com/en-eg",
         "https://www.luluhypermarket.com/en-eg/storelocator"
       ],
       "done": [
-        "Weekly retry 24 Dec: still Cloudflare 522 'Connection timed out'; fifth failed run (8, 9, 10, 17, 24 Dec)."
+        "Weekly retry 1 Jan 2027: still Cloudflare 522 'Connection timed out'; sixth failed run (8, 9, 10, 17, 24 Dec, 1 Jan)."
       ],
       "deadEnds": [
         "The store origin is down, not the page: Cloudflare 522 'Connection timed out' every attempt since 8 Dec."
@@ -66,9 +67,9 @@
       "gaps": [
         "Only 1 branch row, no addresses, no hours, delivery terms not read."
       ],
-      "nextTry": "Stay weekly: check again on or after 31 Dec; if the locator answers 200, read the branch list and go back to daily.",
+      "nextTry": "Stay weekly: check again on or after 8 Jan; if the locator answers 200, read the branch list and go back to daily.",
       "cadence": "weekly",
-      "nextCheckAfter": "2026-12-31"
+      "nextCheckAfter": "2027-01-08"
     },
     {
       "store": "كارفور",
@@ -191,7 +192,7 @@
     {
       "store": "بيت الجملة",
       "verdict": "verified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-01",
       "sources": [
         "https://www.bgomla.com/contactus",
         "https://www.bgomla.com/branches"
@@ -208,7 +209,7 @@
     {
       "store": "فتح الله ماركت",
       "verdict": "verified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-01",
       "sources": [
         "https://www.fathallamarket.com.eg/"
       ],
@@ -299,7 +300,7 @@
     {
       "store": "سبينس",
       "verdict": "verified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-01",
       "sources": [
         "https://spinneys-egypt.com/ar/stores",
         "https://spinneys-egypt.com/ar/contact"

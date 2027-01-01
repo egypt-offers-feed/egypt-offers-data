@@ -1,48 +1,25 @@
 {
   "entries": [
     {
-      "type": "code",
+      "type": "cashback",
       "store": "كارفور",
       "stores": [
         "كارفور"
       ],
       "source": "bank",
       "bank": "CIB",
-      "code": "MA15",
-      "title": "خصم يصل إلى 20% بحد أقصى 150 جنيه على كارفور أونلاين (بطاقة CIB البلاتينية)",
-      "minAmount": 1000,
-      "cap": 150,
+      "code": null,
+      "title": "كاش باك 5% إضافي على مشتريات كارفور ببطاقة CIB SHARE الائتمانية",
+      "discountPercent": 5,
       "appliesTo": [
-        "أونلاين فقط على carrefouregypt.com",
-        "طلب واحد في الشهر"
+        "مشتريات كارفور ببطاقة CIB SHARE"
       ],
-      "howToUse": "أدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
-      "validTo": "2026-12-31",
+      "howToUse": "ادفع ببطاقة CIB SHARE الائتمانية في كارفور خلال يناير 2027. الصفحة لا تذكر حدًا أدنى للمشتريات ولا سقفًا للكاش باك.",
+      "howTo": "ادفع ببطاقة CIB SHARE الائتمانية في كارفور خلال يناير 2027.",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-01-31",
       "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
-      "verified": true,
-      "howTo": "أدخل الكود MA15 عند الدفع ببطاقة CIB البلاتينية. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay."
-    },
-    {
-      "type": "code",
-      "store": "كارفور",
-      "stores": [
-        "كارفور"
-      ],
-      "source": "bank",
-      "bank": "CIB",
-      "code": "MA20",
-      "title": "خصم يصل إلى 20% بحد أقصى 200 جنيه على كارفور أونلاين (بطاقة CIB World أو World Elite)",
-      "minAmount": 1000,
-      "cap": 200,
-      "appliesTo": [
-        "أونلاين فقط على carrefouregypt.com",
-        "طلب واحد في الشهر"
-      ],
-      "howToUse": "أدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay.",
-      "validTo": "2026-12-31",
-      "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
-      "verified": true,
-      "howTo": "أدخل الكود MA20 عند الدفع ببطاقة CIB World أو World Elite. لا يُجمع مع أي عرض أو كود أو نقاط أخرى، وغير ساري مع Apple Pay أو Samsung Pay."
+      "verified": true
     },
     {
       "type": "installment",
@@ -144,52 +121,6 @@
       "readAt": "2026-12-27",
       "verified": true,
       "howTo": "أدخل الكود MA20 عند الدفع ببطاقة بنك القاهرة ماستركارد World وWorld Elite. لا يُجمع مع أي عرض أو قسيمة أو كود خصم أو نقاط ولاء، وغير ساري مع Apple Pay أو Samsung Pay."
-    },
-    {
-      "type": "installment",
-      "store": "هايبر وان",
-      "stores": [
-        "هايبر وان"
-      ],
-      "source": "bank",
-      "bank": "CIB",
-      "title": "تقسيط ١٢ شهر بدون فوائد على مشتريات هايبر وان ببطاقات CIB الائتمانية",
-      "months": 12,
-      "interestFree": true,
-      "minAmount": 500,
-      "appliesTo": [
-        "داخل الفروع فقط عبر ماكينة CIB بالبطاقة الفعلية",
-        "القاهرة والجيزة والإسكندرية",
-        "بطاقات CIB الائتمانية"
-      ],
-      "howToUse": "ادفع ببطاقة CIB الائتمانية في هايبر وان على ماكينة CIB واطلب تقسيط ١٢ شهر بدون فوائد. المعاملة لازم تتم بالبطاقة الفعلية على الماكينة، ومش بتنفع عن طريق Apple Pay.",
-      "terms": "العرض مش بينفع مع أي عرض تاني · الحد الأدنى للمعاملة ٥٠٠ جنيه · بطاقات ائتمان فقط · لازم يكون في رصيد يكفي قيمة الشراء كاملة · المعاملة على ماكينة CIB بالبطاقة الفعلية ومش بتنفع Apple Pay",
-      "validTo": "2026-12-31",
-      "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers?pageno=3",
-      "verified": true,
-      "howTo": "ادفع ببطاقة CIB الائتمانية في هايبر وان على ماكينة CIB واطلب تقسيط ١٢ شهر بدون فوائد. المعاملة لازم تتم بالبطاقة الفعلية على الماكينة، ومش بتنفع عن طريق Apple Pay."
-    },
-    {
-      "type": "installment",
-      "store": "فتح الله ماركت",
-      "stores": [
-        "فتح الله ماركت"
-      ],
-      "source": "bank",
-      "bank": "CIB",
-      "title": "تقسيط 6 شهور بدون فوائد على مشتريات فتح الله ماركت ببطاقات CIB الائتمانية",
-      "months": 6,
-      "interestFree": true,
-      "minAmount": 500,
-      "appliesTo": [
-        "داخل المتجر فقط عبر CIB POS",
-        "القاهرة، الإسكندرية، مرسى مطروح، البحيرة، طنطا"
-      ],
-      "howToUse": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات.",
-      "validTo": "2026-12-31",
-      "sourceUrl": "https://www.cibeg.com/en/personal/cib-offers/offers",
-      "verified": true,
-      "howTo": "ادفع ببطاقة CIB الائتمانية في فتح الله ماركت واطلب تقسيط المشتريات."
     },
     {
       "type": "code",
