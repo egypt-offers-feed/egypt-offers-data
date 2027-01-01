@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""الملاوي ستورز (Mart Ville) — عروض السنة الجديدة — ٣١ ديسمبر ٢٠٢٦ ← ٦ يناير ٢٠٢٧ — ٦١ صفحة.
+ص١ غلاف · ص٢ HOT PRICES (٥ أعمدة × ٦ صفوف = ٣٠ صف)."""
+import json, os, sys, re
+from collections import OrderedDict
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STORE = 'الملاوي ستورز'
+DIR = 'magazines/el-mahlawy-stores/new-year-offers-el-mahlawy-mart-ville'
+URL = 'https://www.wowdeals.me/eg/el-mahlawy-stores/catalogs/new-year-offers-el-mahlawy-mart-ville'
+START, END = '2026-12-31', '2027-01-06'
+DATE_TEXT = '٣١ ديسمبر ٢٠٢٦ — ٦ يناير ٢٠٢٧'
+MEAT = 'لحوم ودواجن وأسماك'
+FISH = 'أسماك'
+PROD = 'خضار وفاكهة'
+CHZ = 'ألبان وأجبان'
+FRZ = 'مجمدات'
+COLD = 'لحوم باردة'
+BAK = 'مخبوزات'
+
+# شبكة الصفحة: ٥ أعمدة × ٦ صفوف
+CX = [0.5, 21.9, 40.5, 59.2, 78.5]
+CW = [21.4, 18.6, 18.7, 19.3, 21.3]
+RY = [15.2, 28.9, 42.5, 56.1, 69.7, 83.3]
+RH = [13.9, 13.9, 13.9, 13.9, 13.9, 13.9]
+
+
+def bx(col, row):
+    return [CX[col - 1], RY[row - 1], CW[col - 1], RH[row - 1]]
+
+
+# (page, idx) -> dict(name, price, cat, size, box, note?, pack?)
+P = {}
+_rows = [
+    (1, 1, 'الزهار جلاش ٣٥٠ جم فويل', 29.99, FRZ, '٣٥٠ جم', None, None),
+    (1, 2, 'كبد و قوانص دجاج فريش الكيلو', 84.99, MEAT, '١ كيلو', None, None),
+    (1, 3, 'سمك بلطي كبير الكيلو', 74.99, FISH, '١ كيلو', None, None),
+    (1, 4, 'دانون زبادي طبيعي ٨٥ جم ١٢ ق', 77.99, CHZ, '٨٥ جم', None, 12),
+    (1, 5, 'مشكل بوليڤي لوكس الكيلو', 39.99, COLD, '١ كيلو', 'عرض مطبوع: ١+٢ هدية', None),
+    (2, 1, 'شهرزاد ملوخية ٤٠٠ جم كيس', 34.99, FRZ, '٤٠٠ جم', 'عرض مطبوع: ١+٢ هدية', None),
+    (2, 2, 'وراك دجاج فريش الكيلو', 99.99, MEAT, '١ كيلو', None, None),
+    (2, 3, 'جمبري قشر ٣٠/٤٠ الكيلو', 459.99, FISH, '١ كيلو', None, None),
+    (2, 4, 'المراعي جبنة تتراك ٥٠٠ جم', 44.99, CHZ, '٥٠٠ جم', None, None),
+    (2, 5, 'تشيزا جبنة الكيلو (فيتا - اسطنبولي - براميلي)', 104.99, CHZ, '١ كيلو', None, None),
+    (3, 1, 'العابد بط مجمد الكيلو', 114.99, FRZ, '١ كيلو', None, None),
+    (3, 2, 'وراك رومي مجمد الكيلو', 134.99, FRZ, '١ كيلو', None, None),
+    (3, 3, 'بطاطس تحمير الكيلو', 24.99, PROD, '١ كيلو', None, None),
+    (3, 4, 'دومتي جودة جبنه طبيعي ٥٠٠ جم ٥ انواع عبوة', 84.99, CHZ, '٥٠٠ جم', None, None),
+    (3, 5, 'جبن رومي كافيار الكيلو', 349.99, CHZ, '١ كيلو', None, None),
+    (4, 1, 'الوطنية دجاج مجمد الكيلو', 139.99, FRZ, '١ كيلو', None, None),
+    (4, 2, 'كبدة بقرى مجمد شرائح الكيلو', 164.99, FRZ, '١ كيلو', None, None),
+    (4, 3, 'جوز هند القطعة', 99.99, PROD, '١ قطعة', None, None),
+    (4, 4, 'روتانا زبدة طبيعي ٢٠٠ جم', 124.99, CHZ, '٢٠٠ جم', None, None),
+    (4, 5, 'شيدر طبيعي مستورد الكيلو', 329.99, CHZ, '١ كيلو', None, None),
+    (5, 1, 'ديك رومي مجمد الكيلو', 249.99, FRZ, '١ كيلو', None, None),
+    (5, 2, 'لحم مفروم مستورد الكيلو', 214.99, MEAT, '١ كيلو', None, None),
+    (5, 3, 'اناناس شجر القطعة', 199.99, PROD, '١ قطعة', None, None),
+    (5, 4, 'دومتي جبن مثلث خفيف ٧٠٠ جم علبه', 219.99, CHZ, '٧٠٠ جم', None, None),
+    (5, 5, 'دايم لانشون بقري / دجاج الكيلو (سادة - زيتون - بهار)', 184.99, COLD, '١ كيلو', None, None),
+    (6, 1, 'بريحة استربس دجاج ١ كجم (بارد - حار)', 184.99, FRZ, '١ كجم', None, None),
+    (6, 2, 'كندوز كباب حلة الكيلو', 459.99, MEAT, '١ كيلو', None, None),
+    (6, 3, 'تفاح احمر ايطالي الكيلو', 59.99, PROD, '١ كيلو', None, None),
+    (6, 4, 'الزهار رقاق مدور ٤٠٠ جم', 39.99, BAK, '٤٠٠ جم', None, None),
+    (6, 5, 'المراعي لحم رومي مدخن الكيلو', 329.99, COLD, '١ كيلو', None, None),
+]
+for (row, col, nm, pr, cat, sz, note, pack) in _rows:
+    P[(2, (row - 1) * 5 + col)] = dict(name=nm, price=pr, cat=cat, size=sz, note=note, pack=pack, box=bx(col, row))
+
+AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
+
+
+def unit_calc(size, price):
+    if not size: return None, None, None, None, None
+    t = size.translate(AR_DIGITS).replace('٫', '.').strip()
+    m = re.match(r'^([0-9.]+)\s*(كجم|كيلو|جرام|جم|لتر|مل)$', t)
+    if not m: return None, None, None, None, None
+    v = float(m.group(1)); u = m.group(2)
+    if u in ('كجم', 'كيلو'): val, su, basis, ut = v, 'kg', 'كجم', 'وزن'
+    elif u in ('جم', 'جرام'): val, su, basis, ut = v, 'g', 'كجم', 'وزن'
+    elif u == 'لتر': val, su, basis, ut = v, 'l', 'لتر', 'حجم'
+    else: val, su, basis, ut = v, 'ml', 'لتر', 'حجم'
+    base = val / 1000.0 if su in ('g', 'ml') else val
+    return v, su, basis, ut, round(price / base, 2)
+
+
+def build():
+    out = []
+    for (page, idx) in sorted(P):
+        d = P[(page, idx)]
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = d['name']
+        r['price'] = float(d['price']); r['oldPrice'] = None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = d['cat']; r['image'] = ''
+        r['size'] = d.get('size', ''); r['alsoAt'] = []
+        r['srcPage'] = '%s/p%02d' % (DIR, page); r['flyerFile'] = '%s/p%02d.jpg' % (DIR, page)
+        r['srcBox'] = d['box']; r['pageNo'] = page; r['srcWeb'] = URL
+        r['id'] = 'mahlawy-nys-p%02d-%02d' % (page, idx)
+        r['flyer'] = 'new-year-offers-el-mahlawy-mart-ville'; r['namePrinted'] = ''
+        r['printedDiscount'] = None
+        r['printedSavings'] = None
+        r['sizeNote'] = d.get('note')
+        r['packCount'] = d.get('pack')
+        sv, su, ub, ut, up = unit_calc(d.get('size', ''), d['price'])
+        r['sizeValue'] = sv; r['sizeUnit'] = su; r['unitBasis'] = ub; r['unitType'] = ut
+        r['unitPrice'] = up
+        r['discountCalc'] = None
+        out.append(r)
+    return out
+
+
+if __name__ == '__main__':
+    rows = build()
+    if '--apply' in sys.argv:
+        p = os.path.join(HERE, 'offers.json'); data = json.load(open(p, encoding='utf-8'))
+        data = [o for o in data if not str(o.get('id', '')).startswith('mahlawy-nys-')] + rows
+        open(p, 'w', encoding='utf-8').write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+        print('applied', len(rows), 'total', len(data))
+    else:
+        print('rows', len(rows))
+        for r in rows: print(r['id'], r['name'], r['price'], r['size'], r['unitPrice'], r['category'])
