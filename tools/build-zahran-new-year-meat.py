@@ -43,6 +43,33 @@ for (idx, nm, pr, old, box) in _p03:
     P[(3, idx)] = dict(name=nm, price=pr, old=old, cat=MEAT, size='١ كجم', box=box)
 
 
+# ===== ص٤: لحوم بلدي، السعر «سعر الكيلو» =====
+_p04 = [
+    (1, 'لحمة مكعبات للخضار ملبسة', 470.0, 490.0, [3.0, 9.0, 94.0, 42.0]),
+    (2, 'دوش كندوز بلدي بقري', 460.0, 470.0, [3.0, 51.5, 94.0, 37.0]),
+]
+for (idx, nm, pr, old, box) in _p04:
+    P[(4, idx)] = dict(name=nm, price=pr, old=old, cat=MEAT, size='١ كجم', box=box)
+
+
+# ===== ص٥: مفروم وكفتة، السعر «سعر الكيلو» =====
+_p05 = [
+    (1, 'لحمة مفروم بقري بالدسم', 470.0, 520.0, [3.0, 9.0, 94.0, 42.0]),
+    (2, 'كفتة بلدي', 400.0, 478.0, [3.0, 51.5, 94.0, 37.0]),
+]
+for (idx, nm, pr, old, box) in _p05:
+    P[(5, idx)] = dict(name=nm, price=pr, old=old, cat=MEAT, size='١ كجم', box=box)
+
+
+# ===== ص٦: سجق وبرجر، السعر «سعر الكيلو» =====
+_p06 = [
+    (1, 'سجق مخصوص', 430.0, 495.0, [3.0, 9.0, 94.0, 42.0]),
+    (2, 'برجر بقري', 430.0, 499.0, [3.0, 51.5, 94.0, 37.0]),
+]
+for (idx, nm, pr, old, box) in _p06:
+    P[(6, idx)] = dict(name=nm, price=pr, old=old, cat=MEAT, size='١ كجم', box=box)
+
+
 def build():
     out = []
     for (page, idx) in sorted(P):
