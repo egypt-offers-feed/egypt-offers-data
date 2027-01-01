@@ -223,8 +223,12 @@ _p18 = [
     (9, 'دومتي بلس ٥٠٠ جم', 61.95, 74.95, '٥٠٠ جم', [65.5, 61.2, 32.2, 16.1], None),
     (10, 'دومتي صوص ٥٠٠ جم', 66.95, 79.95, '٥٠٠ جم', [2.4, 77.6, 30.9, 16.1], None),
 ]
+_p18_unit_off = {2, 3, 7}  # سعر الوحدة فاضي: فرق ٢٫٦× بين ٤٠٠جم و٨٠٠جم على نفس المنتج (قرار main ١ يناير)
 for (idx, nm, pr, old, sz, box, note) in _p18:
-    P[(18, idx)] = dict(name=nm, price=pr, old=old, cat=DAIRY, size=sz, box=box, note=note)
+    if idx in _p18_unit_off:
+        note = (note + ' · ' if note else '') + 'سعر الوحدة فاضي: فرق سعر الوحدة بين ٤٠٠جم (١٠٩ ج/كجم) و٨٠٠جم (٢٩٠ ج/كجم) مش مبرر بحجم مختلف، والاتنين مطبوعين — السعر زي المطبوع'
+    P[(18, idx)] = dict(name=nm, price=pr, old=old, cat=DAIRY, size=sz, box=box, note=note,
+                        unit_off=idx in _p18_unit_off)
 
 
 def build():
@@ -244,6 +248,8 @@ def build():
         r['printedDiscount'] = None; r['printedSavings'] = None
         r['sizeNote'] = d.get('note'); r['packCount'] = d.get('pack')
         sv, su, ub, ut, up = unit_calc(d.get('size', ''), d['price'])
+        if d.get('unit_off'):
+            sv = su = ub = ut = up = None
         r['sizeValue'] = sv; r['sizeUnit'] = su; r['unitBasis'] = ub; r['unitType'] = ut
         r['unitPrice'] = up
         r['discountCalc'] = round((d['old'] - d['price']) * 100.0 / d['old'], 1) if d.get('old') else None
