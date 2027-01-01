@@ -56,6 +56,7 @@ run quantity-guard      node scripts/quantity-guard.mjs
 run name-size-guard     node scripts/name-size-guard.mjs
 run box-overlap-guard   node scripts/box-overlap-guard.mjs
 run size-guard          node scripts/size-guard.mjs
+run printed-sum-guard   python3 tools/check-printed-sum.py
 run unit-anomaly-guard  node scripts/unit-anomaly-guard.mjs
 if [ $fail -eq 0 ]; then echo "pre-push-guards: all guards green"; else echo "pre-push-guards: push would be refused at publish — fix the rows above"; fi
 exit $fail
