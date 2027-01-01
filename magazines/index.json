@@ -399,6 +399,17 @@
   "store": "بيم",
   "title": "عرض يومين — بيض أبيض بيلي بيلي"
  },
+ "bim-egypt/two-day-egg-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/two-day-egg-offers",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/two-day-egg-offers",
+  "start": "2027-01-01",
+  "store": "بيم",
+  "title": "عرض البيض — يومين"
+ },
  "bim-egypt/two-day-pantry-essentials": {
   "cover": "p01.jpg",
   "dir": "magazines/bim-egypt/two-day-pantry-essentials",
@@ -866,6 +877,17 @@
   "store": "هايبر إيجل",
   "title": "عروض كريسماس نهاية الأسبوع"
  },
+ "hyper-eagle/new-year-christmas-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-eagle/new-year-christmas-offers",
+  "end": "2027-01-13",
+  "endDate": "2027-01-13",
+  "pages": 20,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-eagle/catalogs/new-year-christmas-offers",
+  "start": "2027-01-01",
+  "store": "هايبر إيجل",
+  "title": "عروض رأس السنة والكريسماس"
+ },
  "hyper-eagle/year-end-final-offers": {
   "dir": "magazines/hyper-eagle/year-end-final-offers",
   "end": "2026-12-31",
@@ -1130,6 +1152,17 @@
   "store": "كازيون",
   "title": "مفاجآت أسعار"
  },
+ "kheir-zaman/new-year-savings": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kheir-zaman/new-year-savings",
+  "end": "2027-01-15",
+  "endDate": "2027-01-15",
+  "pages": 7,
+  "srcWeb": "https://www.wowdeals.me/eg/kheir-zaman/catalogs/new-year-savings",
+  "start": "2027-01-01",
+  "store": "خير زمان",
+  "title": "عروض رأس السنة"
+ },
  "kheir-zaman/new-year-savings-16-to-31-december": {
   "cover": "p01.jpg",
   "dir": "magazines/kheir-zaman/new-year-savings-16-to-31-december",
@@ -1224,6 +1257,17 @@
   "srcWeb": "https://www.wowdeals.me/eg/mekawy-market/catalogs/happy-new-year-offers",
   "start": "2026-12-25",
   "store": "مكاوي ماركت",
+  "title": "عروض رأس السنة"
+ },
+ "metro/new-year-savings": {
+  "cover": "p01.jpg",
+  "dir": "magazines/metro/new-year-savings",
+  "end": "2027-01-15",
+  "endDate": "2027-01-15",
+  "pages": 50,
+  "srcWeb": "https://www.wowdeals.me/eg/metro-market-egypt/catalogs/new-year-savings",
+  "start": "2027-01-01",
+  "store": "مترو ماركت",
   "title": "عروض رأس السنة"
  },
  "metro/surprise-savings-16-to-31-december": {
@@ -1931,6 +1975,18 @@
   "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/new-year-weekend-offers",
   "start": "2026-12-31"
  },
+ "supeco-egypt/ramadan-savings": {
+  "cover": "p01.jpg",
+  "dateText": "١ يناير — ١٧ يناير ٢٠٢٧",
+  "dir": "magazines/supeco-egypt/ramadan-savings",
+  "end": "2027-01-17",
+  "endDate": "2027-01-17",
+  "endType": "date",
+  "pages": 9,
+  "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/ramadan-savings",
+  "start": "2027-01-01",
+  "store": "سوپيكو"
+ },
  "supeco/new-damietta-branch-opening-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/supeco/new-damietta-branch-opening-offers",
@@ -1972,50 +2028,5 @@
   "start": "2026-12-24",
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
- },
- "supeco-egypt/ramadan-savings": {
-  "pages": 9,
-  "dir": "magazines/supeco-egypt/ramadan-savings",
-  "cover": "p01.jpg",
-  "start": "2027-01-01",
-  "end": "2027-01-17",
-  "endDate": "2027-01-17",
-  "endType": "date",
-  "store": "سوپيكو",
-  "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/ramadan-savings",
-  "dateText": "١ يناير — ١٧ يناير ٢٠٢٧"
- },
- "bim-egypt/two-day-egg-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/bim-egypt/two-day-egg-offers",
-  "end": "2027-01-02",
-  "endDate": "2027-01-02",
-  "pages": 4,
-  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/two-day-egg-offers",
-  "start": "2027-01-01",
-  "store": "بيم",
-  "title": "عرض البيض — يومين"
- },
- "hyper-eagle/new-year-christmas-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/hyper-eagle/new-year-christmas-offers",
-  "end": "2027-01-13",
-  "endDate": "2027-01-13",
-  "pages": 20,
-  "srcWeb": "https://www.wowdeals.me/eg/hyper-eagle/catalogs/new-year-christmas-offers",
-  "start": "2027-01-01",
-  "store": "هايبر إيجل",
-  "title": "عروض رأس السنة والكريسماس"
- },
- "kheir-zaman/new-year-savings": {
-  "cover": "p01.jpg",
-  "dir": "magazines/kheir-zaman/new-year-savings",
-  "end": "2027-01-15",
-  "endDate": "2027-01-15",
-  "pages": 7,
-  "srcWeb": "https://www.wowdeals.me/eg/kheir-zaman/catalogs/new-year-savings",
-  "start": "2027-01-01",
-  "store": "خير زمان",
-  "title": "عروض رأس السنة"
  }
 }
