@@ -27,6 +27,15 @@ TODAY = datetime.date.today().isoformat()
 STORE = 'سعودي ماركت'
 CAT = 'عروض متنوعة'
 COLS, ROWS, CELL = 12, 11, 512
+# main (١ يناير ٢٠٢٧): داتا المتجر فيها قلب يوم/شهر. بريكس ٩٥٠ مل بترجع ٢٠٢٧-١٢-١١
+# و٣١ SKU من نفس الحملة بينتهوا ٢٠٢٧-٠١-١١ — التصحيح هنا عشان يعيش في مسار الاستيراد.
+DATE_FIX = {
+    '6223014210164': '2027-01-11',
+    '6223014211956': '2027-01-11',
+}
+DATE_FIX_NOTE = ('داتا المتجر بترجّع ٢٠٢٧-١٢-١١ — قلب يوم/شهر؛ اتظبط على نهاية الحملة '
+                 '١١ يناير زي ٣١ SKU من نفس الحملة')
+DATE_SPAN_MAX = 60   # أي endDate أبعد من كده على عرض سوبرماركت = مراجعة، مش نشر
 PER = COLS * ROWS
 
 SZ = re.compile(r'(\d+(?:\.\d+)?)\s*(kg|kgs|kilo|kilogram|g|gm|gr|grams?|ml|l|lt|liters?|litres?|liter|litre)\b', re.I)
@@ -161,6 +170,12 @@ def main():
     apply = '--apply' in sys.argv
     keep_missing = '--keep-missing' in sys.argv   # main (31 Dec): don't drop rows the store no longer lists
     live = json.load(open(LIVE, encoding='utf-8'))
+    for o in live:
+        fx = DATE_FIX.get(o.get('sku') or '')
+        if fx and o.get('endDate') != fx:
+            print('date-fix %s %s -> %s' % (o['sku'], o['endDate'], fx))
+            o['endDate'] = fx
+            o['dateText'] = dtext(start_of(o, ''), fx)
     data = json.load(open(os.path.join(HERE, 'offers.json'), encoding='utf-8'))
     cur = [r for r in data if r['store'] == STORE]
     by_sku = {r['sku']: r for r in cur if r.get('sku')}
@@ -169,6 +184,21 @@ def main():
         if not o.get('sku') or not o.get('endDate'):
             continue
         live_by_sku[o['sku']] = o
+
+    # حارس المدى (main، ١ يناير): تاريخ انتهاء بعيد جدًا = مراجعة قبل أي كتابة
+    far = []
+    for o in live_by_sku.values():
+        try:
+            span = (datetime.date.fromisoformat(o['endDate']) - datetime.date.fromisoformat(TODAY)).days
+        except Exception:
+            continue
+        if span > DATE_SPAN_MAX:
+            far.append((span, o))
+    if far:
+        print('!! endDate أبعد من %d يوم — مراجعة مطلوبة قبل أي كتابة:' % DATE_SPAN_MAX)
+        for span, o in sorted(far, key=lambda x: -x[0]):
+            print('   %s %s | %s | %s' % (o.get('sku'), o['name'][:55], o['endDate'], span))
+        sys.exit(3)
 
     live_today = [o for o in live_by_sku.values() if o['endDate'] >= TODAY]
     expired = [o for o in live_by_sku.values() if o['endDate'] < TODAY]

@@ -58,5 +58,6 @@ run box-overlap-guard   node scripts/box-overlap-guard.mjs
 run size-guard          node scripts/size-guard.mjs
 run printed-sum-guard   python3 tools/check-printed-sum.py
 run unit-anomaly-guard  node scripts/unit-anomaly-guard.mjs
+run enddate-span-guard python3 tools/check-enddate-span.py
 if [ $fail -eq 0 ]; then echo "pre-push-guards: all guards green"; else echo "pre-push-guards: push would be refused at publish — fix the rows above"; fi
 exit $fail

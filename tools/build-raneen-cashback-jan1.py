@@ -1041,6 +1041,67 @@ def _rows37():
     return out
 
 
+def P38(c, r):
+    xs = [(3.0, 45.5), (49.0, 17.5), (35.2, 29.0), (64.5, 32.0), (49.5, 47.0), (35.4, 29.0), (65.0, 32.0)]
+    ys = [(24.7, 13.2), (37.9, 14.6), (53.2, 10.6), (64.6, 13.2), (78.2, 13.2)]
+    x0, w = xs[c]
+    y0, h = ys[r]
+    return [x0, y0, w, h]
+
+
+# ص٣٨ — OOKIN Abeid: أطقم حلل — الأسعار «PROMOTION» بس، مفيش سعر قديم مطبوع
+CARDS_38 = [
+    ('اوكن طقم طهي ١١ قطعة بابو جرانيت', '١١ قطعة', 11, 12099, P38(0, 0),
+     'الطباعة: 11 pcs · بادج ضمان ٥ سنين'),
+    ('اوكن طقم طهي ١٢ قطعة ديكاست هارد ستون', '١٢ قطعة', 12, 12999, P38(1, 0),
+     'الطباعة: Solid Stone collection DiCastGranite · 12 pcs'),
+    ('اوكن طقم طهي ١٤ قطعة بابو جرانيت', '١٤ قطعة', 14, 10499, P38(2, 1),
+     'الطباعة: 14 pcs · بادج ضمان ٥ سنين'),
+    ('اوكن طقم طهي ٩ قطع بابو جرانيت', '٩ قطع', 9, 6699, P38(3, 1),
+     'الطباعة: 9 pcs — اللون وردي'),
+    ('اوكن طقم طهي ٩ قطع مدور ديكاست', '٩ قطع', 9, 9299, P38(4, 1),
+     'الطباعة: 9 pcs — مدور ديكاست'),
+    ('اوكن طقم طهي ستانلس ١٧ قطعة عبود', '١٧ قطعة', 17, 7949, P38(0, 2),
+     'الطباعة: 17 pcs · بادج ضمان ٢٥ سنة'),
+    ('اوكن طقم طهي ستانلس ٢٤ قطعة عبود', '٢٤ قطعة', 24, 7999, P38(4, 2),
+     'الطباعة: 24 pcs · بادج ضمان ٢٥ سنة'),
+    ('اوكن طقم طهي ٤ حلة ستانلس مخطّط', '٤ حلة', 4, 4099, P38(5, 3),
+     'الطباعة: 4 pcs · بادج ضمان ٢٥ سنة'),
+    ('اوكن طقم طهي ٥ حلة ستانلس مخطّط', '٥ حلة', 5, 5999, P38(2, 3),
+     'الطباعة: 5 pcs · بادج ضمان ٢٥ سنة'),
+    ('اوكن طقم طهي ٥ حلة ستانلس بالتين', '٥ حلة', 5, 6399, P38(6, 3),
+     'الطباعة: 5 pcs · بادج ضمان ٢٥ سنة'),
+    ('اوكن طقم طهي ٥ حلة ستانلس اولندا عدل', '٥ حلة', 5, 6399, P38(5, 4),
+     'الطباعة: 5 pcs · بادج ضمان ٢٥ سنة'),
+    ('اوكن طقم طهي ٥ حلة ستانلس ايفري داي', '٥ حلة', 5, 5499, P38(2, 4),
+     'الطباعة: 5 pcs · بادج ضمان ٢٥ سنة'),
+    ('اوكن طقم طهي ٥ حلة ستانلس اولندا بومبيو', '٥ حلة', 5, 6499, P38(6, 4),
+     'الطباعة: 5 pcs · بادج ضمان ٢٥ سنة'),
+]
+
+
+def _rows38():
+    out = []
+    for i, (name, size, pack, price, box, note) in enumerate(CARDS_38, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p38' % DIR; r['flyerFile'] = '%s/p38.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 38; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p38-%02d' % i
+        r['flyer'] = 'عروض يناير — أدوات منزلية'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = pack
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = None
+        out.append(r)
+    return out
+
+
 def _rows30():
     out = []
     for i, (name, size, price, old, box, note) in enumerate(CARDS_30, 1):
@@ -1367,6 +1428,7 @@ def build():
     out.extend(_rows35())
     out.extend(_rows36())
     out.extend(_rows37())
+    out.extend(_rows38())
     return out
 
 
