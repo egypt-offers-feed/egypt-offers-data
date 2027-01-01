@@ -564,6 +564,61 @@
   "store": "بيم",
   "title": "عروض البيت — تنظيف وإضاءة"
  },
+ "carrefour/24th-anniversary-electronics-appliances-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/24th-anniversary-electronics-appliances-offers",
+  "end": "2027-01-12",
+  "endDate": "2027-01-12",
+  "pages": 62,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/24th-anniversary-electronics-appliances-offers",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "عيد ميلاد كارفور ٢٤ سنة — إلكترونيات وأجهزة"
+ },
+ "carrefour/24th-anniversary-home-toys-fashion-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/24th-anniversary-home-toys-fashion-offers",
+  "end": "2027-01-12",
+  "endDate": "2027-01-12",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/24th-anniversary-home-toys-fashion-offers",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "عيد ميلاد كارفور ٢٤ سنة — منزل وألعاب وأزياء"
+ },
+ "carrefour/anniversary-flash-sale-samsung-tvs": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/anniversary-flash-sale-samsung-tvs",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/anniversary-flash-sale-samsung-tvs",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "عيد ميلاد كارفور ٢٤ سنة — فلاش سيل سامسونج ١–٢ يناير"
+ },
+ "carrefour/anniversary-fresh-food-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/anniversary-fresh-food-offers",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "pages": 10,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/anniversary-fresh-food-offers",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "عروض عيد ميلاد كارفور ٢٤ سنة — فريش فود"
+ },
+ "carrefour/anniversary-weekend-fashion-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/anniversary-weekend-fashion-offers",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "pages": 9,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/anniversary-weekend-fashion-offers",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "عيد ميلاد كارفور — أزياء نهاية الأسبوع"
+ },
  "carrefour/avenue-95-branch-opening-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/carrefour/avenue-95-branch-opening-offers",
@@ -605,6 +660,17 @@
   "store": "كارفور",
   "title": "افتتاح فرع كيان سيتي"
  },
+ "carrefour/ramadan-offers-grocery-home-care": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/ramadan-offers-grocery-home-care",
+  "end": "2027-01-12",
+  "endDate": "2027-01-12",
+  "pages": 34,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/ramadan-offers-grocery-home-care",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "عروض رمضان — بقالة ومنزل"
+ },
  "carrefour/share-member-prices-december": {
   "cover": "p01.jpg",
   "dir": "magazines/carrefour/share-member-prices-december",
@@ -615,6 +681,17 @@
   "start": "2026-12-01",
   "store": "كارفور",
   "title": "أسعار شير — عروض ديسمبر"
+ },
+ "carrefour/share-member-prices-january-2027": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/share-member-prices-january-2027",
+  "end": "2027-01-31",
+  "endDate": "2027-01-31",
+  "pages": 5,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/share-member-prices-january-2027",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "أسعار شير — يناير ٢٠٢٧"
  },
  "carrefour/weekend-fresh-food-offers": {
   "cover": "p01.jpg",
@@ -657,6 +734,28 @@
   "pages": 97,
   "srcWeb": "https://www.wowdeals.me/eg/el-faraana-center/catalogs/4-day-homeware-deals",
   "start": "2026-12-31"
+ },
+ "el-faraana-center/new-year-homeware-offers-shubra": {
+  "cover": "p01.jpg",
+  "dir": "magazines/el-faraana-center/new-year-homeware-offers-shubra",
+  "end": "2027-01-06",
+  "endDate": "2027-01-06",
+  "pages": 93,
+  "srcWeb": "https://www.wowdeals.me/eg/el-faraana-center/catalogs/new-year-homeware-offers-shubra",
+  "start": "2027-01-01",
+  "store": "الفراعنة سنتر",
+  "title": "عروض السنة الجديدة — أدوات منزلية (شبرا)"
+ },
+ "el-fergany-market/household-kitchenware-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/el-fergany-market/household-kitchenware-offers",
+  "end": "2027-01-12",
+  "endDate": "2027-01-12",
+  "pages": 13,
+  "srcWeb": "https://www.wowdeals.me/eg/el-fergany-market/catalogs/household-kitchenware-offers",
+  "start": "2027-01-01",
+  "store": "الفرجاني",
+  "title": "عروض أدوات المطبخ والمنزل"
  },
  "el-fergany-market/year-end-discounts": {
   "cover": "p01.jpg",
@@ -866,6 +965,17 @@
   "store": "حلال ماركت",
   "title": "عرض اليوم الواحد — بقالة وجزارة"
  },
+ "halal-market/weekly-grocery-butcher-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/halal-market/weekly-grocery-butcher-offers",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/halal-market/catalogs/weekly-grocery-butcher-offers",
+  "start": "2027-01-01",
+  "store": "حلال ماركت",
+  "title": "عروض الأسبوع — بقالة وجزارة"
+ },
  "halal/weekly-offers-1": {
   "cover": "p01.jpg",
   "dir": "magazines/halal/weekly-offers-1",
@@ -962,6 +1072,29 @@
   "start": "2026-12-24",
   "store": "هايبر وان",
   "title": "عرض الكريسماس — ديك رومي"
+ },
+ "hyper-one/new-year-offers-2027": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-one/new-year-offers-2027",
+  "end": "2027-01-10",
+  "endDate": "2027-01-10",
+  "pages": 24,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/new-year-offers-2027",
+  "start": "2027-01-01",
+  "store": "هايبر وان",
+  "title": "عروض رأس السنة ٢٠٢٧"
+ },
+ "hyper-one/new-year-tv-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-one/new-year-tv-offers",
+  "end": "2027-01-10",
+  "endDate": "2027-01-10",
+  "issue": "358/280321",
+  "pages": 12,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/new-year-tv-offers",
+  "start": "2027-01-01",
+  "store": "هايبر وان",
+  "title": "عروض رأس السنة — تلفزيونات"
  },
  "hyper-one/winter-deals": {
   "cover": "p01.jpg",
@@ -1251,6 +1384,17 @@
   "store": "لولو",
   "title": "عيد ميلاد لولو الحادي عشر"
  },
+ "lulu/bbq-festival": {
+  "cover": "p01.jpg",
+  "dir": "magazines/lulu/bbq-festival",
+  "end": "2027-01-09",
+  "endDate": "2027-01-09",
+  "pages": 5,
+  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/bbq-festival",
+  "start": "2027-01-02",
+  "store": "لولو",
+  "title": "مهرجان المشويات BBQ Festival"
+ },
  "lulu/monday-fresh-1": {
   "dir": "magazines/lulu/monday-fresh-1",
   "end": "2026-12-28",
@@ -1345,6 +1489,17 @@
   "start": "2026-12-26",
   "store": "أوسكار جراند",
   "title": "عروض كاش باك الكريسماس — مدينة نصر وإيتابا مول"
+ },
+ "oscar-grand-stores/new-year-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/oscar-grand-stores/new-year-offers",
+  "end": "2027-01-07",
+  "endDate": "2027-01-07",
+  "pages": 72,
+  "srcWeb": "https://www.wowdeals.me/eg/oscar-grand-stores/catalogs/new-year-offers",
+  "start": "2026-12-31",
+  "store": "أوسكار جراند",
+  "title": "عروض رأس السنة"
  },
  "oscar-grand-stores/stock-up-and-save-17-december": {
   "cover": "p01.jpg",
@@ -1612,6 +1767,17 @@
   "store": "رنين",
   "title": "عروض يناير — الأثاث والمراتب"
  },
+ "raneen/january-furniture-mattresses-carpets-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-furniture-mattresses-carpets-offers",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-furniture-mattresses-carpets-offers",
+  "start": "2027-01-01",
+  "store": "رنين",
+  "title": "عروض الأثاث والمراتب والسجاد — يناير"
+ },
  "raneen/january-furniture-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/january-furniture-offers",
@@ -1633,6 +1799,17 @@
   "start": "2026-12-27",
   "store": "رنين",
   "title": "عروض يناير — ديكور المنزل"
+ },
+ "raneen/january-home-decor-offers-1": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-home-decor-offers-1",
+  "end": "2027-01-06",
+  "endDate": "2027-01-06",
+  "pages": 37,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-home-decor-offers-1",
+  "start": "2027-01-03",
+  "store": "رنين",
+  "title": "عروض يناير عندنا وأكثر — بيتك يستاهل لمسة ديكور مميزة"
  },
  "raneen/january-home-textiles-clothing-footwear-offers": {
   "dir": "magazines/raneen/january-home-textiles-clothing-footwear-offers",
@@ -1703,6 +1880,17 @@
   "store": "رنين",
   "title": "January Kitchen Offers"
  },
+ "raneen/january-kitchenware-cookware-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-kitchenware-cookware-offers",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kitchenware-cookware-offers",
+  "start": "2027-01-01",
+  "store": "رنين",
+  "title": "عروض أدوات المطبخ والطهي — يناير"
+ },
  "raneen/january-kitchenware-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/january-kitchenware-offers",
@@ -1746,6 +1934,17 @@
   "start": "2026-12-31",
   "store": "رنين",
   "title": "January Offers – Sheikh Zayed Branch"
+ },
+ "raneen/january-savings-cashback": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-savings-cashback",
+  "end": "2027-01-06",
+  "endDate": "2027-01-06",
+  "pages": 65,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-savings-cashback",
+  "start": "2027-01-01",
+  "store": "رنين",
+  "title": "عروض يناير — كاش باك"
  },
  "raneen/january-savings-sheikh-zayed": {
   "cover": "p01.jpg",
@@ -1914,6 +2113,17 @@
   "store": "رنين",
   "title": "عروض الموبايلات والإكسسوارات — ٢٤–٢٦ ديسمبر"
  },
+ "royal-house-supermarket/10-days-fresh-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/royal-house-supermarket/10-days-fresh-offers",
+  "end": "2027-01-10",
+  "endDate": "2027-01-10",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/10-days-fresh-offers",
+  "start": "2027-01-01",
+  "store": "رويال هاوس",
+  "title": "عروض ١٠ أيام فريش"
+ },
  "royal-house-supermarket/10-days-offers-1": {
   "cover": "p01.jpg",
   "dir": "magazines/royal-house-supermarket/10-days-offers-1",
@@ -2021,6 +2231,17 @@
   "store": "سبينس",
   "title": "عروض رأس السنة"
  },
+ "supeco-egypt/appliances-festival-january-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/supeco-egypt/appliances-festival-january-offers",
+  "end": "2027-01-12",
+  "endDate": "2027-01-12",
+  "pages": 8,
+  "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/appliances-festival-january-offers",
+  "start": "2027-01-01",
+  "store": "سوپيكو",
+  "title": "مهرجان الأجهزة — يناير"
+ },
  "supeco-egypt/new-year-weekend-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/supeco-egypt/new-year-weekend-offers",
@@ -2041,6 +2262,17 @@
   "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/ramadan-savings",
   "start": "2027-01-01",
   "store": "سوپيكو"
+ },
+ "supeco-egypt/two-day-tv-cashback-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/supeco-egypt/two-day-tv-cashback-offers",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/two-day-tv-cashback-offers",
+  "start": "2027-01-01",
+  "store": "سوپيكو",
+  "title": "عرض يخفض — يوم ١ و٢ يناير"
  },
  "supeco/new-damietta-branch-opening-offers": {
   "cover": "p01.jpg",
@@ -2084,28 +2316,6 @@
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
  },
- "raneen/january-savings-cashback": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/january-savings-cashback",
-  "end": "2027-01-06",
-  "endDate": "2027-01-06",
-  "pages": 65,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-savings-cashback",
-  "start": "2027-01-01",
-  "store": "رنين",
-  "title": "عروض يناير — كاش باك"
- },
- "supeco-egypt/appliances-festival-january-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/supeco-egypt/appliances-festival-january-offers",
-  "end": "2027-01-12",
-  "endDate": "2027-01-12",
-  "pages": 8,
-  "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/appliances-festival-january-offers",
-  "start": "2027-01-01",
-  "store": "سوپيكو",
-  "title": "مهرجان الأجهزة — يناير"
- },
  "zahran-market/new-year-meat-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/zahran-market/new-year-meat-offers",
@@ -2116,193 +2326,5 @@
   "start": "2027-01-01",
   "store": "زهران ماركت",
   "title": "عروض اللحوم — رأس السنة"
- },
- "hyper-one/new-year-offers-2027": {
-  "cover": "p01.jpg",
-  "dir": "magazines/hyper-one/new-year-offers-2027",
-  "end": "2027-01-10",
-  "endDate": "2027-01-10",
-  "pages": 24,
-  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/new-year-offers-2027",
-  "start": "2027-01-01",
-  "store": "هايبر وان",
-  "title": "عروض رأس السنة ٢٠٢٧"
- },
- "oscar-grand-stores/new-year-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/oscar-grand-stores/new-year-offers",
-  "end": "2027-01-07",
-  "endDate": "2027-01-07",
-  "pages": 72,
-  "srcWeb": "https://www.wowdeals.me/eg/oscar-grand-stores/catalogs/new-year-offers",
-  "start": "2026-12-31",
-  "store": "أوسكار جراند",
-  "title": "عروض رأس السنة"
- },
- "carrefour/anniversary-fresh-food-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/carrefour/anniversary-fresh-food-offers",
-  "end": "2027-01-03",
-  "endDate": "2027-01-03",
-  "pages": 10,
-  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/anniversary-fresh-food-offers",
-  "start": "2027-01-01",
-  "store": "كارفور",
-  "title": "عروض عيد ميلاد كارفور ٢٤ سنة — فريش فود"
- },
- "carrefour/24th-anniversary-electronics-appliances-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/carrefour/24th-anniversary-electronics-appliances-offers",
-  "end": "2027-01-12",
-  "endDate": "2027-01-12",
-  "pages": 62,
-  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/24th-anniversary-electronics-appliances-offers",
-  "start": "2027-01-01",
-  "store": "كارفور",
-  "title": "عيد ميلاد كارفور ٢٤ سنة — إلكترونيات وأجهزة"
- },
- "carrefour/24th-anniversary-home-toys-fashion-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/carrefour/24th-anniversary-home-toys-fashion-offers",
-  "end": "2027-01-12",
-  "endDate": "2027-01-12",
-  "pages": 45,
-  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/24th-anniversary-home-toys-fashion-offers",
-  "start": "2027-01-01",
-  "store": "كارفور",
-  "title": "عيد ميلاد كارفور ٢٤ سنة — منزل وألعاب وأزياء"
- },
- "carrefour/anniversary-weekend-fashion-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/carrefour/anniversary-weekend-fashion-offers",
-  "end": "2027-01-03",
-  "endDate": "2027-01-03",
-  "pages": 9,
-  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/anniversary-weekend-fashion-offers",
-  "start": "2027-01-01",
-  "store": "كارفور",
-  "title": "عيد ميلاد كارفور — أزياء نهاية الأسبوع"
- },
- "carrefour/ramadan-offers-grocery-home-care": {
-  "cover": "p01.jpg",
-  "dir": "magazines/carrefour/ramadan-offers-grocery-home-care",
-  "end": "2027-01-12",
-  "endDate": "2027-01-12",
-  "pages": 34,
-  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/ramadan-offers-grocery-home-care",
-  "start": "2027-01-01",
-  "store": "كارفور",
-  "title": "عروض رمضان — بقالة ومنزل"
- },
- "carrefour/share-member-prices-january-2027": {
-  "cover": "p01.jpg",
-  "dir": "magazines/carrefour/share-member-prices-january-2027",
-  "end": "2027-01-31",
-  "endDate": "2027-01-31",
-  "pages": 5,
-  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/share-member-prices-january-2027",
-  "start": "2027-01-01",
-  "store": "كارفور",
-  "title": "أسعار شير — يناير ٢٠٢٧"
- },
- "royal-house-supermarket/10-days-fresh-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/royal-house-supermarket/10-days-fresh-offers",
-  "end": "2027-01-10",
-  "endDate": "2027-01-10",
-  "pages": 4,
-  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/10-days-fresh-offers",
-  "start": "2027-01-01",
-  "store": "رويال هاوس",
-  "title": "عروض ١٠ أيام فريش"
- },
- "raneen/january-furniture-mattresses-carpets-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/january-furniture-mattresses-carpets-offers",
-  "end": "2027-01-04",
-  "endDate": "2027-01-04",
-  "pages": 45,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-furniture-mattresses-carpets-offers",
-  "start": "2027-01-01",
-  "store": "رنين",
-  "title": "عروض الأثاث والمراتب والسجاد — يناير"
- },
- "raneen/january-kitchenware-cookware-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/january-kitchenware-cookware-offers",
-  "end": "2027-01-04",
-  "endDate": "2027-01-04",
-  "pages": 45,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kitchenware-cookware-offers",
-  "start": "2027-01-01",
-  "store": "رنين",
-  "title": "عروض أدوات المطبخ والطهي — يناير"
- },
- "halal-market/weekly-grocery-butcher-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/halal-market/weekly-grocery-butcher-offers",
-  "end": "2027-01-04",
-  "endDate": "2027-01-04",
-  "pages": 4,
-  "srcWeb": "https://www.wowdeals.me/eg/halal-market/catalogs/weekly-grocery-butcher-offers",
-  "start": "2027-01-01",
-  "store": "حلال ماركت",
-  "title": "عروض الأسبوع — بقالة وجزارة"
- },
- "raneen/january-home-decor-offers-1": {
-  "cover": "p01.jpg",
-  "dir": "magazines/raneen/january-home-decor-offers-1",
-  "end": "2027-01-06",
-  "endDate": "2027-01-06",
-  "pages": 37,
-  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-home-decor-offers-1",
-  "start": "2027-01-03",
-  "store": "رنين",
-  "title": "عروض يناير عندنا وأكثر — بيتك يستاهل لمسة ديكور مميزة"
- },
- "hyper-one/new-year-tv-offers": {
-  "cover": "p01.jpg",
-  "dir": "magazines/hyper-one/new-year-tv-offers",
-  "end": "2027-01-10",
-  "endDate": "2027-01-10",
-  "issue": "358/280321",
-  "pages": 12,
-  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/new-year-tv-offers",
-  "start": "2027-01-01",
-  "store": "هايبر وان",
-  "title": "عروض رأس السنة — تلفزيونات"
- },
- "carrefour/anniversary-flash-sale-samsung-tvs": {
-  "store": "كارفور",
-  "dir": "magazines/carrefour/anniversary-flash-sale-samsung-tvs",
-  "pages": 4,
-  "cover": "p01.jpg",
-  "start": "2027-01-01",
-  "endDate": "2027-01-02",
-  "end": "2027-01-02",
-  "title": "عيد ميلاد كارفور ٢٤ سنة — فلاش سيل سامسونج ١–٢ يناير",
-  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/anniversary-flash-sale-samsung-tvs"
- },
- "el-faraana-center/new-year-homeware-offers-shubra": {
-  "store": "الفراعنة سنتر",
-  "dir": "magazines/el-faraana-center/new-year-homeware-offers-shubra",
-  "pages": 93,
-  "cover": "p01.jpg",
-  "start": "2027-01-01",
-  "endDate": "2027-01-06",
-  "end": "2027-01-06",
-  "title": "عروض السنة الجديدة — أدوات منزلية (شبرا)",
-  "srcWeb": "https://www.wowdeals.me/eg/el-faraana-center/catalogs/new-year-homeware-offers-shubra"
- },
- "lulu/bbq-festival": {
-  "cover": "p01.jpg",
-  "dir": "magazines/lulu/bbq-festival",
-  "end": "2027-01-09",
-  "endDate": "2027-01-09",
-  "pages": 5,
-  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/bbq-festival",
-  "start": "2027-01-02",
-  "store": "لولو",
-  "title": "مهرجان المشويات BBQ Festival"
  }
 }
