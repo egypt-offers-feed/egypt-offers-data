@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""مترو ماركت — New Year Savings — ١←١٥ يناير ٢٠٢٧ — ٥٠ صفحة.
+ص١ غلاف · ص٢ إعلان · ص٣ فاصل «كل حبة صحتة» · ص٤ لحوم HOT PICKS."""
+import json, os, sys, re
+from collections import OrderedDict
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STORE = 'مترو'
+DIR = 'magazines/metro/new-year-savings'
+URL = 'https://www.wowdeals.me/eg/metro-market-egypt/catalogs/new-year-savings'
+START, END = '2027-01-01', '2027-01-15'
+DATE_TEXT = '١ يناير ٢٠٢٧ — ١٥ يناير ٢٠٢٧'
+MEAT = 'لحوم ودواجن وأسماك'
+
+# (page, idx) -> dict(name, price, old, cat, size, savingsEGP, box)
+P = {
+ (4,1): dict(name='لحم شرائح بريستك كندوز ١ كيلو', price=559.99, old=574.99, cat=MEAT, size='١ كيلو', sav=15.00, box=[0,5,32,31]),
+ (4,2): dict(name='لحم مفروم كندوز ١ كيلو', price=524.99, old=539.99, cat=MEAT, size='١ كيلو', sav=15.00, box=[32,5,31,31]),
+ (4,3): dict(name='لحم شاك سن مقطع كندوز ١ كيلو', price=562.99, old=574.99, cat=MEAT, size='١ كيلو', sav=12.00, box=[0,37,32,29]),
+ (4,4): dict(name='لحم فلات ايرون استيك بيت اللحم كندوز ١ كيلو', price=562.99, old=574.99, cat=MEAT, size='١ كيلو', sav=12.00, box=[32,37,31,29]),
+ (4,5): dict(name='لحم مكعبات رقبة كندوز ١ كيلو', price=564.99, old=579.99, cat=MEAT, size='١ كيلو', sav=15.00, box=[0,67,63,28]),
+ (4,6): dict(name='لحم مفروم كندوز احمر طازج ١ كيلو', price=569.99, old=589.99, cat=MEAT, size='١ كيلو', sav=20.00, box=[63.5,12,36.5,22]),
+ (4,7): dict(name='لحم استربس كندوز ١ كيلو', price=569.99, old=589.99, cat=MEAT, size='١ كيلو', sav=20.00, box=[63.5,34.5,36.5,20]),
+ (4,8): dict(name='لحم مكعبات موزه كندوز ١ كيلو', price=569.99, old=589.99, cat=MEAT, size='١ كيلو', sav=20.00, box=[63.5,56,36.5,19]),
+ (4,9): dict(name='لحم مكعبات كندوز للخضار ١ كيلو', price=549.99, old=564.99, cat=MEAT, size='١ كيلو', sav=15.00, box=[63.5,75.5,36.5,20]),
+}
+
+AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
+def unit_calc(size, price):
+    if not size: return None, None, None, None, None
+    t = size.translate(AR_DIGITS).replace('٫', '.').strip()
+    m = re.match(r'^([0-9.]+)\s*(كجم|كيلو|جم|لتر|مل)$', t)
+    if not m: return None, None, None, None, None
+    v = float(m.group(1)); u = m.group(2)
+    if u in ('كجم', 'كيلو'): val, su, basis, ut = v, 'kg', 'كجم', 'وزن'
+    elif u == 'جم': val, su, basis, ut = v, 'g', 'كجم', 'وزن'
+    elif u == 'لتر': val, su, basis, ut = v, 'l', 'لتر', 'حجم'
+    else: val, su, basis, ut = v, 'ml', 'لتر', 'حجم'
+    base = val/1000.0 if su in ('g', 'ml') else val
+    return v, su, basis, ut, round(price/base, 2)
+
+def build():
+    out = []
+    for (page, idx) in sorted(P):
+        d = P[(page, idx)]
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = d['name']
+        r['price'] = float(d['price']); r['oldPrice'] = float(d['old']) if d.get('old') else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = d['cat']; r['image'] = ''
+        r['size'] = d['size']; r['alsoAt'] = []
+        r['srcPage'] = '%s/p%02d' % (DIR, page); r['flyerFile'] = '%s/p%02d.jpg' % (DIR, page)
+        r['srcBox'] = d['box']; r['pageNo'] = page; r['srcWeb'] = URL
+        r['id'] = 'metro-nys-p%02d-%02d' % (page, idx)
+        r['flyer'] = 'new-year-savings'; r['namePrinted'] = ''
+        r['printedDiscount'] = d.get('pdisc')
+        r['printedSavings'] = d.get('sav')
+        r['packCount'] = None
+        sv, su, ub, ut, up = unit_calc(d['size'], d['price'])
+        r['sizeValue'] = sv; r['sizeUnit'] = su; r['unitBasis'] = ub; r['unitType'] = ut
+        r['unitPrice'] = up
+        r['discountCalc'] = round((d['old'] - d['price']) * 100.0 / d['old'], 1) if d.get('old') else None
+        out.append(r)
+    return out
+
+if __name__ == '__main__':
+    rows = build()
+    if '--apply' in sys.argv:
+        p = os.path.join(HERE, 'offers.json'); data = json.load(open(p, encoding='utf-8'))
+        data = [o for o in data if not str(o.get('id','')).startswith('metro-nys-')] + rows
+        open(p,'w',encoding='utf-8').write(json.dumps(data, ensure_ascii=False, separators=(',',':')))
+        print('applied', len(rows), 'total', len(data))
+    else:
+        print('rows', len(rows))
+        for r in rows: print(r['id'], r['name'], r['price'], r['oldPrice'], r['unitPrice'], r['printedSavings'])
