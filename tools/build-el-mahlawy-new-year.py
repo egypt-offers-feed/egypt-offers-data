@@ -316,6 +316,30 @@ for (idx, nm, pr, note, box) in _p9:
     P[(9, idx)] = dict(name=nm, price=pr, cat=MEAT, size='١ كيلو', note=note, pack=None,
                        box=box, pdisc=None, nounit=False)
 
+# ===== ص١٠: قسم اللحوم الفريش (٣ أعمدة × ٤ صفوف) =====
+GRID[10] = dict(cx=[1.0, 34.0, 67.4], cw=[32.4, 32.9, 31.8],
+                ry=[14.0, 35.1, 56.2, 77.3], rh=[20.3, 20.3, 20.3, 19.9])
+_p10 = [
+    (1, 1, 'لحم بلدي كندوز بتفتيك الكيلو', 524.99, MEAT, '١ كيلو', None, False),
+    (2, 1, 'لحم بلدي كندوز مكعبات خضار الكيلو', 419.99, MEAT, '١ كيلو', None, False),
+    (3, 1, 'رغيف حواوشي كبير', 99.99, BAK, '', 'عرض مطبوع: ١+٣ هدية', False),
+    (4, 1, 'لحم بلدي كندوز بيكاتا الكيلو', 524.99, MEAT, '١ كيلو', None, False),
+    (5, 1, 'لحم بلدي كندوز كباب حلة الكيلو', 459.99, MEAT, '١ كيلو', None, False),
+    (6, 1, 'هانك ممبار بقري فريش الكيلو', 179.99, MEAT, '١ كيلو', None, False),
+    (7, 1, 'لحم ضاني برقي فريش الكيلو', 499.99, MEAT, '١ كيلو', None, False),
+    (8, 1, 'لحم كندوز موزة الكيلو', 479.99, MEAT, '١ كيلو', None, False),
+    (9, 1, 'مفروم اقتصادي الكيلو', 319.99, MEAT, '١ كيلو', None, False),
+    (10, 1, 'كبدة ضاني فريش الكيلو', 499.99, MEAT, '١ كيلو', None, False),
+    (11, 1, 'لحم بلدي كندوز انتركويت الكيلو', 489.99, MEAT, '١ كيلو', None, False),
+    (12, 1, 'كندوز سجق - كفتة - برجر الكيلو', 319.99, MEAT, '١ كيلو', None, False),
+]
+for (idx, _r, nm, pr, cat, sz, note, nounit) in _p10:
+    col = ((idx - 1) % 3) + 1
+    row = ((idx - 1) // 3) + 1
+    P[(10, idx)] = dict(name=nm, price=pr, cat=cat, size=sz, note=note, pack=None,
+                        box=bx(10, col, row), pdisc=None, nounit=nounit)
+
+
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
 
 
