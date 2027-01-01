@@ -246,6 +246,23 @@ CARDS_14 = [
 ]
 
 
+# ص١٥ — CASTLE — (name, size, price, old, savings, note, box)
+CARDS_15 = [
+    ('ميكرويف 43 لتر', '43 لتر', 9499, 10085, 586, 'الطباعة: ميكرويف ٤٣ لتر - جديد بالتقسيط — ضمان سنتين', B12(600, 235, 885, 464)),
+    ('فرن كهربائي', '55 لتر', 3449, 3929, 480, 'الطباعة: ٥٥ لتر - ٢٤٠٠ وات — ضمان سنتين', B12(305, 235, 583, 464)),
+    ('قلاية بدون زيت', '10 لتر', 7499, 7945, 446, 'الطباعة: ١٠ لتر - ٢٣٠٠ وات — ضمان سنتين', B12(18, 235, 292, 464)),
+    ('مضرب بيض بالمجان', '4 لتر', 2699, 2924, 225, 'الطباعة: ٤ لتر - ٧٠٠ وات - مضرب بيض بالمجان — ضمان سنتين', B12(18, 468, 292, 694)),
+    ('عجان حلة ستانلس', '7 لتر', 8799, 9325, 526, 'الطباعة: ٧ لتر - ٦ سرعات - ١٨٠٠ وات - ديجيتال — ضمان سنتين', B12(305, 468, 583, 694)),
+    ('قلاية بدون زيت', '5 لتر', 3499, 3715, 216, 'الطباعة: ٥ لتر - ١٦٠٠ وات — ضمان سنتين', B12(600, 468, 885, 694)),
+    ('خلاط', '1.5 لتر', 2199, 2335, 136, 'الطباعة: ٨٠٠ وات - ١.٥ لتر - ٢ مطحنة — ضمان سنة', B12(18, 698, 292, 922)),
+    ('محضر طعام FP1040', '', 4399, 4620, 221, 'الطباعة: ٤٠ وظيفة - ١٠٠٠ وات - FP1040 — ضمان سنتين', B12(305, 698, 583, 922)),
+    ('مفرمة بالستيك', '', 4449, 4660, 211, 'الطباعة: ١٨٠٠ وات - ٥ وظائف - أسود — ضمان سنتين', B12(600, 698, 885, 922)),
+    ('مبرد مياه', '', 6399, 6645, 246, 'الطباعة: ٣ حنفية بالخزانة - سيلفر — ضمان سنتين', B12(18, 926, 292, 1168)),
+    ('غلاية بياد ستانلس', '1.7 لتر', 2049, 2210, 161, 'الطباعة: ١.٧ لتر — ضمان سنة', B12(305, 926, 583, 1168)),
+    ('مكنسة كهربائية', '', 4149, 4385, 236, 'الطباعة: ٢٢٠٠ وات - أسود/فضي — ضمان سنة', B12(600, 926, 885, 1168)),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -346,6 +363,23 @@ def build():
         r['id'] = 'raneen-cb1-p14-%02d' % i
         r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for i, (name, size, price, old, sav, note, box) in enumerate(CARDS_15, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p15' % DIR; r['flyerFile'] = '%s/p15.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 15; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p15-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = float(sav)
         r['sizeNote'] = note; r['packCount'] = None
         r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
         r['unitType'] = None; r['unitPrice'] = None
