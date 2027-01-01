@@ -987,6 +987,60 @@ def _rows36():
     return out
 
 
+def P37(c, r):
+    xs = [(3.0, 52.0), (55.6, 41.6)]
+    ys = [(25.0, 14.6), (39.6, 14.8), (54.4, 14.6), (69.0, 14.2), (83.2, 13.6)]
+    x0, w = xs[c]
+    y0, h = ys[r]
+    return [x0, y0, w, h]
+
+
+CARDS_37 = [
+    ('زينوكس طقم حلة الترا ٨ قطع ستانلس 18/10', '٨ قطع', 8, 6299, 8500, P37(0, 0),
+     'الطباعة: أقطار 20 · 24 · 20 · 16 سم'),
+    ('زينوكس حلة كلاسيك ستانلس 18/10', '٤٠ سم', None, 2899, 3900, P37(1, 0),
+     'الطباعة: مقاس 40'),
+    ('زينوكس حلة ضغط مانويل 12 لتر', '١٢ لتر', None, 2099, 2900, P37(0, 1),
+     'الطباعة: 12 لتر — ضغط مانويل'),
+    ('زينوكس حلة رويال ١٦ ق', '١٦ قطعة', 16, 5449, 7300, P37(1, 1),
+     'الطباعة: أقطار 24 · 28 · 20 · 16 · 12 · 18 سم + مصفاة'),
+    ('زينوكس طقم حلة روبال ١٠ ق', '١٠ قطع', 10, 5799, 7800, P37(0, 2),
+     'الطباعة: أقطار 26 · 32 · 22 · 20 · 16 سم'),
+    ('زينوكس طقم كلاسيك ١٣ ق', '١٣ قطعة', 13, 6399, 8700, P37(1, 2),
+     'الطباعة: أقطار 20 · 16 · 28 · 14 · 24 · 20 سم + كنكة 1 لتر'),
+    ('زينوكس طقم سمارت ١٠ ق', '١٠ قطع', 10, 4599, 6200, P37(0, 3),
+     'الطباعة: أقطار 24 · 30 · 20 · 16 · 14 · 20 سم + حامل'),
+    ('زينوكس طقم كلاسيك ٨ ق', '٨ قطع', 8, 6499, 8800, P37(1, 3),
+     'الطباعة: أقطار 26 · 34 · 20 · 22 · 18 سم'),
+    ('زينوكس طقم كيرفي ٨ ق', '٨ قطع', 8, 6049, 8200, P37(0, 4),
+     'الطباعة: أقطار 30 · 24 · 22 · 20 · 18 سم'),
+    ('زينوكس طقم سمارت ٦ ق', '٦ قطع', 6, 3549, 4800, P37(1, 4),
+     'الطباعة: أقطار 28 · 20 · 24 · 14 · 18 سم'),
+]
+
+
+def _rows37():
+    out = []
+    for i, (name, size, pack, price, old, box, note) in enumerate(CARDS_37, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p37' % DIR; r['flyerFile'] = '%s/p37.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 37; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p37-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = pack
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    return out
+
+
 def _rows30():
     out = []
     for i, (name, size, price, old, box, note) in enumerate(CARDS_30, 1):
@@ -1312,6 +1366,7 @@ def build():
     out.extend(_rows34())
     out.extend(_rows35())
     out.extend(_rows36())
+    out.extend(_rows37())
     return out
 
 
