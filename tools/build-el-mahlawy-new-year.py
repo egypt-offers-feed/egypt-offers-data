@@ -261,6 +261,37 @@ for (idx, row, col, nm, pr, cat, sz, note, pack, pdisc, nounit) in _p7:
     P[(7, idx)] = dict(name=nm, price=pr, cat=cat, size=sz, note=note, pack=pack,
                        box=bx(7, col, row), pdisc=pdisc, nounit=nounit)
 
+GRID[8] = dict(cx=[2.8, 26.9, 51.0, 75.2], cw=[24.1, 24.1, 24.2, 24.1], ry=[12.5, 24.7, 37.3, 49.2, 61.7, 74.2], rh=[12.2, 12.6, 11.8, 12.5, 12.5, 12.2])
+_p8 = [
+    (1, 1, 1, 'جمبري قشر ٥٠/٦٠ الكيلو', 399.99, FISH, '١ كيلو', 'نسبة القشر ٥٠/٦٠ مطبوعة', None, None, False),
+    (2, 1, 2, 'سمك قاروص الكيلو', 449.99, FISH, '١ كيلو', None, None, None, False),
+    (3, 1, 3, 'سمك سالمون الكيلو', 574.99, FISH, '١ كيلو', None, None, None, False),
+    (4, 1, 4, 'سمك بلطي كبير الكيلو', 74.99, FISH, '١ كيلو', None, None, None, False),
+    (5, 2, 1, 'جمبري قشر ٣٠/٤٠ الكيلو', 459.99, FISH, '١ كيلو', 'نسبة القشر ٣٠/٤٠ مطبوعة', None, None, False),
+    (6, 2, 2, 'سمك مرجان الكيلو', 174.99, FISH, '١ كيلو', None, None, None, False),
+    (7, 2, 3, 'سبيط اسماكيلاوي الكيلو', 449.99, FISH, '١ كيلو', None, None, None, False),
+    (8, 2, 4, 'سمك ماكريل عادي الكيلو', 139.99, FISH, '١ كيلو', None, None, None, False),
+    (9, 3, 1, 'كابوريا ذكر سويسي الكيلو', 149.99, FISH, '١ كيلو', None, None, None, False),
+    (10, 3, 2, 'سمك بياض بلدي الكيلو', 174.99, FISH, '١ كيلو', None, None, None, False),
+    (11, 3, 3, 'سمك ناجل الكيلو', 449.99, FISH, '١ كيلو', None, None, None, False),
+    (12, 3, 4, 'سمك بوري الكيلو', 174.99, FISH, '١ كيلو', None, None, None, False),
+    (13, 4, 1, 'جاندوفي الكيلو', 84.99, FISH, '١ كيلو', None, None, None, False),
+    (14, 4, 2, 'فيليه بلطي الكيلو', 199.99, FISH, '١ كيلو', None, None, None, False),
+    (15, 4, 3, 'سمك دينيس الكيلو', 449.99, FISH, '١ كيلو', None, None, None, False),
+    (16, 4, 4, 'سمك سردين مجمد الكيلو', 74.99, FISH, '١ كيلو', None, None, None, False),
+    (17, 5, 1, 'ساندوتش جمبري', 24.99, FISH, '', 'سعر الساندوتش', None, None, True),
+    (18, 5, 2, 'سمك قشر بياض سليم الكيلو', 174.99, FISH, '١ كيلو', None, None, None, False),
+    (19, 5, 3, 'سمك سهليه الكيلو', 129.99, FISH, '١ كيلو', None, None, None, False),
+    (20, 5, 4, 'سمك مكرونة سويسي الكيلو', 174.99, FISH, '١ كيلو', None, None, None, False),
+    (21, 6, 1, 'ساندوتش فيليه', 19.99, FISH, '', 'سعر الساندوتش', None, None, True),
+    (22, 6, 2, 'شوربة سي فود الكيلو', 74.99, FISH, '١ كيلو', None, None, None, False),
+    (23, 6, 3, 'سمك بيفيان الكيلو', 174.99, FISH, '١ كيلو', None, None, None, False),
+    (24, 6, 4, 'سمك لوت الكيلو', 319.99, FISH, '١ كيلو', None, None, None, False),
+]
+for (idx, row, col, nm, pr, cat, sz, note, pack, pdisc, nounit) in _p8:
+    P[(8, idx)] = dict(name=nm, price=pr, cat=cat, size=sz, note=note, pack=pack,
+                       box=bx(8, col, row), pdisc=pdisc, nounit=nounit)
+
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
 
 
