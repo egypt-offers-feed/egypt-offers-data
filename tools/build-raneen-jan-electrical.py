@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""رنين — عروض يناير الأجهزة الكهربائية (٧ صفحات، ٣–٦ يناير ٢٠٢٧).
+
+raneen/january-electrical-appliances-deals — الطباعة: «العروض سارية من ٣ حتى ٦ يناير».
+ص١: غلاف + شريط ٤ كروت أسفل الصفحة.
+"""
+import json, os, sys
+from importlib.machinery import SourceFileLoader
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+pkey = SourceFileLoader('m', os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                          'build-el-mahlawy-eom.py')).load_module().pkey
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STORE = 'رنين'
+SLUG = 'raneen/january-electrical-appliances-deals'
+START, END = '2027-01-03', '2027-01-06'
+DATETEXT = 'عروض يناير — الأجهزة الكهربائية · ٣–٦ يناير ٢٠٢٧'
+SRCWEB = 'https://www.wowdeals.com/eg/raneen/catalogs/january-mobiles-accessories-offers'.replace('wowdeals.com', 'wowdeals.me')
+FLYER = 'عروض يناير — الأجهزة الكهربائية'
+CAT = 'منزل وأجهزة'
+CAT_TV = 'إلكترونيات'
+
+W1 = 'الطباعة: ضمان سنة من الوكيل'
+W2 = 'الطباعة: ضمان ٢ سنة من الوكيل'
+W1Y = 'الطباعة: ١ سنة ضمان'
+W2Y = 'الطباعة: ٢ سنة ضمان'
+W6M = 'الطباعة: ٦ شهور ضمان'
+
+# (page, idx, name, price, old, sizeNote, packCount)
+ROWS = [
+    # ص١ — شريط ٤ كروت أسفل الغلاف
+    (1, 1, 'يونيون اير تكييف ١.٥ حصان بارد إنفرتر', 18899, 24899, None, None, CAT),
+    (1, 2, 'شاومي شاشة 43 بوصة Smart Google FHD', 10999, 12329, 'الطباعة: ٢ سنة ضمان', None, CAT_TV),
+    (1, 3, 'مولينكس محضر طعام 1000 وات — ٢٧ وظيفة + دورق خلاط ٢ لتر', 5399, 6419, 'الطباعة: ١ سنة ضمان', None, CAT),
+    (1, 4, 'فريش غسالة أوتوماتيك ٨ كجم — 1200 لفة إنفرتر', 15999, 17219, 'الطباعة: ٥ سنوات ضمان — حصري', None, CAT),
+]
+
+GRID = {
+    1: ([3.5, 27.0, 50.5, 74.0], [23.2, 23.2, 23.2, 23.0], [72.8], [22.4]),
+}
+
+
+def box(page, idx):
+    xs, ws, ys, hs = GRID[page]
+    r, c = divmod(idx - 1, len(xs))
+    return [xs[c], ys[r], ws[c], hs[r]]
+
+
+def build():
+    out = []
+    for page, idx, name, price, old, note, pc, cat in ROWS:
+        disc = round((old - price) / old * 100, 1) if old and old > price else None
+        row = {
+            'store': STORE, 'name': name, 'price': float(price),
+            'oldPrice': float(old) if old else None,
+            'startDate': START, 'endDate': END, 'dateText': DATETEXT, 'endType': 'date',
+            'category': cat, 'image': '', 'size': '', 'alsoAt': [],
+            'srcPage': f'magazines/{SLUG}/p{page:02d}',
+            'flyerFile': f'magazines/{SLUG}/p{page:02d}.jpg',
+            'srcBox': box(page, idx), 'pageNo': page, 'srcWeb': SRCWEB,
+            'id': f'raneen-jae-p{page:02d}-{idx:02d}', 'flyer': FLYER,
+            'printedDiscount': None, 'unitPrice': None, 'discountCalc': disc,
+            'sizeNote': note, 'packCount': pc,
+        }
+        row['productKey'] = pkey(name, '')
+        out.append(row)
+    return out
+
+
+def main():
+    rows = build()
+    for r in rows:
+        print(f"{r['id']:18s} {r['price']:>9.2f} old={str(r['oldPrice']):>9s} disc={str(r['discountCalc']):>5s} {r['name'][:56]}")
+    print('total', len(rows))
+    if '--apply' in sys.argv:
+        path = os.path.join(ROOT, 'offers.json')
+        data = json.load(open(path, encoding='utf-8'))
+        new = {r['id']: r for r in rows}
+        out, seen = [], set()
+        for r in data:
+            if str(r.get('id')) in new:
+                out.append(new[str(r['id'])]); seen.add(str(r['id']))
+            else:
+                out.append(r)
+        added = [r for k, r in new.items() if k not in seen]
+        data = out + added
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+        print('updated', len(seen), 'added', len(added), 'total', len(data))
+
+
+if __name__ == '__main__':
+    main()

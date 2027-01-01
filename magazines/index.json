@@ -1767,6 +1767,17 @@
   "store": "رنين",
   "title": "عروض يناير — الأجهزة الكهربائية"
  },
+ "raneen/january-electrical-appliances-deals": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-electrical-appliances-deals",
+  "end": "2027-01-06",
+  "endDate": "2027-01-06",
+  "pages": 7,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-electrical-appliances-deals",
+  "start": "2027-01-03",
+  "store": "رنين",
+  "title": "عروض يناير — الأجهزة الكهربائية"
+ },
  "raneen/january-furniture-mattress-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/january-furniture-mattress-offers",
