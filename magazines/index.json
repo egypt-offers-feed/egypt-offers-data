@@ -1277,6 +1277,17 @@
   "store": "كازيون",
   "title": "عروض اليوم الواحد"
  },
+ "kazyon/one-day-offers-persil-oil-eggs": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/one-day-offers-persil-oil-eggs",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offers-persil-oil-eggs",
+  "start": "2027-01-02",
+  "store": "كازيون",
+  "title": "عرض اليوم الواحد — برسيل وزيت وبيض ٢ يناير"
+ },
  "kazyon/price-smash-offers-1": {
   "cover": "p01.jpg",
   "dir": "magazines/kazyon/price-smash-offers-1",
@@ -1913,6 +1924,17 @@
   "store": "رنين",
   "title": "خصومات قوية على منتجات المطبخ — ٢٥–٢٦ ديسمبر"
  },
+ "raneen/january-mobiles-accessories-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-mobiles-accessories-offers",
+  "end": "2027-01-06",
+  "endDate": "2027-01-06",
+  "pages": 5,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-mobiles-accessories-offers",
+  "start": "2027-01-03",
+  "store": "رنين",
+  "title": "عروض يناير — موبايلات وإكسسوارات"
+ },
  "raneen/january-mobiles-electronics-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/january-mobiles-electronics-offers",
@@ -2326,16 +2348,5 @@
   "start": "2027-01-01",
   "store": "زهران ماركت",
   "title": "عروض اللحوم — رأس السنة"
- },
- "kazyon/one-day-offers-persil-oil-eggs": {
-  "cover": "p01.jpg",
-  "dir": "magazines/kazyon/one-day-offers-persil-oil-eggs",
-  "end": "2027-01-02",
-  "endDate": "2027-01-02",
-  "pages": 4,
-  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offers-persil-oil-eggs",
-  "start": "2027-01-02",
-  "store": "كازيون",
-  "title": "عرض اليوم الواحد — برسيل وزيت وبيض ٢ يناير"
  }
 }
