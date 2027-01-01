@@ -763,6 +763,7 @@ for (idx, row, nm, pr, cat, sz, note, nu) in _p21:
     P[(21, idx)] = dict(name=nm, price=pr, cat=cat, size=sz, note=note, pack=None,
                         box=[CX21[col - 1], RY21[row - 1], CW21[col - 1], RH21[row - 1]],
                         pdisc=None, nounit=nu)
+P[(21, 13)]['sv'] = 85.0; P[(21, 13)]['su'] = 'g'   # مدى مطبوع ٨٥-٩٨ جم: الحفظ على الحد الأدنى، بدون سعر وحدة
 
 
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
@@ -805,6 +806,8 @@ def build():
         r['unitPrice'] = up
         if d.get('nounit'):
             r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        if d.get('sv') is not None:
+            r['sizeValue'] = d['sv']; r['sizeUnit'] = d.get('su') or r.get('sizeUnit')
             r['unitType'] = None; r['unitPrice'] = None
         r['discountCalc'] = None
         out.append(r)
