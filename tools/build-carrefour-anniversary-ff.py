@@ -69,6 +69,17 @@ P05 = [[4.4, 15.3, 25.0, 16.5], [29.4, 15.3, 22.0, 16.5],
        [53.8, 69.0, 23.9, 9.5], [77.7, 69.0, 21.7, 9.5],
        [53.8, 86.3, 23.9, 9.0], [77.7, 86.3, 21.7, 9.0]]
 
+# ---- ص٦: ألبان (٢×٢ كروت طويلة)
+P06 = [[2.0, 7.0, 46.0, 41.5], [49.0, 7.0, 49.0, 41.5],
+       [2.0, 50.0, 46.0, 43.5], [49.0, 50.0, 49.0, 43.5]]
+
+# ---- ص٧: مخبوزات وتورتات
+P07 = [[2.0, 7.0, 46.0, 41.0], [49.0, 7.0, 49.0, 41.0],
+       [2.0, 48.2, 96.0, 19.5], [2.0, 68.0, 96.0, 25.6]]
+
+# ---- ص٨: لحوم بلدي، ٣×٤
+P08 = grid3((7.0, 29.5, 52.0, 73.5), (22.0, 22.0, 21.0, 20.5))
+
 # name, printed, price, old, badge, page, box, category, size, sizeValue,
 # sizeUnit, packCount, sizeNote
 ROWS = [
@@ -125,6 +136,41 @@ _p05 = [
 ]
 for (idx, nm, en, pr, old, badge, cat, sv) in _p05:
     ROWS.append((nm, en, pr, old, badge, 5, P05[idx - 1], cat, '٢٥٠ جم', sv, 'g', None, None))
+
+_p06 = [
+    (1, 'جبنة قريش ٢٥٠ جم', 'Karish Cheese', 29.99, 37.99, 21, DAIRY, 250, None),
+    (2, 'جبنة فيتا - اسطنبولي - براميلي - دوبل كريم ٢٥٠ جم', 'Cheese Feta - Istanbuly - Bramily - Dobel Cream', 32.99, 38.99, 15, DAIRY, 250, None),
+    (3, 'زبدة طبيعي بولندي ملكوفيتا ٢٥٠ جم', 'Polish Pure Butter Mlekovita/Kg', 94.99, 125.99, 24, DAIRY, None, 'الكارت بيطبع «/ Kg» جنب الاسم مع شيب ٢٥٠ جم — سيبت سعر الوحدة فاضي'),
+    (4, 'جبنة قلمنك مستورد ملكوفيتا ٢٥٠ جم', 'Mlekovita Edam Cheese', 84.99, 128.99, 34, DAIRY, 250, None),
+]
+for (idx, nm, en, pr, old, badge, cat, sv, note) in _p06:
+    ROWS.append((nm, en, pr, old, badge, 6, P06[idx - 1], cat, '٢٥٠ جم', sv, 'g', None, note))
+
+_p07 = [
+    (1, 'خبز كايزر سادة ٥ قطع', 'Kayser Plain X5', 19.99, 24.99, 20, '٥ قطع', 5, 5),
+    (2, 'باجيت ميني ٥ قطع', 'Baguette Mini X5', 19.99, 24.99, 20, '٥ قطع', 5, 5),
+    (3, 'تورتة بلاك فورست صغيرة شوكولاتة/فاكهة', 'Black Forest Small Tart Chocolate/ Fruits', 124.99, 149.99, 16, '١ قطعة', 1, 1),
+    (4, 'تورتة سويسرول', 'Swiss Roll Cake', 224.99, 249.99, 10, '١ قطعة', 1, 1),
+]
+for (idx, nm, en, pr, old, badge, sz, sv, pack) in _p07:
+    ROWS.append((nm, en, pr, old, badge, 7, P07[idx - 1], BAKERY, sz, sv, 'pcs', pack, None))
+
+_p08 = [
+    (1, 'روستو بقري بلدي ١ كجم', 'Balady Beef Roast', 549.99, 679.99, 19, MEAT, '١ كجم', 1000, None),
+    (2, 'كتف ضاني ١ كجم', 'Balady Lamb Shoulder', 529.99, 599.99, 11, MEAT, '١ كجم', 1000, None),
+    (3, 'رقبة ضاني ١ كجم', 'Balady Lamb Neck', 519.99, 584.99, 11, MEAT, '١ كجم', 1000, None),
+    (4, 'ريب اي او انتركوته بقري بلدي ١ كجم', 'Balady Beef Ribeye Or Entrecote', 529.99, 599.99, 11, MEAT, '١ كجم', 1000, None),
+    (5, 'رقبة او سن بقري بلدي ١ كجم', 'Balady Beef Neck Or Chuck', 479.99, 579.99, 17, MEAT, '١ كجم', 1000, None),
+    (6, 'برجر او كفتة او سجق بقري بلدي ١ كجم', 'Balady Beef Burger, Kofta, Sausage', 399.99, 479.99, 16, MEAT, '١ كجم', 1000, None),
+    (7, 'وست فخذة بقري بلدي ١ كجم', 'Balady Beef Topside', 519.99, 599.99, 13, MEAT, '١ كجم', 1000, None),
+    (8, 'مفروم بقري بلدي ١ كجم', 'Balady Beef Mince', 398.99, 489.99, 18, MEAT, '١ كجم', 1000, None),
+    (9, 'كبدة مجمدة شرائح ٨٥٠ جم', 'Sliced Liver', 259.99, 299.99, 13, FROZEN, '٨٥٠ جم', 850, None),
+    (10, 'مفروم مجمد ٨٥٠ جم', 'Minced Beef', 319.99, 374.99, 14, FROZEN, '٨٥٠ جم', 850, None),
+    (11, 'هيلثست سجق ٨٥٠ جم', 'Healthiest Sausage', 289.99, 344.99, 15, FROZEN, '٨٥٠ جم', 850, None),
+    (12, 'كفتة ضاني او كفتة بقري ٨٥٠ جم', 'Beef Kofta or Lamb Kofta', 274.99, 340.99, 19, FROZEN, '٨٥٠ جم', 850, None),
+]
+for (idx, nm, en, pr, old, badge, cat, sz, sv, note) in _p08:
+    ROWS.append((nm, en, pr, old, badge, 8, P08[idx - 1], cat, sz, sv, 'g', None, note))
 
 
 def build():
