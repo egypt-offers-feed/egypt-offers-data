@@ -2149,5 +2149,60 @@
   "start": "2027-01-01",
   "store": "كارفور",
   "title": "عروض عيد ميلاد كارفور ٢٤ سنة — فريش فود"
+ },
+ "carrefour/24th-anniversary-electronics-appliances-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/24th-anniversary-electronics-appliances-offers",
+  "end": "2027-01-12",
+  "endDate": "2027-01-12",
+  "pages": 62,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/24th-anniversary-electronics-appliances-offers",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "عيد ميلاد كارفور ٢٤ سنة — إلكترونيات وأجهزة"
+ },
+ "carrefour/24th-anniversary-home-toys-fashion-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/24th-anniversary-home-toys-fashion-offers",
+  "end": "2027-01-12",
+  "endDate": "2027-01-12",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/24th-anniversary-home-toys-fashion-offers",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "عيد ميلاد كارفور ٢٤ سنة — منزل وألعاب وأزياء"
+ },
+ "carrefour/anniversary-weekend-fashion-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/anniversary-weekend-fashion-offers",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "pages": 9,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/anniversary-weekend-fashion-offers",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "عيد ميلاد كارفور — أزياء نهاية الأسبوع"
+ },
+ "carrefour/ramadan-offers-grocery-home-care": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/ramadan-offers-grocery-home-care",
+  "end": "2027-01-12",
+  "endDate": "2027-01-12",
+  "pages": 34,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/ramadan-offers-grocery-home-care",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "عروض رمضان — بقالة ومنزل"
+ },
+ "carrefour/share-member-prices-january-2027": {
+  "cover": "p01.jpg",
+  "dir": "magazines/carrefour/share-member-prices-january-2027",
+  "end": "2027-01-31",
+  "endDate": "2027-01-31",
+  "pages": 5,
+  "srcWeb": "https://www.wowdeals.me/eg/carrefour/catalogs/share-member-prices-january-2027",
+  "start": "2027-01-01",
+  "store": "كارفور",
+  "title": "أسعار شير — يناير ٢٠٢٧"
  }
 }
