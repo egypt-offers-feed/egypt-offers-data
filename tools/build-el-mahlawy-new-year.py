@@ -224,6 +224,43 @@ for (idx, row, col, nm, pr, cat, sz, note, pack, pdisc, nounit, top) in _p6:
     P[(6, idx)] = dict(name=nm, price=pr, cat=cat, size=sz, note=note, pack=pack,
                        box=box, pdisc=pdisc, nounit=nounit)
 
+GRID[7] = dict(cx=[2.6, 21.0, 41.3, 58.9, 79.2], cw=[18.6, 20.5, 17.8, 20.5, 20.4], ry=[12.3, 26.5, 40.7, 54.9, 69.1, 83.3], rh=[14.2]*6)
+_p7 = [
+    (1, 1, 1, 'جوز هند القطعة', 99.99, PROD, '', 'سعر القطعة', None, None, True),
+    (2, 1, 2, 'موز بلدي الكيلو', 29.99, PROD, '١ كيلو', None, None, None, False),
+    (3, 1, 3, 'حرنكش الكيلو', 99.99, PROD, '١ كيلو', None, None, None, False),
+    (4, 1, 4, 'فلفل حشو الكيلو', 21.99, PROD, '١ كيلو', None, None, None, False),
+    (5, 1, 5, 'خيار الكيلو', 22.5, PROD, '١ كيلو', None, None, None, False),
+    (6, 2, 1, 'الاناس شجر القطعة', 199.99, PROD, '', 'سعر القطعة', None, None, True),
+    (7, 2, 2, 'برتقال بلدي - سكري ٣ كيلو', 44.99, PROD, '٣ كيلو', 'عرض مطبوع: ٣ كيلو', None, None, False),
+    (8, 2, 3, 'ابو فروة الكيلو', 174.99, PROD, '١ كيلو', None, None, None, False),
+    (9, 2, 4, 'فاصوليا خضراء الكيلو', 39.99, PROD, '١ كيلو', None, None, None, False),
+    (10, 2, 5, 'بطاطس تحمير الكيلو', 24.99, PROD, '١ كيلو', None, None, None, False),
+    (11, 3, 1, 'برقوق مستورد الكيلو', 99.99, PROD, '١ كيلو', None, None, None, False),
+    (12, 3, 2, 'برتقال بصرا ٣ كيلو', 54.99, PROD, '٣ كيلو', 'عرض مطبوع: ٣ كيلو', None, None, False),
+    (13, 3, 3, 'فلفل الوان الكيلو', 39.99, PROD, '١ كيلو', None, None, None, False),
+    (14, 3, 4, 'بطاطس طهي الكيلو', 49.99, PROD, '١ كيلو', 'عرض مطبوع: ٣ كيلو', None, None, False),
+    (15, 3, 5, 'جزر الكيلو', 9.99, PROD, '١ كيلو', None, None, None, False),
+    (16, 4, 1, 'تفاح ايطالي سكري الكيلو', 59.99, PROD, '١ كيلو', None, None, None, False),
+    (17, 4, 2, 'يوسفي بلدي الكيلو', 24.99, PROD, '١ كيلو', None, None, None, False),
+    (18, 4, 3, 'مشروم طبق', 29.99, PROD, '', 'سعر الطبق', None, None, True),
+    (19, 4, 4, 'باذنجان الكيلو اسود - رومي - ابيض - مخلد', 14.99, PROD, '١ كيلو', 'أصناف مطبوعة: أسود - رومي - أبيض - مخلد', None, None, False),
+    (20, 4, 5, 'بصل احمر ٢ كيلو', 44.99, PROD, '٢ كيلو', 'عرض مطبوع: ٢ كيلو', None, None, False),
+    (21, 5, 1, 'تفاح احمر ايطالي الكيلو', 59.99, PROD, '١ كيلو', None, None, None, False),
+    (22, 5, 2, 'فراولة الكيلو', 34.99, PROD, '١ كيلو', None, None, None, False),
+    (23, 5, 3, 'بطاطا الكيلو', 21.99, PROD, '١ كيلو', None, None, None, False),
+    (24, 5, 4, 'ليمون بلدي الكيلو', 29.99, PROD, '١ كيلو', None, None, None, False),
+    (25, 5, 5, 'بسلة الكيلو', 44.99, PROD, '١ كيلو', None, None, None, False),
+    (26, 6, 1, 'افوكادو الكيلو', 174.99, PROD, '١ كيلو', None, None, None, False),
+    (27, 6, 2, 'جوافة الكيلو', 19.99, PROD, '١ كيلو', None, None, None, False),
+    (28, 6, 3, 'قرنبيط / كرنب القطعة', 54.99, PROD, '', 'عرض مطبوع: ٢ قطعة', 2, None, True),
+    (29, 6, 4, 'قلقاس الكيلو', 24.99, PROD, '١ كيلو', None, None, None, False),
+    (30, 6, 5, 'كابوتشا قطعة', 9.99, PROD, '', 'سعر القطعة', None, None, True),
+]
+for (idx, row, col, nm, pr, cat, sz, note, pack, pdisc, nounit) in _p7:
+    P[(7, idx)] = dict(name=nm, price=pr, cat=cat, size=sz, note=note, pack=pack,
+                       box=bx(7, col, row), pdisc=pdisc, nounit=nounit)
+
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
 
 
