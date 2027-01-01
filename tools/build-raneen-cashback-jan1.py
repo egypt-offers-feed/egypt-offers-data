@@ -495,6 +495,57 @@ def _rows27():
 
 
 
+# ── ص٢٨ — beko (٩ كروت) ────────────────────────────────────────────────
+def P28(c, r):
+    xs = [(1.5, 32.5), (35.0, 31.5), (67.0, 32.0)]
+    ys = [(16.5, 25.5), (43.5, 25.0), (69.5, 24.5)]
+    x0, w = xs[c]
+    y0, h = ys[r]
+    return [x0, y0, w, h]
+
+
+CARDS_28 = [
+    ('تلاجة 2 باب 350 لتر نوفروست', '٣٥٠ لتر', 17999, 18499, P28(0, 0), 'الطباعة: ٣٥٠ لتر · نوفروست — ضمان ٥ سنوات'),
+    ('تلاجة 2 باب 430 لتر نوفروست', '٤٣٠ لتر', 24899, 25299, P28(1, 0), 'الطباعة: ٤٣٠ لتر · نوفروست — ضمان ٥ سنوات'),
+    ('تلاجة 2 باب 406 لتر نوفروست إنجليزي موفرة بالطاقة', '٤٠٦ لتر', 27999, 28799, P28(2, 0),
+     'الطباعة: ٤٠٦ لتر · نوفروست · إنجليزي · موفرة بالطاقة — ضمان ١٠ سنوات'),
+    ('غسالة أطباق 13 فرد 5 برامج 60 سم', '', 15999, 16499, P28(0, 1),
+     'الطباعة: ١٣ فرد · ٥ برامج · ٦٠ سم — ضمان ٥ سنوات — متوفر ١٤ فرد أسود بـ١٧٬٩٩٩'),
+    ('غسالة ملابس 8 كيلو 1200 لفة إنفرتر', '٨ كجم', 17499, 18399, P28(1, 1), 'الطباعة: ٨ كيلو · ١٢٠٠ لفة · إنفرتر — ضمان ٥ سنوات'),
+    ('ديب فريزر رأسي 6 درج نوفروست شاشة ديجيتال تاتش', '', 25999, 27999, P28(2, 1),
+     'الطباعة: ٦ درج · نوفروست · شاشة ديجيتال تاتش — ضمان ١٠ سنوات'),
+    ('غسالة فوق أوتوماتيك 11 كيلو ديجيتال', '١١ كجم', 13499, 14499, P28(0, 2),
+     'الطباعة: ١١ كيلو · ديجيتال — ضمان ٥ سنوات — متوفر ١٥ كيلو بـ١٩٬٩٩٩'),
+    ('بوتاجاز 5 شعلة ستانلس 90 سم', '٩٠ سم', 17899, 18949, P28(1, 2),
+     'الطباعة: ٥ شعلة · ستانلس · ٩٠ سم · ٢ مفتاح · مروحة — ضمان ٥ سنوات'),
+    ('سخان مياه غاز 10 لتر', '١٠ لتر', 3699, 4519, P28(2, 2),
+     'الطباعة: ١٠ لتر · غاز طبيعي · شاشة ديجيتال · بدون مؤشر حرارة · إشعال مطبخ — ضمان سنة'),
+]
+
+
+def _rows28():
+    out = []
+    for i, (name, size, price, old, box, note) in enumerate(CARDS_28, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p28' % DIR; r['flyerFile'] = '%s/p28.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 28; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p28-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    return out
+
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -788,6 +839,7 @@ def build():
         r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
         out.append(r)
     out.extend(_rows27())
+    out.extend(_rows28())
     return out
 
 
