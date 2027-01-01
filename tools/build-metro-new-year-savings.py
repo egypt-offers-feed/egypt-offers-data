@@ -5,7 +5,7 @@
 import json, os, sys, re
 from collections import OrderedDict
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STORE = 'مترو'
+STORE = 'مترو ماركت'
 DIR = 'magazines/metro/new-year-savings'
 URL = 'https://www.wowdeals.me/eg/metro-market-egypt/catalogs/new-year-savings'
 START, END = '2027-01-01', '2027-01-15'
