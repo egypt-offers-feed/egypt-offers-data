@@ -377,6 +377,17 @@
   "store": "بيم",
   "title": "عروض احتياجات البيت — سوبر سيفينج"
  },
+ "bim-egypt/super-savings-household-essentials": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/super-savings-household-essentials",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/super-savings-household-essentials",
+  "start": "2026-12-31",
+  "store": "بيم",
+  "title": "كل احتياجات البيت تحت بيتي"
+ },
  "bim-egypt/super-savings-on-essentials": {
   "cover": "p01.jpg",
   "dir": "magazines/bim-egypt/super-savings-on-essentials",
@@ -454,6 +465,17 @@
   "store": "بيم",
   "title": "عرض نهاية الأسبوع — ملابس ومنزل"
  },
+ "bim-egypt/weekend-cooking-oil-ghee-tomato-paste": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/weekend-cooking-oil-ghee-tomato-paste",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "pages": 2,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekend-cooking-oil-ghee-tomato-paste",
+  "start": "2027-01-01",
+  "store": "بيم",
+  "title": "عرض نهاية الأسبوع — زيوت وسمن وصلصة"
+ },
  "bim-egypt/weekend-dairy-cheese-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/bim-egypt/weekend-dairy-cheese-offers",
@@ -486,6 +508,17 @@
   "start": "2026-12-31",
   "store": "بيم",
   "title": "عرض نهاية الأسبوع — خضار وفاكهة"
+ },
+ "bim-egypt/weekend-pantry-essentials": {
+  "cover": "p01.jpg",
+  "dir": "magazines/bim-egypt/weekend-pantry-essentials",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "pages": 1,
+  "srcWeb": "https://www.wowdeals.me/eg/bim-egypt/catalogs/weekend-pantry-essentials",
+  "start": "2027-01-01",
+  "store": "بيم",
+  "title": "عرض نهاية الأسبوع — بقالة"
  },
  "bim-egypt/weekly-home-appliances-winter-fashion-offers": {
   "cover": "p01.jpg",
