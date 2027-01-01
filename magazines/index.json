@@ -1995,5 +1995,16 @@
   "start": "2027-01-01",
   "store": "بيم",
   "title": "عرض البيض — يومين"
+ },
+ "hyper-eagle/new-year-christmas-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-eagle/new-year-christmas-offers",
+  "end": "2027-01-13",
+  "endDate": "2027-01-13",
+  "pages": 20,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-eagle/catalogs/new-year-christmas-offers",
+  "start": "2027-01-01",
+  "store": "هايبر إيجل",
+  "title": "عروض رأس السنة والكريسماس"
  }
 }
