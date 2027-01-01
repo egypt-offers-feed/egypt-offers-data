@@ -192,6 +192,24 @@ CARDS_X = [
 ]
 
 
+def B12(x1, y1, x2, y2):
+    return [round(x1 / 901.0 * 100, 2), round(y1 / 1275.0 * 100, 2),
+            round((x2 - x1) / 901.0 * 100, 2), round((y2 - y1) / 1275.0 * 100, 2)]
+
+# ص١٢ — Tefal / Moulinex / KRUPS MEGA SALE — (name, size, price, old, printedDiscount, note, box)
+CARDS_12 = [
+    ('تيفال قلاية ايزي فراى ماكس', '6 لتر', 4999, 6420, None, 'الطباعة: بدون زيت - سعة ٦ لتر - مانع رائحة — بادج الخصم المطبوع -14% مش متسق مع فرق السعر (٢٢٪) فاتشال', B12(20, 505, 290, 720)),
+    ('تيفال مكواة بخار الترا جليس', '', 2999, 3735, None, 'الطباعة: قاعدة سيراميك - 2800 وات — بادج الخصم المطبوع -14% مش متسق مع فرق السعر (٢٠٪) فاتشال', B12(300, 505, 590, 720)),
+    ('تيفال مروحة سايلنس فورس', '', 2549, 2920, 13, 'الطباعة: تحكم من بعد - تدفق هواء قوي - تقنية الصمت', B12(600, 505, 890, 720)),
+    ('تيفال غلاية زجاج', '1.7 لتر', 2599, 3029, 14, 'الطباعة: جسم زجاج - مؤشر اضاءة - 1.7 لتر', B12(20, 740, 290, 955)),
+    ('مولينكس قطاعة ايزي بريس', '500 مللي', 2099, 2974, None, 'الطباعة: سعة 500 مللي - شفرات استانلس — بادج الخصم المطبوع -23% مش متسق مع فرق السعر (٢٩٪) فاتشال', B12(300, 740, 590, 955)),
+    ('مولينكس خلاط يدوي تربو ميكس', '', 1199, 1875, None, 'الطباعة: 350 واط - مفرمة — بادج الخصم المطبوع -25% مش متسق مع فرق السعر (٣٦٪) فاتشال', B12(600, 740, 890, 955)),
+    ('مولينكس خلاط بلند فورس', '2 لتر', 3299, 4430, 26, 'الطباعة: دورق ٢ لتر - خاصية PULSE - 800 واط', B12(20, 972, 290, 1190)),
+    ('مولينكس خلاط سوبر بلندر', '1.5 لتر', 3299, 3881, 15, 'الطباعة: مطحنة ومبشرة - دورق ١.٥ لتر - 700 واط', B12(300, 972, 590, 1190)),
+    ('مولينكس محضر طعام 27 وظيفة', '', 4999, 6419, None, 'الطباعة: ٢٧ وظيفة - نظام طهي متعدد - 1000 واط — بادج الخصم المطبوع -14% مش متسق مع فرق السعر (٢٢٪) فاتشال', B12(600, 972, 890, 1190)),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -241,6 +259,23 @@ def build():
         r['id'] = 'raneen-cb1-p10-%02d' % i
         r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for i, (name, size, price, old, pd, note, box) in enumerate(CARDS_12, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p12' % DIR; r['flyerFile'] = '%s/p12.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 12; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p12-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = pd; r['printedSavings'] = None
         r['sizeNote'] = note; r['packCount'] = None
         r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
         r['unitType'] = None; r['unitPrice'] = None
