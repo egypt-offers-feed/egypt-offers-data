@@ -2259,5 +2259,17 @@
   "start": "2027-01-03",
   "store": "رنين",
   "title": "عروض يناير عندنا وأكثر — بيتك يستاهل لمسة ديكور مميزة"
+ },
+ "hyper-one/new-year-tv-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-one/new-year-tv-offers",
+  "end": "2027-01-10",
+  "endDate": "2027-01-10",
+  "issue": "358/280321",
+  "pages": 12,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/new-year-tv-offers",
+  "start": "2027-01-01",
+  "store": "هايبر وان",
+  "title": "عروض رأس السنة — تلفزيونات"
  }
 }
