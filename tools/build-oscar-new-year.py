@@ -751,6 +751,23 @@ for (idx, nm, pr, old, sz, box, pk, note, uoff) in _p47:
     P[(47, idx)] = d
 
 
+# ===== ص٤٨: Raw African =====
+_p48 = [
+    (1, 'عرض ارجان اويل شامبو + ارجان اويل كونديشنر', 159.95, 224.95, '', [3.3, 43.2, 31.4, 29.2], None, 'بادج واحد مشترك على الزجاجتين (Argan oil shampoo + Argan oil conditioner) — المقاس مش مقروء على العبوة', True),
+    (2, 'عرض ارجان هير جروث شامبو + فوليكل بوستر كونديشنر ٥٠٠ مل × ٢', 209.95, 298.95, '١٠٠٠ مل', [33.9, 30.4, 33.0, 26.8], 2, 'بادج واحد مشترك على الزجاجتين — الطباعة: Argan hair Growth shampoo 500 ml + Follicle Booster Conditioner 500 ml', False),
+    (3, 'عرض شيا بتر كونديشنر + شيا بتر شامبو', 159.95, 224.95, '', [64.4, 40.9, 31.4, 29.2], None, 'بادج واحد مشترك على الزجاجتين (Shea Butter Conditioner + Shea Butter Shampoo) — المقاس مش مقروء على العبوة', True),
+    (4, 'كلين ذات سكين فيس ووش', 129.95, 209.95, '', [22.3, 67.1, 22.3, 29.2], None, 'الطباعة: CLEAN THAT SKIN! FACEWASH — المقاس على الأنبوبة صغير وغير مقروء', True),
+    (5, 'فوليكل بوستر اويل', 199.95, 284.95, '', [42.9, 74.7, 16.6, 14.0], None, 'الطباعة: Raw African Follicle Booster Oil — المقاس مش مطبوع', True),
+    (6, 'فوليكل بوستر سبراي', 399.95, 568.95, '', [58.6, 73.0, 17.4, 23.3], None, 'الطباعة: Follicle Booster Spray — المقاس مش مطبوع', True),
+]
+for (idx, nm, pr, old, sz, box, pk, note, uoff) in _p48:
+    d = dict(name=nm, price=pr, old=old, cat='العناية الشخصية', size=sz, box=box)
+    if pk: d['pack'] = pk
+    if note: d['note'] = note
+    if uoff: d['unit_off'] = True
+    P[(48, idx)] = d
+
+
 def build():
     out = []
     for (page, idx) in sorted(P):
