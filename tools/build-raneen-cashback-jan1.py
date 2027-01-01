@@ -1104,6 +1104,80 @@ def _rows38():
     return out
 
 
+# ص٣٩ — master Cast Cookware: أطقم حلل جرانيت — الأسعار بس، مفيش سعر قديم مطبوع
+P39B = {
+    'r1l': [6.0, 18.6, 43.4, 14.0], 'r1r': [49.9, 18.6, 43.4, 14.0],
+    'r2l': [6.0, 33.0, 43.4, 13.5], 'r2r': [49.9, 33.0, 43.4, 13.5],
+    'r3l': [6.0, 46.9, 43.4, 13.4], 'r3r': [49.9, 46.9, 43.4, 13.4],
+    'r4l': [6.0, 60.9, 28.6, 13.4], 'r4m': [35.4, 60.9, 29.9, 13.4], 'r4r': [65.5, 60.9, 27.5, 13.4],
+    'r5a': [5.7, 75.3, 21.5, 13.7], 'r5b': [27.7, 75.3, 22.2, 13.7],
+    'r5c': [50.4, 75.3, 21.7, 13.7], 'r5d': [72.6, 75.3, 21.7, 13.7],
+}
+
+_NAME_NOTE = ('اسم المنتج غير مطبوع على الكارت — الاسم من ماركة الكارت + نوع الترويسة '
+              '+ عدد القطع المطبوع')
+
+CARDS_39 = [
+    # (name, size, pack, price, box-key, note)
+    ('WAVE طقم حلل كاست ٢٨ قطعة', '٢٨ قطعة', 28, 11399, 'r1l',
+     'الطباعة: master Cast Cookware · بادج «ماستر طقم ٢٨ ق / جرانيت» — ' + _NAME_NOTE),
+    ('FLOWER طقم حلل كاست ٣٢ قطعة', '٣٢ قطعة', 32, 9549, 'r1r',
+     'الطباعة: master Cast Cookware · بادج «ماستر طقم ٣٢ ق / جرانيت» — ' + _NAME_NOTE),
+    ('WAVE طقم حلل كاست ٢١ قطعة', '٢١ قطعة', 21, 7899, 'r2l',
+     'الطباعة: master Cast Cookware · بادج «ماستر طقم ٢١ ق / جرانيت» — ' + _NAME_NOTE),
+    ('WAVE طقم حلل كاست ٢٥ قطعة', '٢٥ قطعة', 25, 8999, 'r2r',
+     'الطباعة: master Cast Cookware · بادج «ماستر طقم ٢٥ ق / جرانيت» — ' + _NAME_NOTE),
+    ('WAVE طقم حلل كاست ١٩ قطعة', '١٩ قطعة', 19, 8899, 'r3l',
+     'الطباعة: master Cast Cookware · بادج «ماستر طقم ١٩ ق / جرانيت» — ' + _NAME_NOTE),
+    ('FLOWER طقم حلل كاست ١٧ قطعة', '١٧ قطعة', 17, 7999, 'r3r',
+     'الطباعة: master Cast Cookware · بادج «ماستر طقم ١٧ ق / جرانيت» — ' + _NAME_NOTE),
+    ('WAVE طقم حلل كاست ١٤ قطعة', '١٤ قطعة', 14, 5999, 'r4l',
+     'الطباعة: master Cast Cookware · بادج «ماستر طقم ١٤ ق / جرانيت» — ' + _NAME_NOTE),
+    ('WAVE طقم حلل كاست ١١ قطعة', '١١ قطعة', 11, 4999, 'r4m',
+     'الطباعة: master Cast Cookware · بادج «ماستر طقم ١١ ق / جرانيت» — ' + _NAME_NOTE),
+    ('FLOWER طقم حلل كاست ١٤ قطعة', '١٤ قطعة', 14, 5999, 'r4r',
+     'الطباعة: master Cast Cookware · بادج «ماستر طقم ١٤ ق / جرانيت» — ' + _NAME_NOTE),
+    ('ماستر دبل جريل جرانيت', '', None, 1999, 'r5a',
+     'الطباعة: master Cast Cookware — ماستر دبل جريل جرانيت · قطر ٣٦ سم مطبوع على الصورة'),
+    ('ماستر طقم مقالية ٣ ق جرانيت', '٣ قطع', 3, 1949, 'r5b',
+     'الطباعة: master Cast Cookware — ماستر طقم مقالية ٣ ق جرانيت'),
+    ('ماستر طقم صاجين ٢ ق جرانيت', '٢ قطع', 2, 2299, 'r5c',
+     'الطباعة: master Cast Cookware — ماستر طقم صاجين ٢ ق جرانيت'),
+    ('ماستر طقم صينية ٣ ق جرانيت', '٣ قطع', 3, 2499, 'r5d',
+     'الطباعة: master Cast Cookware — ماستر طقم صينية ٣ ق جرانيت'),
+]
+
+
+def _rows39():
+    out = []
+    for i, (name, size, pack, price, box, note) in enumerate(CARDS_39, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p39' % DIR; r['flyerFile'] = '%s/p39.jpg' % DIR
+        r['srcBox'] = P39B[box]; r['pageNo'] = 39; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p39-%02d' % i
+        r['flyer'] = 'عروض يناير — أدوات منزلية'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note
+        if pack and pack > 1:
+            r['packCount'] = pack
+            r['sizeValue'] = float(pack); r['sizeUnit'] = 'pcs'
+            r['unitBasis'] = 'قطعة'; r['unitType'] = 'عدد'
+            r['unitPrice'] = round(price / float(pack), 2)
+        else:
+            r['packCount'] = None
+            r['sizeValue'] = None; r['sizeUnit'] = None
+            r['unitBasis'] = None; r['unitType'] = None
+            r['unitPrice'] = None
+        r['discountCalc'] = None
+        out.append(r)
+    return out
+
+
 def _rows30():
     out = []
     for i, (name, size, price, old, box, note) in enumerate(CARDS_30, 1):
@@ -1431,6 +1505,7 @@ def build():
     out.extend(_rows36())
     out.extend(_rows37())
     out.extend(_rows38())
+    out.extend(_rows39())
     return out
 
 
