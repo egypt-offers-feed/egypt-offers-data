@@ -10,8 +10,8 @@ SLUG = 'oscar-grand-stores/new-year-offers'
 DIR = 'magazines/oscar-grand-stores/new-year-offers'
 START, END = '2026-12-31', '2027-01-07'
 DATETEXT = '٣١ ديسمبر ٢٠٢٦ – ٧ يناير ٢٠٢٧'
-SRCWEB = 'https://www.wowdeals.me/eg/zahran-market/catalogs/new-year-meat-offers'
-FLYER = 'new-year-meat-offers'
+SRCWEB = 'https://www.wowdeals.me/eg/oscar-grand-stores/catalogs/new-year-offers'
+FLYER = 'new-year-offers'
 MEAT = 'لحوم ودواجن'
 
 P = {}
@@ -87,6 +87,21 @@ _p04 = [
 ]
 for (idx, nm, pr, old, sz, box) in _p04:
     P[(4, idx)] = dict(name=nm, price=pr, old=old, cat=MEAT, size=sz, box=box)
+
+
+# ===== ص٩: أسماك طازجة =====
+_p09 = [
+    (1, 'بلطي سوبر كبير ١ك', 85.95, 99.95, '١ كجم', [67.1, 9.8, 27.2, 9.0]),
+    (2, 'بوري سوبر كبير ١ك', 234.95, 264.95, '١ كجم', [10.5, 24.3, 28.1, 9.8]),
+    (3, 'دنيس ١ك', 674.95, 759.95, '١ كجم', [40.5, 42.0, 28.1, 9.0]),
+    (4, 'قاروص ١ك', 664.95, 734.95, '١ كجم', [3.7, 57.3, 29.1, 9.0]),
+    (5, 'جمبري اماراتي ٣٠-٢٠ ١ك', 689.95, 769.95, '١ كجم', [68.3, 57.3, 28.3, 9.0]),
+    (6, 'فليلة بلطي ١ك', 264.95, 289.95, '١ كجم', [36.6, 70.6, 27.7, 9.0]),
+    (7, 'جندوفلي اكسرا ١ك', 134.95, 154.95, '١ كجم', [8.9, 82.0, 27.7, 9.0]),
+    (8, 'سبيط كبير ١ك', 569.95, 599.95, '١ كجم', [65.5, 82.4, 29.4, 9.4]),
+]
+for (idx, nm, pr, old, sz, box) in _p09:
+    P[(9, idx)] = dict(name=nm, price=pr, old=old, cat=MEAT, size=sz, box=box)
 
 
 def build():
