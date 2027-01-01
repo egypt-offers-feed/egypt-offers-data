@@ -298,7 +298,7 @@ _p22 = [
     (12, 'ريتش بيك خبز فينو ساده / بالرده بدون سكر / بالسمسم', 28.95, 31.95, '', 'مخبوزات', [69.4, 69.5, 28.3, 21.5], 'الوزن مش مطبوع على الكارت'),
 ]
 for (idx, nm, pr, old, sz, cat, box, note) in _p22:
-    P[(22, idx)] = dict(name=nm, price=pr, old=old, cat=cat, size=sz, box=box, note=note)
+    P[(22, idx)] = dict(name=nm, price=pr, old=old, cat=cat, size=sz, box=box, note=note, pack=12 if idx in (4, 5) else None)
 
 
 def build():
