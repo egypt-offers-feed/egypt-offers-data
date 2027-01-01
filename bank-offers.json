@@ -23,29 +23,6 @@
    "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
    "sourceNote": "Read on the CIB offers page on 1 Jan 2027 (search for Carrefour): the supermarket section now holds a single card, '5% Extra Cashback - Carrefour - 5% extra cashback when using your CIB SHARE credit card - Starts on 01/01/2027 - Valid until 31/01/2027'. The previous Carrefour 20% online discount (codes MA15/MA20) and the HyperOne 12-month and Fathallah 6-month 0% installments are no longer on the page.",
    "readAt": "2027-01-01"
-  },
-  {
-   "id": "scb-carrefour-0pct-6-12m",
-   "bank": "Suez Canal Bank",
-   "bankAr": "بنك قناة السويس",
-   "store": "Carrefour",
-   "storeAr": "كارفور",
-   "type": "installment",
-   "timed": true,
-   "title": "0% interest installments over 6 or 12 months on Carrefour purchases",
-   "code": null,
-   "discountPercent": null,
-   "minSpend": 5000,
-   "maxDiscount": null,
-   "appliesTo": "Carrefour purchases in Egypt paid with an eligible personal Suez Canal Bank credit card, transaction value from EGP 5,000 to EGP 150,000. One eligible installment transaction per customer during the campaign.",
-   "conditions": "• Campaign period 01/11/2026 to 31/12/2026\n• 0% interest over 6 or 12 months\n• Transaction value must be between EGP 5,000 and EGP 150,000\n• One eligible installment transaction per customer during the campaign\n• The installment request must be made through the bank call center 19093\n• Only transactions settled and posted successfully on the card are eligible\n• The request must be made in the same calendar month the transaction settled\n• Personal eligible credit cards only; additional cards are eligible and counted on the primary cardholder account\n• Excludes cancelled, returned, disputed, cash advance, balance transfer, e-wallet top-up and any non-purchase transactions\n• Collected interest is refunded within one month of the campaign end\n• Installment amount must not exceed 90% of the available credit limit at the time of purchase\n• Not valid on classic cards, corporate cards, special-program cards, or cards that are delinquent, stopped, cancelled, expired or over limit\n• Bank card terms apply; the bank may amend or stop the offer at any time",
-   "usage": "Pay at Carrefour with the Suez Canal Bank credit card, then call 19093 to convert the transaction to the 6 or 12 month 0% installment plan within the same calendar month as the transaction",
-   "cardRequired": "Suez Canal Bank personal credit card (classic, corporate and special-program cards excluded)",
-   "validFrom": "2026-11-01",
-   "validTo": "2026-12-31",
-   "source": "https://scbank.com.eg/Ar/Carrefour_Campaign.aspx",
-   "sourceNote": "Read directly from the bank's own campaign page (Arabic) on 27 Dec 2026. The page states the campaign runs 01/11/2026 to 31/12/2026 with 0% interest over 6 or 12 months, EGP 5,000-150,000, one installment per customer, requests via 19093 within the same month, personal credit cards only, and the installment capped at 90% of the available limit. No number in this entry comes from a third-party offers site.",
-   "readAt": "2026-12-27"
   }
  ]
 }

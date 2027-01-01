@@ -3,10 +3,44 @@
   "rule": "One verdict per store, written by the daily 04:00 review. Only a value the store publishes on its own site or flyer is recorded; a field nobody publishes stays empty. deadEnds lists routes already tried so the next run does not repeat them.",
   "codesAndInstallments": {
     "checkedAt": "2027-01-01",
-    "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
-    "howToRead": "Open https://www.cibeg.com/en/personal/cib-offers/offers?q=<store> in the browser on config-b (config-h gets an Imperva Error 16 page). The plain page is paginated 12 of 74, so the ?q= search is the reliable way to see one store's cards.",
-    "result": "1 Jan 2027, the day after the 31/12/2026 expiry: the HyperOne 12-month 0% and Fathallah Markets 6-month 0% cards are gone from the page, and the Carrefour 20% online discount (MA15/MA20) is gone too. In their place the supermarket section holds one new card: '5% Extra Cashback - Carrefour - 5% extra cashback when using your CIB SHARE credit card - Starts on 01/01/2027 - Valid until 31/01/2027'. Removed the four CIB entries that ended from codes.json and the CIB Fathallah installment from bank-offers.json, and added the new Carrefour cashback to both.",
-    "otherBanksToCheck": "Other banks' Carrefour codes in codes.json were not re-read today: Emirates NBD's own page still says 'The offer is valid until 31 December 2026' (so its MA15/MA20 entries are expired), Suez Canal Bank's campaign page still says 01/11/2026-31/12/2026 (its Carrefour 0% installment in bank-offers.json is expired), and the HSBC, Banque Misr, Banque du Caire and AlexBank Carrefour pages were not re-read. Those entries belong to their own bank sources and were left untouched."
+    "rule": "Every bank offer is read on that bank's own page only, once a day. An offer whose page states an end date that has passed is removed. A new offer is added with the conditions as printed, and any field the page does not print stays empty. A page that answers 522 or blocks is left alone and reported.",
+    "banks": {
+      "CIB": {
+        "source": "https://www.cibeg.com/en/personal/cib-offers/offers",
+        "howToRead": "browser on config-b, ?q=<store> (config-h gets an Imperva Error 16 page)",
+        "status": "1 Jan: HyperOne 12m, Fathallah 6m and the Carrefour 20% codes ended 31/12/2026 and are gone; new Carrefour 5% cashback on the CIB SHARE card 01/01-31/01/2027 added"
+      },
+      "HSBC": {
+        "source": "https://www.hsbc.com.eg/credit-cards/products/advance-mastercard/ and .../premier-mastercard/",
+        "status": "1 Jan: both pages still list the Carrefour online offers (MA15 15% min EGP1,000 cap EGP150; MA20 20% min EGP1,000 cap EGP200) and say 'Offer is ongoing or valid until stock lasts' with no end date, so validTo was cleared instead of removed",
+        "howToRead": "the offer bullets sit in a collapsed tab: the page innerText hides them, the crawler HTML carries them; read the raw HTML for MA15/MA20"
+      },
+      "بنك مصر": {
+        "source": "https://www.banquemisr.com/en/Home/SMEs/Retail-Banking/Pages/Cards/Credit-Cards-Pages/Platinum-Visa---Master-Credit-Card",
+        "status": "1 Jan: page still lists 20% off Carrefour online with MA20 once a month, no end date"
+      },
+      "بنك الإسكندرية": {
+        "source": "https://www.alexbank.com/en/retail/cards/world-credit-card",
+        "status": "1 Jan: page still lists 20% off Carrefour online with MA20 once a month, no end date"
+      },
+      "بنك الإمارات دبي الوطني": {
+        "source": "https://www.emiratesnbd.com.eg/en/promotions/shop-more-with-mastercard-offers",
+        "status": "1 Jan: page says 'The offer is valid until 31 December 2026', so both MA15/MA20 Carrefour entries were removed"
+      },
+      "QNB": {
+        "source": "https://www.qnb.com.eg/sites/qnb/qnbegypt/document/ar/arhyperone",
+        "status": "1 Jan: 'مدة العرض: حتى 31 ديسمبر 2026', so the HyperOne 6/12 month installment was removed"
+      },
+      "Suez Canal Bank": {
+        "source": "https://scbank.com.eg/Ar/Carrefour_Campaign.aspx",
+        "status": "1 Jan: campaign period still 01/11/2026-31/12/2026, so the Carrefour 0% installment was removed from bank-offers.json"
+      },
+      "بنك القاهرة": {
+        "source": "https://www.bdc.com.eg/dam/jcr:d7e093db-2383-4117-978c-9f04fe75bdec/Mastercard-Carrefour-TC.pdf",
+        "status": "not re-read on 1 Jan: the terms PDF is a scanned image (no text layer), and its stored end date 31/12/2027 has not passed, so MA15/MA20 stay as they are"
+      }
+    },
+    "result": "codes.json: 10 entries -> 7. bank-offers.json: 2 -> 1. Removed the four ended CIB entries, the QNB HyperOne installment, both Emirates NBD Carrefour codes and the Suez Canal Bank Carrefour installment; added the CIB Carrefour 5% SHARE cashback; cleared the end date on the two HSBC Carrefour codes because their page prints no end date."
   },
   "stores": [
     {
