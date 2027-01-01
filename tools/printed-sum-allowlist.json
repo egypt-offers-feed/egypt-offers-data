@@ -1,11 +1,4 @@
 {
-  "_doc": "Rows the printed-sum guard would refuse, held for a pack-size check on the card. Every entry needs an id and the reason it is parked; remove an entry once the row is fixed.",
-  "rows": [
-    {"id": "zahran-hny-p23-07", "reason": "note says ٢+٨ عبوة and the size ٨٠٨ جم may already be the 8-pack total — the pack size needs reading off the zahran card before multiplying"},
-    {"id": "el-fergany-ye-p18-0201", "reason": "note reads «عرض خاص ٣» — the printed count is not a clear a+b gift"},
-    {"id": "el-fergany-ye-p32-0101", "reason": "note says ١+١ on a ٢٥٠ مل can — pack size and bundle need confirming on the fergany card"},
-    {"id": "el-fergany-ye-p32-0102", "reason": "same card as p32-0101, same open check"},
-    {"id": "el-fergany-ye-p39-0101", "reason": "note says ١+٢ on a ٢٥ جم sachet — 75 جم total needs confirming on the card"},
-    {"id": "mekawy-hny-p06-05", "reason": "note says ٣+٩ عبوة on ١٠٥ جم — 12-pack total needs confirming on the mekawy card"}
-  ]
+ "_doc": "Rows the printed-sum guard would refuse, held for a pack-size check on the card. Every entry needs an id and the reason it is parked; remove an entry once the row is fixed.",
+ "rows": []
 }

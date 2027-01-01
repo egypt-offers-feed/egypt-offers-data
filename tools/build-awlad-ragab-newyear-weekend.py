@@ -66,9 +66,9 @@ def build():
         r['printedDiscount'] = None
         r['packCount'] = pack; r['unitPrice'] = None; r['discountCalc'] = None
         if size == '١ كجم':
-            r['unitPrice'] = round(float(price), 2); r['unitBasis'] = 'كجم'; r['unitType'] = 'وزن'; r['sizeUnit'] = 'kg'
+            r['unitPrice'] = round(float(price), 2); r['unitBasis'] = 'كجم'; r['unitType'] = 'وزن'; r['sizeUnit'] = 'kg'; r['sizeValue'] = 1.0
         elif size == '١ لتر':
-            r['unitPrice'] = round(float(price), 2); r['unitBasis'] = 'لتر'; r['unitType'] = 'حجم'; r['sizeUnit'] = 'l'
+            r['unitPrice'] = round(float(price), 2); r['unitBasis'] = 'لتر'; r['unitType'] = 'حجم'; r['sizeUnit'] = 'l'; r['sizeValue'] = 1.0
         out.append(r)
     return out
 if __name__ == '__main__':

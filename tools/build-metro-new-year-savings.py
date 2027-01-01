@@ -524,7 +524,7 @@ def build():
             r['unitBasis'] = ''; r['unitType'] = ''; r['unitPrice'] = None
             if d.get('upx') is not None:
                 r['unitPrice'] = float(d['upx']); r['unitBasis'] = 'كجم'; r['unitType'] = 'وزن'
-        if d.get('upx') is not None:
+        if d.get('upx') is not None and r['sizeValue'] is not None:
             r['unitPrice'] = float(d['upx'])
             r['unitBasis'] = d.get('ubasis') or r['unitBasis'] or 'كجم'
             r['unitType'] = d.get('utype') or r['unitType'] or 'وزن'

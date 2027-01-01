@@ -50,6 +50,8 @@ def build():
         r['id']='supeco-ny-p%02d'%page; r['flyer']='supeco-'+SLUG
         r['printedDiscount']=None; r['packCount']=3 if page==16 else None
         r['unitPrice']=float(price) if page in (2,3) else None  # ١ كجم: سعر الكيلو = سعر الوحدة
+        if page in (2, 3):  # سعر الكيلو لازم يكون وراه مقاس: ١ كجم
+            r['sizeValue'] = 1.0; r['sizeUnit'] = 'kg'; r['unitBasis'] = 'كجم'; r['unitType'] = 'وزن'
         if page in (2,3): r['unitBasis']='كجم'; r['unitType']='وزن'; r['sizeUnit']='kg'
         r['discountCalc']=round((old-price)*100.0/old,1) if old else None
         out.append(r)
