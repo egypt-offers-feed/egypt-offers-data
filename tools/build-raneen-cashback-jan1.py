@@ -368,6 +368,23 @@ CARDS_21 = [
 ]
 
 
+# ص٢٢ — ZANUSSI (name, size, price, old, note, box)
+CARDS_22 = [
+    ('ZANUSSI تلاجة 1 باب', '320 لتر', 12490, 13520, 'الطباعة: ٣٢٠ لتر - ديفروست', B12(20, 225, 290, 475)),
+    ('ZANUSSI تلاجة 2 باب', '338 لتر', 19299, 20040, 'الطباعة: ٣٣٨ لتر - ديجيتال — نفس الكارت مطبوع عليه: متوفر ٤١٣ لتر بسعر ٢٢٤٩٠', B12(310, 225, 585, 475)),
+    ('ZANUSSI تلاجة 2 باب', '413 لتر', 22490, None, 'الطباعة: متوفر ٤١٣ لتر — الكارت الأساسي ٣٣٨ لتر بسعر ١٩٢٩٩', B12(310, 225, 585, 475)),
+    ('ZANUSSI غسالة ملابس أوتوماتيك', '8 كجم', 14999, 17949, 'الطباعة: ٨ كيلو - ١٢٠٠ لفة — الفلاير مطبوع عليه كارت تاني بنفس الاسم بسعر ١٥٤٩٩ (قديم ١٨٢٤٩)', B12(600, 225, 880, 475)),
+    ('ZANUSSI بوتاجاز 4 شعلة', '', 12290, 12719, 'الطباعة: ٦٠×٦٠ سم - ستانلس - كول ماكس - مروحة تسخين و تريد - مؤقت رقمي - أمان كامل', B12(20, 490, 290, 740)),
+    ('ZANUSSI غسالة ملابس أوتوماتيك إنفرتر ديجيتال', '8 كجم', 17999, 21649, 'الطباعة: ٨ كيلو - ١٢٠٠ لفة - إنفرتر - ديجيتال', B12(310, 490, 585, 740)),
+    ('ZANUSSI بوتاجاز 5 شعلة كول ماكس', '', 17890, 18439, 'الطباعة: ٩٠×٦٠ سم - كول ماكس - مروحة - أمان كامل', B12(20, 755, 290, 1000)),
+    ('ZANUSSI بوتاجاز 5 شعلة ستانلس ستيل', '', 26499, 28089, 'الطباعة: مقاس ٩٠×٦٠ - ماونت - ستانلس ستيل', B12(310, 755, 585, 1000)),
+    ('ZANUSSI سخان مياه كهرباء إلكترونيك', '50 لتر', 3799, 3999, 'الطباعة: ٥٠ لتر - إلكترونيك ميكانيكال بأكرة تحكم هيرو', B12(600, 755, 880, 1000)),
+    ('ZANUSSI سخان مياه غاز', '6 لتر', 4450, 4799, 'الطباعة: ٦ لتر - تحكم دقيق - بدون مدخنة — الفلاير مطبوع على كارت الـ١٠ لتر: متوفر ٦ لتر بسعر ٥٢٥٠', B12(20, 1015, 290, 1250)),
+    ('ZANUSSI سخان مياه غاز', '10 لتر', 6850, 7474, 'الطباعة: ١٠ لتر - ديجيتال - بالمدخنة', B12(310, 1015, 585, 1250)),
+    ('ZANUSSI سخان مياه كهرباء ميكانيكي', '50 لتر', 3499, 4019, 'الطباعة: ٥٠ لتر - ميكانيكي', B12(600, 1015, 880, 1250)),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -585,6 +602,23 @@ def build():
         r['srcPage'] = '%s/p21' % DIR; r['flyerFile'] = '%s/p21.jpg' % DIR
         r['srcBox'] = box; r['pageNo'] = 21; r['srcWeb'] = SRC_WEB
         r['id'] = 'raneen-cb1-p21-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for i, (name, size, price, old, note, box) in enumerate(CARDS_22, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p22' % DIR; r['flyerFile'] = '%s/p22.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 22; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p22-%02d' % i
         r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = None; r['printedSavings'] = None
         r['sizeNote'] = note; r['packCount'] = None
