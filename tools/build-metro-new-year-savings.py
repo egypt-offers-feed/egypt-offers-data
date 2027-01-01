@@ -11,6 +11,7 @@ URL = 'https://www.wowdeals.me/eg/metro-market-egypt/catalogs/new-year-savings'
 START, END = '2027-01-01', '2027-01-15'
 DATE_TEXT = '١ يناير ٢٠٢٧ — ١٥ يناير ٢٠٢٧'
 MEAT = 'لحوم ودواجن وأسماك'
+FISH = 'أسماك'
 
 # (page, idx) -> dict(name, price, old, cat, size, savingsEGP, box)
 P = {
@@ -51,6 +52,15 @@ P = {
  (7,8): dict(name='صدور دجاج بالاعشاب ١ كيلو', price=289.99, old=389.99, cat=MEAT, size='١ كيلو', sav=100.00, box=[62,33.5,38,19.5]),
  (7,9): dict(name='صدور دجاج بلطة التندورى ١ كيلو', price=289.99, old=389.99, cat=MEAT, size='١ كيلو', sav=100.00, box=[62,53,38,20.5]),
  (7,10): dict(name='شيش طاووق بالصوص الاحمر ١ كيلو', price=279.99, old=349.99, cat=MEAT, size='١ كيلو', sav=70.00, box=[62,74,38,21]),
+ (9,1): dict(name='سمك قاروص بلحارث ١ كيلو', price=714.99, old=839.99, cat=FISH, size='١ كيلو', sav=125.00, box=[0,5,31,31]),
+ (9,2): dict(name='سمك سالمون شرائح ١ كيلو', price=699.95, old=899.99, cat=FISH, size='١ كيلو', sav=200.00, box=[32,5,30,31]),
+ (9,3): dict(name='سمك بلطي سوبر ١ كيلو', price=99.99, old=109.99, cat=FISH, size='١ كيلو', sav=10.00, box=[0,37,31,29]),
+ (9,4): dict(name='سمك بوري سوبر ١ كيلو', price=274.99, old=289.99, cat=FISH, size='١ كيلو', sav=15.00, box=[32,37,30,29]),
+ (9,5): dict(name='سمك قشر بياض ١ كيلو', price=299.99, old=379.99, cat=FISH, size='١ كيلو', sav=80.00, box=[0,67,31,32]),
+ (9,6): dict(name='جمبري صغير (٤٠-٦٠) ١ كيلو', price=539.99, old=769.99, cat=FISH, size='١ كيلو', sav=230.00, box=[62,13,38,20.5]),
+ (9,7): dict(name='جمبري كبير (٢٠-٣٠) ١ كيلو', price=699.95, old=999.99, cat=FISH, size='١ كيلو', sav=300.00, box=[62,33.5,38,21]),
+ (9,8): dict(name='جمبري وسط (٣٠-٤٠) ١ كيلو', price=644.99, old=849.99, cat=FISH, size='١ كيلو', sav=205.00, box=[62,54.5,38,19.5]),
+ (9,9): dict(name='سمك دينيس ١ كيلو', price=719.99, old=854.99, cat=FISH, size='١ كيلو', sav=135.00, box=[62,74,38,20]),
 }
 
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
