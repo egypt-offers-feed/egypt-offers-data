@@ -212,6 +212,7 @@ def main():
     print('changed rows %d' % len(changed))
 
     # ---- صور + شيتات للصفوف الجديدة
+    next_sheet = 0
     need = [o for o in new]
     nsheets, first = (len(need) + PER - 1) // PER, 0
     if apply:
@@ -238,6 +239,59 @@ def main():
             out = os.path.join(HERE, 'sheets', 's%d.webp' % (first + si))
             sh.save(out, 'WEBP', quality=88, method=4)
             print('wrote', out, sh.size)
+        next_sheet = first + nsheets
+
+    # ---- باك-فيل صور للصفوف القديمة اللي من غير صورة (main، ١ يناير ٢٠٢٧):
+    # الصف اللي المصدر بقى له صورة حقيقية بيتسحب تلقائيًا بدل البلاسهولدر.
+    backfilled = []
+    if apply:
+        lacks = [r for r in cur if not r.get('imgSheet') and r.get('sku') in live_by_sku]
+        cand = []
+        for r in lacks:
+            t = (live_by_sku[r['sku']] or {}).get('thumb') or r.get('thumb') or ''
+            if t:
+                cand.append({'id': r['id'], 'thumb': t, '_row': r})
+        if cand:
+            with cf.ThreadPoolExecutor(max_workers=10) as ex:
+                res = list(ex.map(fetch, cand))
+            tmap = {x[0]: x[2] for x in res if x[2]}
+            ok = []
+            for o in cand:
+                fp = tmap.get(o['id'])
+                if not fp:
+                    continue
+                try:
+                    im = Image.open(fp).convert('RGB')
+                except Exception:
+                    continue
+                g = im.convert('L').resize((64, 64))
+                px = list(g.getdata())
+                mean = sum(px) / float(len(px))
+                var = sum((v - mean) ** 2 for v in px) / float(len(px))
+                if mean > 242 and var ** 0.5 < 12:
+                    continue      # بلاسهولدر: شعار باهت على أبيض
+                ok.append((o['_row'], im))
+            if ok:
+                nsh = (len(ok) + PER - 1) // PER
+                sheets = [Image.new('RGB', (COLS * CELL, ROWS * CELL), (255, 255, 255)) for _ in range(nsh)]
+                for idx, (row, im) in enumerate(ok):
+                    si, cell = divmod(idx, PER)
+                    col, rr = cell % COLS, cell // COLS
+                    im.thumbnail((CELL - 32, CELL - 32), Image.LANCZOS)
+                    sheets[si].paste(im, (col * CELL + (CELL - im.width) // 2,
+                                          rr * CELL + (CELL - im.height) // 2))
+                for si, sh in enumerate(sheets):
+                    outp = os.path.join(HERE, 'sheets', 's%d.webp' % (next_sheet + si))
+                    sh.save(outp, 'WEBP', quality=88, method=4)
+                    print('wrote', outp, sh.size)
+                for idx, (row, im) in enumerate(ok):
+                    si, cell = divmod(idx, PER)
+                    row['imgSheet'] = 'sheets/s%d.webp' % (next_sheet + si)
+                    row['imgCol'] = cell % COLS
+                    row['imgRow'] = cell // COLS
+                    row['thumb'] = live_by_sku[row['sku']].get('thumb') or row.get('thumb')
+                    backfilled.append(row['id'])
+                print('image backfill %d: %s' % (len(backfilled), ', '.join(backfilled)))
 
     # ---- الصفوف الجديدة
     recs = []
@@ -278,7 +332,8 @@ def main():
         return
 
     drop = [] if keep_missing else [g['sku'] for g in gone]
-    out = [r for r in data if r['store'] != STORE or r['sku'] not in set(drop)]
+    dropset = set(drop)
+    out = [r for r in data if r['store'] != STORE or (r.get('sku') or '') not in dropset]
     last = max(i for i, x in enumerate(out) if x['store'] == STORE)
     out = out[:last + 1] + recs + out[last + 1:]
     open(os.path.join(HERE, 'offers.json'), 'w', encoding='utf-8').write(

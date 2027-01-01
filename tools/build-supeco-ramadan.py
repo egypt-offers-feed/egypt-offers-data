@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """سوپيكو — عروض رمضان (ramadan-savings) — ١ ← ١٧ يناير ٢٠٢٧ — ٩ صفحات.
 كل كارت: شارة «وفر ٪NN» + سعر قديم أحمر مشطوب + سعر كبير + الاسم والمقاس تحته."""
-import json, os, sys
+import json, os, re, sys
 from collections import OrderedDict
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STORE = 'سوپيكو'
@@ -87,6 +87,62 @@ P = {
 }
 PACK = {(8,1): 3, (8,2): 12, (8,6): 4, (9,3): 12}  # عدد العبوات المطبوع على الكارت
 NO_UNIT = {(2,9)}  # كارت بديلين (صوابع/كورة) — مفيش سعر وحدة
+# عدد عبوات مطبوع «×N» على الكارت (main، ١ يناير): أي عدد عبوات مطبوع = packCount
+EXTRA_PACK = {(1,1): 2, (4,3): 2, (5,4): 50, (6,3): 12}
+
+AR_D = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
+UNITS = {'جم': 'g', 'جرام': 'g', 'كجم': 'kg', 'ك': 'kg', 'كج': 'kg', 'كيلو': 'kg',
+         'مل': 'ml', 'لتر': 'l', 'ل': 'l'}
+_UNIT_ALT = '|'.join(sorted(UNITS, key=len, reverse=True))
+_SINGLE = re.compile(r'^(\d+(?:\.\d+)?)\s*(%s)$' % _UNIT_ALT)
+_TIMES_A = re.compile(r'^(\d+(?:\.\d+)?)\s*(%s)\s*[x×]\s*(\d+)$' % _UNIT_ALT)
+_TIMES_B = re.compile(r'^(\d+)\s*[x×]\s*(\d+(?:\.\d+)?)\s*(%s)$' % _UNIT_ALT)
+_PIECES = re.compile(r'^(\d+)\s*(?:قطعة|قطع)$')
+
+def norm_size(s):
+    s = (s or '').translate(AR_D).replace('٫', '.').replace('\u00a0', ' ')
+    s = re.sub(r'\s+', ' ', s).strip()
+    s = re.sub(r'\s*ق$', '', s).strip()   # «٨٥ جم ×١٢ ق» — ق = عبوة
+    return s
+
+def size_units(size):
+    """يرجّع (sizeValue, sizeUnit, unitBasis, unitType) من المقاس المطبوع، أو None.
+    المقاس بيتحوّل دايمًا للوحدة الصغيرة (جم/مل) — نفس عُرف الصفوف القديمة."""
+    s = norm_size(size)
+    if '+' in s:
+        parts = [p.strip() for p in s.split('+')]
+        vals = [_SINGLE.match(p) for p in parts]
+        if not all(vals):
+            return None
+        us = {UNITS[v.group(2)] for v in vals}
+        if len(us) != 1:
+            return None
+        u = us.pop()
+        total = sum(float(v.group(1)) for v in vals)
+    else:
+        m = _SINGLE.match(s)
+        if m:
+            u, total = UNITS[m.group(2)], float(m.group(1))
+        else:
+            m = _TIMES_A.match(s)
+            if m:
+                u, total = UNITS[m.group(2)], float(m.group(1)) * int(m.group(3))
+            else:
+                m = _TIMES_B.match(s)
+                if m:
+                    u, total = UNITS[m.group(3)], float(m.group(2)) * int(m.group(1))
+                else:
+                    m = _PIECES.match(s)
+                    if m:
+                        return (float(m.group(1)), 'pcs', 'قطعة', None)
+                    return None
+    if u == 'g':
+        return (total, 'g', 'كجم', 'وزن')
+    if u == 'kg':
+        return (total * 1000.0, 'g', 'كجم', 'وزن')
+    if u == 'ml':
+        return (total, 'ml', 'لتر', 'حجم')
+    return (total * 1000.0, 'ml', 'لتر', 'حجم')
 # [x, y, w, h] نسب مئوية
 BOXES = {
  (1,1): [2.0, 36.0, 32.0, 24.0], (1,2): [34.0, 36.0, 30.0, 24.0], (1,3): [65.0, 36.0, 33.0, 24.0],
@@ -139,12 +195,15 @@ def build():
         r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
         r['availabilityNote'] = 'حتى نفاد الكمية'
         compact = size.replace(' ', '').replace('\u00a0', '')
-        if compact in ('١كجم', '١ك') and (page, idx) not in NO_UNIT:
-            r['unitPrice'] = float(price); r['unitBasis'] = 'كجم'; r['unitType'] = 'وزن'
-            r['sizeUnit'] = 'g'; r['sizeValue'] = 1000.0
-        elif compact in ('١لتر',) and (page, idx) not in NO_UNIT:
-            r['unitPrice'] = float(price); r['unitBasis'] = 'لتر'; r['unitType'] = 'حجم'
-            r['sizeUnit'] = 'ml'; r['sizeValue'] = 1000.0
+        su = size_units(size)
+        if su and (page, idx) not in NO_UNIT:
+            sv, sunit, ubasis, utype = su
+            r['sizeValue'] = float(sv); r['sizeUnit'] = sunit
+            r['unitBasis'] = ubasis; r['unitType'] = utype
+            mult = 1000.0 if sunit in ('g', 'ml') else 1.0
+            r['unitPrice'] = round(float(price) * mult / float(sv), 2)
+        if (page, idx) in EXTRA_PACK:
+            r['packCount'] = EXTRA_PACK[(page, idx)]
         if (page, idx) == (7, 3):
             # المقاس المطبوع مدى ١٠٠٠–١١٠٠ جم: sizeValue على الطرف الأصغر،
             # وفرق الطرفين ١٠٪ فمفيش سعر وحدة (قاعدة ١٥ ديسمبر).
