@@ -227,6 +227,25 @@ CARDS_13 = [
 ]
 
 
+# ص١٤ — MEDIATECH — (name, size, price, old, note, box)
+CARDS_14 = [
+    ('MEDIATECH عجان بالمضرب MT-H233B', '3 لتر', 1549, 1799, 'الطباعة: ٥٠٠ وات - سرعات متعددة - حلة دوارة استانلس ٣ لتر - ملحقات للخفق والعجن', B12(600, 269, 897, 457)),
+    ('MEDIATECH خلاط يدوي MT-23E', '', 479, 599, 'الطباعة: ٤٥٠ وات - موتور ١٠٠٪ نحاس - شفرات حادة من الاستانلس', B12(310, 269, 588, 457)),
+    ('MEDIATECH خلاط يدوي 2in1 MT-HB24', '700 مل', 579, 699, 'الطباعة: ٤٥٠ وات - موتور ١٠٠٪ نحاس - ذراع من الاستانلس - كوب معياري ٧٠٠ مل', B12(22, 269, 300, 457)),
+    ('MEDIATECH ماكينة صنع الفشار MT-PC300', '', 777, 1069, 'الطباعة: ١٢٠٠ وات - سهلة التنظيف - تشغيل بسيط بلمسة واحدة', B12(600, 457, 897, 646)),
+    ('MEDIATECH ماكينة تحضير القهوة التركية توركا MT-CM106T', '', 1499, 2125, 'الطباعة: ٤٥٠ وات - تحكم واحد - وحدة تحكم من ثلاث حلقات - وظيفة اطفاء لتحضير الشاي', B12(310, 457, 588, 646)),
+    ('MEDIATECH خلاط يدوي 4in1 MT-HB14', '', 1299, 1599, 'الطباعة: ٧٠٠ وات - موتور ١٠٠٪ نحاس - ٦ ملحقات - شفرات حادة استانلس', B12(22, 457, 300, 646)),
+    ('MEDIATECH خلاط كورباني MT-B17', '1.5 لتر', 1199, 1449, 'الطباعة: ٦٠٠ وات - سرعتان + خاصية pulse - الملحقات: مطحنة', B12(600, 646, 897, 835)),
+    ('MEDIATECH كبة كهربائية سوپر كبة MT-CR20', '1.5 لتر', 999, 1285, 'الطباعة: ٧٠٠ وات - سرعتان - ٣ شفرات من الاستانلس', B12(310, 646, 588, 835)),
+    ('MEDIATECH كبة كهربائية سوپر كبة MT-CR50', '2 لتر', 1299, 1549, 'الطباعة: ٨٠٠ وات - ٨ شفرات حادة من الاستانلس - محفار للخفق وتكسير الثوم', B12(22, 646, 300, 835)),
+    ('MEDIATECH ماكينة تحضير القهوة المفلترة MT-CFM925', '0.75 لتر', 1299, 1609, 'الطباعة: ٦٠٠ وات - السعة القصوى ٠.٧٥ لتر - اربع اجزاء - خاصية منع التقطير', B12(310, 835, 588, 1020)),
+    ('MEDIATECH ستاند ميكسر MT-STM505', '5.5 لتر', 4899, 5749, 'الطباعة: ١٢٠٠ وات - ١٢ سرعة تحكم - وعاء من الاستانلس', B12(22, 835, 300, 1020)),
+    ('MEDIATECH غلاية كهربائية MT-K199', '1.7 لتر', 699, 757, 'الطباعة: ١٨٥٠/٢٢٠٠ وات - سخان داخلي من الاستانلس ستيل', B12(22, 1020, 300, 1205)),
+    ('MEDIATECH ماكينة تحضير القهوة التركية توركا MT-CM105T', '', 1999, 2664, 'الطباعة: ٤٥٠ وات - وعاء من الاستانلس - تحكم رقمي بزرين', B12(310, 1020, 588, 1205)),
+    ('MEDIATECH مبرد مياه اكوا فلو MT-WD2533C', '', 5999, 6909, 'الطباعة: ٣ حنفية - بارد/ساخن/عادي - تحميل علوي - مزود بخزانة سفلية - كمبروسر عالي الجودة', B12(600, 835, 897, 1205)),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -308,6 +327,23 @@ def build():
         r['srcPage'] = '%s/p13' % DIR; r['flyerFile'] = '%s/p13.jpg' % DIR
         r['srcBox'] = box; r['pageNo'] = 13; r['srcWeb'] = SRC_WEB
         r['id'] = 'raneen-cb1-p13-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for i, (name, size, price, old, note, box) in enumerate(CARDS_14, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p14' % DIR; r['flyerFile'] = '%s/p14.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 14; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p14-%02d' % i
         r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = None; r['printedSavings'] = None
         r['sizeNote'] = note; r['packCount'] = None
