@@ -350,6 +350,24 @@ CARDS_20 = [
 ]
 
 
+# ص٢١ — Midea / TOSHIBA أجهزة كبيرة (name, size, price, old, note, box)
+CARDS_21 = [
+    ('TOSHIBA تلاجة 2 باب', '338 لتر', 19149, 20199, 'الطباعة: ٣٣٨ لتر - نوفروست - إنفرتر', B12(20, 212, 290, 490)),
+    ('TOSHIBA تلاجة 2 باب', '450 لتر', 32299, 33999, 'الطباعة: ٤٥٠ لتر - نوفروست - إنفرتر', B12(310, 212, 585, 490)),
+    ('TOSHIBA تلاجة 2 باب', '411 لتر', 25499, 27079, 'الطباعة: ٤١١ لتر - نوفروست - إنفرتر', B12(600, 212, 880, 490)),
+    ('Midea غسالة أطباق', '', 15499, 17049, 'الطباعة: ١٣ فرد - ٦ برامج تأخير التشغيل - نصف حمولة - واي فاي - فلتر إنتيجرا', B12(20, 492, 290, 752)),
+    ('Midea ديب فريزر رأسي', '', 25799, 26299, 'الطباعة: ٨ درج - نوفروست - شاشة ديجيتال', B12(310, 492, 585, 752)),
+    ('TOSHIBA تلاجة 2 باب', '535 لتر', 37599, 39979, 'الطباعة: ٥٣٥ لتر - نوفروست', B12(600, 492, 880, 752)),
+    ('TOSHIBA غسالة ملابس فوق أوتوماتيك', '8.5 كجم', 17999, 19449, 'الطباعة: ٨.٥ كيلو - إنفرتر - بخار - Wi-Fi — متوفر لون أسود', B12(20, 754, 290, 972)),
+    ('TOSHIBA غسالة ملابس فوق أوتوماتيك', '11 كجم', 14999, 16349, 'الطباعة: ١١ كيلو - ديجيتال — متوفر لون مودرن جراي', B12(310, 754, 585, 972)),
+    ('TOSHIBA غسالة ملابس فوق أوتوماتيك', '13 كجم', 17149, 18499, 'الطباعة: ١٣ كيلو - إنفرتر — متوفر لون سيلفر', B12(600, 754, 880, 972)),
+    ('Midea سخان مياه غاز', '6 لتر', 4599, None, 'الطباعة: متوفر ٦ لتر', B12(20, 974, 290, 1225)),
+    ('Midea سخان مياه غاز', '10 لتر', 5999, 6324, 'الطباعة: ١٠ لتر', B12(20, 974, 290, 1225)),
+    ('Midea بوتاجاز 5 شملة', '', 17999, 20049, 'الطباعة: ٦٠×٩٠ سم - شواية إكستريس - جريل بالأشعة تحت الحمراء - به مروحة حمل حراري', B12(310, 974, 585, 1225)),
+    ('TOSHIBA بوتاجاز 4 شملة', '', 13499, 14029, 'الطباعة: ٦٠×٦٠ سم - أمان كامل - إشعال ذاتي كامل - شعلة ثلاثية - موزع للحرارة - حامل أواني زهر — متوفر ٩٠×٦٠', B12(600, 974, 880, 1225)),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -550,6 +568,23 @@ def build():
         r['srcPage'] = '%s/p20' % DIR; r['flyerFile'] = '%s/p20.jpg' % DIR
         r['srcBox'] = box; r['pageNo'] = 20; r['srcWeb'] = SRC_WEB
         r['id'] = 'raneen-cb1-p20-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for i, (name, size, price, old, note, box) in enumerate(CARDS_21, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p21' % DIR; r['flyerFile'] = '%s/p21.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 21; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p21-%02d' % i
         r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = None; r['printedSavings'] = None
         r['sizeNote'] = note; r['packCount'] = None
