@@ -234,7 +234,8 @@ P = {
     # ص٣٠ — بقالة (١٠ صفوف؛ كارت ٤ و٩ خصم ٪ بلا سعر → صفر صف)
     (30,1): ('مكسيكانا ارز بسمتي ٥ كجم', 74.95, 90.75, GROC, '٥ كجم'),
     (30,2): ('ريتش لند ارز ١ كجم', 33.95, 39.95, GROC, '١ كجم'),
-    (30,3): ('ارز الضحى ٥ كجم', 36.95, 40.95, GROC, '٥ كجم'),
+    (30,3): ('ارز الضحى ١ كجم', 36.95, 40.95, GROC, '١ كجم'),
+ (30,4): ('ارز الضحى ٥ كجم', 179.95, None, GROC, '٥ كجم'),
     (30,5): ('شهى دقيق ١ كجم', 31.45, 34.95, GROC, '١ كجم'),
     (30,6): ('ريتش لند دقيق جميع الاغراض ١ كجم', 29.95, 37.25, GROC, '١ كجم'),
     (30,7): ('الملكة لسان عصفور - شعرية ٤٠٠ جم', 14.95, 16.95, GROC, '٤٠٠ جم'),
@@ -360,7 +361,7 @@ BOXES = {
  (29,9): [0.030, 0.145, 0.700, 0.235], (29,10): [0.175, 0.145, 0.700, 0.235],
  (29,11): [0.320, 0.145, 0.700, 0.235], (29,12): [0.465, 0.145, 0.700, 0.235],
  (29,13): [0.620, 0.375, 0.700, 0.235],
- (30,1): [0.045, 0.279, 0.078, 0.172], (30,2): [0.368, 0.274, 0.078, 0.172], (30,3): [0.692, 0.279, 0.078, 0.172],
+ (30,1): [0.045, 0.279, 0.078, 0.172], (30,2): [0.368, 0.274, 0.078, 0.172], (30,3): [0.692, 0.279, 0.078, 0.172], (30,4): [0.692, 0.279, 0.078, 0.172],
  (30,5): [0.368, 0.274, 0.262, 0.175], (30,6): [0.692, 0.279, 0.262, 0.175],
  (30,7): [0.045, 0.279, 0.458, 0.163], (30,8): [0.368, 0.274, 0.458, 0.163],
  (30,10): [0.045, 0.279, 0.624, 0.176], (30,11): [0.368, 0.274, 0.624, 0.176], (30,12): [0.692, 0.279, 0.624, 0.176],
@@ -446,6 +447,46 @@ def box(idx, page=None):
     r, c = divmod(idx - 1, 3)
     return [round(xs[c]*100, 1), round(ys[r]*100, 1), round(ws[c]*100, 1), round(hs[r]*100, 1)]
 
+AR_D = '٠١٢٣٤٥٦٧٨٩'
+def west(t):
+    return ''.join(str(AR_D.index(c)) if c in AR_D else c for c in (t or ''))
+
+
+def size_metrics(size):
+    """يرجّع (sizeValue, sizeUnit, كمية بالكيلو أو باللتر) من نص المقاس المطبوع.
+    بيفهم: ٥ كجم · ٢٥٠ جم · ١٫٥ لتر · ٥٠٠ مل · ٧+١ كجم · ٢ × ٣٦٠ جم.
+    لو المقاس غامض (وزن، فراغ، مدى) يرجّع (None, None, None)."""
+    s = west(size).replace('٫', '.').replace('\u00a0', ' ').strip()
+    if not s or 'وزن' in s:
+        return None, None, None
+    m = re.match(r'^(\d+(?:\.\d+)?)\s*[x×]\s*(\d+(?:\.\d+)?)\s*(كجم|كيلو|جم|جرام|مل|لتر)$', s)
+    if m:
+        a, b, u = float(m.group(1)), float(m.group(2)), m.group(3)
+        tot = a * b
+        return _to_unit(tot, u)
+    m = re.match(r'^(\d+(?:\.\d+)?)\s*\+\s*(\d+(?:\.\d+)?)\s*(كجم|كيلو|جم|جرام|مل|لتر)$', s)
+    if m:
+        tot = float(m.group(1)) + float(m.group(2))
+        return _to_unit(tot, m.group(3))
+    m = re.match(r'^(\d+(?:\.\d+)?)\s*(كجم|كيلو|جم|جرام|مل|لتر)$', s)
+    if m:
+        return _to_unit(float(m.group(1)), m.group(2))
+    return None, None, None
+
+
+def _to_unit(n, u):
+    if u in ('كجم', 'كيلو'):
+        return n * 1000.0, 'g', n
+    if u in ('جم', 'جرام'):
+        return n, 'g', n / 1000.0
+    if u == 'لتر':
+        return n * 1000.0, 'ml', n
+    if u == 'مل':
+        return n, 'ml', n / 1000.0
+    return None, None, None
+
+
+
 def build():
     out = []
     for (page, idx) in sorted(P):
@@ -472,11 +513,23 @@ def build():
         elif compact in ('١لتر', '١٠٠٠مل'):
             r['unitPrice'] = float(price); r['unitBasis'] = 'لتر'; r['unitType'] = 'حجم'
             r['sizeUnit'] = 'ml'; r['sizeValue'] = 1000.0
-        AR = '٠١٢٣٤٥٦٧٨٩'
-        sen = ''.join(str(AR.index(ch)) if ch in AR else ch for ch in size)
+        sen = west(size)
         mp = re.search(r'(\d+)\s*قطع', sen)
         if mp:
             r['packCount'] = int(mp.group(1))
+        # المقاس = الإجمالي؛ أي مقاس مطبوع واضح لازم يطلع منه سعر وحدة
+        if r.get('sizeValue') is None:
+            sv, su, qty = size_metrics(size)
+            if sv and qty:
+                pc = r.get('packCount') or 1
+                if su == 'g' and (sv * pc) <= 50:
+                    pass  # ٥٠ جم أو أقل: مفيش سعر وحدة
+                else:
+                    r['sizeValue'] = sv * pc if pc > 1 else sv
+                    r['sizeUnit'] = su
+                    r['unitPrice'] = round(price / (qty * pc), 2)
+                    r['unitBasis'] = 'كجم' if su == 'g' else 'لتر'
+                    r['unitType'] = 'وزن' if su == 'g' else 'حجم'
         m = re.search(r'(\d+)\s*-\s*(\d+)', size)
         if m and r.get('sizeValue') is None:
             r['sizeValue'] = float(m.group(1))
