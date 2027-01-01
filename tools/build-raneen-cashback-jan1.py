@@ -337,6 +337,19 @@ CARDS_19 = [
 ]
 
 
+# ص٢٠ — دفايات (name, size, price, old, note, box)
+CARDS_20 = [
+    ('JAC دفاية زيت 7 ريشة', '', 3699, 3929, 'الطباعة: ١٢٠٠ وات', B12(20, 165, 290, 500)),
+    ('MEDIATECH دفاية ميديانك تاور سيراميك', '', 2499, 2674, 'الطباعة: ٢٠٠٠ وات - ريموت - شاشة ديجيتال', B12(310, 165, 585, 500)),
+    ('ALTA دفاية سيراميك', '', 1499, 1619, 'الطباعة: ٣ سرعات - ١٨٠٠ وات — الفلاير مطبوع عليه كارت تاني بنفس الاسم بسعر ١٢٤٩ (قديم ١٣٦٩)', B12(600, 165, 880, 500)),
+    ('SONAI دفاية بالموجة متحركة', '', 919, 1009, 'الطباعة: ٣ سرعات - متحركة - ١٠٠٠-٢٠٠٠ وات', B12(20, 505, 290, 850)),
+    ('SONAI دفاية بالموجة', '', 799, 887, 'الطباعة: ٣ سرعات - قوة ١٠٠٠-٢٠٠٠ وات', B12(310, 505, 585, 850)),
+    ('FRESH دفاية كهربائية 2100 وات', '', 1854, None, 'الطباعة: ٢١٠٠ وات - ٣ شمعة', B12(20, 865, 290, 1195)),
+    ('FRESH دفاية كهربائية 2000 وات', '', 1739, None, 'الطباعة: ٢٠٠٠ وات - ٥ شمعة', B12(310, 865, 585, 1195)),
+    ('FRESH دفاية كهربائية 1200 وات', '', 1459, None, 'الطباعة: ١٢٠٠ وات - ٣ شمعة', B12(600, 865, 880, 1195)),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -520,6 +533,23 @@ def build():
         r['srcPage'] = '%s/p19' % DIR; r['flyerFile'] = '%s/p19.jpg' % DIR
         r['srcBox'] = box; r['pageNo'] = 19; r['srcWeb'] = SRC_WEB
         r['id'] = 'raneen-cb1-p19-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for i, (name, size, price, old, note, box) in enumerate(CARDS_20, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p20' % DIR; r['flyerFile'] = '%s/p20.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 20; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p20-%02d' % i
         r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = None; r['printedSavings'] = None
         r['sizeNote'] = note; r['packCount'] = None
