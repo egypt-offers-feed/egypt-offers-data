@@ -13,6 +13,14 @@
   "code|HSBC|MA15|كارفور",
   "code|HSBC|MA20|كارفور"
  ],
- "removals": {},
+ "removals": {
+  "code|CIB|MA15|كارفور": "Removed 1 Jan 2027: the CIB Carrefour 20% online discount ended 31/12/2026 and the card is gone from the bank's own offers page (https://www.cibeg.com/en/personal/cib-offers/offers, read 1 Jan 2027). Replaced by a Carrefour 5% cashback on the CIB SHARE card, 01/01-31/01/2027.",
+  "code|CIB|MA20|كارفور": "Removed 1 Jan 2027: same CIB Carrefour 20% online discount (MA20 tier) ended 31/12/2026; the card is no longer on https://www.cibeg.com/en/personal/cib-offers/offers (read 1 Jan 2027).",
+  "installment|CIB|None|هايبر وان": "Removed 1 Jan 2027: CIB's HyperOne 12-month 0% installment ended 31/12/2026; the HyperOne card is no longer on https://www.cibeg.com/en/personal/cib-offers/offers (read 1 Jan 2027).",
+  "installment|CIB|None|فتح الله ماركت": "Removed 1 Jan 2027: CIB's Fathallah Markets 6-month 0% installment ended 31/12/2026; the card is no longer on https://www.cibeg.com/en/personal/cib-offers/offers (read 1 Jan 2027).",
+  "installment|QNB|None|هايبر وان": "Removed 1 Jan 2027: QNB's own HyperOne installment terms state 'مدة العرض: حتى 31 ديسمبر 2026' (https://www.qnb.com.eg/sites/qnb/qnbegypt/document/ar/arhyperone, read 1 Jan 2027).",
+  "code|بنك الإمارات دبي الوطني|MA15|كارفور": "Removed 1 Jan 2027: Emirates NBD's page states 'The offer is valid until 31 December 2026' (https://www.emiratesnbd.com.eg/en/promotions/shop-more-with-mastercard-offers, read 1 Jan 2027).",
+  "code|بنك الإمارات دبي الوطني|MA20|كارفور": "Removed 1 Jan 2027: same Emirates NBD Carrefour offer (MA20 tier), 'valid until 31 December 2026', read 1 Jan 2027."
+ },
  "note": "codes.json identities (type|bank|code|store). To remove an entry on purpose, add it under \"removals\" with the reason in the same commit — tools/check-codes-count.py refuses a silent drop."
 }
