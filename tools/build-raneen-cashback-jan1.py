@@ -284,6 +284,26 @@ CARDS_16 = [
 ]
 
 
+# ص١٧ — Tank / Kaldair — (name, size, price, old, savings, note, packCount, box)
+CARDS_17 = [
+    ('Kaldair مبرد مياه 2 حنفية Type A', '', 9499, 10795, 1296, 'الطباعة: بارد و ساخن - قارورة بالأسفل - Type A — ضمان سنتين', None, B12(20, 228, 290, 415)),
+    ('Kaldair مبرد مياه 2 حنفية Type AF/AF 3.1', '', 7999, 9169, 1170, 'الطباعة: بارد و ساخن بالثلاجة - Type AF / AF 3.1 — ضمان سنتين', None, B12(310, 228, 585, 415)),
+    ('Kaldair مبرد مياه 2 حنفية Type A/A 2.1', '', 6299, 7575, 1276, 'الطباعة: بارد و ساخن - Type A / A 2.1 — ضمان سنتين', None, B12(600, 228, 880, 415)),
+    ('تانك خلاط باور سوبر', '1.5 لتر', 2999, 3815, 816, 'الطباعة: ٨٠٠ وات - وعاء زجاج ١.٥ لتر + زجاجة بلاستيك ٩٠٠ مللي — ضمان سنة', None, B12(20, 425, 290, 612)),
+    ('تانك خلاط', '1.5 لتر', 1699, 2184, 485, 'الطباعة: ١.٥ لتر - ٦٠٠ وات — ضمان سنة', None, B12(310, 425, 585, 612)),
+    ('تانك هاند بلندر', '', 2850, 3705, 855, 'الطباعة: ١٢٠٠ وات - كبة + مضرب بيض + كوب قياس — ضمان سنة', None, B12(600, 425, 880, 612)),
+    ('تانك هاند بلندر باور', '', 2250, 3257, 1007, 'الطباعة: ٦٠٠ وات - كبة + مضرب بيض + كوب قياس + هراسة بطاطس — ضمان سنة', None, B12(20, 620, 290, 812)),
+    ('غلاية بيركس', '1.7 لتر', 1499, 1969, 470, 'الطباعة: كلاسيك - ١.٧ لتر - ١٨٥٠ وات — ضمان سنة', None, B12(310, 620, 585, 812)),
+    ('غلاية مياه كلاسيك', '1.5 لتر', 1199, 1315, 116, 'الطباعة: ١.٥ لتر - استانلس × بلاستيك - ١٥٠٠ وات — ضمان سنة', None, B12(600, 620, 880, 812)),
+    ('فلتر تانك PRO ديجيتال', '', 2299, 2474, 175, 'الطباعة: ديجيتال - ٦ وظائف تنقية — ضمان سنة', None, B12(20, 828, 290, 1018)),
+    ('فلتر تانك 5 مراحل', '', 1299, 1489, 190, 'الطباعة: ٥ مراحل - باور single — ضمان سنة', None, B12(310, 828, 585, 1018)),
+    ('فلتر تانك PRO S', '', 1199, 1295, 96, 'الطباعة: ٤ وظائف - PRO S — ضمان سنة', None, B12(600, 828, 880, 1018)),
+    ('عبوة شمع فلتر pro', '', 599, 713, 114, 'الطباعة: ديجيتال - ٦ وظائف - 3×1 - pro — ضمان سنة', None, B12(20, 1026, 290, 1215)),
+    ('عبوة شمع باور فلتر', '', 379, 443, 64, 'الطباعة: ٥ مراحل - ٢ مرحلة أولى + ١ مرحلة ثانية + ١ مرحلة ثالثة + ١ مرحلة رابعة + ١ مرحلة خامسة — ضمان سنة', None, B12(310, 1026, 585, 1215)),
+    ('طقم شمع 4 قطع', '', 199, 247, 48, 'الطباعة: ٣ طبقات تنقية - ٢ مرحلة أولى + ١ مرحلة ثانية + ١ مرحلة ثالثة — ضمان سنة', 4, B12(600, 1026, 880, 1215)),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -419,6 +439,23 @@ def build():
         r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = None; r['printedSavings'] = None
         r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for i, (name, size, price, old, sav, note, pk, box) in enumerate(CARDS_17, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p17' % DIR; r['flyerFile'] = '%s/p17.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 17; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p17-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = float(sav)
+        r['sizeNote'] = note; r['packCount'] = pk
         r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
         r['unitType'] = None; r['unitPrice'] = None
         r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
