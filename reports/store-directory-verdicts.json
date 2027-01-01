@@ -37,7 +37,8 @@
       },
       "بنك القاهرة": {
         "source": "https://www.bdc.com.eg/dam/jcr:d7e093db-2383-4117-978c-9f04fe75bdec/Mastercard-Carrefour-TC.pdf",
-        "status": "not re-read on 1 Jan: the terms PDF is a scanned image (no text layer), and its stored end date 31/12/2027 has not passed, so MA15/MA20 stay as they are"
+        "status": "1 Jan 2027: read the terms poster page by page as images (the PDF has no text layer). It confirms 20% once a month on Carrefour online, valid until 31/12/2027, minimum spend EGP 1,000, cap EGP 150 on MA15/Platinum and EGP 200 on MA20/World and World Elite, debit and credit Mastercard, products sold and fulfilled by MAF Carrefour, refunds/returns/cancelled transactions excluded, Apple Pay and Samsung Pay not eligible, no combining with other offers. Both entries updated with the printed conditions.",
+        "howToRead": "curl the PDF, pdftoppm -r 150, crop into slices and read them as images; pdftotext returns nothing"
       }
     },
     "result": "codes.json: 10 entries -> 7. bank-offers.json: 2 -> 1. Removed the four ended CIB entries, the QNB HyperOne installment, both Emirates NBD Carrefour codes and the Suez Canal Bank Carrefour installment; added the CIB Carrefour 5% SHARE cashback; cleared the end date on the two HSBC Carrefour codes because their page prints no end date."
