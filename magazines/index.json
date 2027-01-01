@@ -2293,5 +2293,16 @@
   "end": "2027-01-06",
   "title": "عروض السنة الجديدة — أدوات منزلية (شبرا)",
   "srcWeb": "https://www.wowdeals.me/eg/el-faraana-center/catalogs/new-year-homeware-offers-shubra"
+ },
+ "lulu/bbq-festival": {
+  "cover": "p01.jpg",
+  "dir": "magazines/lulu/bbq-festival",
+  "end": "2027-01-09",
+  "endDate": "2027-01-09",
+  "pages": 5,
+  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/bbq-festival",
+  "start": "2027-01-02",
+  "store": "لولو",
+  "title": "مهرجان المشويات BBQ Festival"
  }
 }
