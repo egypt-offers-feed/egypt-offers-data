@@ -402,6 +402,17 @@ CARDS_24 = [
 ]
 
 
+# ص٢٥ — i-cool / i-HEAT حصري رنين (name, size, price, old, note, box)
+CARDS_25 = [
+    ('i-cool تلاجة 2 باب URN-420LBG90A-DTHI', '', 16900, 17900, 'الطباعة: أرفف تتحمل حتى ٥٠ كجم - فريون R600 - تبريد سريع - كمبروسر إنفرتر - شاشة تاتش', B12(20, 225, 445, 665)),
+    ('i-cool تلاجة 2 باب RD-350BG90A-DHGUSTO', '', 13150, 14150, 'الطباعة: SMART DEFROST - أرفف تتحمل حتى ٥٠ كجم - فريون R600 - تبريد سريع - شاشة تاتش', B12(455, 225, 880, 665)),
+    ('i-HEAT بوتاجاز 5 شعلة 60×80 سم', '', 10000, 11000, 'الطباعة: ٥ شعلة | ٦٠×٨٠ سم — أمان + مروحة فرن — موديل CB8SS-AC-442-FSD-A-1 HEAT', B12(20, 815, 232, 1180)),
+    ('i-HEAT بوتاجاز 5 شعلة 90×60 سم', '', 11500, 12500, 'الطباعة: ٥ شعلة | ٩٠×٦٠ سم — حوامل زهر + مروحة فرن — موديل CB9SS-6C-447-IFD-A-1 HEAT', B12(238, 815, 450, 1180)),
+    ('i-HEAT بوتاجاز 4 شعلة 55×55 سم', '', 5900, 6900, 'الطباعة: ٤ شعلة | ٥٥×٥٥ سم — موديل C55SS-AP-426-A-1 HEAT', B12(456, 815, 668, 1180)),
+    ('i-HEAT بوتاجاز 4 شعلة 60×60 سم', '', 6900, 7900, 'الطباعة: ٤ شعلة | ٦٠×٦٠ سم — موديل CB6SS-AC-426-A-1 HEAT', B12(674, 815, 882, 1180)),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -653,6 +664,23 @@ def build():
         r['srcPage'] = '%s/p24' % DIR; r['flyerFile'] = '%s/p24.jpg' % DIR
         r['srcBox'] = box; r['pageNo'] = 24; r['srcWeb'] = SRC_WEB
         r['id'] = 'raneen-cb1-p24-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for i, (name, size, price, old, note, box) in enumerate(CARDS_25, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p25' % DIR; r['flyerFile'] = '%s/p25.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 25; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p25-%02d' % i
         r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = None; r['printedSavings'] = None
         r['sizeNote'] = note; r['packCount'] = None
