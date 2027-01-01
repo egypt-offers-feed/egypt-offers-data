@@ -2326,5 +2326,16 @@
   "start": "2027-01-01",
   "store": "زهران ماركت",
   "title": "عروض اللحوم — رأس السنة"
+ },
+ "kazyon/one-day-offers-persil-oil-eggs": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kazyon/one-day-offers-persil-oil-eggs",
+  "end": "2027-01-02",
+  "endDate": "2027-01-02",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offers-persil-oil-eggs",
+  "start": "2027-01-02",
+  "store": "كازيون",
+  "title": "عرض اليوم الواحد — برسيل وزيت وبيض ٢ يناير"
  }
 }
