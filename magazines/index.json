@@ -2215,5 +2215,27 @@
   "start": "2027-01-01",
   "store": "رويال هاوس",
   "title": "عروض ١٠ أيام فريش"
+ },
+ "raneen/january-furniture-mattresses-carpets-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-furniture-mattresses-carpets-offers",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-furniture-mattresses-carpets-offers",
+  "start": "2027-01-01",
+  "store": "رنين",
+  "title": "عروض الأثاث والمراتب والسجاد — يناير"
+ },
+ "raneen/january-kitchenware-cookware-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-kitchenware-cookware-offers",
+  "end": "2027-01-04",
+  "endDate": "2027-01-04",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-kitchenware-cookware-offers",
+  "start": "2027-01-01",
+  "store": "رنين",
+  "title": "عروض أدوات المطبخ والطهي — يناير"
  }
 }
