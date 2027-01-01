@@ -11,7 +11,7 @@ DIR = 'magazines/hyper-eagle/new-year-christmas-offers'
 URL = 'https://www.wowdeals.me/eg/hyper-eagle/catalogs/new-year-christmas-offers'
 START, END = '2027-01-01', '2027-01-13'
 DATE_TEXT = '١ يناير ٢٠٢٧ — ١٣ يناير ٢٠٢٧'
-DAIRY = 'ألبان وأجبان'; SWEET = 'سكر وحلويات'; COLD = 'لحوم باردة'; PANTRY = 'معلبات وعطارة'; MEAT = 'لحوم ودواجن وأسماك'; FROZ = 'مجمدات'
+DAIRY = 'ألبان وأجبان'; SWEET = 'سكر وحلويات'; COLD = 'لحوم باردة'; PANTRY = 'معلبات وعطارة'; MEAT = 'لحوم ودواجن وأسماك'; FROZ = 'مجمدات'; FISH = 'أسماك'
 
 # (name, price, oldPrice, category, size, printedDiscount%)
 P = {
@@ -59,6 +59,15 @@ P = {
  (6,3): ('جولدن شيف برجر ٩٠٠ جم', 69.99, 95.00, FROZ, '', None),
  (6,4): ('فورك استربس ٩٠٠ جم', 179.99, 220.00, FROZ, '', None),
  (7,1): ('فوديكو بامية ممتازه ٤٠٠ جم', 20.99, 25.00, FROZ, '', None),
+ (8,1): ('سمك باسا احمر', 129.99, 140.00, FISH, '', None),
+ (8,2): ('سمك باسا ابيض', 114.99, 125.00, FISH, '', None),
+ (8,3): ('جولدن شيف كفتة', 74.99, 95.00, FROZ, '', None),
+ (8,4): ('ميزة برجر بقري', 189.99, 205.00, FROZ, '', None),
+ (8,5): ('المراعي جلاش ٣٠٠ جم', 15.99, 20.00, FROZ, '', None),
+ (8,6): ('الاماكن طرب وزن', 234.99, 250.00, MEAT, '', None),
+ (8,7): ('فوديكو ملوخيه ٤٠٠ جم', 14.99, 17.00, FROZ, '', None),
+ (8,8): ('بشرا ميني استربس ٩٠٠ جم', 99.99, 120.00, FROZ, '', None),
+ (8,9): ('بشرا جناح ٦٠٠ جم + بشرا برجر فراخ ٩٠٠ جم', 129.99, 150.00, FROZ, '', None),
 }
 
 # ص٤ تخطيط مبعتر (٧ كروت) — بوكسات مقاسة بالعين على الصفحة
@@ -89,6 +98,18 @@ OVR = {
              unitPrice=199.99, unitBasis='كجم', unitType='وزن'),
  (7,1): dict(srcBox=[1.0,1.0,98.0,97.0], size='٤٠٠ جم', sizeValue=400.0, sizeUnit='g',
              unitPrice=52.48, unitBasis='كجم', unitType='وزن'),
+ (8,1): dict(srcBox=[0.5,0.5,16.0,34.5]),
+ (8,2): dict(srcBox=[16.5,0.5,16.5,34.5]),
+ (8,3): dict(srcBox=[33.5,0.5,33.0,34.5]),
+ (8,4): dict(srcBox=[0.5,35.0,33.0,31.5]),
+ (8,5): dict(srcBox=[33.5,35.0,33.0,31.5], size='٣٠٠ جم', sizeValue=300.0, sizeUnit='g',
+             unitPrice=53.30, unitBasis='كجم', unitType='وزن'),
+ (8,6): dict(srcBox=[66.8,35.0,33.0,31.5]),
+ (8,7): dict(srcBox=[0.5,67.0,33.0,32.5], size='٤٠٠ جم', sizeValue=400.0, sizeUnit='g',
+             unitPrice=37.48, unitBasis='كجم', unitType='وزن'),
+ (8,8): dict(srcBox=[33.5,67.0,33.0,32.5], size='٩٠٠ جم', sizeValue=900.0, sizeUnit='g',
+             unitPrice=111.10, unitBasis='كجم', unitType='وزن'),
+ (8,9): dict(srcBox=[66.8,67.0,33.0,32.5]),
 }
 
 COLS = [(0.5, 23.8), (24.6, 24.5), (49.8, 24.3), (74.6, 24.8)]
