@@ -2,8 +2,8 @@
 # -*- coding: utf-8 -*-
 """رنين — عروض يناير موبايلات وإكسسوارات (٥ صفحات، ٣–٦ يناير ٢٠٢٧).
 
-الكتالوج: raneen/january-mobiles-accessories-offers — طباعة: «العروض سارية من ٣ يوم
-حتى ٦ يناير». ص١: غلاف + شريط ٣ كروت في الأسفل.
+raneen/january-mobiles-accessories-offers — الطباعة: «العروض سارية من ٣ حتى ٦ يناير».
+ص١: غلاف + شريط ٣ كروت أسفل الصفحة. ص٢: «عروض يناير — الموبايلات» ٣×٤.
 """
 import json, os, sys
 from importlib.machinery import SourceFileLoader
@@ -16,21 +16,37 @@ STORE = 'رنين'
 SLUG = 'raneen/january-mobiles-accessories-offers'
 START, END = '2027-01-03', '2027-01-06'
 DATETEXT = 'عروض يناير — الموبايلات والإكسسوارات · ٣–٦ يناير ٢٠٢٧'
-SRCWEB = 'https://www.wowdeals.me/eg/raneen/catalogs/january-mobiles-accessories-offers'
+SRCWEB = 'https://www.wowdeals.com/eg/raneen/catalogs/january-mobiles-accessories-offers'.replace('wowdeals.com', 'wowdeals.me')
 FLYER = 'عروض يناير — موبايلات وإكسسوارات'
 CAT = 'إلكترونيات'
+
+W1 = 'الطباعة: ضمان سنة من الوكيل'
+W2 = 'الطباعة: ضمان ٢ سنة من الوكيل'
+W1Y = 'الطباعة: ١ سنة ضمان'
 
 # (page, idx, name, price, old, sizeNote, packCount)
 ROWS = [
     # ص١ — شريط ٣ كروت تحت الغلاف
-    (1, 1, 'إنفينكس Infinix Hot 60 Pro Plus 8+8 / 256GB', 16199, 17349, 'الطباعة: متاح التقسيط', None),
-    (1, 2, 'ميدياديك سبووفر MR-322', 2499, 4554, None, 1),
-    (1, 3, 'اوريمو إيربودز FreePods Neo ENC OTW-324 — حتى ٤٠ ساعة', 675, 780, None, 1),
+    (1, 1, 'إنفينكس Infinix Hot 60 Pro Plus 8+8 / 256GB', 16199, 17349, W1, None),
+    (1, 2, 'ميدياديك سبووفر MR-322', 2499, 4554, W1Y, None),
+    (1, 3, 'اوريمو إيربودز FreePods Neo ENC OTW-324 — حتى ٤٠ ساعة', 675, 780, W1Y, None),
+    # ص٢ — الموبايلات (٣×٤) — كارت Hot 60 pro plus مكرر حرفيًا من ص١ → صف واحد
+    (2, 1, 'فيفو V80 FE 5G 8GB / 256GB', 36999, 38938, W1, None),
+    (2, 2, 'تكنو CN5c Camon 50 Pro 8GB / 256GB + هدية إيربودز', 21999, 23625, W1, None),
+    (2, 3, 'سامسونج Galaxy A18 4G 6GB / 128GB', 16099, 17249, W1, None),
+    (2, 4, 'إنفينكس NOTE Edge 8GB / 256GB', 17499, 18549, W2, None),
+    (2, 6, 'إنفينكس Hot 60i 6GB / 128GB', 11499, 12399, W2, None),
+    (2, 7, 'إنفينكس Hot 70 4GB / 128GB', 11199, 12569, W2, None),
+    (2, 8, 'آيتل itel A200 Plus 3GB / 128GB', 7599, 8299, W1, None),
+    (2, 9, 'ألكول AllCall Reno Note70 3GB / 64GB', 6499, 7248, W1, None),
+    (2, 10, 'أكشن ACTION F150 A7 Pro 4GB / 64GB', 6449, 7248, W1, None),
+    (2, 11, 'أكشن ACTION F150 A7 3GB / 32GB', 4799, 5382, W1, None),
+    (2, 12, 'ديجيت DIGIT Air 4G Feature Phone 2GB RAM / 16GB', 2699, 3029, W1, None),
 ]
 
-# شبكة ص١: شريط أبيض أسفل الصفحة، ٣ كروت
 GRID = {
     1: ([4.0, 38.5, 67.0], [34.5, 28.5, 29.0], [74.2], [20.8]),
+    2: ([0.5, 33.7, 66.9], [33.0, 33.0, 33.0], [11.4, 32.6, 53.2, 73.8], [20.6, 20.2, 20.2, 19.7]),
 }
 
 
@@ -69,12 +85,18 @@ def main():
     if '--apply' in sys.argv:
         path = os.path.join(ROOT, 'offers.json')
         data = json.load(open(path, encoding='utf-8'))
-        have = {str(r.get('id')) for r in data}
-        add = [r for r in rows if r['id'] not in have]
-        data = data + add
+        new = {r['id']: r for r in rows}
+        out, seen = [], set()
+        for r in data:
+            if str(r.get('id')) in new:
+                out.append(new[str(r['id'])]); seen.add(str(r['id']))
+            else:
+                out.append(r)
+        added = [r for k, r in new.items() if k not in seen]
+        data = out + added
         with open(path, 'w', encoding='utf-8') as f:
             f.write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
-        print('appended', len(add), 'total', len(data))
+        print('updated', len(seen), 'added', len(added), 'total', len(data))
 
 
 if __name__ == '__main__':
