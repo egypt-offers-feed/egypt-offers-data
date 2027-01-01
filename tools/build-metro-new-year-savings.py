@@ -40,7 +40,7 @@ P = {
  (6,6): dict(name='فيليه دجاج شهد ١ كيلو', price=364.99, old=465.99, cat=MEAT, size='١ كيلو', sav=101.00, box=[62,12.5,38,21]),
  (6,7): dict(name='شيش دجاج شهد ١ كيلو', price=319.99, old=438.99, cat=MEAT, size='١ كيلو', sav=119.00, box=[62,33.5,38,19]),
  (6,8): dict(name='دجاجة كاملة شهد ٩٠٠-١٠٠٠ جرام', price=179.99, old=244.99, cat=MEAT, size='٩٠٠-١٠٠٠ جرام', sv=900, sav=65.00, box=[62,53.5,38,13.5]),
- (6,9): dict(name='دجاجة كاملة شهد ١٠٠٠-١١٠٠ جرام', price=194.99, old=263.99, cat=MEAT, size='١٠٠٠-١١٠٠ جرام', sv=1000, sav=69.00, box=[62,74.5,38,21]),
+ (6,9): dict(name='دجاجة كاملة شهد ١٠٠٠-١١٠٠ جرام', price=194.99, old=263.99, cat=MEAT, size='١٠٠٠-١١٠٠ جرام', sv=1000, upx=194.99, sav=69.00, box=[62,74.5,38,21]),
 }
 
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
@@ -81,6 +81,8 @@ def build():
             # مدى مطبوع (٩٠٠-١٠٠٠ جرام): sizeValue = أصغر رقم، من غير سعر وحدة
             r['sizeValue'] = float(d['sv']); r['sizeUnit'] = 'g'
             r['unitBasis'] = ''; r['unitType'] = ''; r['unitPrice'] = None
+            if d.get('upx') is not None:
+                r['unitPrice'] = float(d['upx']); r['unitBasis'] = 'كجم'; r['unitType'] = 'وزن'
         r['discountCalc'] = round((d['old'] - d['price']) * 100.0 / d['old'], 1) if d.get('old') else None
         out.append(r)
     return out
