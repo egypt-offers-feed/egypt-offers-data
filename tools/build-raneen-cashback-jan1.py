@@ -210,6 +210,23 @@ CARDS_12 = [
 ]
 
 
+# ص١٣ — Mienta — (name, size, price, old, note, box)
+CARDS_13 = [
+    ('Mienta غلاية ستانلس 1800-2200 وات', '1.7 لتر', 1499, 2024, 'الطباعة: 1800-2200 وات - ١.٧ لتر', B12(20, 385, 290, 583)),
+    ('Mienta مضرب بيض 500 وات', '', 1375, 1759, 'الطباعة: ٥٠٠ وات - ٥ سرعات + تيربو', B12(300, 385, 590, 583)),
+    ('Mienta مضرب غاطس 1000 وات', '', 2199, 2704, 'الطباعة: ١٠٠٠ وات - ٧ في ١ وظائف - قطاعة ٥٠٠ مل', B12(600, 385, 890, 583)),
+    ('Mienta غلاية سوداء 1800-2200 وات', '1.7 لتر', 899, 1119, 'الطباعة: 1800-2200 وات - ١.٧ لتر', B12(20, 598, 290, 790)),
+    ('Mienta كبة 750 وات', '2 لتر', 1349, 1669, 'الطباعة: ٧٥٠ وات - ٢ لتر', B12(300, 598, 590, 790)),
+    ('Mienta مضرب غاطس 1000 وات 4 في 1', '', 1799, 2204, 'الطباعة: ١٠٠٠ وات - ٤ في ١ وظائف - وعاء مدرج ٧٠٠ مل', B12(600, 598, 890, 790)),
+    ('Mienta عجان 1300 وات', '5.5 لتر', 5799, 7549, 'الطباعة: ١٣٠٠ وات - وعاء ٥.٥ لتر', B12(20, 808, 290, 995)),
+    ('Mienta مكواة بالبخار', '350 مل', 1199, 1519, 'الطباعة: ٢٢٠٠ وات - سعة الخزان ٣٥٠ مل', B12(300, 808, 590, 995)),
+    ('Mienta دفاية مروحة 2000 وات', '', 999, 1319, 'الطباعة: ٢٠٠٠ وات - وظيفة الهواء البارد', B12(600, 808, 890, 995)),
+    ('Mienta عجان 2000 وات', '10 لتر', 9799, 11499, 'الطباعة: ٢٠٠٠ وات - وعاء ١٠ لتر', B12(20, 1008, 290, 1205)),
+    ('Mienta صانعة ساندويتشات 750 وات', '', 2899, 3299, 'الطباعة: ٧٥٠ وات - ٣ أسطح للتوست والبانيني والوافل', B12(300, 1008, 590, 1205)),
+    ('Mienta مكواة بالبخار ستاند 1600 وات', '', 4499, 4929, 'الطباعة: ١٦٠٠ وات - تسخين سريع خلال ٤٠ ثانية', B12(600, 1008, 890, 1205)),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -276,6 +293,23 @@ def build():
         r['id'] = 'raneen-cb1-p12-%02d' % i
         r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = pd; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for i, (name, size, price, old, note, box) in enumerate(CARDS_13, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p13' % DIR; r['flyerFile'] = '%s/p13.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 13; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p13-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
         r['sizeNote'] = note; r['packCount'] = None
         r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
         r['unitType'] = None; r['unitPrice'] = None
