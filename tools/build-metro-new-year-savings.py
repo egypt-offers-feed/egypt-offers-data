@@ -32,17 +32,26 @@ P = {
  (5,7): dict(name='شيش كباب كندوز متبل ١ كيلو', price=569.99, old=594.99, cat=MEAT, size='١ كيلو', sav=25.00, box=[62,11.5,38,29.5]),
  (5,8): dict(name='شاورما كندوز متبله ١ كيلو', price=569.99, old=589.99, cat=MEAT, size='١ كيلو', sav=20.00, box=[62,41,38,25]),
  (5,9): dict(name='برجر كندوز وسط - كفته شوى - كفته فرن ١ كيلو', price=479.99, old=494.99, cat=MEAT, size='١ كيلو', sav=15.00, box=[62,66,38,31]),
+ (6,1): dict(name='أوراك رومي ١ كيلو', price=149.95, old=179.99, cat=MEAT, size='١ كيلو', sav=30.00, box=[0,5,32,31]),
+ (6,2): dict(name='ديك رومي ١ كيلو', price=249.99, old=289.99, cat=MEAT, size='١ كيلو', sav=40.00, box=[32,5,30,31]),
+ (6,3): dict(name='كبد دجاج شهد ٥٠٠ جرام', price=54.99, old=84.99, cat=MEAT, size='٥٠٠ جرام', sav=30.00, box=[0,37,32,29]),
+ (6,4): dict(name='أوراك دجاج شهد ١ كيلو', price=136.99, old=189.99, cat=MEAT, size='١ كيلو', sav=53.00, box=[32,37,30,29]),
+ (6,5): dict(name='شيش دجاج شهد ٤٠٠ جرام', price=128.99, old=176.99, cat=MEAT, size='٤٠٠ جرام', sav=48.00, box=[0,67,32,29]),
+ (6,6): dict(name='فيليه دجاج شهد ١ كيلو', price=364.99, old=465.99, cat=MEAT, size='١ كيلو', sav=101.00, box=[62,12.5,38,21]),
+ (6,7): dict(name='شيش دجاج شهد ١ كيلو', price=319.99, old=438.99, cat=MEAT, size='١ كيلو', sav=119.00, box=[62,33.5,38,19]),
+ (6,8): dict(name='دجاجة كاملة شهد ٩٠٠-١٠٠٠ جرام', price=179.99, old=244.99, cat=MEAT, size='٩٠٠-١٠٠٠ جرام', sav=65.00, box=[62,53.5,38,13.5]),
+ (6,9): dict(name='دجاجة كاملة شهد ١٠٠٠-١١٠٠ جرام', price=194.99, old=263.99, cat=MEAT, size='١٠٠٠-١١٠٠ جرام', sav=69.00, box=[62,74.5,38,21]),
 }
 
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
 def unit_calc(size, price):
     if not size: return None, None, None, None, None
     t = size.translate(AR_DIGITS).replace('٫', '.').strip()
-    m = re.match(r'^([0-9.]+)\s*(كجم|كيلو|جم|لتر|مل)$', t)
+    m = re.match(r'^([0-9.]+)\s*(كجم|كيلو|جرام|جم|لتر|مل)$', t)
     if not m: return None, None, None, None, None
     v = float(m.group(1)); u = m.group(2)
     if u in ('كجم', 'كيلو'): val, su, basis, ut = v, 'kg', 'كجم', 'وزن'
-    elif u == 'جم': val, su, basis, ut = v, 'g', 'كجم', 'وزن'
+    elif u in ('جم', 'جرام'): val, su, basis, ut = v, 'g', 'كجم', 'وزن'
     elif u == 'لتر': val, su, basis, ut = v, 'l', 'لتر', 'حجم'
     else: val, su, basis, ut = v, 'ml', 'لتر', 'حجم'
     base = val/1000.0 if su in ('g', 'ml') else val
