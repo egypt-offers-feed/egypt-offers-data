@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""هايبر إيجل — عروض رأس السنة والكريسماس (new-year-christmas-offers) — ١ ← ١٣ يناير ٢٠٢٧ — ٢٠ صفحة.
+ص١ غلاف. ص٢←٢٠ شبكة كروت: سعر أحمر + سعر قديم مشطوب تحته + صورة + الاسم تحت.
+الأسماء بتنتهي بـ«وزن» = بيتوزن، مفيش مقاس مطبوع."""
+import json, os, sys
+from collections import OrderedDict
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STORE = 'هايبر إيجل'
+DIR = 'magazines/hyper-eagle/new-year-christmas-offers'
+URL = 'https://www.wowdeals.me/eg/hyper-eagle/catalogs/new-year-christmas-offers'
+START, END = '2027-01-01', '2027-01-13'
+DATE_TEXT = '١ يناير ٢٠٢٧ — ١٣ يناير ٢٠٢٧'
+DAIRY = 'ألبان وأجبان'; SWEET = 'سكر وحلويات'; COLD = 'لحوم باردة'
+
+# (name, price, oldPrice, category, size, printedDiscount%)
+P = {
+ (2,1): ('ريانه جبنة ملح خفيف طبيعي وزن', 169.99, 195.00, DAIRY, '', None),
+ (2,2): ('تشيزا جبنة ملح خفيف وزن', 124.99, 140.00, DAIRY, '', None),
+ (2,3): ('تشيزا جبنة فيتا/براميلي/اسطنبولي وزن', 109.99, 120.00, DAIRY, '', None),
+ (2,4): ('جبنة براميلي فلفل وزن', 159.99, 180.00, DAIRY, '', None),
+ (2,5): ('ضيفافه شيدر مصري وزن', 69.99, 80.00, DAIRY, '', None),
+ (2,6): ('لندن جبنة طعوم ٥٠٪ دسم', 69.99, 80.00, DAIRY, '', None),
+ (2,7): ('فارم تشيز جوده/فلمنك ٥٠٪ دسم', 94.99, 110.00, DAIRY, '', None),
+ (2,8): ('شيدر ايرلاندي مستورد ٥٠٪ دسم', 99.99, 112.50, DAIRY, '', None),
+ (2,9): ('الافخاد حلوه وزن ساده/سوداني/شيكولاته', 84.99, 100.00, SWEET, '', None),
+ (2,10): ('امي حلوه وزن ساده/سوداني/شيكولاته', 119.99, 140.00, SWEET, '', None),
+ (2,11): ('اللحيم لانشون وزن بالبسطرمة/قطع اللحمه', 224.99, 250.00, COLD, '', None),
+ (2,12): ('اللحيم وستو رومي وزن', 299.99, 350.00, COLD, '', None),
+}
+COLS = [(0.5, 23.8), (24.6, 24.5), (49.8, 24.3), (74.6, 24.8)]
+ROWS = [(0.5, 31.8), (33.0, 32.5), (66.0, 33.5)]
+
+def box(page, idx):
+    c = (idx - 1) % 4; r = (idx - 1) // 4
+    x, w = COLS[c]; y, h = ROWS[r]
+    return [x, y, w, h]
+
+def build():
+    out = []
+    for (page, idx) in sorted(P):
+        name, price, old, cat, size, pdisc = P[(page, idx)]
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = cat; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p%02d' % (DIR, page); r['flyerFile'] = '%s/p%02d.jpg' % (DIR, page)
+        r['srcBox'] = box(page, idx); r['pageNo'] = page; r['srcWeb'] = URL
+        r['id'] = 'he-xmas-p%02d-%02d' % (page, idx)
+        r['flyer'] = 'new-year-christmas-offers'
+        r['namePrinted'] = ''
+        r['printedDiscount'] = pdisc
+        r['printedSavings'] = None
+        r['packCount'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    return out
+
+if __name__ == '__main__':
+    rows = build()
+    if '--apply' in sys.argv:
+        p = os.path.join(HERE, 'offers.json'); data = json.load(open(p, encoding='utf-8'))
+        data = [o for o in data if not str(o.get('id', '')).startswith('he-xmas-')] + rows
+        open(p, 'w', encoding='utf-8').write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+        print('applied', len(rows), 'total', len(data))
+    else:
+        print('rows', len(rows))
+        for r in rows: print(r['id'], r['name'], r['price'], r['oldPrice'], r['discountCalc'], r['srcBox'])
