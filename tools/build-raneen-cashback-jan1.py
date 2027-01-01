@@ -652,6 +652,56 @@ CARDS_30 = [
 ]
 
 
+def P31(c, r):
+    xs = [(2.0, 31.5), (35.0, 30.5), (66.8, 31.5)]
+    ys = [(18.3, 18.9), (38.1, 18.3), (56.6, 19.0), (76.0, 18.5)]
+    x0, w = xs[c]
+    y0, h = ys[r]
+    return [x0, y0, w, h]
+
+
+NOTE31 = 'الطباعة: PASSAP — ضمان ٥ سنوات'
+CARDS_31 = [
+    ('تلاجة 2 باب 302 لتر ديفروست', '٣٠٢ لتر', 13199, 13629, P31(0, 0), NOTE31),
+    ('تلاجة 2 باب 320 لتر ديفروست', '٣٢٠ لتر', 14549, 14629, P31(1, 0), NOTE31),
+    ('تلاجة 2 باب 339 لتر ديفروست', '٣٣٩ لتر', 15699, 16049, P31(2, 0), NOTE31),
+
+    ('تلاجة 2 باب 451 لتر نوفروست ديجيتال', '٤٥١ لتر', 29549, 30099, P31(0, 1), NOTE31),
+    ('تلاجة 2 باب 451 لتر نوفروست', '٤٥١ لتر', 28349, 28699, P31(1, 1), NOTE31),
+    ('تلاجة 2 باب 403 لتر نوفروست ديجيتال', '٤٠٣ لتر', 27799, 28099, P31(2, 1), NOTE31),
+
+    ('ديب فريزر رأسي 7 درج نوفروست', '٧ درج', 26499, 27599, P31(0, 2), NOTE31),
+    ('ديب فريزر رأسي 7 درج نوفروست ديجيتال', '٧ درج', 28699, 28799, P31(1, 2), NOTE31),
+    ('ديب فريزر أفقي 145 لتر ديفروست', '١٤٥ لتر', 9999, 10629, P31(2, 2), NOTE31),
+
+    ('ديب فريزر أفقي 330 لتر ديفروست', '٣٣٠ لتر', 14699, 15249, P31(0, 3), NOTE31),
+    ('ديب فريزر أفقي 295 لتر ديفروست', '٢٩٥ لتر', 13299, 14029, P31(1, 3), NOTE31),
+    ('ديب فريزر أفقي 200 لتر ديفروست', '٢٠٠ لتر', 11099, 11929, P31(2, 3), NOTE31),
+]
+
+
+def _rows31():
+    out = []
+    for i, (name, size, price, old, box, note) in enumerate(CARDS_31, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p31' % DIR; r['flyerFile'] = '%s/p31.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 31; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p31-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    return out
+
+
 def _rows30():
     out = []
     for i, (name, size, price, old, box, note) in enumerate(CARDS_30, 1):
@@ -971,6 +1021,7 @@ def build():
     out.extend(_rows28())
     out.extend(_rows29())
     out.extend(_rows30())
+    out.extend(_rows31())
     return out
 
 
