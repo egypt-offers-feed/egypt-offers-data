@@ -21,11 +21,12 @@ P=[
              ('المأكولات الخفيفة مخبوزة ٣٠ جم / ٦٠ جم',14.50,16.95,14,GRO,None),
              ('زيت عباد عافية ٢.٥ لتر',474.95,537.50,12,OIL,None),
              ('هاينز صلصة طماطم ٣٢٠ جم × ٣ قطع',66.95,77.75,14,GRO,3)]),
- (3,P6[:5],[('عصير خلوط ٤٠٠ مل / ٢٥٠ مل',11.95,14.95,20,DRINK,None),
+ (3,P6[:5]+[P6[4]],[('عصير خلوط ٤٠٠ مل / ٢٥٠ مل',11.95,14.95,20,DRINK,None),
              ('القهوة التركي محمص ٦٠ جم / ٧٠ جم',64.95,83.95,23,GRO,6),
              ('الحليب طويل الاجل كامل الدسم ١ لتر',47.50,57.95,18,DAIRY,None),
              ('ليبتون شاي ناعم ١٠٠ فتلة',89.95,129.50,31,DRINK,None),
-             ('ابو عوف قهوة محوجة ٤٠٠ جم / ٢٥٠ جم',199.95,336.95,41,GRO,None)]),
+             ('ابو عوف قهوة تركي محوج وسط بالهيل ٢٠٠ جم',199.95,336.95,41,GRO,None),
+             ('ابو عوف قهوة تركي محوج فاتح بالهيل ٢٠٠ جم',199.95,336.95,41,GRO,None)]),
  (4,P6,[('لحوم كتف جامبو ١ كجم',349.95,429.95,None,MEAT,None),
         ('لحوم موزة جامبو ١ كجم',399.95,544.95,None,MEAT,None),
         ('لحوم وش فخدة ١ كجم',449.95,549.95,None,MEAT,None),
@@ -48,6 +49,15 @@ P=[
         ('ستربس دجاج ١ كجم',234.95,344.95,32,FROZ,None)]),
 ]
 
+# الطبعة: كيسين ٢٠٠ جم (وسط/فاتح) — بادج «أنواع · ١ قطعة»
+SIZE_FIX = {
+ 'ابو عوف قهوة تركي محوج وسط بالهيل ٢٠٠ جم': ('٢٠٠ جم', 200.0, 'g'),
+ 'ابو عوف قهوة تركي محوج فاتح بالهيل ٢٠٠ جم': ('٢٠٠ جم', 200.0, 'g'),
+}
+
+BOX_FIX = {(3, 5): [51.0, 55.0, 44.3, 32.7], (3, 6): [51.0, 55.0, 44.3, 32.7]}
+
+
 def build():
     out=[]
     for page,boxes,cards in P:
@@ -59,12 +69,19 @@ def build():
             r['startDate']=START; r['endDate']=END; r['dateText']=DATE_TEXT
             r['endType']='date'; r['category']=cat; r['image']=''
             r['size']=''; r['alsoAt']=[]
+            if name in SIZE_FIX:
+                sz, sv, su = SIZE_FIX[name]
+                r['size']=sz; r['sizeValue']=sv; r['sizeUnit']=su
             r['srcPage']='%s/p%02d'%(DIR,page); r['flyerFile']='%s/p%02d.jpg'%(DIR,page)
-            r['srcBox']=list(boxes[i]); r['pageNo']=page; r['srcWeb']=URL
+            r['srcBox']=BOX_FIX.get((page,i+1)) or list(boxes[i]); r['pageNo']=page; r['srcWeb']=URL
             r['id']='hp-wk4-p%02d-c%d'%(page,i+1); r['flyer']='hyper-panda-weekend-offers-4'
             calc=round((old-price)*100.0/old,1) if old else None
             r['printedDiscount']=printed if (printed is not None and calc is not None and abs(printed-calc)<=1) else None
             r['packCount']=pack; r['unitPrice']=None; r['discountCalc']=calc
+            if name in SIZE_FIX:
+                r['unitPrice']=round(price*1000.0/r['sizeValue'],2)
+                r['unitBasis']='كجم'; r['unitType']='وزن'
+                r['sizeNote']='الطباعة: كيسين ٢٠٠ جم — وسط محوج بالهيل و فاتح محوج بالهيل — بادج «أنواع · ١ قطعة» — وفر ٤١٪'
             out.append(r)
     return out
 
