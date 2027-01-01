@@ -12,6 +12,7 @@ START, END = '2027-01-01', '2027-01-15'
 DATE_TEXT = '١ يناير ٢٠٢٧ — ١٥ يناير ٢٠٢٧'
 MEAT = 'لحوم ودواجن وأسماك'
 FISH = 'أسماك'
+PROD = 'خضار وفاكهة'
 
 # (page, idx) -> dict(name, price, old, cat, size, savingsEGP, box)
 P = {
@@ -61,6 +62,14 @@ P = {
  (9,7): dict(name='جمبري كبير (٢٠-٣٠) ١ كيلو', price=699.95, old=999.99, cat=FISH, size='١ كيلو', sav=300.00, box=[62,33.5,38,21]),
  (9,8): dict(name='جمبري وسط (٣٠-٤٠) ١ كيلو', price=644.99, old=849.99, cat=FISH, size='١ كيلو', sav=205.00, box=[62,54.5,38,19.5]),
  (9,9): dict(name='سمك دينيس ١ كيلو', price=719.99, old=854.99, cat=FISH, size='١ كيلو', sav=135.00, box=[62,74,38,20]),
+ (11,1): dict(name='خس كابوتشا ١ قطعة', price=9.95, old=24.99, cat=PROD, size='١ قطعة', pack=1, sav=15.00, box=[0,5,62,22.6]),
+ (11,2): dict(name='تفاح احمر رويال جالا معبأ وزن ١ كيلو', price=96.99, old=110.00, cat=PROD, size='١ كيلو', sav=13.00, box=[0,27.6,62,22.1]),
+ (11,3): dict(name='ذرة سكري ٣ قطع', price=59.99, old=69.99, cat=PROD, size='٣ قطع', pack=3, sav=10.00, box=[0,49.7,62,22.3]),
+ (11,4): dict(name='مشروم ابيض ٢٠٠ جرام', price=55.99, old=69.99, cat=PROD, size='٢٠٠ جرام', sav=14.00, box=[0,72,62,23.5]),
+ (11,5): dict(name='تمر مجدول مترو سعودي جامبو ٥٠٠ جرام', price=199.99, old=299.99, cat=PROD, size='٥٠٠ جرام', sav=100.00, box=[62,13,38,22]),
+ (11,6): dict(name='برتقال بصرية شبكة ٢ كيلو', price=34.99, old=64.99, cat=PROD, size='٢ كيلو', sav=30.00, box=[62,35,38,19.3]),
+ (11,7): dict(name='فراولة عبوه ١ كيلو', price=54.99, old=69.99, cat=PROD, size='١ كيلو', sav=15.00, box=[62,54.3,38,19.7]),
+ (11,8): dict(name='ليمون إيطالي ١ كيلو', price=19.99, old=34.99, cat=PROD, size='١ كيلو', sav=15.00, box=[62,74,38,21]),
 }
 
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
@@ -93,7 +102,7 @@ def build():
         r['flyer'] = 'new-year-savings'; r['namePrinted'] = ''
         r['printedDiscount'] = d.get('pdisc')
         r['printedSavings'] = d.get('sav')
-        r['packCount'] = None
+        r['packCount'] = d.get('pack')
         sv, su, ub, ut, up = unit_calc(d['size'], d['price'])
         r['sizeValue'] = sv; r['sizeUnit'] = su; r['unitBasis'] = ub; r['unitType'] = ut
         r['unitPrice'] = up
