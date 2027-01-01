@@ -304,6 +304,20 @@ CARDS_17 = [
 ]
 
 
+# ص١٨ — Rush Brush / SOKANY / BRAUN — (name, size, price, old, note, box)
+CARDS_18 = [
+    ('Rush Brush مكواة فرد شعر', '', 2599, 3029, 'الطباعة: ٢٣٠ درجة حرارة - ألواح مطلية بالسيراميك - شاشة LED', B12(20, 155, 290, 495)),
+    ('Rush Brush مكواة فرد شعر - كارت تاني', '', 1999, 2724, 'الطباعة: ٢٣٠ درجة حرارة - ألواح مطلية بالسيراميك - شاشة LED — نفس الاسم المطبوع على كارت تاني بسعر ٢٥٩٩', B12(310, 155, 585, 495)),
+    ('SOKANY مكواة شعر', '', 319, 417, 'الطباعة: ٥٠ وات', B12(600, 155, 880, 495)),
+    ('SOKANY مجفف شعر', '', 899, 1069, 'الطباعة: ٢٢٠٠ وات', B12(20, 505, 290, 850)),
+    ('SOKANY مجفف شعر + ديفيوزر', '', 579, 658, 'الطباعة: ٢٦٠٠ وات', B12(310, 505, 585, 850)),
+    ('SOKANY ماكينة ازالة شعر حريري', '', 499, 617, 'الطباعة: ديجيتال', B12(600, 505, 880, 850)),
+    ('BRAUN ماكينة تهذيب اللحية Series 3', '', 2699, 3029, 'الطباعة: Series 3 - أسود', B12(20, 860, 290, 1195)),
+    ('SOKANY طقم ماكينة حلاقة رجالي', '', 1399, 1619, 'الطباعة: (1×2 ماكينة شعر + ماكينة ذقن) ديجيتال', B12(310, 860, 585, 1195)),
+    ('SOKANY ماكينة حلاقة رجال', '', 499, 617, 'الطباعة: ٤ مشط + فرشاة تنظيف + زيت - ديجيتال', B12(600, 860, 880, 1195)),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -456,6 +470,23 @@ def build():
         r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = None; r['printedSavings'] = float(sav)
         r['sizeNote'] = note; r['packCount'] = pk
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for i, (name, size, price, old, note, box) in enumerate(CARDS_18, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p18' % DIR; r['flyerFile'] = '%s/p18.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 18; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p18-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
         r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
         r['unitType'] = None; r['unitPrice'] = None
         r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
