@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""أوسكار جراند — عروض رأس السنة ٣١ ديسمبر ٢٠٢٦ – ٧ يناير ٢٠٢٧ (٧٢ صفحة)."""
+import json, os, sys
+from collections import OrderedDict
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STORE = 'أوسكار جراند'
+SLUG = 'oscar-grand-stores/new-year-offers'
+DIR = 'magazines/oscar-grand-stores/new-year-offers'
+START, END = '2026-12-31', '2027-01-07'
+DATETEXT = '٣١ ديسمبر ٢٠٢٦ – ٧ يناير ٢٠٢٧'
+SRCWEB = 'https://www.wowdeals.me/eg/zahran-market/catalogs/new-year-meat-offers'
+FLYER = 'new-year-meat-offers'
+MEAT = 'لحوم ودواجن'
+
+P = {}
+
+
+def unit_calc(size, price):
+    if not size:
+        return None, None, None, None, None
+    t = str(size).translate(str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')).replace('٫', '.').strip()
+    import re
+    m = re.match(r'^([0-9.]+)\s*(كجم|كيلو|جرام|جم|لتر|مل)$', t)
+    if not m:
+        return None, None, None, None, None
+    v = float(m.group(1)); u = m.group(2)
+    if u in ('كجم', 'كيلو'): val, su, basis, ut = v, 'kg', 'كجم', 'وزن'
+    elif u in ('جم', 'جرام'): val, su, basis, ut = v, 'g', 'كجم', 'وزن'
+    elif u == 'لتر': val, su, basis, ut = v, 'l', 'لتر', 'حجم'
+    else: val, su, basis, ut = v, 'ml', 'لتر', 'حجم'
+    base = val / 1000.0 if su in ('g', 'ml') else val
+    return v, su, basis, ut, round(price / base, 2)
+
+
+# ===== ص٥: لحوم مستوردة، كل صنف ١ كجم =====
+_p05 = [
+    (1, 'استاجنوف بقري برازيلي ١ك', 379.95, None, [58.0, 10.0, 36.0, 20.0]),
+    (2, 'مكعبات ستيك بقري برازيلي ١ك', 379.95, None, [8.0, 16.0, 30.0, 21.0]),
+    (3, 'مفروم بقري قليل الدسم برازيلي ١ك', 374.95, None, [39.0, 37.0, 27.0, 22.0]),
+    (4, 'صوابع بقري برازيلي ١ك', 394.95, None, [10.0, 63.0, 33.0, 23.0]),
+    (5, 'كتف بتلو بالعظم استرالي ١ك', 309.95, None, [55.0, 64.0, 37.0, 23.0]),
+]
+for (idx, nm, pr, old, box) in _p05:
+    P[(5, idx)] = dict(name=nm, price=pr, old=old, cat=MEAT, size='١ كجم', box=box)
+
+
+# ===== ص٦: دواجن طازجة =====
+_p06 = [
+    (1, 'شهد دجاحة كاملة ١٠٠٠/١١٠٠ ١ك', 194.95, None, '١ كجم', [3.0, 3.0, 38.0, 22.0]),
+    (2, 'رومي كامل ١ك', 261.95, None, '١ كجم', [57.0, 8.0, 40.0, 22.0]),
+    (3, 'بط البالد فريش ١ك', 121.95, None, '١ كجم', [36.0, 35.0, 27.0, 15.0]),
+    (4, 'شهد أوراك دجاج بالعظم ١ك', 139.95, None, '١ كجم', [66.0, 38.0, 31.0, 13.0]),
+    (5, 'أوراك دجاج بالعظم ١ك', 92.95, None, '١ كجم', [7.0, 51.0, 32.0, 13.5]),
+    (6, 'وردي فيليه دجاج ١ك', 319.95, None, '١ كجم', [37.0, 65.5, 29.0, 13.5]),
+    (7, 'شهد كبد وقوانص دجاج ٥٠٠جم', 52.95, None, '٥٠٠ جم', [6.0, 69.5, 28.0, 14.0]),
+    (8, 'وردي شيش طاووق ١ك', 282.95, None, '١ كجم', [62.0, 82.0, 34.0, 15.0]),
+]
+for (idx, nm, pr, old, sz, box) in _p06:
+    P[(6, idx)] = dict(name=nm, price=pr, old=old, cat=MEAT, size=sz, box=box)
+
+
+def build():
+    out = []
+    for (page, idx) in sorted(P):
+        d = P[(page, idx)]
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = d['name']
+        r['price'] = float(d['price']); r['oldPrice'] = float(d['old']) if d.get('old') else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATETEXT
+        r['endType'] = 'date'; r['category'] = d['cat']; r['image'] = ''
+        r['size'] = d.get('size', ''); r['alsoAt'] = []
+        r['srcPage'] = '%s/p%02d' % (DIR, page); r['flyerFile'] = '%s/p%02d.jpg' % (DIR, page)
+        r['srcBox'] = d['box']; r['pageNo'] = page; r['srcWeb'] = SRCWEB
+        r['id'] = 'oscar-ny-p%02d-%02d' % (page, idx)
+        r['flyer'] = FLYER; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = d.get('note'); r['packCount'] = d.get('pack')
+        sv, su, ub, ut, up = unit_calc(d.get('size', ''), d['price'])
+        r['sizeValue'] = sv; r['sizeUnit'] = su; r['unitBasis'] = ub; r['unitType'] = ut
+        r['unitPrice'] = up
+        r['discountCalc'] = round((d['old'] - d['price']) * 100.0 / d['old'], 1) if d.get('old') else None
+        out.append(r)
+    return out
+
+
+if __name__ == '__main__':
+    rows = build()
+    if '--apply' in sys.argv:
+        p = os.path.join(ROOT, 'offers.json')
+        data = json.load(open(p, encoding='utf-8'))
+        data = [o for o in data if not str(o.get('id', '')).startswith('oscar-ny-')] + rows
+        open(p, 'w', encoding='utf-8').write(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+        print('applied', len(rows), 'total', len(data))
+    else:
+        for r in rows:
+            print(r['id'], r['name'], r['price'], r['oldPrice'], r['size'], r['unitPrice'])
