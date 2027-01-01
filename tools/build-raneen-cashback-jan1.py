@@ -317,6 +317,26 @@ CARDS_18 = [
 ]
 
 
+# ص١٩ — ALTA / JAC / TOUCH / DO / BLACK+DECKER / B!BENZ / ARMADILLO / PLUTO / TORNADO / SONAI / ROCHÉ / ARION — (name, size, price, old, note, box)
+CARDS_19 = [
+    ('ALTA ميكروويف', '20 لتر', 4399, 5169, 'الطباعة: ١٢٠٠ وات - ٢٠ لتر - ديجيتال', B12(20, 158, 290, 356)),
+    ('JAC ميكروويف', '20 لتر', 3099, 3695, 'الطباعة: ٢٠ لتر - ١٢٠٠ وات', B12(310, 158, 585, 356)),
+    ('TOUCH فرن كهربائي', '50 لتر', 2999, 3679, 'الطباعة: ٥٠ لتر - ٢٠٠٠ وات - شواية - لمبة - موجة — بادج حصري', B12(600, 158, 880, 356)),
+    ('DO فرن كورباني 45 لتر', '45 لتر', 3429, 3529, 'الطباعة: شواية - لمبة - ١٨٠٠ وات', B12(20, 385, 290, 575)),
+    ('BLACK+DECKER قلاية', '6 لتر', 6999, 7569, 'الطباعة: ٦ لتر - ديجيتال', B12(310, 385, 585, 575)),
+    ('B!BENZ قلاية بدون زيت', '8 لتر', 3699, 3829, 'الطباعة: ٨ لتر - ديجيتال - ١٧٠٠ وات', B12(600, 385, 880, 575)),
+    ('ARMADILLO محضر طعام', '', 3329, 3474, 'الطباعة: ١٠٠٠ وات - ٣٢ وظيفة - كبة ١ لتر + وعاء ١.٥ لتر - سرعتين', B12(20, 592, 290, 785)),
+    ('PLUTO خلاط', '1.5 لتر', 1249, 1345, 'الطباعة: ١.٥ لتر - مطحنة - ٥٠٠ وات', B12(310, 592, 585, 785)),
+    ('TORNADO كبة كهربائية', '1 لتر', 899, 1459, 'الطباعة: ٤٠٠ وات - ١ لتر', B12(600, 592, 880, 785)),
+    ('SONAI ماكينة تحضير القهوة', '', 1129, 1319, 'الطباعة: ٤٦٠ وات', B12(20, 800, 290, 995)),
+    ('ROCHÉ قطاعة خضار', '0.75 لتر', 399, 477, 'الطباعة: ٣٠٠ وات - ٠.٧٥ لتر — بادج حصري', B12(310, 800, 585, 995)),
+    ('SONAI صانع الزبادي كلاسيك', '', 559, 618, 'الطباعة: ٨ أكواب - ٢٠ وات', B12(600, 800, 880, 995)),
+    ('JAC مكنسة كهربائية', '', 2399, 2504, 'الطباعة: ٢٤٠٠ وات - ألوان', B12(20, 1005, 290, 1200)),
+    ('ARION صاعق ناموس', '', 849, 967, 'الطباعة: ٢ لمبة - ١٥ وات', B12(310, 1005, 585, 1200)),
+    ('ALTA بوتاجاز مسطح', '', 999, 1075, 'الطباعة: ٣ عين', B12(600, 1005, 880, 1200)),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -483,6 +503,23 @@ def build():
         r['srcPage'] = '%s/p18' % DIR; r['flyerFile'] = '%s/p18.jpg' % DIR
         r['srcBox'] = box; r['pageNo'] = 18; r['srcWeb'] = SRC_WEB
         r['id'] = 'raneen-cb1-p18-%02d' % i
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for i, (name, size, price, old, note, box) in enumerate(CARDS_19, 1):
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = 'منزل وأجهزة'; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p19' % DIR; r['flyerFile'] = '%s/p19.jpg' % DIR
+        r['srcBox'] = box; r['pageNo'] = 19; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p19-%02d' % i
         r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = None; r['printedSavings'] = None
         r['sizeNote'] = note; r['packCount'] = None
