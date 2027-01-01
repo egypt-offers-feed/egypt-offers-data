@@ -2083,5 +2083,49 @@
   "start": "2026-12-24",
   "store": "زهران ماركت",
   "title": "عروض ٢٤ ديسمبر – ٩ يناير"
+ },
+ "raneen/january-savings-cashback": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-savings-cashback",
+  "end": "2027-01-06",
+  "endDate": "2027-01-06",
+  "pages": 65,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-savings-cashback",
+  "start": "2027-01-01",
+  "store": "رنين",
+  "title": "عروض يناير — كاش باك"
+ },
+ "supeco-egypt/appliances-festival-january-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/supeco-egypt/appliances-festival-january-offers",
+  "end": "2027-01-12",
+  "endDate": "2027-01-12",
+  "pages": 8,
+  "srcWeb": "https://www.wowdeals.me/eg/supeco-egypt/catalogs/appliances-festival-january-offers",
+  "start": "2027-01-01",
+  "store": "سوپيكو",
+  "title": "مهرجان الأجهزة — يناير"
+ },
+ "zahran-market/new-year-meat-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/zahran-market/new-year-meat-offers",
+  "end": "2027-01-09",
+  "endDate": "2027-01-09",
+  "pages": 6,
+  "srcWeb": "https://www.wowdeals.me/eg/zahran-market/catalogs/new-year-meat-offers",
+  "start": "2027-01-01",
+  "store": "زهران ماركت",
+  "title": "عروض اللحوم — رأس السنة"
+ },
+ "hyper-one/new-year-offers-2027": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-one/new-year-offers-2027",
+  "end": "2027-01-10",
+  "endDate": "2027-01-10",
+  "pages": 24,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-one/catalogs/new-year-offers-2027",
+  "start": "2027-01-01",
+  "store": "هايبر وان",
+  "title": "عروض رأس السنة ٢٠٢٧"
  }
 }
