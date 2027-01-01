@@ -2204,5 +2204,16 @@
   "start": "2027-01-01",
   "store": "كارفور",
   "title": "أسعار شير — يناير ٢٠٢٧"
+ },
+ "royal-house-supermarket/10-days-fresh-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/royal-house-supermarket/10-days-fresh-offers",
+  "end": "2027-01-10",
+  "endDate": "2027-01-10",
+  "pages": 4,
+  "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/10-days-fresh-offers",
+  "start": "2027-01-01",
+  "store": "رويال هاوس",
+  "title": "عروض ١٠ أيام فريش"
  }
 }
