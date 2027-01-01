@@ -2127,5 +2127,16 @@
   "start": "2027-01-01",
   "store": "هايبر وان",
   "title": "عروض رأس السنة ٢٠٢٧"
+ },
+ "oscar-grand-stores/new-year-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/oscar-grand-stores/new-year-offers",
+  "end": "2027-01-07",
+  "endDate": "2027-01-07",
+  "pages": 72,
+  "srcWeb": "https://www.wowdeals.me/eg/oscar-grand-stores/catalogs/new-year-offers",
+  "start": "2026-12-31",
+  "store": "أوسكار جراند",
+  "title": "عروض رأس السنة"
  }
 }
