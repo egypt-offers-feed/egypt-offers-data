@@ -988,6 +988,25 @@ def unit_calc(size, price):
     return v, su, basis, ut, round(price / base, 2)
 
 
+AR_OUT = str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩')
+GIFT_WORDS = re.compile(r'هدي|عبوة|عبوه|مجان|قطعة|قطعه|كيس|علبة|علبه|برطمان|ظرف|رول|بكر|فتلة|فتله|باكو')
+
+
+def gift_mult(note):
+    """«١+٢ هدية» on the print means the customer pays for 1 and leaves with 3."""
+    t = str(note or '').translate(AR_DIGITS)
+    m = re.search(r'(\d+)\s*\+\s*(\d+)', t)
+    if not m or not GIFT_WORDS.search(str(note or '')):
+        return None
+    return int(m.group(1)) + int(m.group(2))
+
+
+def fmt_size(val, su):
+    v = ('%g' % val)
+    unit = {'g': 'جم', 'kg': 'كجم', 'ml': 'مل', 'l': 'لتر'}[su]
+    return v.translate(AR_OUT) + ' ' + unit
+
+
 def build():
     out = []
     for (page, idx) in sorted(P):
@@ -1012,6 +1031,13 @@ def build():
         if d.get('nounit'):
             r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
             r['unitType'] = None; r['unitPrice'] = None
+        gm = gift_mult(d.get('note'))
+        if gm and gm > 1 and r['sizeValue'] is not None:
+            base = r['sizeValue'] / 1000.0 if r['sizeUnit'] in ('g', 'ml') else r['sizeValue']
+            total = r['sizeValue'] * gm
+            r['size'] = fmt_size(total, r['sizeUnit'])
+            r['sizeValue'] = total
+            r['unitPrice'] = round(r['price'] / (base * gm), 2)
         if d.get('sv') is not None:
             r['sizeValue'] = d['sv']; r['sizeUnit'] = d.get('su') or r.get('sizeUnit')
             r['unitType'] = None; r['unitPrice'] = None
