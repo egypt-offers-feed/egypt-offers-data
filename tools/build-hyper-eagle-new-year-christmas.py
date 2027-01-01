@@ -11,7 +11,7 @@ DIR = 'magazines/hyper-eagle/new-year-christmas-offers'
 URL = 'https://www.wowdeals.me/eg/hyper-eagle/catalogs/new-year-christmas-offers'
 START, END = '2027-01-01', '2027-01-13'
 DATE_TEXT = '١ يناير ٢٠٢٧ — ١٣ يناير ٢٠٢٧'
-DAIRY = 'ألبان وأجبان'; SWEET = 'سكر وحلويات'; COLD = 'لحوم باردة'; PANTRY = 'معلبات وعطارة'; MEAT = 'لحوم ودواجن وأسماك'; FROZ = 'مجمدات'; FISH = 'أسماك'; GROC = 'بقالة'; OIL = 'زيوت وسمن'
+DAIRY = 'ألبان وأجبان'; SWEET = 'سكر وحلويات'; COLD = 'لحوم باردة'; PANTRY = 'معلبات وعطارة'; MEAT = 'لحوم ودواجن وأسماك'; FROZ = 'مجمدات'; FISH = 'أسماك'; GROC = 'بقالة'; OIL = 'زيوت وسمن'; DRINK = 'مشروبات'
 
 # (name, price, oldPrice, category, size, printedDiscount%)
 P = {
@@ -110,6 +110,25 @@ P = {
  (12,16): ('توليدو تونة مفتته ٢٠٠ جم × ٣', 74.99, 90.00, PANTRY, '٢٠٠ جم × ٣', None),
  (12,17): ('توليدو تونة مفتته ٤٠٠ جم', 24.99, 28.00, PANTRY, '٤٠٠ جم', None),
  (12,18): ('توليدو تونة قطعة واحدة ١٨٠ جم', 69.99, 75.00, PANTRY, '١٨٠ جم', None),
+ (13,1): ('ماي بيكر بيتي فور ٥٠٠ جم', 84.99, 170.00, SWEET, '٥٠٠ جم', None),
+ (13,2): ('ماي بيكر بسكويت ٥٠٠ جم', 59.99, 120.00, SWEET, '٥٠٠ جم', None),
+ (13,3): ('ماي بيكر كحك ٥٠٠ جم', 64.99, 130.00, SWEET, '٥٠٠ جم', None),
+ (13,4): ('ماي بيكر مشكل', 149.99, 300.00, SWEET, '', None),
+ (13,5): ('لامي عسل اسود ٤٠٠ جم', 23.50, 25.00, PANTRY, '٤٠٠ جم', None),
+ (13,6): ('لامي عسل اسود ٥٥٠ جم', 37.50, 45.00, PANTRY, '٥٥٠ جم', None),
+ (13,7): ('شانه مختوم فلفل فلسطيني ٤٠٠ جم', 154.99, 170.00, PANTRY, '٤٠٠ جم', None),
+ (13,8): ('شانة عسل نحل نوارة البرسيم ٤٠٠ جم', 164.99, 180.00, PANTRY, '٤٠٠ جم', None),
+ (13,9): ('لاتريا سحلب ١٠٠ جم', 10.99, 15.00, DRINK, '١٠٠ جم', None),
+ (13,10): ('لاتريا سحلب ٥٠٠ جم', 24.99, 30.00, DRINK, '٥٠٠ جم', None),
+ (13,11): ('تازمي شيكولاتة ٤٠٠ جم', 59.99, 65.00, SWEET, '٤٠٠ جم', None),
+ (13,12): ('تازمي شيكولاتة ٩٠٠ جم', 104.99, 120.00, SWEET, '٩٠٠ جم', None),
+ (13,13): ('ايفان شيكولاتة ٥٥٠ جم', 74.99, 90.00, SWEET, '٥٥٠ جم', None),
+ (13,14): ('ايزيس عسل نحل ٥٠٠ جم + ٢٥٠ جم هدية', 189.99, 200.00, PANTRY, '٥٠٠ جم + ٢٥٠ جم هدية', None),
+ (13,15): ('لامي طحينه ٥٠٠ جم + ٢٥٠ جم', 74.99, 85.00, PANTRY, '٥٠٠ جم + ٢٥٠ جم', None),
+ (13,16): ('ايزيس شاي كرك ١٥ فلتر', 69.99, 125.00, DRINK, '', None),
+ (13,17): ('مصر كافية قهوة ١٩٠ جم', 264.99, 280.00, DRINK, '١٩٠ جم', None),
+ (13,18): ('الكبوس شاي ناعم ٢٠٠ جم', 64.99, 75.00, DRINK, '٢٠٠ جم', None),
+ (13,19): ('الفالج نسكافيه بلاك ١٠ جم × ٢٥ ظرف', 59.99, 70.00, DRINK, '', None),
 }
 
 # ص٤ تخطيط مبعتر (٧ كروت) — بوكسات مقاسة بالعين على الصفحة
@@ -214,6 +233,40 @@ OVR = {
                unitPrice=62.48, unitBasis='كجم', unitType='وزن'),
  (12,18): dict(srcBox=[76.0,75.8,23.8,23.5], size='١٨٠ جم', sizeValue=180.0, sizeUnit='g',
                unitPrice=388.83, unitBasis='كجم', unitType='وزن'),
+ # ص١٣ تخطيط ٤×٤ (١٦ كارت، ٣ كروت ببديلين) — بوكسات مقاسة بالعين
+ (13,1): dict(srcBox=[0.5,0.5,24.5,24.0], size='٥٠٠ جم', sizeValue=500.0, sizeUnit='g',
+              unitPrice=169.98, unitBasis='كجم', unitType='وزن'),
+ (13,2): dict(srcBox=[25.0,0.5,25.1,24.0], size='٥٠٠ جم', sizeValue=500.0, sizeUnit='g',
+              unitPrice=119.98, unitBasis='كجم', unitType='وزن'),
+ (13,3): dict(srcBox=[50.1,0.5,25.0,24.0], size='٥٠٠ جم', sizeValue=500.0, sizeUnit='g',
+              unitPrice=129.98, unitBasis='كجم', unitType='وزن'),
+ (13,4): dict(srcBox=[75.1,0.5,24.6,24.0]),
+ (13,5): dict(srcBox=[0.5,24.6,24.5,12.4], size='٤٠٠ جم', sizeValue=400.0, sizeUnit='g',
+              unitPrice=58.75, unitBasis='كجم', unitType='وزن'),
+ (13,6): dict(srcBox=[0.5,37.1,24.5,12.9], size='٥٥٠ جم', sizeValue=550.0, sizeUnit='g',
+              unitPrice=68.18, unitBasis='كجم', unitType='وزن'),
+ (13,7): dict(srcBox=[25.0,24.6,25.1,25.4], size='٤٠٠ جم', sizeValue=400.0, sizeUnit='g',
+              unitPrice=387.48, unitBasis='كجم', unitType='وزن'),
+ (13,8): dict(srcBox=[50.1,24.6,25.0,25.4], size='٤٠٠ جم', sizeValue=400.0, sizeUnit='g',
+              unitPrice=412.48, unitBasis='كجم', unitType='وزن'),
+ (13,9): dict(srcBox=[75.1,24.6,24.6,12.4], size='١٠٠ جم', sizeValue=100.0, sizeUnit='g',
+              unitPrice=109.90, unitBasis='كجم', unitType='وزن'),
+ (13,10): dict(srcBox=[75.1,37.1,24.6,12.9], size='٥٠٠ جم', sizeValue=500.0, sizeUnit='g',
+               unitPrice=49.98, unitBasis='كجم', unitType='وزن'),
+ (13,11): dict(srcBox=[0.5,50.0,24.5,12.5], size='٤٠٠ جم', sizeValue=400.0, sizeUnit='g',
+               unitPrice=149.98, unitBasis='كجم', unitType='وزن'),
+ (13,12): dict(srcBox=[0.5,62.6,24.5,12.4], size='٩٠٠ جم', sizeValue=900.0, sizeUnit='g',
+               unitPrice=116.66, unitBasis='كجم', unitType='وزن'),
+ (13,13): dict(srcBox=[25.0,50.0,25.1,25.0], size='٥٥٠ جم', sizeValue=550.0, sizeUnit='g',
+               unitPrice=136.35, unitBasis='كجم', unitType='وزن'),
+ (13,14): dict(srcBox=[50.1,50.0,25.0,25.0]),
+ (13,15): dict(srcBox=[75.1,50.0,24.6,25.0]),
+ (13,16): dict(srcBox=[0.5,75.0,24.5,24.8], packCount=15),
+ (13,17): dict(srcBox=[25.0,75.0,25.1,24.8], size='١٩٠ جم', sizeValue=190.0, sizeUnit='g',
+               unitPrice=1394.68, unitBasis='كجم', unitType='وزن'),
+ (13,18): dict(srcBox=[50.1,75.0,25.0,24.8], size='٢٠٠ جم', sizeValue=200.0, sizeUnit='g',
+               unitPrice=324.95, unitBasis='كجم', unitType='وزن'),
+ (13,19): dict(srcBox=[75.1,75.0,24.6,24.8], packCount=25),
 }
 
 COLS = [(0.5, 23.8), (24.6, 24.5), (49.8, 24.3), (74.6, 24.8)]
