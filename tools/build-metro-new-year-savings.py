@@ -39,8 +39,8 @@ P = {
  (6,5): dict(name='شيش دجاج شهد ٤٠٠ جرام', price=128.99, old=176.99, cat=MEAT, size='٤٠٠ جرام', sav=48.00, box=[0,67,32,29]),
  (6,6): dict(name='فيليه دجاج شهد ١ كيلو', price=364.99, old=465.99, cat=MEAT, size='١ كيلو', sav=101.00, box=[62,12.5,38,21]),
  (6,7): dict(name='شيش دجاج شهد ١ كيلو', price=319.99, old=438.99, cat=MEAT, size='١ كيلو', sav=119.00, box=[62,33.5,38,19]),
- (6,8): dict(name='دجاجة كاملة شهد ٩٠٠-١٠٠٠ جرام', price=179.99, old=244.99, cat=MEAT, size='٩٠٠-١٠٠٠ جرام', sav=65.00, box=[62,53.5,38,13.5]),
- (6,9): dict(name='دجاجة كاملة شهد ١٠٠٠-١١٠٠ جرام', price=194.99, old=263.99, cat=MEAT, size='١٠٠٠-١١٠٠ جرام', sav=69.00, box=[62,74.5,38,21]),
+ (6,8): dict(name='دجاجة كاملة شهد ٩٠٠-١٠٠٠ جرام', price=179.99, old=244.99, cat=MEAT, size='٩٠٠-١٠٠٠ جرام', sv=900, sav=65.00, box=[62,53.5,38,13.5]),
+ (6,9): dict(name='دجاجة كاملة شهد ١٠٠٠-١١٠٠ جرام', price=194.99, old=263.99, cat=MEAT, size='١٠٠٠-١١٠٠ جرام', sv=1000, sav=69.00, box=[62,74.5,38,21]),
 }
 
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
@@ -77,6 +77,10 @@ def build():
         sv, su, ub, ut, up = unit_calc(d['size'], d['price'])
         r['sizeValue'] = sv; r['sizeUnit'] = su; r['unitBasis'] = ub; r['unitType'] = ut
         r['unitPrice'] = up
+        if d.get('sv') is not None:
+            # مدى مطبوع (٩٠٠-١٠٠٠ جرام): sizeValue = أصغر رقم، من غير سعر وحدة
+            r['sizeValue'] = float(d['sv']); r['sizeUnit'] = 'g'
+            r['unitBasis'] = ''; r['unitType'] = ''; r['unitPrice'] = None
         r['discountCalc'] = round((d['old'] - d['price']) * 100.0 / d['old'], 1) if d.get('old') else None
         out.append(r)
     return out
