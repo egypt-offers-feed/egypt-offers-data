@@ -80,6 +80,16 @@ P07 = [[2.0, 7.0, 46.0, 41.0], [49.0, 7.0, 49.0, 41.0],
 # ---- ص٨: لحوم بلدي، ٣×٤
 P08 = grid3((7.0, 29.5, 52.0, 73.5), (22.0, 22.0, 21.0, 20.5))
 
+# ---- ص٩: رومي وبط ودجاج (٢×٣)
+P09 = [[2.0, 7.0, 46.0, 28.5], [49.0, 7.0, 49.0, 28.5],
+       [2.0, 36.5, 46.0, 28.5], [49.0, 36.5, 49.0, 28.5],
+       [2.0, 66.5, 46.0, 27.5], [49.0, 66.5, 49.0, 27.5]]
+
+# ---- ص١٠: شهد دواجن (٢×٣)
+P10 = [[2.0, 7.0, 46.0, 29.0], [49.0, 7.0, 49.0, 29.0],
+       [2.0, 36.5, 46.0, 29.0], [49.0, 36.5, 49.0, 29.0],
+       [2.0, 66.5, 46.0, 27.5], [49.0, 66.5, 49.0, 27.5]]
+
 # name, printed, price, old, badge, page, box, category, size, sizeValue,
 # sizeUnit, packCount, sizeNote
 ROWS = [
@@ -171,6 +181,28 @@ _p08 = [
 ]
 for (idx, nm, en, pr, old, badge, cat, sz, sv, note) in _p08:
     ROWS.append((nm, en, pr, old, badge, 8, P08[idx - 1], cat, sz, sv, 'g', None, note))
+
+_p09 = [
+    (1, 'رومي كامل ١ كجم', 'Whole Turkey', 259.99, 299.99, 13, MEAT, '١ كجم', 1000, 'g', None, None),
+    (2, 'أوراك رومي ١ كجم', 'Turkey Legs', 169.99, 199.99, 15, MEAT, '١ كجم', 1000, 'g', None, None),
+    (3, 'رقبة ديك رومي ١ كجم', 'Turkey Neck', 89.99, 104.99, 14, MEAT, '١ كجم', 1000, 'g', None, None),
+    (4, 'بط قريش ١ كجم', 'Fresh Duck', 124.99, 149.99, 16, MEAT, '١ كجم', 1000, 'g', None, None),
+    (5, 'تشيكن فريش فيليه ١ كجم', 'Chicken Fresh Fillet 1Kg', 299.99, 339.99, 11, MEAT, '١ كجم', 1000, 'g', None, None),
+    (6, 'تشيكن فريش شيش ١ كجم', 'Chicken Fresh Shish 1Kg', 284.99, 324.99, 12, MEAT, '١ كجم', 1000, 'g', None, None),
+]
+for (idx, nm, en, pr, old, badge, cat, sz, sv, su, pack, note) in _p09:
+    ROWS.append((nm, en, pr, old, badge, 9, P09[idx - 1], cat, sz, sv, su, pack, note))
+
+_p10 = [
+    (1, 'شهد دجاجة كاملة ١٦٠٠-١٧٠٠ جم', 'Fresh Whole Chicken 1600-1700 G', 299.99, 399.99, 25, MEAT, '١٦٠٠-١٧٠٠ جم', 1600, 'g', None, 'المقاس مطبوع كمدى؛ sizeValue على الحد الأدنى'),
+    (2, 'دجاجتين ٨٠٠-٨٥٠ جم', 'Fresh Whole Chicken (800-850) X 2', 294.99, 359.99, 18, MEAT, '٨٠٠-٨٥٠ جم × ٢', None, None, 2, 'دجاجتين في العبوة، كل واحدة ٨٠٠-٨٥٠ جم'),
+    (3, 'شهد دجاجة كاملة ١٠٠٠-١١٠٠ جم', 'Shahd Whole Chicken 1000-1100 G', 194.99, 264.99, 26, MEAT, '١٠٠٠-١١٠٠ جم', 1000, 'g', None, 'المقاس مطبوع كمدى؛ sizeValue على الحد الأدنى'),
+    (4, 'شهد أوراك دجاج ٨٠٠ جم', 'Shahd Chicken Legs 800G', 99.99, 144.99, 31, MEAT, '٨٠٠ جم', 800, 'g', None, None),
+    (5, 'وجبة دجاج ٤ قطع ٦٠٠-٦٥٠ جم', 'Fresh Meal Chicken 4 Pcs', 109.99, 144.99, 24, MEAT, '٤ قطع (٦٠٠-٦٥٠ جم)', None, None, 4, '٤ قطع، الوزن المطبوع ٦٠٠-٦٥٠ جم'),
+    (6, 'شهد كبد وقوانص ٥٠٠ جم', 'Shahd Liver & Gizzard 500G', 49.99, 66.99, 25, MEAT, '٥٠٠ جم', 500, 'g', None, None),
+]
+for (idx, nm, en, pr, old, badge, cat, sz, sv, su, pack, note) in _p10:
+    ROWS.append((nm, en, pr, old, badge, 10, P10[idx - 1], cat, sz, sv, su, pack, note))
 
 
 def build():
