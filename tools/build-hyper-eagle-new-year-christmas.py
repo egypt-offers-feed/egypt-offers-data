@@ -329,8 +329,11 @@ OVR = {
  (15,7): dict(srcBox=[75.2,22.6,24.3,10.8]),
  (15,8): dict(srcBox=[0.4,33.9,24.3,33.3], size='٣٠٠ جم', sizeValue=300.0, sizeUnit='g', packCount=5),
  (15,9): dict(srcBox=[25.4,33.9,24.3,33.3], packCount=3),
+ # فوكس عصير ٢٥٠ مل: السعر القديم المطبوع ٨٠ جنيه مستحيل لعبوة ٢٥٠ مل → اتشال السعر القديم (قرار main ١ يناير)
  (15,10): dict(srcBox=[50.4,33.9,24.3,33.3], size='٢٥٠ مل', sizeValue=250.0, sizeUnit='ml',
-                unitPrice=27.96, unitBasis='لتر', unitType='حجم'),
+                unitPrice=27.96, unitBasis='لتر', unitType='حجم',
+                oldPrice=None, discountCalc=None,
+                sizeNote='السعر القديم المطبوع (٨٠ جنيه) مستحيل لعبوة ٢٥٠ مل فاتشال — السعر الجديد بس'),
  (15,11): dict(srcBox=[75.2,33.9,24.3,33.3], size='١٠٠ مل', sizeValue=100.0, sizeUnit='ml', packCount=5),
  (15,12): dict(srcBox=[0.4,67.6,24.3,32.0], packCount=3),
  (15,13): dict(srcBox=[25.4,67.6,24.3,32.0]),
