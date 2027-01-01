@@ -93,6 +93,47 @@ CARDS = [
 ]
 
 
+# شبكات ٣ أعمدة (ص٧ موبايلات، ص٨ إكسسوارات)
+COLS = [(3.33, 29.41), (34.41, 29.97), (66.04, 32.74)]
+ROWS = {
+    7: [(13.33, 23.53), (41.18, 23.92), (66.67, 23.53)],
+    8: [(13.33, 13.73), (27.45, 14.12), (41.96, 14.12), (56.47, 14.12), (70.98, 14.51)],
+}
+def gbox(pg, r, c):
+    y, h = ROWS[pg][r - 1]; x, w = COLS[c - 1]
+    return [x, y, w, h]
+
+# (page, row, col, name, size, price, old, note)
+CARDS_G = [
+    # ص٧ — موبايلات
+    (7, 1, 1, 'سامسونج Galaxy S26 Ultra 12GB / 256GB', '', 74169, 83840, 'الطباعة: SAMSUNG — ضمان ١ سنة'),
+    (7, 1, 2, 'سامسونج Galaxy S26 FE 5G 8GB / 512GB', '', 55999, 60749, 'الطباعة: SAMSUNG — ضمان ١ سنة'),
+    (7, 1, 3, 'سامسونج Galaxy A18 4G 8GB / 256GB', '', 22499, 23949, 'الطباعة: SAMSUNG — ضمان ١ سنة'),
+    (7, 2, 1, 'أبل iPhone 18 Pro 256GB - Burgundy', '', 108999, 121574, 'الطباعة: Apple — 256GB · Burgundy — ضمان ٢ سنة'),
+    (7, 2, 2, 'هونر Honor 600 8GB / 256GB', '', 31499, 33549, 'الطباعة: HONOR — ضمان ١ سنة'),
+    (7, 2, 3, 'إنفينكس Infinix Smart 20 4GB / 128GB', '', 9099, 11078, 'الطباعة: Infinix — ضمان ٢ سنة'),
+    (7, 3, 1, 'تكنو Tecno Camon Slim 5G 8GB / 256GB', '', 24299, 25925, 'الطباعة: TECNO — ضمان ١ سنة'),
+    (7, 3, 2, 'تكنو Tecno Spark Go 3 3GB / 128GB', '', 7499, 8100, 'الطباعة: TECNO — ضمان ١ سنة'),
+    (7, 3, 3, 'آيتل Itel A200 Plus 3GB / 128GB', '', 7499, 8299, 'الطباعة: itel — ضمان ١ سنة'),
+    # ص٨ — إكسسوارات
+    (8, 1, 1, 'MEDIATECH Subwoofer MT-3333', '', 4999, 5744, 'الطباعة: USB - ٣ سماعات + صوت - شاشة ديجيتال - ريموت بلوتوث - يعمل كارت ميموري — ضمان ١ سنة'),
+    (8, 1, 2, 'MEDIATECH Subwoofer MT-5619B', '', 3499, 4459, 'الطباعة: عدد ٢ سماعة + صب — ضمان ١ سنة'),
+    (8, 1, 3, 'MEDIATECH Subwoofer MT-330', '', 1999, 2455, 'الطباعة: عدد ٢ سماعة + صب — ضمان ١ سنة'),
+    (8, 2, 1, 'PLATINUM SUB 2+1 (AH-6060)', '', 3499, 4159, 'الطباعة: LED Light · 40 W · 10 W×2 · USB BLUETOOTH AUX · REMOTE CONTROL — ضمان ١ سنة'),
+    (8, 2, 2, 'PLATINUM SUB 2+1 (AH-4006)', '', 1549, 2219, 'الطباعة: LED Light · 10 W · 5 W×2 · USB BLUETOOTH AUX · REMOTE CONTROL — ضمان ١ سنة'),
+    (8, 2, 3, 'PLATINUM SUB 8inch (AH-825)', '', 1049, 1417, 'الطباعة: LED Light · 10 W · USB BLUETOOTH AUX · REMOTE CONTROL — ضمان ١ سنة'),
+    (8, 3, 1, 'TIGER Subwoofer TG11500', '', 5999, 7874, 'الطباعة: 10 Inch - ٢ قطعة — ضمان ٢ سنة'),
+    (8, 3, 2, 'TIGER Subwoofer TG8500', '', 3699, 4534, 'الطباعة: 10 Inch - ٢ قطعة — ضمان ٢ سنة'),
+    (8, 3, 3, 'Connectme Smart watch connectme', '', 749, 1639, 'الطباعة: i9 ultra2 WIRELESS CHARGING — ضمان ١ سنة'),
+    (8, 4, 1, 'oraímo Smart Watch', '', 799, 924, 'الطباعة: OSW-509 · Aether Black — ضمان ١ سنة'),
+    (8, 4, 2, 'oraímo Earbuds SpaceBuds2', '', 2099, 2638, 'الطباعة: OTW-631 Space Grey — ضمان ١ سنة'),
+    (8, 4, 3, 'oraímo Earbuds Spacebuds', '', 949, 1217, 'الطباعة: OTW-325 — ضمان ١ سنة'),
+    (8, 5, 1, 'oraímo True Wireless Earbuds', '', 799, 917, 'الطباعة: OTW-324S — ضمان ١ سنة'),
+    (8, 5, 2, 'oraímo FreePods Neo ENC', '', 699, 780, 'الطباعة: Wireless Earbuds Up to 40 Hours · Black · OTW-324 — ضمان ١ سنة'),
+    (8, 5, 3, 'MAJENTIK Majentik Buds Pro', '', 675, 817, 'الطباعة: White — ضمان ١ سنة'),
+]
+
+
 def build():
     out = []
     for (page, key, name, inches, price, old, note) in CARDS:
@@ -106,6 +147,23 @@ def build():
         r['srcBox'] = BOXES[key]; r['pageNo'] = page; r['srcWeb'] = SRC_WEB
         r['id'] = 'raneen-cb1-p%02d-%s' % (page, key)
         r['flyer'] = 'عروض يناير — شاشات'; r['namePrinted'] = ''
+        r['printedDiscount'] = None; r['printedSavings'] = None
+        r['sizeNote'] = note; r['packCount'] = None
+        r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
+        r['unitType'] = None; r['unitPrice'] = None
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    for (page, row, col, name, size, price, old, note) in CARDS_G:
+        r = OrderedDict()
+        r['store'] = STORE; r['name'] = name
+        r['price'] = float(price); r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START; r['endDate'] = END; r['dateText'] = DATE_TEXT
+        r['endType'] = 'date'; r['category'] = CAT; r['image'] = ''
+        r['size'] = size; r['alsoAt'] = []
+        r['srcPage'] = '%s/p%02d' % (DIR, page); r['flyerFile'] = '%s/p%02d.jpg' % (DIR, page)
+        r['srcBox'] = gbox(page, row, col); r['pageNo'] = page; r['srcWeb'] = SRC_WEB
+        r['id'] = 'raneen-cb1-p%02d-r%dc%d' % (page, row, col)
+        r['flyer'] = 'عروض يناير — شاشات وإلكترونيات'; r['namePrinted'] = ''
         r['printedDiscount'] = None; r['printedSavings'] = None
         r['sizeNote'] = note; r['packCount'] = None
         r['sizeValue'] = None; r['sizeUnit'] = None; r['unitBasis'] = None
