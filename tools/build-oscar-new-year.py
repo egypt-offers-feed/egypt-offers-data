@@ -824,6 +824,32 @@ for (idx, nm, pr, old, sz, box, pk, note, uoff) in _p51:
     P[(51, idx)] = d
 
 
+# ===== ص٥٢: Gillette / Venus / Oral-B / H&S / Pantene / Herbal Essences =====
+_p52 = [
+    (1, 'ماكينة حلاقة جيليت فيوجن موس', 399.95, 504.95, '', [7.2, 26.0, 19.4, 26.5], None, 'الطباعة: Gillette Fusion5 Pro (5+1) — الاسم العربي فيه رقم غير مقروء (فيوجن ؟ موس) واعتمدت Fusion5 من الباكدج؛ المقاس مش مطبوع', True),
+    (2, 'ماكينة حلاقة فينوس ميني كوتون كاندي', 499.95, 639.95, '', [30.0, 26.0, 19.5, 26.5], None, 'الطباعة: Gillette Venus Mini Cotton Candy — المقاس مش مطبوع', True),
+    (3, 'ماكينة حلاقة فينوس سيمبلي ٦ + ٢ مجانًا', 109.95, 141.45, '', [53.3, 26.0, 18.5, 26.5], 8, 'الطباعة: Simply Venus 2 blades + ٦ + ٢ مجانًا = ٨ قطع — المقاس مش مطبوع', True),
+    (4, 'فرشاة أسنان أورال بي اكسبيرت ٢', 119.95, 279.45, '', [76.6, 26.0, 15.6, 26.5], 2, 'الطباعة: Oral-B Expert 2 — عبوة فيها فرشاتين، والمقاس مش مطبوع', True),
+    (5, 'هيد اند شولدرز شامبو منتول ريفريش ٤٠٠ مل', 179.95, 218.95, '٤٠٠ مل', [19.2, 57.5, 5.2, 16.0], None, 'الطباعة: Head & Shoulders MENTHOL REFRESH 400 ml', False),
+    (6, 'هيد اند شولدرز شامبو كلاسيك كلين ٤٠٠ مل', 179.95, 218.95, '٤٠٠ مل', [24.5, 57.5, 5.2, 16.0], None, 'الطباعة: Head & Shoulders CLASSIC CLEAN 400 ml', False),
+    (7, 'هيد اند شولدرز شامبو للرجال ٤٠٠ مل', 179.95, 218.95, '٤٠٠ مل', [29.8, 57.5, 5.2, 16.0], None, 'الطباعة: Head & Shoulders MEN 400 ml', False),
+    (8, 'بانتين شامبو سموث آند سيلك ٣٧٥ مل', 159.95, 194.95, '٣٧٥ مل', [42.7, 57.5, 7.8, 16.0], None, 'الطباعة: Pantene SMOOTH & SILK SHAMPOO 375ml', False),
+    (9, 'بانتين شامبو ميلكي دامج ريبير ٣٧٥ مل', 159.95, 194.95, '٣٧٥ مل', [49.9, 57.5, 7.0, 16.0], None, 'الطباعة: Pantene MILKY DAMAGE REPAIR SHAMPOO 375ml', False),
+    (10, 'بانتين بلسم إصلاح الشعر المصبوغ ٣٦٠ مل', 159.95, 194.95, '٣٦٠ مل', [68.3, 54.9, 8.5, 14.5], None, 'الطباعة: Pantene COLORED HAIR REPAIR CONDITIONER 360ml', False),
+    (11, 'هيربال اسنسز شامبو بوتنت ألو + أفوكادو ٤٠٠ مل', 174.95, 226.95, '٤٠٠ مل', [47.2, 78.4, 6.0, 14.2], None, 'الطباعة: Herbal Essences POTENT ALOE + AVOCADO OIL SHAMPOO 400 ml', False),
+    (12, 'هيربال اسنسز شامبو أرغان أويل أوف موروكو ٤٠٠ مل', 174.95, 226.95, '٤٠٠ مل', [53.3, 78.4, 6.0, 14.2], None, 'الطباعة: Herbal Essences ARGAN OIL OF MOROCCO SHAMPOO 400 ml', False),
+    (13, 'هيربال اسنسز بلسم مارولا أويل ٤٠٠ مل', 174.95, 226.95, '٤٠٠ مل', [59.3, 78.4, 6.0, 14.2], None, 'الطباعة: Herbal Essences MARULA OIL CONDITIONER 400 ml', False),
+    (14, 'هيربال اسنسز بلسم جولدن مورينجا أويل ٤٠٠ مل', 174.95, 226.95, '٤٠٠ مل', [65.4, 78.4, 6.0, 14.2], None, 'الطباعة: Herbal Essences GOLDEN MORINGA OIL CONDITIONER 400 ml', False),
+    (15, 'هيربال اسنسز بلسم كوكونت ميلك ٤٠٠ مل', 174.95, 226.95, '٤٠٠ مل', [71.5, 78.4, 6.0, 14.2], None, 'الطباعة: Herbal Essences COCONUT MILK CONDITIONER 400 ml', False),
+]
+for (idx, nm, pr, old, sz, box, pk, note, uoff) in _p52:
+    d = dict(name=nm, price=pr, old=old, cat='العناية الشخصية', size=sz, box=box)
+    if pk: d['pack'] = pk
+    if note: d['note'] = note
+    if uoff: d['unit_off'] = True
+    P[(52, idx)] = d
+
+
 def build():
     out = []
     for (page, idx) in sorted(P):
