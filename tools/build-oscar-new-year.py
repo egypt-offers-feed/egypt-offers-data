@@ -792,7 +792,7 @@ for (idx, nm, pr, old, sz, box, pk, note, uoff) in _p49:
 _p50 = [
     (1, 'لوريال باريس شامبو مغذي ٦٠٠ مل', 189.95, 249.95, '٦٠٠ مل', [4.4, 31.0, 29.4, 28.6], None, "الطباعة: L'ORÉAL PARIS NOURISHING SHAMPOO 600ml", False),
     (2, 'جارنيه سكين أكتيف ميسيلار ماء منظف ٤٠٠ مل', 239.95, 305.95, '٤٠٠ مل', [36.1, 31.0, 30.5, 28.6], None, 'الطباعة: GARNIER SKINACTIVE MICELLAR CLEANSING WATER 400ml', False),
-    (3, 'لوريال باريس هيالورون إكسبيرت كريم نهاري ٥٠ مل', 379.95, 512.95, '٥٠ مل', [69.4, 31.0, 27.2, 28.6], None, "الطباعة: L'ORÉAL PARIS HYALURON EXPERT DAY CREAM 50ml", False),
+    (3, 'لوريال باريس هيالورون إكسبيرت كريم نهاري ٥٠ مل', 379.95, 512.95, '٥٠ مل', [69.4, 31.0, 27.2, 28.6], None, "الطباعة: L'ORÉAL PARIS HYALURON EXPERT DAY CREAM 50ml — ٥٠ مل صغيرة فمفيش سعر وحدة", True),
     (4, 'جارنيه كولور ناتشورالز صبغة شعر دائمة', 119.95, 155.95, '', [60.5, 58.8, 36.1, 23.6], None, 'الطباعة: GARNIER COLOR NATURALS PERMANENT HAIR COLOR — المقاس مش مطبوع', True),
 ]
 for (idx, nm, pr, old, sz, box, pk, note, uoff) in _p50:
