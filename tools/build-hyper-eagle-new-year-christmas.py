@@ -11,7 +11,7 @@ DIR = 'magazines/hyper-eagle/new-year-christmas-offers'
 URL = 'https://www.wowdeals.me/eg/hyper-eagle/catalogs/new-year-christmas-offers'
 START, END = '2027-01-01', '2027-01-13'
 DATE_TEXT = '١ يناير ٢٠٢٧ — ١٣ يناير ٢٠٢٧'
-DAIRY = 'ألبان وأجبان'; SWEET = 'سكر وحلويات'; COLD = 'لحوم باردة'; PANTRY = 'معلبات وعطارة'; MEAT = 'لحوم ودواجن وأسماك'; FROZ = 'مجمدات'; FISH = 'أسماك'
+DAIRY = 'ألبان وأجبان'; SWEET = 'سكر وحلويات'; COLD = 'لحوم باردة'; PANTRY = 'معلبات وعطارة'; MEAT = 'لحوم ودواجن وأسماك'; FROZ = 'مجمدات'; FISH = 'أسماك'; GROC = 'بقالة'
 
 # (name, price, oldPrice, category, size, printedDiscount%)
 P = {
@@ -69,6 +69,20 @@ P = {
  (8,8): ('بشرا ميني استربس ٩٠٠ جم', 99.99, 120.00, FROZ, '', None),
  (8,9): ('بشرا جناح ٦٠٠ جم + بشرا برجر فراخ ٩٠٠ جم', 129.99, 150.00, FROZ, '', None),
  (8,10): ('سوجوردجوس استربيس', 119.99, 135.00, FROZ, '', None),
+ (9,1): ('النعيم ارز ٥ كيلو', 159.99, 175.00, GROC, '٥ كيلو', None),
+ (9,2): ('النعيم ارز', 32.50, 40.00, GROC, '', None),
+ (9,3): ('افندي ارز', 27.99, 30.00, GROC, '', None),
+ (9,4): ('افندي ارز ٥ كيلو', 134.99, 150.00, GROC, '٥ كيلو', None),
+ (9,5): ('ريما مكرونة ٣٥٠ جم', 9.99, 12.00, GROC, '٣٥٠ جم', None),
+ (9,6): ('رويال مكرونة ٣٠٠ جم', 13.99, 15.00, GROC, '٣٠٠ جم', None),
+ (9,7): ('رويال مكرونة', 31.99, 35.00, GROC, '', None),
+ (9,8): ('الاصيل دقيق', 24.99, 28.00, GROC, '', None),
+ (9,9): ('حكايه كاتشب', 34.99, 40.00, PANTRY, '', None),
+ (9,10): ('ملاذي كاتشب', 34.99, 40.00, PANTRY, '', None),
+ (9,11): ('جاردنيو خل ١ لتر', 14.99, 18.00, PANTRY, '١ لتر', None),
+ (9,12): ('ملاذي صلصة ٣٠٠ جم', 27.99, 35.00, PANTRY, '٣٠٠ جم', None),
+ (9,13): ('توليدو فول ٤٠٠ جم × ٣', 39.99, 60.00, PANTRY, '٤٠٠ جم × ٣', None),
+ (9,14): ('ملاذي فول مدمس ٤٠٠ جم', 13.99, 16.00, PANTRY, '٤٠٠ جم', None),
 }
 
 # ص٤ تخطيط مبعتر (٧ كروت) — بوكسات مقاسة بالعين على الصفحة
@@ -112,13 +126,37 @@ OVR = {
              unitPrice=111.10, unitBasis='كجم', unitType='وزن'),
  (8,9): dict(srcBox=[66.8,67.0,33.0,32.5]),
  (8,10): dict(srcBox=[66.8,0.5,33.0,34.5]),
+ # ص٩ تخطيط ٣×٤ (١٢ كارت، اثنين منهم بديلين) — بوكسات مقاسة بالعين
+ (9,1): dict(srcBox=[1.0,0.2,31.5,23.8], size='٥ كيلو', sizeValue=5.0, sizeUnit='kg',
+             unitPrice=32.00, unitBasis='كجم', unitType='وزن'),
+ (9,2): dict(srcBox=[33.6,0.2,31.7,23.8]),
+ (9,3): dict(srcBox=[66.3,0.2,31.7,11.3]),
+ (9,4): dict(srcBox=[66.3,11.5,31.7,12.5]),
+ (9,5): dict(srcBox=[1.0,24.2,31.5,23.6], size='٣٥٠ جم', sizeValue=350.0, sizeUnit='g',
+             unitPrice=28.54, unitBasis='كجم', unitType='وزن'),
+ (9,6): dict(srcBox=[33.6,24.2,31.7,11.7], size='٣٠٠ جم'),
+ (9,7): dict(srcBox=[33.6,35.9,31.7,11.9]),
+ (9,8): dict(srcBox=[66.3,24.2,31.7,23.6]),
+ (9,9): dict(srcBox=[1.0,47.9,31.5,24.4]),
+ (9,10): dict(srcBox=[33.6,47.9,31.7,24.4]),
+ (9,11): dict(srcBox=[66.3,47.9,31.7,24.4], size='١ لتر', sizeValue=1.0, sizeUnit='l',
+             unitPrice=14.99, unitBasis='لتر', unitType='حجم'),
+ (9,12): dict(srcBox=[1.0,72.6,31.5,26.4], size='٣٠٠ جم', sizeValue=300.0, sizeUnit='g',
+             unitPrice=93.30, unitBasis='كجم', unitType='وزن'),
+ (9,13): dict(srcBox=[33.6,72.6,31.7,26.4], packCount=3),
+ (9,14): dict(srcBox=[66.3,72.6,31.7,26.4], size='٤٠٠ جم', sizeValue=400.0, sizeUnit='g',
+             unitPrice=34.98, unitBasis='كجم', unitType='وزن'),
 }
 
 COLS = [(0.5, 23.8), (24.6, 24.5), (49.8, 24.3), (74.6, 24.8)]
 ROWS = [(0.5, 31.8), (33.0, 32.5), (66.0, 33.5)]
 
 def box(page, idx):
+    if 'srcBox' in OVR.get((page, idx), {}):
+        return OVR[(page, idx)]['srcBox']
     c = (idx - 1) % 4; r = (idx - 1) // 4
+    if r >= len(ROWS) or c >= len(COLS):
+        return None
     x, w = COLS[c]; y, h = ROWS[r]
     return [x, y, w, h]
 
