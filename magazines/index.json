@@ -1428,6 +1428,17 @@
   "store": "لولو",
   "title": "مهرجان المشويات BBQ Festival"
  },
+ "lulu/breakfast-festival": {
+  "cover": "p01.jpg",
+  "dir": "magazines/lulu/breakfast-festival",
+  "end": "2027-01-09",
+  "endDate": "2027-01-09",
+  "pages": 3,
+  "srcWeb": "https://www.wowdeals.me/eg/lulu/catalogs/breakfast-festival",
+  "start": "2027-01-02",
+  "store": "لولو",
+  "title": "مهرجان الفطار"
+ },
  "lulu/monday-fresh-1": {
   "dir": "magazines/lulu/monday-fresh-1",
   "end": "2026-12-28",
