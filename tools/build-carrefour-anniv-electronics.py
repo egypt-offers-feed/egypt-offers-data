@@ -428,6 +428,30 @@ P = [
   1349.0, 1999.0, 32, [50, 49, 49, 21], 'الطباعة: Cam 2K — IndoorCam — AI & Alerts — Supports up to 128 GB microSD — ضمان سنة — Eufy'),
  (32, 7, 'فلاشة ميموري كينج ماكس ٣٢ جيجا X02', 'فلاشة ميموري كينج ماكس / KINGMAX USB 2.0 FLASH 32GB X02 — KINGMAX', '', 1,
   319.0, 429.0, 25, [50, 71, 49, 22], 'الطباعة: Flash Memory — 32GB — USB2 — USB 2.0 Flash Drive — ضمان ٥ سنين — KINGMAX'),
+ # ص٣٣ — ٧ صف (ماوسات وكيبوردات)
+ (33, 1, 'ماوس اتش بي بلوتوث MO172', 'ماوس اتش بي بلوتوث / HP MOUSE 240 BT,MO172 — HP', '', 1,
+  699.0, 1299.0, 46, [1, 3, 49, 22], 'الطباعة: Mouse — Bluetooth 5.1 — Wireless — Precise Sensor — 1600 DPI — ضمان سنة — HP'),
+ (33, 2, 'ماوس اتش بي + باد ماوس باندل', 'ماوس اتش بي + باد / BUNDLE MOUSE MO458+MP003 — HP', '', 1,
+  429.0, 699.0, 38, [50, 3, 49, 22], 'الطباعة: Mouse Wireless — ماس + باد ماوس — ضمان سنة — HP'),
+ (33, 3, 'ماوس سبيد لينك لاسلكي', 'ماوس سبيد لينك لاسلكي / SPEEDLINK MOUSE WIRELESS — SPEEDLINK', '', 1,
+  169.0, 399.0, 57, [1, 26, 49, 22], 'الطباعة: Mouse — Wireless — ضمان سنة — SPEEDLINK'),
+ (33, 4, 'ماوس كراش C1000 USB', 'ماوس كراش / CRASH C1000 MOUSE USB COLOR — CRASH', '', 1,
+  49.0, 99.0, 50, [50, 26, 49, 22], 'الطباعة: Mouse — USB — ضمان سنة — CRASH'),
+ (33, 5, 'كيبورد اتش بي + ماوس لاسلكي Combo330', 'كيبورد اتش بي + ماوس لاسلكي / HP.MOUSE.WIRELESS.COMBO330 — HP', '', 1,
+  1349.0, 2299.0, 41, [1, 49, 49, 21], 'الطباعة: Keyboard — Wireless — Mouse — WIRELESS — ضمان سنة — HP'),
+ (33, 6, 'كيبورد كراش X200 + ماوس جيمنج', 'كيبورد كراش + ماوس / Crash X200 Key+Mouse Gam USB Metal — CRASH', '', 1,
+  699.0, 999.0, 30, [50, 49, 49, 21], 'الطباعة: Keyboard — Gaming — Mouse — Gaming — USB Metal — CRASH'),
+ (33, 7, 'كيبورد مانهتن + ماوس لاسلكي KB717', 'كيبورد مانهتن + ماوس لاسلكي / MANHATTAN WILS KEYB MOUS KB717 — Manhattan', '', 1,
+  899.0, 1399.0, 35, [1, 71, 99, 22], 'الطباعة: Keyboard — mouse — WIRELESS — ضمان سنة — MANHATTAN'),
+ # ص٣٤ — ٤ صف (شنط لاب توب)
+ (34, 1, 'شنطة لافنتو ظهر ١٥.٦ + ماوس لاسلكي + منظف', 'شنطة لافنتو ظهر + ماوس + منظف / LAVNTO BAG +LAVNTO MOUSMO55B +CLEANER — LAVENTO', '', 1,
+  1599.0, 2299.0, 30, [1, 3, 49, 35], 'الطباعة: Backpack 15.6" — Bundle Exclusive FREE: ماوس لاسلكي + منظف — LAVENTO'),
+ (34, 2, 'شنطة ايكونز لاب توب ظهر ١٥.٦', 'شنطة ايكونز لاب توب ظهر / ICONZ LAPTOP BAGS ICONZ — ICONZ', '', 1,
+  249.0, 599.0, 58, [50, 3, 49, 35], 'الطباعة: Backpack 15.6" — ICONZ'),
+ (34, 3, 'شنطة لافنتو لاب توب ظهر BG796', 'شنطة لافنتو لاب توب ظهر / LAVVENTO, BACKPACK, 15.6, BG796 — LAVENTO', '', 1,
+  1099.0, 1459.0, 24, [1, 39, 49, 29], 'الطباعة: Backpack 15.6" — BG796 — LAVENTO'),
+ (34, 4, 'شنطة ايترين لاب توب ظهر BBG53B', 'شنطة ايترين لاب توب ظهر / ETRAIN BACKPACK, 15.6 BBG53B — ETRAIN', '', 1,
+  599.0, 799.0, 25, [50, 39, 49, 29], 'الطباعة: Backpack 15.6" — BBG53B — ETRAIN'),
 ]
 
 
