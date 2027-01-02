@@ -282,6 +282,30 @@ P = [
   8888.0, None, None, [15, 73, 11, 7], 'الطباعة: متوفر أيضًا Infinix Smart 20C 4G بـ 8888'),
  (22, 9, 'ريفرسونج ستار 318', 'ريفرسونج / RIVERSONG Phone Star 318 — RIVERSONG', '', 1,
   549.0, 1099.0, 50, [50, 73, 49, 20], 'الطباعة: Feature Phone — Dual SIM — ضمان سنة — RIVERSONG'),
+ # ص٢٣ — ٧ صف (ساعات سمارت)
+ (23, 1, 'كاردو ساعة سمارت U كلاسيك أوربت', 'كاردو ساعة سمارت / CARDOO WATCH U CLASSIC ORBIT — CARDOO', '', 1,
+  4749.0, 6199.0, 23, [1, 3, 49, 27], 'الطباعة: 1.6" AMOLED — Bluetooth — 100+ sports modes — 260 mAh battery — ضمان سنتين — CARDOO — وفيه سعر خاص لعملاء تنجيد ٤٥٢٩ مش عرض الكارت'),
+ (23, 2, 'كاردو ساعة سمارت U سبورت أبيكس', 'كاردو ساعة سمارت / CARDOO WATCH U SPORT APEX — CARDOO', '', 1,
+  4749.0, 6199.0, 23, [50, 3, 49, 27], 'الطباعة: 2.01-inch AMOLED — Bluetooth 5.3 — 300 mAh polymer — 100+ sports modes — ضمان سنتين — CARDOO — وفيه سعر خاص لعملاء تنجيد ٤٥٢٩ مش عرض الكارت'),
+ (23, 3, 'كاردو ساعة سمارت X2 أبيكس', 'كاردو ساعة سمارت / CARDOO WATCH X2 APEX — CARDOO', '', 1,
+  3499.0, 4299.0, 18, [1, 31, 49, 18], 'الطباعة: 2.01" curved AMOLED — Bluetooth 5.3 — HD calling — AI Chatting, AI Watch — 7 days typical battery life — ضمان سنتين — CARDOO'),
+ (23, 4, 'كاردو ساعة سمارت X2 أوربت', 'كاردو ساعة سمارت / CARDOO WATCH X2 ORBIT — CARDOO', '', 1,
+  3499.0, 4299.0, 18, [50, 31, 49, 18], 'الطباعة: 1.6-inch AMOLED — Bluetooth 5.3 — HD calling — AI Chatting, AI Watch — 100+ sports modes — ضمان سنتين — CARDOO'),
+ (23, 5, 'بيت كوينز ساعة سمارت كور ٥', 'بيت كوينز ساعة سمارت / BITKOINZ SMART WATCH Core 5 — BITKOINZ', '', 1,
+  3299.0, 5999.0, 45, [1, 49, 49, 22], 'الطباعة: 1.43" AMOLED Display — 14 ATM Water resistance — Activity & Health — 350 mAh — ضمان سنة — BITKOINZ — فقط في كارفور'),
+ (23, 6, 'بيت كوينز ساعة سمارت فيوتشر AI', 'بيت كوينز ساعة سمارت / BITKOINZ SMART WATCH Future AI — BITKOINZ', '', 1,
+  2999.0, 5499.0, 45, [50, 49, 49, 22], 'الطباعة: 1.43" AMOLED Display — AI Powered by ChatGPT — 24/7 Activity & Health — 200 mAh — ضمان سنة — BITKOINZ'),
+ (23, 7, 'سمارت جيت ساعة + سماعة ايربودز برو S1L بينك', 'سمارت جيت ساعة + سماعة ايربودز / S-G TWS PURE PRO+WATCH S1L PINK — S-G', '', 1,
+  2888.0, 4999.0, 42, [50, 73, 49, 20], 'الطباعة: باقة ساعة + سماعة — 1.32-inch AMOLED display — Bluetooth — 250 mAh battery — up to 15 days standby — ضمان سنة'),
+ # ص٢٤ — ٤ صف
+ (24, 1, 'ريفرسونج ساعة سمارت Watch 9 MAX', 'ريفرسونج ساعة سمارت / RIVERSONG SMARTWATCH 9 MAX SG — RIVERSONG', '', 1,
+  2199.0, 4199.0, 47, [1, 3, 49, 45], 'الطباعة: 1.43" AMOLED display — Bluetooth 5.3 — 300 mAh — roughly 7-10 days — ضمان سنة — RIVERSONG'),
+ (24, 2, 'بيت كوينز ساعة سمارت + ايربودز أبيض', 'بيت كوينز ساعة + ايربودز / BITKOINZ SMART WATCH + TWS WHITE — BITKOINZ', '', 1,
+  1399.0, 2999.0, 53, [50, 3, 49, 45], 'الطباعة: 2.01" Aluminium Alloy — 100+ Sport Modes — 250 mAh — ضمان سنة — BITKOINZ — فقط في كارفور'),
+ (24, 3, 'انفينكس ساعة سمارت XW4', 'انفينكس ساعة سمارت / INFINIX SMART WATCH XW4 — INFINIX', '', 1,
+  1249.0, 2099.0, 40, [1, 49, 49, 44], 'الطباعة: 1.39-2.01" display — Bluetooth 5.3 calling — 300 mAh battery — 100+ sports modes — ضمان سنة — INFINIX'),
+ (24, 4, 'ريفرسونج ساعة سمارت', 'ريفرسونج ساعة سمارت / RIVERSONG WATCH RIVERSONG — RIVERSONG', '', 1,
+  1599.0, 2999.0, 46, [50, 49, 49, 44], 'الطباعة: 1.43" AMOLED — AI Voice ASS — Up to 7 days — ضمان سنة — RIVERSONG'),
 ]
 
 
