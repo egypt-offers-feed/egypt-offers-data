@@ -116,6 +116,24 @@ P = [
   37999.0, 51999.0, 26, [1, 73, 49, 20], 'الطباعة: 75" — 4K ULTRA HD — Google TV — 120Hz — Bluetooth 5.1 — 4 HDMI — 2 USB — Haier'),
  (8, 6, 'تليفزيون LED ٧٥ بوصة U8000H', 'تليفزيون إل إي دي / LED TV 75" U8000H — Samsung', '٧٥ بوصة', 1,
   35999.0, 50999.0, 29, [50, 73, 49, 20], 'الطباعة: 75" — Crystal UHD — 3 HDMI — USB — Built in Receiver — Samsung'),
+ # ص٩ — ٤ صف (٣ كروت + ١ متوفر أيضًا)
+ (9, 1, 'تليفزيون كوليد ٥٥ بوصة M450RP', 'تليفزيون كوليد / QLED TV 55" M450RP — TOSHIBA', '٥٥ بوصة', 1,
+  18999.0, 34999.0, 45, [1, 3, 82, 21], 'الطباعة: 55" — 4K QLED — Dolby Vision Atmos — REGZA Power Audio — 3 HDMI — 2 USB — 120Hz — TOSHIBA — فقط في كارفور'),
+ (9, 2, 'تليفزيون كوليد ٦٥ بوصة (متوفر أيضًا)', 'تليفزيون كوليد / QLED TV 65" — TOSHIBA', '٦٥ بوصة', 1,
+  25999.0, None, None, [86, 13, 13, 5], 'الطباعة: متوفر أيضًا 65 بوصة QLED بـ 25999'),
+ (9, 3, 'تليفزيون QNED ٥٥ بوصة QNED 7FB6T', 'تليفزيون كيونيد / QNED TV 55" QNED 7FB6T — LG', '٥٥ بوصة', 1,
+  25499.0, 50999.0, 50, [1, 26, 82, 42], 'الطباعة: 55" — evo AI Mini LED — Dynamic QNED Color Pro — Dolby Atmos — α8 AI Processor Gen3 — 4K ULTRA HD — 4 HDMI — LG'),
+ (9, 4, 'تليفزيون أوليد ٥٥ بوصة S85H', 'تليفزيون أوليد / OLED TV 55" S85H — Samsung', '٥٥ بوصة', 1,
+  52999.0, 95999.0, 44, [1, 72, 82, 21], 'الطباعة: 55" — OLED — 4K ULTRA HD — 4 HDMI — 2 USB — Built in Receiver — Samsung'),
+ # ص١٠ — ٤ صف (منهم باقتين)
+ (10, 1, 'تليفزيون كوليد ٦٥ بوصة H65Q80GUX', 'تليفزيون كوليد / QLED TV 65" H65Q80GUX — Haier', '٦٥ بوصة', 1,
+  26999.0, 38999.0, 30, [1, 3, 82, 21], 'الطباعة: 65" — Google TV — 120Hz — Game Mode — AI Picture Quality — 4K ULTRA HD — 4 HDMI — Haier'),
+ (10, 2, 'تليفزيون QNED ٦٥ بوصة QNED 7FB6T', 'تليفزيون كيونيد / QNED TV 65" QNED 7FB6T — LG', '٦٥ بوصة', 1,
+  31599.0, 64999.0, 51, [1, 26, 82, 22], 'الطباعة: 65" — evo AI Mini LED — Dynamic QNED Color Pro — Dolby Atmos — α8 AI Processor Gen3 — 4K ULTRA HD — 4 HDMI — LG'),
+ (10, 3, 'تليفزيون أوليد فريم ٦٥ بوصة + مسرح منزلي سامسونج', 'تليفزيون كوليد فريم + مسرح منزلي / OLED FRAME 65" LS03H + MUSIC FRAME — Samsung', '٦٥ بوصة', 1,
+  65999.0, 77999.0, 15, [1, 49, 98, 22], 'الطباعة: باقة — OLED FRAME 65" LS03H + MUSIC FRAME — 4K ULTRA HD — 4 HDMI — Samsung'),
+ (10, 4, 'تليفزيون أوليد ٦٥ بوصة S85H + ساوند بار B450', 'تليفزيون أوليد + ساوند بار / OLED TV 65" S85H + Sound bar B450 — Samsung', '٦٥ بوصة', 1,
+  69999.0, 118999.0, 41, [1, 73, 98, 20], 'الطباعة: باقة — OLED TV 65" S85H + Sound bar Samsung B450 — 4K ULTRA HD — Samsung'),
 ]
 
 
