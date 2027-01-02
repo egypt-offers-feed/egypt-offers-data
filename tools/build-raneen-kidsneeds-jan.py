@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""رنين — «عروض يناير: احتياجات الأطفال» (raneen/january-kids-toys-needs-offers-1).
+٤٥ صفحة · ٣١ ديسمبر ٢٠٢٦ حتى ٤ يناير ٢٠٢٧. ص١ الغلاف (مفيش منتجات).
+كل كارت مطبوع = صف. --apply يضيف الجديد بس (مفيش full replacement)."""
+import json, sys
+
+DIR = 'magazines/raneen/january-kids-toys-needs-offers-1'
+WEB = 'https://www.wowdeals.me/eg/raneen/catalogs/january-kids-toys-needs-offers-1'
+START, END = '2026-12-31', '2027-01-04'
+DATETEXT = 'عروض يناير — احتياجات الأطفال — من ٣١ ديسمبر ٢٠٢٦ حتى ٤ يناير ٢٠٢٧'
+FLYER = 'عروض يناير — احتياجات الأطفال'
+CAT = 'حاجات الأطفال'
+
+# (page, idx, name, size, sizeValue, packCount, price, oldPrice, box[x,y,w,h], sizeNote)
+P = [
+ # ص٢ — سكوتر بلاستيك لامبورجيني (كارت واحد)
+ (2, 1, 'سكوتر بلاستيك لامبورجيني', '', None, None, 1299.0, 1635.0, [2, 20, 96, 75],
+  'الطباعة: ٣ عجلات - صوت وضوء - عجل عريض راير - أشكال وألوان مختلفة'),
+ # ص٣ — سيارة شحن TREX Rider (كارت واحد)
+ (3, 1, 'سيارة شحن TREX Rider', '', None, None, 2499.0, 3399.0, [2, 22, 96, 74],
+  'الطباعة: تحكم ريموت USB - ضوء هزاز بلاستيك - بطارية'),
+ # ص٤ — جهاز كروت تعليم (كارت واحد)
+ (4, 1, 'جهاز كروت تعليم', '', None, None, 99.0, 312.0, [2, 22, 96, 74],
+  'الطباعة: مكبر صوت إنجليزي و عربي - شاحن - بلاستيك - ألوان'),
+]
+
+
+def row(page, idx, name, size, sv, pack, price, old, box, note):
+    return {
+        'store': 'رنين', 'name': name, 'price': price, 'oldPrice': old,
+        'startDate': START, 'endDate': END, 'dateText': DATETEXT, 'endType': 'date',
+        'category': CAT, 'image': '', 'size': size, 'alsoAt': [],
+        'srcPage': DIR + '/p%02d' % page, 'flyerFile': DIR + '/p%02d.jpg' % page,
+        'srcBox': box, 'pageNo': page, 'srcWeb': WEB,
+        'id': 'raneen-kidsneeds31-p%02d-%02d' % (page, idx), 'flyer': FLYER,
+        'namePrinted': '', 'printedDiscount': None, 'printedSavings': None,
+        'sizeNote': note, 'packCount': pack,
+        'sizeValue': (float(sv) if sv is not None else None),
+        'sizeUnit': ('pcs' if sv is not None else None),
+        'unitBasis': ('قطعة' if sv is not None else None),
+        'unitType': ('عدد' if sv is not None else None),
+        'unitPrice': (round(price / sv, 2) if sv else None),
+        'discountCalc': (round((old - price) / old * 100, 1) if old else None),
+    }
+
+
+def rows():
+    return [row(*p) for p in P]
+
+
+if __name__ == '__main__':
+    new = rows()
+    if '--apply' in sys.argv:
+        data = json.load(open('offers.json', encoding='utf-8'))
+        offers = data['offers'] if isinstance(data, dict) else data
+        have = {str(r.get('id', '')) for r in offers}
+        fresh = [r for r in new if r['id'] not in have]
+        print('skipped', len(new) - len(fresh), 'already present')
+        offers.extend(fresh)
+        if isinstance(data, dict):
+            data['offers'] = offers
+            payload = data
+        else:
+            payload = offers
+        open('offers.json', 'w', encoding='utf-8').write(json.dumps(payload, ensure_ascii=False, separators=(',', ':')))
+        print('appended', len(fresh), 'total', len(offers))
+    else:
+        for r in new:
+            print(r['id'], r['name'], r['price'], '/', r['oldPrice'], '| unit', r['unitPrice'], '| disc', r['discountCalc'])
