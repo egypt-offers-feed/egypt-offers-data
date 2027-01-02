@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""هايبر وان — «عروض رأس السنة ٢٠٢٧» (hyper-one/new-year-offers-2027).
+٢٤ صفحة · ١–١٠ يناير ٢٠٢٧ أو حتى نفاد الكمية.
+ص١ الغلاف · ص٢ صفحة ياميش رمضان (براند بدون أسعار) · ص٣ كرتونتي الخير · ص٤ بقالة.
+كل كارت مطبوع = صف. --apply يضيف الجديد بس (مفيش full replacement)."""
+import json, os, sys
+from collections import OrderedDict
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STORE = 'هايبر وان'
+DIR = 'magazines/hyper-one/new-year-offers-2027'
+URL = 'https://www.wowdeals.me/eg/hyper-one/catalogs/new-year-offers-2027'
+START, END = '2027-01-01', '2027-01-10'
+DATE_TEXT = '١ يناير ٢٠٢٧ — ١٠ يناير ٢٠٢٧ أو حتى نفاد الكمية'
+FLYER = 'عروض رأس السنة ٢٠٢٧'
+DAIRY = 'ألبان وأجبان'
+MEAT = 'لحوم ودواجن وأسماك'
+VEG = 'خضار وفاكهة'
+OIL = 'زيوت وسمن'
+GROC = 'بقالة'
+FROZ = 'مجمدات'
+SWEET = 'حلويات'
+CANNED = 'معلبات وعطارة'
+CLEAN = 'منظفات'
+MISC = 'عروض متنوعة'
+PAPER = 'مناديل وورقيات'
+PERSONAL = 'العناية الشخصية'
+HOUSE = 'منزل وأجهزة'
+BAKERY = 'مخبوزات'
+AVAIL = 'متاح فى بعض الفروع'
+
+# (page, idx) -> (name, price, oldPrice, saveEGP, category, size, sizeValue, sizeUnit, unitPrice)
+P = {
+ # ---- ص٣ — كرتونتا الخير (باقة = صف واحد، المقاس مش مجموع) ----
+ (3,1): ('كرتونة الخير الوسط', 230.00, None, None, GROC, '', None, None, None),
+ (3,2): ('كرتونة الخير الكبيرة', 355.00, None, None, GROC, '', None, None, None),
+ # ---- ص٤ — بقالة (٦ كروت، ٢×٣) ----
+ (4,1): ('بن سحابة ابو عوف ٢٠٠ جم أنواع', 198.95, 260.45, None, GROC, '٢٠٠ جم', 200.0, 'g', 994.75),
+ (4,2): ('شاي ناعم الكبوس ٢٠٠ جم', 65.00, 98.95, None, GROC, '٢٠٠ جم', 200.0, 'g', 325.00),
+ (4,3): ('شاي كرك مورا سريع الذوبان كيس ٣٠ جم ١٠ ق', 137.95, 154.95, None, GROC, '٣٠ جم', None, None, None),
+ (4,4): ('سحلب فاخر فايف مينيتس ١٦٥ جم', 22.45, 32.95, None, GROC, '١٦٥ جم', 165.0, 'g', 136.06),
+ (4,5): ('هوت شوكليت يلا شوكو كلاسيك بندق ساشيت ٣٠ جم', 15.95, 18.95, None, GROC, '٣٠ جم', None, None, None),
+ (4,6): ('قهوة ميكس ريدي كاب ٣*١ ١٢ ظرف', 69.95, 82.95, None, GROC, '١٢ ظرف', None, None, None),
+}
+
+OVR = {
+ # ص٣
+ (3,1): {'sizeNote': 'باقة: أرز ١ كجم + سكر ١ كجم + مكرونة ٣٠٠ جم + زيت خليط ٧٠٠ مل + سمن ٣٠٠ جم + فول ٥٠٠ جم + صلصة ٢٨٠ جم + شاي ٤٠ جم'},
+ (3,2): {'sizeNote': 'باقة: أرز ٢ كجم + سكر ٢ كجم + مكرونة ٣×٣٠٠ جم + زيت خليط ٧٠٠ مل + سمن ٣٠٠ جم + فول ٥٠٠ جم + عدس ٥٠٠ جم + صلصة ٢٨٠ جم + شاي ٤٠ جم + بلح ناشف ١ كجم'},
+ # ص٤
+ (4,3): {'packCount': 10, 'sizeNote': 'كيس ٣٠ جم = ١٠ قطع'},
+ (4,5): {'sizeNote': '٣٠ جم أقل من ٥٠ جم — من غير سعر وحدة'},
+ (4,6): {'packCount': 12, 'sizeNote': '٣×١ — ١٢ ظرف'},
+}
+
+# صندوق كل كارت: [x, y, w, h] بالنسبة المئوية
+COLS = [(2.0, 46.0), (48.0, 50.0)]
+ROWS = [(3.0, 30.0), (33.0, 33.0), (66.0, 31.0)]
+BOX_PAGE = {
+    # ص٣: كرتونتين جنب بعض
+    3: {1: [20, 22, 36, 50], 2: [57, 22, 39, 50]},
+}
+
+
+def box(page, idx):
+    if page in BOX_PAGE and idx in BOX_PAGE[page]:
+        return BOX_PAGE[page][idx]
+    x, w = COLS[(idx - 1) % 2]
+    y, h = ROWS[(idx - 1) // 2]
+    return [x, y, w, h]
+
+
+def build():
+    out = []
+    for key in sorted(P):
+        page, idx = key[0], key[1]
+        var = key[2] if len(key) > 2 else 1
+        name, price, old, save, cat, size, sv, su, up = P[key]
+        r = OrderedDict()
+        r['store'] = STORE
+        r['name'] = name
+        r['price'] = float(price)
+        r['oldPrice'] = float(old) if old else None
+        r['startDate'] = START
+        r['endDate'] = END
+        r['dateText'] = DATE_TEXT
+        r['endType'] = 'until_stock'
+        r['category'] = cat
+        r['image'] = ''
+        r['size'] = size
+        r['alsoAt'] = []
+        r['srcPage'] = '%s/p%02d' % (DIR, page)
+        r['flyerFile'] = '%s/p%02d.jpg' % (DIR, page)
+        r['srcBox'] = box(page, idx)
+        r['pageNo'] = page
+        r['srcWeb'] = URL
+        r['id'] = 'ho-ny-p%02d-%02d' % (page, idx) + ('-%d' % var if var > 1 else '')
+        r['flyer'] = FLYER
+        r['printedDiscount'] = None
+        r['printedSavings'] = float(save) if save else None
+        r['packCount'] = None
+        r['unitPrice'] = float(up) if up else None
+        if up:
+            r['sizeValue'] = sv
+            r['sizeUnit'] = su
+            r['unitBasis'] = 'كجم' if su == 'g' else 'لتر'
+            r['unitType'] = 'وزن' if su == 'g' else 'حجم'
+        o = OVR.get(key, OVR.get((page, idx), {}))
+        if o:
+            r.update(o)
+        r['discountCalc'] = round((old - price) * 100.0 / old, 1) if old else None
+        out.append(r)
+    return out
+
+
+if __name__ == '__main__':
+    rows = build()
+    p = os.path.join(HERE, 'offers.json')
+    if '--apply' in sys.argv:
+        data = json.load(open(p, encoding='utf-8'))
+        offers = data['offers'] if isinstance(data, dict) else data
+        have = {str(o.get('id', '')) for o in offers}
+        fresh = [r for r in rows if r['id'] not in have]
+        print('skipped', len(rows) - len(fresh), 'already present')
+        offers.extend(fresh)
+        if isinstance(data, dict):
+            data['offers'] = offers
+            payload = data
+        else:
+            payload = offers
+        open(p, 'w', encoding='utf-8').write(json.dumps(payload, ensure_ascii=False, separators=(',', ':')))
+        print('appended', len(fresh), 'total', len(offers))
+    else:
+        for r in rows:
+            print(r['id'], r['name'], r['price'], r['oldPrice'], r['unitPrice'], r['srcBox'])
