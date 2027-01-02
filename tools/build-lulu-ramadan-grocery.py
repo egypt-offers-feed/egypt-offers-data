@@ -158,7 +158,7 @@ P = {
  (19,1): ('مكعبات لحم بقري بالدسم بلدي ١ كجم', 'Baladi Beef Cubes With Fat 1kg', 409.95, 489.95, 16, 'لحوم ودواجن', '١ كجم', None),
  (19,2): ('مفروم لحم بقري بالدسم بلدي ١ كجم', 'Baladi Beef Mince With Fat 1kg', 399.95, 449.95, 11, 'لحوم ودواجن', '١ كجم', None),
  (19,3): ('عرق تريبيانكو بلدي ١ كجم', 'Baladi Beef Eye Round 1kg', 540.00, 599.95, None, 'لحوم ودواجن', '١ كجم', None),
- (19,4): ('شهد دجاجة فريش وزن ١٠٠٠-١١٠٠ جم', 'Shahd Fresh Chicken 1000-1100g', 195.00, 220.00, 11, 'لحوم ودواجن', '', None),
+ (19,4): ('شهد دجاجة فريش ١٠٠٠-١١٠٠ جم', 'Shahd Fresh Chicken 1000-1100g', 195.00, 220.00, 11, 'لحوم ودواجن', '١٠٠٠-١١٠٠ جم', None),
  (19,5): ('بط فريش ١ كجم', 'Fresh Duck 1kg', 119.95, 135.00, 11, 'لحوم ودواجن', '١ كجم', None),
  (19,6): ('اوراك ديك رومي ١ كجم', 'Fresh Turkey Leg 1kg', 164.95, 179.00, None, 'لحوم ودواجن', '١ كجم', None),
  (19,7): ('سمك بوري فريش ١ كجم', 'Fresh Mullet 1kg', 169.95, 189.95, None, 'أسماك', '١ كجم', None),
@@ -232,6 +232,9 @@ def build():
         r['packCount'] = pack; r['unitPrice'] = None; r['discountCalc'] = calc
         if size == '١ كجم':
             r['unitPrice'] = float(price); r['unitBasis'] = 'كجم'; r['unitType'] = 'وزن'
+            r['sizeUnit'] = 'g'; r['sizeValue'] = 1000.0
+        elif size == '١٠٠٠-١١٠٠ جم':
+            r['unitPrice'] = round(float(price) * 1000.0 / 1000.0, 2); r['unitBasis'] = 'كجم'; r['unitType'] = 'وزن'
             r['sizeUnit'] = 'g'; r['sizeValue'] = 1000.0
         elif size == '١ لتر':
             r['unitPrice'] = float(price); r['unitBasis'] = 'لتر'; r['unitType'] = 'حجم'
