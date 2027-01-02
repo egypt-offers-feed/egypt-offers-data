@@ -668,6 +668,19 @@ P = [
   6666.0, 7999.0, 16, [34, 63, 32, 31], 'الطباعة: 2000W — 3L Dust container — Cord storage — 2 Years warranty — KENWOOD'),
  (46, 9, 'مكنسة توشيبا ٢٠٠٠ وات', 'مكنسة توشيبا / TOSHIBA Vacuum Cleaner 2000W — TOSHIBA', '', 1,
   5999.0, 6999.0, 14, [67, 63, 32, 31], 'الطباعة: 2000W — Bagless — Large dust container — Cord storage — 1Year warranty — TOSHIBA'),
+ # ص٤٧ — ٦ صف (تصفيف شعر وحلاقة) — ص٤٨ صفحة بطاقات هدايا، صفر صف
+ (47, 1, 'مصفف شعر وهل WAHL', 'مصفف شعر وهل / WAHL Hair Styler — WAHL', '', 1,
+  1999.0, 2298.94, 13, [1, 3, 32, 45], 'الطباعة: 220°C - 2*1 — Adjustable heat — Argan Technology — Ceramic LED display — 1 Year warranty — WAHL'),
+ (47, 2, 'فرشاة شعر راشبوش', 'فرشاة شعر راشبوش / RUSHBUSH Hair Brush — RUSHBUSH', '', 1,
+  3499.0, 3999.0, 12, [34, 3, 32, 45], 'الطباعة: Up to 230°C — LCD Screen — Ionic Technology — Tourmaline Ceramic Plating — 2 Years warranty — RUSHBUSH'),
+ (47, 3, 'فرشاة شعر راشبوش ١٢٠٠ وات', 'فرشاة شعر راشبوش / RUSHBUSH Hair Brush 1200W — RUSHBUSH', '', 1,
+  2499.0, 3999.0, 37, [67, 3, 32, 45], 'الطباعة: 1200W Motor — Ceramic Coating — 3 Heat/2 Speed Settings — 2 Years warranty — RUSHBUSH'),
+ (47, 4, 'ماكينة حلاقة متعددة وهل', 'ماكينة حلاقة متعددة وهل / WAHL Multi Groomer — WAHL', '', 1,
+  2111.0, 2599.0, 18, [1, 49, 32, 45], 'الطباعة: Facial hair — Mustache — Beard — Ear Nose — body chest — Rechargeable — 1 Year warranty — WAHL'),
+ (47, 5, 'ماكينة حلاقة متعددة وهل ترايم نينجا', 'ماكينة حلاقة متعددة وهل / WAHL Multi Groomer Trimm-ninja — WAHL', '', 1,
+  2099.0, 2499.0, 16, [34, 49, 32, 45], 'الطباعة: Cordless — Wet & dry — Beard & body — 1 Year warranty — TRIMM NINJA — WAHL'),
+ (47, 6, 'مجفف شعر راشبوش ٢٠٠٠ وات', 'مجفف شعر راشبوش / RUSHBUSH Hair Dryer 2000W — RUSHBUSH', '', 1,
+  1899.0, 2999.0, 36, [67, 49, 32, 45], 'الطباعة: 2000W — 2000 Watt — Foldable Handle — Dual Safety Protection — 2 Years warranty — RUSHBUSH'),
 ]
 
 
