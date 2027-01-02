@@ -134,6 +134,24 @@ P = [
   65999.0, 77999.0, 15, [1, 49, 98, 22], 'الطباعة: باقة — OLED FRAME 65" LS03H + MUSIC FRAME — 4K ULTRA HD — 4 HDMI — Samsung'),
  (10, 4, 'تليفزيون أوليد ٦٥ بوصة S85H + ساوند بار B450', 'تليفزيون أوليد + ساوند بار / OLED TV 65" S85H + Sound bar B450 — Samsung', '٦٥ بوصة', 1,
   69999.0, 118999.0, 41, [1, 73, 98, 20], 'الطباعة: باقة — OLED TV 65" S85H + Sound bar Samsung B450 — 4K ULTRA HD — Samsung'),
+ # ص١١ — ٤ صف (٧٥/٧٧/٨٣ بوصة — ٣ باقت)
+ (11, 1, 'تليفزيون QNED ٧٥ بوصة QNED 7FB6T', 'تليفزيون كيونيد / QNED TV 75" QNED 7FB6T — LG', '٧٥ بوصة', 1,
+  42999.0, 79999.0, 46, [1, 3, 82, 21], 'الطباعة: 75" — evo AI Mini LED — Dynamic QNED Color Pro — Dolby Atmos — α8 AI Processor Gen3 — 4K ULTRA HD — 4 HDMI — LG'),
+ (11, 2, 'تليفزيون أوليد فريم ٧٥ بوصة + مسرح منزلي سامسونج', 'تليفزيون أوليد فريم + مسرح منزلي / OLED FRAME 75" LS03H + MUSIC FRAME Samsung Sound — Samsung', '٧٥ بوصة', 1,
+  79999.0, 112999.0, 29, [1, 26, 98, 22], 'الطباعة: باقة — OLED FRAME 75" LS03H + MUSIC FRAME Samsung Sound — 4K ULTRA HD — 4 HDMI — Samsung'),
+ (11, 3, 'تليفزيون أوليد ٧٧ بوصة S85H + مسرح منزلي سامسونج', 'تليفزيون أوليد + مسرح منزلي / OLED TV 77" S85H + MUSIC FRAME Samsung Sound bar — Samsung', '٧٧ بوصة', 1,
+  139999.0, 184999.0, 24, [1, 49, 98, 22], 'الطباعة: باقة — OLED TV 77" S85H + MUSIC FRAME Samsung Sound bar — 4K ULTRA HD — Samsung'),
+ (11, 4, 'تليفزيون أوليد ٨٣ بوصة S85H + مسرح منزلي سامسونج', 'تليفزيون أوليد + مسرح منزلي / OLED 83" S85H + MUSIC FRAME Samsung Sound bar — Samsung', '٨٣ بوصة', 1,
+  179999.0, 249999.0, 28, [1, 73, 98, 20], 'الطباعة: باقة — OLED 83" S85H + MUSIC FRAME Samsung Sound bar — 4K ULTRA HD — 4 HDMI — OLED — Samsung'),
+ # ص١٢ — ٤ صف (٨٥ بوصة)
+ (12, 1, 'تليفزيون سمارت LED ٨٥ بوصة C350RP', 'تليفزيون إل إي دي / LED TV 85" C350RP — TOSHIBA', '٨٥ بوصة', 1,
+  47999.0, 74999.0, 36, [1, 3, 98, 21], 'الطباعة: 85" — SMART TV C350 — REGZA Engine ZR — REGZA Power Audio — AI 4K Clarity — Designed to Japan — TOSHIBA'),
+ (12, 2, 'تليفزيون سمارت LED ٨٥ بوصة U8000H', 'تليفزيون إل إي دي / LED TV 85" U8000H — Samsung', '٨٥ بوصة', 1,
+  54999.0, 76999.0, 28, [1, 26, 98, 22], 'الطباعة: 85" — Crystal UHD — 4K ULTRA HD — 3 HDMI — 2 USB — Built in Receiver — Samsung'),
+ (12, 3, 'تليفزيون كوليد ٨٥ بوصة H85S80GU', 'تليفزيون كوليد / OLED TV 85" H85S80GU — Haier', '٨٥ بوصة', 1,
+  58999.0, 79999.0, 26, [1, 49, 98, 22], 'الطباعة: 85" — QLED — Google TV — Game Mode — Gaming-120Hz — AI Picture Quality — Bluetooth 5.1 — 4 HDMI — Haier'),
+ (12, 4, 'تليفزيون QNED ٨٥ بوصة QNED 7FB6T', 'تليفزيون كيونيد / QNED TV 85" QNED 7FB6T — LG', '٨٥ بوصة', 1,
+  67499.0, 119999.0, 43, [1, 73, 98, 20], 'الطباعة: 85" — evo AI Mini LED — Dynamic QNED Color Pro — Dolby Atmos — α8 AI Processor Gen3 — 4K ULTRA HD — 4 HDMI — LG'),
 ]
 
 
