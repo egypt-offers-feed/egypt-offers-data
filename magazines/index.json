@@ -2233,6 +2233,16 @@
   "srcWeb": "https://www.wowdeals.me/eg/royal-house-supermarket/catalogs/weekend-offers-1",
   "start": "2026-12-31"
  },
+ "samy-salama/new-year-offers": {
+  "cover": "p01.jpg",
+  "dir": "magazines/samy-salama/new-year-offers",
+  "end": "2027-01-15",
+  "endDate": "2027-01-15",
+  "pages": 39,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-samy-salama-sons/catalogs/new-year-offers",
+  "store": "سامي سلامة",
+  "title": "عروض السنة الجديدة"
+ },
  "seoudi-supermarket/new-year-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/seoudi-supermarket/new-year-offers",
