@@ -1139,6 +1139,19 @@
   "start": "2026-12-28",
   "store": "هايبر بنده"
  },
+ "hyper-panda/sunday-savings-station-bakery": {
+  "cover": "p01.jpg",
+  "dateText": "٣ يناير ٢٠٢٧",
+  "dir": "magazines/hyper-panda/sunday-savings-station-bakery",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "pages": 6,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-panda/catalogs/sunday-savings-station-bakery",
+  "start": "2027-01-03",
+  "startDate": "2027-01-03",
+  "store": "هايبر بنده",
+  "title": "محطة توفير الأحد – المخبوزات"
+ },
  "hyper-panda/weekend-offers-3": {
   "cover": "p01.jpg",
   "dir": "magazines/hyper-panda/weekend-offers-3",
@@ -1287,6 +1300,19 @@
   "start": "2027-01-01",
   "store": "كازيون",
   "title": "عروض اليوم الواحد"
+ },
+ "kazyon/one-day-offers-milk-tuna-oxi": {
+  "cover": "p01.jpg",
+  "dateText": "٣ يناير ٢٠٢٧ فقط",
+  "dir": "magazines/kazyon/one-day-offers-milk-tuna-oxi",
+  "end": "2027-01-03",
+  "endDate": "2027-01-03",
+  "pages": 3,
+  "srcWeb": "https://www.wowdeals.me/eg/kazyon/catalogs/one-day-offers-milk-tuna-oxi",
+  "start": "2027-01-03",
+  "startDate": "2027-01-03",
+  "store": "كازيون",
+  "title": "عروض اليوم الواحد – حليب وتونة وأوكسي"
  },
  "kazyon/one-day-offers-persil-oil-eggs": {
   "cover": "p01.jpg",
