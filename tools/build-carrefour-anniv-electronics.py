@@ -152,6 +152,26 @@ P = [
   58999.0, 79999.0, 26, [1, 49, 98, 22], 'الطباعة: 85" — QLED — Google TV — Game Mode — Gaming-120Hz — AI Picture Quality — Bluetooth 5.1 — 4 HDMI — Haier'),
  (12, 4, 'تليفزيون QNED ٨٥ بوصة QNED 7FB6T', 'تليفزيون كيونيد / QNED TV 85" QNED 7FB6T — LG', '٨٥ بوصة', 1,
   67499.0, 119999.0, 43, [1, 73, 98, 20], 'الطباعة: 85" — evo AI Mini LED — Dynamic QNED Color Pro — Dolby Atmos — α8 AI Processor Gen3 — 4K ULTRA HD — 4 HDMI — LG'),
+ # ص١٣ — ٤ صف (٩٨/١٠٠ بوصة — باقتان)
+ (13, 1, 'تليفزيون سمارت LED ٩٨ بوصة U9000H', 'تليفزيون إل إي دي / LED TV 98" U9000H — Samsung', '٩٨ بوصة', 1,
+  99999.0, 177999.0, 43, [1, 3, 98, 21], 'الطباعة: 98" — Crystal UHD — 4K ULTRA HD — 4 HDMI — 2 USB — Built in Receiver — Samsung'),
+ (13, 2, 'تليفزيون ميني ليد ١٠٠ بوصة M90H + مكبر صوت ST40 F', 'تليفزيون كوليد فريم + مكبر صوت / Mini LED 100" M90H + Samsung Sound Tower ST40 F — Samsung', '١٠٠ بوصة', 1,
+  179999.0, 216999.0, 17, [1, 26, 98, 22], 'الطباعة: باقة — Mini LED 100" M90H + Samsung Sound Tower ST40 F — 4K ULTRA HD — 4 HDMI — 2 USB — Samsung'),
+ (13, 3, 'تليفزيون ميني ليد ١٠٠ بوصة H100S90FUX', 'تليفزيون مينى ليد / MINI LED TV 100" H100S90FUX — Haier', '١٠٠ بوصة', 1,
+  199999.0, 329999.0, 39, [1, 49, 98, 22], 'الطباعة: 100" — Mini LED — Google TV — AI Picture Quality — Motion Estimation — Bluetooth 5.1 — 4 HDMI — Haier'),
+ (13, 4, 'تليفزيون كيونيد ١٠٠ بوصة QN80H + مكبر صوت ST50', 'تليفزيون كيونيد + مكبر صوت / QNED 100" QN80H + Samsung Sound Tower ST50 — Samsung', '١٠٠ بوصة', 1,
+  279999.0, 431999.0, 35, [1, 73, 98, 20], 'الطباعة: باقة — QNED 100" QN80H + Samsung Sound Tower ST50 — Neo QLED — 4K ULTRA HD — 4 HDMI — 2 USB — Samsung'),
+ # ص١٤ — ٥ صف (أنظمة صوت)
+ (14, 1, 'ساوند بار جي بي إل SB550', 'جي بي إل ساوند بار / JBL SOUNDBAR SB550 WLS BLACK — JBL', '', 1,
+  12599.0, 16999.0, 25, [1, 3, 98, 21], 'الطباعة: 3.1-channel cinematic soundbar — 5.25-inch wireless subwoofer — Up to 250W output power — Bluetooth 5.3 — JBL'),
+ (14, 2, 'زيروتك سماعة ٨ بوصة P8D', 'زيروتك سماعة خارجية / ZEROTECH SPEAKER 8" P8D — ZEROTECH', '', 1,
+  8499.0, 11499.0, 26, [1, 26, 49, 22], 'الطباعة: 8 بوصة — Bluetooth 5.3 — Battery 7000mAh — 50W x2 power output — Dual 8-inch speakers — ضمان ١٨ شهر'),
+ (14, 3, 'زيروتك سماعة ٨ بوصة ترولي P8DT', 'زيروتك سماعة خارجية ترولي / ZEROTECH SPEAKER 8" TROLLEY P8DT — ZEROTECH', '', 1,
+  9499.0, 12999.0, 26, [50, 26, 49, 22], 'الطباعة: 8 بوصة — Bluetooth 5.3 — 100W output — USB/TF card/AUX/FM radio — Trolley — ضمان ١٨ شهر'),
+ (14, 4, 'سماعة جي بي إل جو ٥ الترا', 'جي بي إل سماعة خارجية / JBL GO5 ULTRA — JBL', '', 1,
+  2499.0, 3599.0, 30, [1, 73, 49, 20], 'الطباعة: Portable — Bluetooth — up to 10 hours of battery life — JBL — وفيه سعر خاص لعملاء تنجيد ٢١٩٩ مش عرض الكارت'),
+ (14, 5, 'إنفينكس سماعة XMS03', 'إنفينكس سماعة خارجية / INFINIX XMS03 SPEAKER — INFINIX', '', 1,
+  699.0, 1299.0, 46, [50, 73, 49, 20], 'الطباعة: Wireless Output power 5W — Bluetooth — Battery 500mAh — Portable Speaker — ضمان سنة — INFINIX'),
 ]
 
 
