@@ -1778,6 +1778,18 @@
   "store": "رنين",
   "title": "عروض يناير — الأجهزة الكهربائية"
  },
+ "raneen/january-exclusive-offers-sheikh-zayed": {
+  "cover": "p01.jpg",
+  "dir": "magazines/raneen/january-exclusive-offers-sheikh-zayed",
+  "end": "2027-01-06",
+  "endDate": "2027-01-06",
+  "pages": 45,
+  "srcWeb": "https://www.wowdeals.me/eg/raneen/catalogs/january-exclusive-offers-sheikh-zayed",
+  "start": "2027-01-03",
+  "startDate": "2027-01-03",
+  "store": "رنين",
+  "title": "عروض متتفوتش — فرع الشيخ زايد"
+ },
  "raneen/january-furniture-mattress-offers": {
   "cover": "p01.jpg",
   "dir": "magazines/raneen/january-furniture-mattress-offers",
