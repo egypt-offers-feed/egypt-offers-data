@@ -222,6 +222,28 @@ P = [
   24999.0, 33999.0, 26, [1, 49, 49, 44], 'الطباعة: Mediatek Dimensity 6360 Max (6 nm) — 6GB RAM — Storage 128GB — HSPA, LTE, 5G — ضمان سنة — OPPO'),
  (18, 4, 'أوبو A6X', 'اوبو / OPPO A6X — OPPO', '', 1,
   11999.0, 13999.0, 14, [50, 49, 49, 44], 'الطباعة: Qualcomm Snapdragon 685 (6 nm) — 4GB RAM — Storage 128GB — HSPA, LTE — ضمان سنة — OPPO'),
+ # ص١٩ — ٤ صف (شاومي/ريدمي)
+ (19, 1, 'شاومي ريدمي POCO C95 برو', 'شاومي ريدمي / POCO C95 PRO — XIAOMI', '', 1,
+  14499.0, 18999.0, 23, [1, 3, 49, 44], 'الطباعة: Mediatek Helio G81 Ultra (12 nm) — 8GB RAM — Storage 256GB — HSPA, LTE — ضمان سنة — وهيدية Power Bank 10000 Xiaomi مجانًا مع الجهاز'),
+ (19, 2, 'شاومي ريدمي ١٧', 'شاومي ريدمي ١٧ / REDMI 17 — XIAOMI', '', 1,
+  13499.0, 18499.0, 27, [50, 3, 49, 44], 'الطباعة: Mediatek Helio G91 Ultra (12 nm) — 6GB RAM — Storage 256GB — HSPA, LTE — ضمان سنة — Xiaomi'),
+ (19, 3, 'شاومي ريدمي A7 برو', 'شاومي ريدمي / XIAOMI REDMI A7 PRO — XIAOMI', '', 1,
+  9199.0, 12999.0, 29, [1, 49, 49, 44], 'الطباعة: Octa-core 2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55 — 4GB RAM — Storage 128GB — HSPA, LTE — ضمان سنة — Xiaomi'),
+ (19, 4, 'شاومي ريدمي A7', 'شاومي ريدمي / XIAOMI REDMI A7 — XIAOMI', '', 1,
+  7699.0, 10999.0, 30, [50, 49, 49, 44], 'الطباعة: Octa-core 2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55 — 3GB RAM — Storage 64GB — HSPA, LTE — ضمان سنة — Xiaomi'),
+ # ص٢٠ — ٦ صف (فيفو)
+ (20, 1, 'فيفو Y500', 'فيفو / VIVO Y500 — vivo', '', 1,
+  19990.0, 26999.0, 25, [1, 3, 34, 45], 'الطباعة: Octa-core 2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55 — 6GB RAM — Storage 256GB — HSPA, LTE — ضمان سنة — وفيه سعر خاص لعملاء تنجيد ١٧٤٩٩ مش عرض الكارت'),
+ (20, 2, 'فيفو Y500 8GB+256GB أزرق', 'فيفو / VIVO Y500 8GB+256GB BLUE — vivo', '', 1,
+  21990.0, None, None, [35, 22, 15, 7], 'الطباعة: متوفر أيضًا VIVO Y500 8GB+256GB BLUE بـ 21990'),
+ (20, 3, 'فيفو Y215G', 'فيفو / VIVO Y215G — vivo', '', 1,
+  13999.0, 19499.0, 28, [50, 3, 49, 20], 'الطباعة: Mediatek Dimensity 6300 (6 nm) — 8GB RAM — Storage 128GB — HSPA, LTE, 5G — ضمان سنة — وفيه سعر خاص لعملاء تنجيد ١٢٦٦٦ مش عرض الكارت'),
+ (20, 4, 'فيفو Y31D', 'فيفو / VIVO Y31D — vivo', '', 1,
+  16999.0, 21990.0, 22, [50, 26, 49, 22], 'الطباعة: Qualcomm Snapdragon 6s 4G Gen 2 — 6GB RAM — Storage 256GB — HSPA, LTE — ضمان سنة — وفيه سعر خاص لعملاء تنجيد ١٥٤٩٩ مش عرض الكارت'),
+ (20, 5, 'فيفو Y05', 'فيفو / VIVO Y05 — vivo', '', 1,
+  10999.0, 13999.0, 21, [1, 49, 49, 44], 'الطباعة: Unisoc T7225 — 4GB RAM — Storage 128GB — HSPA, LTE — ضمان سنة — وفيه سعر خاص لعملاء تنجيد ٩٦٩٩ مش عرض الكارت'),
+ (20, 6, 'فيفو Y05E', 'فيفو / VIVO Y05E — vivo', '', 1,
+  8599.0, 10999.0, 21, [50, 49, 49, 44], 'الطباعة: Unisoc T7225 — 4GB RAM — Storage 64GB — HSPA, LTE — ضمان سنة — وفيه سعر خاص لعملاء تنجيد ٧٧٧٧ مش عرض الكارت'),
 ]
 
 
