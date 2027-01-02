@@ -1,4 +1,16 @@
 {
+ "abdullah-alothaim-markets/grand-opening-offers-sadat-city": {
+  "cover": "p01.jpg",
+  "dir": "magazines/abdullah-alothaim-markets/grand-opening-offers-sadat-city",
+  "end": "2027-01-10",
+  "endDate": "2027-01-10",
+  "pages": 9,
+  "srcWeb": "https://www.wowdeals.me/eg/abdullah-alothaim-markets/catalogs/grand-opening-offers-sadat-city",
+  "start": "2026-12-31",
+  "startDate": "2026-12-31",
+  "store": "العثيم",
+  "title": "الإفتتاح الكبير — مدينة السادات"
+ },
  "abdullah-alothaim-markets/new-year-21-december-2-january": {
   "cover": "p01.jpg",
   "dir": "magazines/abdullah-alothaim-markets/new-year-21-december-2-january",
@@ -1041,6 +1053,18 @@
   "start": "2027-01-01",
   "store": "هايبر إيجل",
   "title": "عروض رأس السنة والكريسماس"
+ },
+ "hyper-eagle/new-year-savings": {
+  "cover": "p01.jpg",
+  "dir": "magazines/hyper-eagle/new-year-savings",
+  "end": "2027-01-07",
+  "endDate": "2027-01-07",
+  "pages": 47,
+  "srcWeb": "https://www.wowdeals.me/eg/hyper-eagle/catalogs/new-year-savings",
+  "start": "2026-12-31",
+  "startDate": "2026-12-31",
+  "store": "هايبر إيجل",
+  "title": "عروض رأس السنة"
  },
  "hyper-eagle/year-end-final-offers": {
   "dir": "magazines/hyper-eagle/year-end-final-offers",
