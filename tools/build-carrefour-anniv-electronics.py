@@ -200,6 +200,28 @@ P = [
   63999.0, 81999.0, 21, [1, 49, 49, 44], 'الطباعة: Apple A18 Bionic — 8GB RAM — Storage 128GB — HSPA, LTE, 5G — Apple'),
  (16, 5, 'ايفون ١٥', 'ايفون ١٥ / APPLE IPHONE 15 — Apple', '', 1,
   55999.0, 73999.0, 24, [50, 49, 49, 44], 'الطباعة: Apple A16 Bionic (4 nm) — 6GB RAM — Storage 128GB — HSPA, LTE-A, 5G — Apple'),
+ # ص١٧ — ٦ صف (سامسونج)
+ (17, 1, 'سامسونج Z فولد ٨ الترا', 'سامسونج Z التر / SAMSUNG Z Fold8 Ultra — Samsung', '', 1,
+  142999.0, 189999.0, 24, [1, 3, 49, 25], 'الطباعة: Qualcomm SM8850-AD Snapdragon 8 Elite Gen 5 (3 nm) — 12GB RAM — Storage 256GB — HSPA, LTE, 5G — ضمان سنة — Samsung'),
+ (17, 2, 'سامسونج S26 الترا', 'سامسونج S26 الترا / SAMSUNG S26 ULTRA — Samsung', '', 1,
+  74269.0, 99999.0, 26, [50, 3, 49, 46], 'الطباعة: Qualcomm SM8850-ADP Snapdragon 8 Elite Gen 5 (3 nm) — 12GB RAM — Storage 256GB — HSPA, LTE (CA), 5G — ضمان سنة — Samsung'),
+ (17, 3, 'سامسونج A57', 'سامسونج A57 / SAMSUNG A57 — Samsung', '', 1,
+  35999.0, 48999.0, 26, [1, 50, 49, 20], 'الطباعة: Octa-core (4x2.9 GHz Cortex-A720 & 4x2.6 GHz Cortex-A520) — 12GB RAM — Storage 256GB — HSPA, LTE (CA), 5G — ضمان سنة — Samsung'),
+ (17, 4, 'سامسونج جالاكسي A18', 'سامسونج A18 / GALAXY A18 — Samsung', '', 1,
+  15199.0, 19499.0, 22, [50, 50, 49, 20], 'الطباعة: 2x2.4 GHz & 6x2.0 GHz Cortex-A55 — 6GB RAM — Storage 128GB — HSPA, LTE — ضمان سنة — Samsung'),
+ (17, 5, 'سامسونج A27', 'سامسونج A27 / SAMSUNG A27 — Samsung', '', 1,
+  24699.0, 32999.0, 25, [1, 73, 49, 20], 'الطباعة: Qualcomm SM6475-AB Snapdragon 6 Gen 3 (4 nm) — 8GB RAM — Storage 256GB — HSPA, LTE, 5G — ضمان سنة — Samsung'),
+ (17, 6, 'سامسونج A07S', 'سامسونج A07S / SAMSUNG A07S — Samsung', '', 1,
+  8699.0, 10999.0, 20, [50, 73, 49, 20], 'الطباعة: Mediatek Helio G99 (6 nm) — 4GB RAM — Storage 64GB — HSPA, LTE — ضمان سنة — Samsung'),
+ # ص١٨ — ٤ صف (أوبو)
+ (18, 1, 'أوبو رينو 16 إف أبيض', 'اوبو رينو / OPPO RENO16F WHITE — OPPO', '', 1,
+  37999.0, 42999.0, 11, [1, 3, 49, 45], 'الطباعة: Mediatek Dimensity 7300 Energy (4 nm) — 12GB RAM — Storage 256GB — HSPA, LTE, 5G — ضمان سنة — OPPO'),
+ (18, 2, 'أوبو رينو 15 إف 5G', 'اوبو رينو / RENO 15F 5G — OPPO', '', 1,
+  31999.0, 42999.0, 25, [50, 3, 49, 45], 'الطباعة: Qualcomm SM6450 Snapdragon 6 Gen 1 (4 nm) — 8GB RAM — Storage 256GB — HSPA, LTE, 5G — ضمان سنة — OPPO'),
+ (18, 3, 'أوبو A7 برو', 'اوبو / OPPO A7 PRO — OPPO', '', 1,
+  24999.0, 33999.0, 26, [1, 49, 49, 44], 'الطباعة: Mediatek Dimensity 6360 Max (6 nm) — 6GB RAM — Storage 128GB — HSPA, LTE, 5G — ضمان سنة — OPPO'),
+ (18, 4, 'أوبو A6X', 'اوبو / OPPO A6X — OPPO', '', 1,
+  11999.0, 13999.0, 14, [50, 49, 49, 44], 'الطباعة: Qualcomm Snapdragon 685 (6 nm) — 4GB RAM — Storage 128GB — HSPA, LTE — ضمان سنة — OPPO'),
 ]
 
 
