@@ -467,12 +467,12 @@ P = [
   35.9, None, None, [34, 41, 31, 17], 'الطباعة: Schweppes Carbonated Tonic Water 1 L'),
  (30, 3, 'شويبس مياه غازية صودا ١ لتر', 'Schweppes Carbonated Soda Water 1 L', '١ لتر', 1000, 'ml', 'لتر', 'حجم', 1,
   35.9, None, None, [67, 41, 31, 17], 'الطباعة: Schweppes Carbonated Soda Water 1 L'),
- (30, 4, 'إيلانو كرتونة مياه ٦٠٠ مل × ٢٠ عبوة', 'Elano Water Carton 600 ml * 20 Bottles', '٦٠٠ مل × ٢٠ عبوة', 12000, 'ml', 'لتر', 'حجم', 20,
-  94.9, None, None, [1, 69, 31, 18], 'الطباعة: Elano Water Carton 600 ml * 20 Bottles — الإجمالي ١٢ لتر (٢٠ × ٦٠٠ مل)'),
- (30, 5, 'أو مياه كرتونة ١٫٥ لتر × ١٢ عبوة', 'O Water Carton 1.5 L * 12 Bottles', '١٫٥ لتر × ١٢ عبوة', 18000, 'ml', 'لتر', 'حجم', 12,
-  94.9, None, None, [34, 69, 31, 18], 'الطباعة: O Water Carton 1.5 L * 12 Bottles — الإجمالي ١٨ لتر (١٢ × ١٫٥ لتر)'),
- (30, 6, 'إيلانو كرتونة مياه ١٫٥ لتر × ١٢ عبوة', 'Elano Water Garton 1.5 L * 12 Bottes', '١٫٥ لتر × ١٢ عبوة', 18000, 'ml', 'لتر', 'حجم', 12,
-  94.9, None, None, [67, 69, 31, 18], 'الطباعة: Elano Water Garton 1.5 L * 12 Bottes — الإجمالي ١٨ لتر (١٢ × ١٫٥ لتر)'),
+ (30, 4, 'إيلانو كرتونة مياه ٦٠٠ مل × ٢٠ عبوة', 'Elano Water Carton 600 ml * 20 Bottles', '١٢ لتر', 12000, 'ml', 'لتر', 'حجم', 20,
+  94.9, None, None, [1, 69, 31, 18], 'الطباعة: Elano Water Carton 600 ml * 20 Bottles — إجمالي الكرتونة ١٢ لتر'),
+ (30, 5, 'أو مياه كرتونة ١٫٥ لتر × ١٢ عبوة', 'O Water Carton 1.5 L * 12 Bottles', '١٨ لتر', 18000, 'ml', 'لتر', 'حجم', 12,
+  94.9, None, None, [34, 69, 31, 18], 'الطباعة: O Water Carton 1.5 L * 12 Bottles — إجمالي الكرتونة ١٨ لتر'),
+ (30, 6, 'إيلانو كرتونة مياه ١٫٥ لتر × ١٢ عبوة', 'Elano Water Garton 1.5 L * 12 Bottes', '١٨ لتر', 18000, 'ml', 'لتر', 'حجم', 12,
+  94.9, None, None, [67, 69, 31, 18], 'الطباعة: Elano Water Garton 1.5 L * 12 Bottes — إجمالي الكرتونة ١٨ لتر'),
 ]
 def unit_price(price, sv, su):
     if not sv or not su:
