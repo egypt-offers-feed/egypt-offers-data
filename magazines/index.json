@@ -1362,6 +1362,17 @@
   "store": "خير زمان",
   "title": "عروض ١٦ ديسمبر – ٣١ ديسمبر"
  },
+ "kheir-zaman/new-year-super-savings": {
+  "cover": "p01.jpg",
+  "dir": "magazines/kheir-zaman/new-year-super-savings",
+  "end": "2027-01-15",
+  "endDate": "2027-01-15",
+  "pages": 20,
+  "srcWeb": "https://www.wowdeals.me/eg/kheir-zaman/catalogs/new-year-super-savings",
+  "start": "2027-01-01",
+  "store": "خير زمان",
+  "title": "سوبر توفير — عروض رأس السنة ٢٠٢٧"
+ },
  "lulu/ahlan-ramadan-savers-appliances-home": {
   "cover": "p01.jpg",
   "dir": "magazines/lulu/ahlan-ramadan-savers-appliances-home",
