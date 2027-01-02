@@ -507,7 +507,18 @@ P = [
  (32, 8, 'الفتح غطاء طربيزة ١١٠*١١٠', 'Al Fath Table Cloth 110*110', '١١٠*١١٠', None, None, None, None, 1,
   64.9, None, None, [34, 75, 31, 20], 'الطباعة: Al Fath Table Cloth 110*110 — المقاس بالسنتيمتر مش وزن'),
  (32, 9, 'بيتي كير أكياس قمامة ٧٠*٩٠', 'Beety Care Garbage Bags 70*90', '٧٠*٩٠', None, None, None, None, 1,
-  49.9, None, None, [67, 75, 31, 20], 'الطباعة: Beety Care Garbage Bags 70*90 — المقاس بالسنتيمتر مش وزن، والكيس مكتوب عليه ١ كجم'),
+  49.9, None, None, [67, 75, 31, 20], 'الطباعة: Beety Care Garbage Bags 70*90 — المقاس بالسنتيمتر مش وزن، والكيس مكتوب عليه ١ كجم'), (33, 1, 'بامبرز بريميوم مقاس ٤ (٥٨ حفاضة)', 'Pampers Premium Size 4 (58 diapers)', '٥٨ حفاضة', None, None, None, None, 58,
+  372.9, None, None, [1, 42, 31, 20], 'الطباعة: Pampers Premium Size 4 (58 diapers) — العدّاد المطبوع ٥٨'),
+ (33, 2, 'بامبرز بيبي دراي مقاس ١ (٦٠ حفاضة)', 'Pampers Baby Dry Size 1 (60 diapers)', '٦٠ حفاضة', None, None, None, None, 60,
+  315.9, None, None, [34, 42, 31, 20], 'الطباعة: Pampers Baby Dry Size 1 (60 diapers) — العدّاد المطبوع ٦٠'),
+ (33, 3, 'بامبرز بيبي دراي مقاس ٤ (٥٨ حفاضة)', 'Pampers Baby Dry Size 4 (58 diapers)', '٥٨ حفاضة', None, None, None, None, 58,
+  449.9, None, None, [67, 42, 31, 20], 'الطباعة: Pampers Baby Dry Size 4 (58 diapers) — العدّاد المطبوع ٥٨، والعلبة عليها شريط SAVING PACK'),
+ (33, 4, 'بامبرز بيبي دراي مقاس ٥ (٥٨ حفاضة)', 'Pampers Baby Dry Size 5 (58 diapers)', '٥٨ حفاضة', None, None, None, None, 58,
+  413.9, None, None, [1, 70, 31, 19], 'الطباعة: Pampers Baby Dry Size 5 (58 diapers) — العدّاد المطبوع ٥٨'),
+ (33, 5, 'بامبرز بريميوم مقاس ٣ (٦٢ حفاضة)', 'Pampers Premium Size 3 (62 diapers)', '٦٢ حفاضة', None, None, None, None, 62,
+  449.9, None, None, [34, 70, 31, 19], 'الطباعة: Pampers Premium Size 3 (62 diapers) — العدّاد المطبوع ٦٢'),
+ (33, 6, 'بامبرز بريميوم مقاس ٥ (٥٠ حفاضة)', 'Pampers Premium Size 5 (50 diapers)', '٥٠ حفاضة', None, None, None, None, 50,
+  499.9, None, None, [67, 70, 31, 19], 'الطباعة: Pampers Premium Size 5 (50 diapers) — العدّاد المطبوع ٥٠'),
 ]
 def unit_price(price, sv, su):
     if not sv or not su:
