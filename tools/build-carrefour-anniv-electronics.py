@@ -368,6 +368,32 @@ P = [
   40999.0, 52999.0, 22, [1, 73, 49, 20], 'الطباعة: Core Ultra 5 210H (8C/AP+4E) — 16GB SODIMM DDR5-5600 — 512 GB SSD — Integrated Intel Graphics — ضمان سنتين — ومعاه شنطة In-toplap Case مجانًا'),
  (28, 8, 'لابتوب لينوفو 21UR003PED', 'لابتوب لينوفو / LENOVO 21UR003PED — Lenovo', '', 1,
   54899.0, 64999.0, 15, [50, 73, 49, 20], 'الطباعة: Core Ultra 7 355 — 16GB SODIMM DDR5-5600 — 512 GB SSD — Integrated Intel Arc™ 130V — ضمان سنتين — ومعاه شنطة In-toplap Case مجانًا'),
+ # ص٢٩ — ٤ صف (لابتوبات ASUS)
+ (29, 1, 'لابتوب اسوس E1504FA-BQ8233W', 'لابتوب اسوس / ASUS E1504FA-BQ8233W — ASUS', '', 1,
+  28499.0, 37999.0, 25, [1, 3, 49, 36], 'الطباعة: AMD Ryzen 3 30 — 8GB RAM DDR5 — Storage 256GB — AMD Radeon Graphics — ضمان سنة — ASUS'),
+ (29, 2, 'لابتوب اسوس V3 GO E1504FA-BQ825W', 'لابتوب اسوس / ASUS VB GO E1504FA-BQ825W — ASUS', '', 1,
+  31999.0, 44999.0, 28, [50, 3, 49, 36], 'الطباعة: AMD Ryzen 5 40 — 8GB RAM DDR5 — Storage 256GB — AMD Radeon Graphics — ضمان سنة — ASUS Vivobook GO 15'),
+ (29, 3, 'لابتوب اسوس Vivobook 15 X1504MA-BQ857W', 'لابتوب اسوس / ASUS X1504MA-BQ857W — ASUS', '', 1,
+  40999.0, 54999.0, 25, [1, 40, 49, 53], 'الطباعة: Core 7 350 — 8GB RAM DDR5 — Storage 512GB — Intel Graphics — 180° LAY-FLAT HINGE — MILITARY GRADE MIL-STD 810H Tested — ضمان سنة — ASUS'),
+ (29, 4, 'لابتوب اسوس VBS14 M3407KA-SFO155W', 'لابتوب اسوس / ASUS VBS14 M3407KA-SFO155W — ASUS', '', 1,
+  58999.0, 74999.0, 21, [50, 40, 49, 53], 'الطباعة: AMD Ryzen AI 5 340 — 16GB RAM DDR5 — Storage 512GB — AMD Radeon 820M — ضمان سنة — ASUS'),
+ # ص٣٠ — ٨ صف (طابعات)
+ (30, 1, 'طابعة كانون PIXMA TS3640', 'طابعة كانون الوان متعددة / CANON MFP PIXMA TS3640 — Canon', '', 1,
+  2499.0, 4499.0, 44, [1, 3, 49, 17], 'الطباعة: Printer — Copy — Scan — WIFI — ضمان سنة — Canon'),
+ (30, 2, 'طابعة اتش بي DJ AI 2976', 'طابعة اتش بي الوان متعددة / HP DJ AI 2976 AIO — HP', '', 1,
+  2999.0, 4999.0, 40, [50, 3, 49, 17], 'الطباعة: Printer — Copy — Scan — WIFI — ضمان سنة — HP'),
+ (30, 3, 'طابعة كانون PIXMA G2420', 'طابعة كانون تانك متعددة / CANON MFP PIXMA G2420 — Canon', '', 1,
+  5499.0, 7999.0, 31, [1, 21, 49, 17], 'الطباعة: Printer — Copy — Scan — USB — ضمان سنة — Canon'),
+ (30, 4, 'طابعة كانون PIXMA G3410', 'طابعة كانون تانك متعددة / CANON MFP PIXMA G3410 — Canon', '', 1,
+  6699.0, 9999.0, 33, [50, 21, 49, 17], 'الطباعة: Printer — Copy — Scan — WIFI — ضمان سنة — Canon'),
+ (30, 5, 'طابعة اتش بي تانك 582', 'طابعة اتش بي تانك متعددة / HP TANK 582 — HP', '', 1,
+  7699.0, 9999.0, 23, [1, 39, 49, 19], 'الطباعة: Printer — Copy — Scan — WIFI — ضمان سنة — HP'),
+ (30, 6, 'طابعة ابسون تانك L3351', 'طابعة ابسون تانك متعددة / EPSON - L3351 — EPSON', '', 1,
+  9749.0, 12999.0, 25, [50, 39, 49, 19], 'الطباعة: Printer up to 33ppm — 2400 dpi — COPY — SCAN — WIFI — ضمان ٣ سنين — EPSON'),
+ (30, 7, 'طابعة ابسون تانك L5290', 'طابعة ابسون تانك / EPSON L5290 — EPSON', '', 1,
+  14569.0, 18999.0, 23, [1, 59, 49, 34], 'الطباعة: Printer — Copy — Scan — FAX / WIFI — ضمان ٣ سنين — EPSON'),
+ (30, 8, 'طابعة اتش بي ليزر MFP 137FNW', 'طابعة اتش بي ليزر متعددة / HP 137FNW LASER — HP', '', 1,
+  12499.0, 14999.0, 16, [50, 59, 49, 34], 'الطباعة: Printer — Copy — Scan — FAX / WIFI — ضمان سنة — HP'),
 ]
 
 
