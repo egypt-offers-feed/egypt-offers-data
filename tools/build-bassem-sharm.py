@@ -274,7 +274,7 @@ P = [
   288.9, None, None, [66, 42, 32, 21], 'الطباعة: Koki Crunchy Fried Chicken (12 pieces) W/ Fries — العدّاد المطبوع ١٢، الوزن مش مطبوع'),
  (19, 4, 'ديجو دجاج شاورما متبل (نكهة مصري) ٥٠٠ جم', 'Diegoo Marinated Chicken Shawerma (Egyptian Flavor) 500 gm', '٥٠٠ جم', 500, 'g', 'كجم', 'وزن', 1,
   138.9, None, None, [1, 71, 32, 20], 'الطباعة: Diegoo Marinated Chicken Shawerma (Egyptian Flavor) 500 gm'),
- (19, 5, 'ديجو وراك دجاج متبلة (نكهة تكا) ١٠٠٠–١١٠٠ جم', 'Diegoo Marinated Chicken Thighs (Tikka Flavor) 1000 - 1100 gm', '١٠٠٠–١١٠٠ جم', None, None, None, None, 1,
+ (19, 5, 'ديجو وراك دجاج متبلة (نكهة تكا) ١٠٠٠–١١٠٠ جم', 'Diegoo Marinated Chicken Thighs (Tikka Flavor) 1000 - 1100 gm', '١٠٠٠–١١٠٠ جم', 1000, 'g', 'كجم', 'وزن', 1,
   206.9, None, None, [34, 71, 32, 20], 'الطباعة: Diegoo Marinated Chicken Thighs (Tikka Flavor) 1000 - 1100 gm — الوزن مطبوع كمدى مش رقم واحد → مقاس زي المطبوع وبدون سعر وحدة'),
  (19, 6, 'كوكي برجر دجاج (٨ قطع)', 'Koki Chicken Burger (8 patties)', '٨ قطع', None, None, None, None, 8,
   154.9, None, None, [66, 71, 32, 20], 'الطباعة: Koki Chicken Burger (8 patties) — العدّاد المطبوع ٨'),
